@@ -232,3 +232,31 @@ Limits:
 - The runs that did not fail were seen, unscored, before the repeat. The criteria did not
   change.
 - "Not due" means the commit did not change the companion file. Naming it is not always wrong.
+
+## Release proof, 2026-12-24: 2.5.0 fails it, 2.4.7 passes it
+
+The clean fixture proof compares ctxhelm with lexical search on up to five commits in each
+of four fixed repositories, and requires a win or a perfect score on each. 2.5.0 wins on
+ctxhelm and VeriSchema, has a perfect context score on RefactoringMiner, and only ties on
+ReAgent, so the proof blocks. 2.4.7 passes.
+
+The removed ranking rules had unit tests that used file names from VeriSchema, one of the
+proof repositories. To see whether they helped beyond the proof commits, both versions ran
+on about 100 commits each of ReAgent and VeriSchema. This comparison was not planned.
+Context Recall@10, mean paired difference, 95% bootstrap interval over commits:
+
+| Repository, commits | 2.4.7 | 2.5.0 | lexical | 2.5.0 - 2.4.7 | 2.5.0 - lexical |
+| --- | --- | --- | --- | --- | --- |
+| ReAgent, newest (4) | 0.875 | 0.500 | 0.500 | -0.375 (-0.750 to 0.000) | 0.000 (-0.375 to +0.375) |
+| ReAgent, older (68) | 0.433 | 0.494 | 0.608 | +0.061 (-0.034 to +0.161) | -0.114 (-0.193 to -0.042) |
+| VeriSchema, newest (5) | 0.555 | 0.498 | 0.212 | -0.057 (-0.124 to 0.000) | +0.287 (-0.027 to +0.700) |
+| VeriSchema, older (48) | 0.645 | 0.681 | 0.659 | +0.036 (-0.033 to +0.119) | +0.023 (-0.068 to +0.122) |
+
+- The old rules did better only on the newest commits, the ones like the proof's. On older
+  commits 2.5.0 is no worse. That fits rules tuned to the proof, but does not prove it.
+- On ReAgent, 2.5.0 is worse than plain lexical search on the older commits. Of 31 correct
+  files that lexical found and ctxhelm left out of its context list, 18 were tests, and 13
+  of the 31 were in ctxhelm's separate test list.
+- The whole-report figures disagree on one point: source Recall@10 on ReAgent fell from
+  0.62 to 0.42 between versions.
+- The proof was not changed and the ranking was not tuned to pass it.

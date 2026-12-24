@@ -15,6 +15,8 @@ https://github.com/thromel/ctxhelm/releases/tag/v2.5.0
 - Ranking is simpler: active files first, then lexical order, then other signals.
   File lists written for the ctxhelm repository are gone. Expect different target
   files from v2.4.7.
+- The clean cold fixture proof, a required release check, currently fails for this
+  version: ctxhelm only ties with lexical search on one of the four repositories.
 - `ctxhelm setup repo` no longer fails when a repository's own `AGENTS.md` is long.
 - The agent benchmark no longer gives ctxhelm runs the expected file names, and it
   can report a loss.
