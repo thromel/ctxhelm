@@ -40,7 +40,7 @@ Summarize a saved source-free proof report:
 
 ```bash
 ctxhelm inspector proof \
-  --report .ctxhelm/e2e/phase322-agent-run-codex-target-first-breadth-suite.json
+  --report .ctxhelm/e2e/agent-run-suite-codex.json
 ```
 
 Machine-readable output is available for release notes, dashboards, or adoption
@@ -48,7 +48,7 @@ checks:
 
 ```bash
 ctxhelm inspector proof \
-  --report .ctxhelm/e2e/phase322-agent-run-codex-target-first-breadth-suite.json \
+  --report .ctxhelm/e2e/agent-run-suite-codex.json \
   --format json
 ```
 
@@ -58,7 +58,7 @@ need an adoption-facing evidence bundle:
 ```bash
 ctxhelm inspector proof \
   --report .ctxhelm/proof/product-proof.json \
-  --report .ctxhelm/e2e/phase322-agent-run-codex-target-first-breadth-suite.json
+  --report .ctxhelm/e2e/agent-run-suite-codex.json
 ```
 
 Use `--require-ready` when a CI job or release checklist should fail unless
@@ -67,7 +67,7 @@ the report is ready for its evidence claim:
 ```bash
 ctxhelm inspector proof \
   --report .ctxhelm/proof/product-proof.json \
-  --report .ctxhelm/e2e/phase322-agent-run-codex-target-first-breadth-suite.json \
+  --report .ctxhelm/e2e/agent-run-suite-codex.json \
   --require-ready
 ```
 
@@ -76,7 +76,7 @@ reports. It also summarizes standalone client availability preflight reports
 with schema `ctxhelm-agent-client-availability-v1`. For agent-run reports, it
 renders outcome claim, comparable task/lane
 counts, target-read coverage, client availability, evidence-only target state,
-retry cost, memory guard status when reported, client failures/rate limits,
+retry cost for older reports, memory guard status when reported, client failures/rate limits,
 forbidden boundary events, source-free privacy flags, and a recommended next
 action. The client availability section reports `tinyPromptAvailable`,
 `pairedSuiteAvailable`, `availabilityBlocker`, rate-limit status, client-failure

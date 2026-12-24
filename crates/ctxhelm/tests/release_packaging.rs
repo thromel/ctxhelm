@@ -13,48 +13,6 @@ fn python3_command() -> Command {
     command
 }
 
-fn file_sha256(path: &Path) -> String {
-    let output = python3_command()
-        .args([
-            "-c",
-            "import hashlib, pathlib, sys; print(hashlib.sha256(pathlib.Path(sys.argv[1]).read_bytes()).hexdigest())",
-        ])
-        .arg(path)
-        .output()
-        .unwrap();
-    assert!(
-        output.status.success(),
-        "sha256 helper failed: {}",
-        String::from_utf8_lossy(&output.stderr)
-    );
-    String::from_utf8(output.stdout).unwrap().trim().to_string()
-}
-
-fn add_discovered_only_retry_defaults(report: &mut serde_json::Value) {
-    let zero = serde_json::Value::Number(serde_json::Number::from(0));
-    if let Some(retry_cost) = report
-        .get_mut("aggregate")
-        .and_then(|aggregate| aggregate.get_mut("retryCost"))
-    {
-        retry_cost["discoveredOnlyTargetsBeforeRetry"] = zero.clone();
-        retry_cost["discoveredOnlyTargetsAfterRetry"] = zero.clone();
-    }
-    if let Some(tasks) = report
-        .get_mut("tasks")
-        .and_then(serde_json::Value::as_array_mut)
-    {
-        for task in tasks {
-            if let Some(retry_cost) = task
-                .get_mut("comparison")
-                .and_then(|comparison| comparison.get_mut("retryCost"))
-            {
-                retry_cost["discoveredOnlyTargetsBeforeRetry"] = zero.clone();
-                retry_cost["discoveredOnlyTargetsAfterRetry"] = zero.clone();
-            }
-        }
-    }
-}
-
 #[test]
 fn release_package_script_contract() {
     let repo_root = workspace_root();
@@ -1465,7 +1423,7 @@ fn product_proof_checker_accepts_promote_and_rejects_block() {
 }
 
 #[test]
-fn agent_run_proof_checker_accepts_phase322_and_rejects_regression() {
+fn agent_run_proof_checker_accepts_clean_report_and_rejects_regression() {
     let repo_root = workspace_root();
     let script = repo_root.join("scripts/check-agent-run-proof.py");
     assert!(script.exists(), "agent-run proof checker is missing");
@@ -1504,16 +1462,26 @@ fn agent_run_proof_checker_accepts_phase322_and_rejects_regression() {
     let phase322_report = proof_fixture_temp
         .path()
         .join("phase322-current-runner-compatible.json");
-    let mut phase322_payload: serde_json::Value =
-        serde_json::from_slice(&fs::read(&archived_phase322_report).unwrap()).unwrap();
-    phase322_payload["runner"]["scriptSha256"] =
-        serde_json::Value::String(file_sha256(&codex_runner_script));
-    add_discovered_only_retry_defaults(&mut phase322_payload);
-    fs::write(
-        &phase322_report,
-        serde_json::to_vec_pretty(&phase322_payload).unwrap(),
-    )
-    .unwrap();
+    // The archived report used the leaky retry, so its numbers are test data, not evidence.
+    let retried_path = proof_fixture_temp
+        .path()
+        .join("agent-run-retried-lane.json");
+    for (output, flags) in [
+        (&phase322_report, &[][..]),
+        (&retried_path, &["--keep-retries"][..]),
+    ] {
+        let rescored = python3_command()
+            .arg(repo_root.join("crates/ctxhelm/tests/fixtures/rescore_agent_run.py"))
+            .args([&archived_phase322_report, &codex_runner_script, output])
+            .args(flags)
+            .output()
+            .unwrap();
+        assert!(
+            rescored.status.success(),
+            "rescoring the fixture failed: {}",
+            String::from_utf8_lossy(&rescored.stderr)
+        );
+    }
 
     let proof_args = [
         "--workflow",
@@ -1535,10 +1503,9 @@ fn agent_run_proof_checker_accepts_phase322_and_rejects_regression() {
         "--min-ctxhelm-target-read-coverage",
         "1.0",
         "--max-extra-read-delta",
-        "2",
+        "6",
         "--min-irrelevant-read-delta",
-        "2",
-        "--require-retry-cost",
+        "-2",
         "--require-runner-fingerprint",
     ];
 
@@ -1596,7 +1563,7 @@ fn agent_run_proof_checker_accepts_phase322_and_rejects_regression() {
         summary["metrics"]["targetCoverageDeltaAverage"],
         serde_json::Value::Number(serde_json::Number::from_f64(0.25).unwrap())
     );
-    assert_eq!(summary["metrics"]["commandExecutionDeltaSum"], 9);
+    assert_eq!(summary["metrics"]["commandExecutionDeltaSum"], 15);
     assert_eq!(summary["metrics"]["ctxhelmToolCallsObserved"], true);
     assert!(
         summary["metrics"]
@@ -1673,10 +1640,9 @@ fn agent_run_proof_checker_accepts_phase322_and_rejects_regression() {
             "--min-ctxhelm-target-read-coverage",
             "1.0",
             "--max-extra-read-delta",
-            "2",
+            "6",
             "--min-irrelevant-read-delta",
             "0",
-            "--require-retry-cost",
             "--require-runner-fingerprint",
         ])
         .arg("--current-runner-script")
@@ -1697,7 +1663,7 @@ fn agent_run_proof_checker_accepts_phase322_and_rejects_regression() {
     let run_summary: serde_json::Value =
         serde_json::from_slice(&fs::read(&run_summary_path).unwrap()).unwrap();
     assert_eq!(run_summary["workflow"], "run");
-    assert_eq!(run_summary["metrics"]["commandExecutionDelta"], 2);
+    assert_eq!(run_summary["metrics"]["commandExecutionDelta"], 6);
     assert_eq!(run_summary["metrics"]["ctxhelmToolCallsObserved"], true);
 
     assert_eq!(summary["thresholds"]["requireRunnerFingerprint"], true);
@@ -1798,14 +1764,6 @@ fn agent_run_proof_checker_accepts_phase322_and_rejects_regression() {
     assert_eq!(
         summary["aggregateConsistency"]["checkedLaneSummaryMetricCount"],
         145
-    );
-    assert_eq!(
-        summary["aggregateConsistency"]["strictRetryCostConsistencyChecks"],
-        true
-    );
-    assert_eq!(
-        summary["aggregateConsistency"]["checkedRetryCostMetricCount"],
-        12
     );
     assert_eq!(
         summary["aggregateConsistency"]["strictReadEfficiencyConsistencyChecks"],
@@ -2040,19 +1998,9 @@ fn agent_run_proof_checker_accepts_phase322_and_rejects_regression() {
         "unexpected stale-lane-summary-metric checker error: {stderr}"
     );
 
-    let stale_retry_cost_path = temp.path().join("agent-run-stale-retry-cost.json");
-    let mut stale_retry_cost_payload: serde_json::Value =
-        serde_json::from_slice(&fs::read(&phase322_report).unwrap()).unwrap();
-    stale_retry_cost_payload["aggregate"]["retryCost"]["avgReadFilesAfterRetry"] =
-        serde_json::Value::Number(serde_json::Number::from_f64(6.8).unwrap());
-    fs::write(
-        &stale_retry_cost_path,
-        serde_json::to_string_pretty(&stale_retry_cost_payload).unwrap(),
-    )
-    .unwrap();
-    let stale_retry_cost = python3_command()
+    let retried = python3_command()
         .arg(&script)
-        .arg(&stale_retry_cost_path)
+        .arg(&retried_path)
         .args(proof_args)
         .arg("--current-runner-script")
         .arg(&codex_runner_script)
@@ -2062,15 +2010,13 @@ fn agent_run_proof_checker_accepts_phase322_and_rejects_regression() {
         .output()
         .unwrap();
     assert!(
-        !stale_retry_cost.status.success(),
-        "proof with stale retry-cost metrics should fail"
+        !retried.status.success(),
+        "proof with retried lanes should fail"
     );
-    let stderr = String::from_utf8_lossy(&stale_retry_cost.stderr);
+    let stderr = String::from_utf8_lossy(&retried.stderr);
     assert!(
-        stderr.contains(
-            "aggregate.retryCost.avgReadFilesAfterRetry did not match derived task retry costs"
-        ),
-        "unexpected stale-retry-cost checker error: {stderr}"
+        stderr.contains("contains a retried lane"),
+        "unexpected retried-lane checker error: {stderr}"
     );
 
     let stale_read_efficiency_path = temp.path().join("agent-run-stale-read-efficiency.json");
@@ -2202,10 +2148,9 @@ fn agent_run_proof_checker_accepts_phase322_and_rejects_regression() {
             "--min-ctxhelm-target-read-coverage",
             "1.0",
             "--max-extra-read-delta",
-            "2",
+            "6",
             "--min-irrelevant-read-delta",
-            "2",
-            "--require-retry-cost",
+            "-2",
             "--require-runner-fingerprint",
         ])
         .arg("--current-runner-script")
@@ -2643,8 +2588,7 @@ fn release_docs_script_contract() {
         "sha256sums.txt",
         "Why ctxhelm",
         "Current proof snapshot",
-        "zero protected target misses",
-        "agent-evidence retrieval channel",
+        "Better retrieval than plain lexical search is not established",
         "Claude Code \\`2.1.163\\`",
         "Codex CLI \\`0.137.0\\`",
         "2026-06-05-phase237-codex-agent-run-outcome.md",
@@ -2937,7 +2881,7 @@ fn agent_run_e2e_script_contract() {
         "invalidRequiredCtxhelmCallCount",
         "missingRequiredCtxhelmCallsObserved",
         "invalidRequiredCtxhelmCallsObserved",
-        "insufficient_comparable_lanes",
+        "from agent_run_scoring import",
         "requiresRepo",
         "requiresTask",
         "recordTrace",
@@ -3008,6 +2952,16 @@ fn agent_run_e2e_script_contract() {
             "agent-run e2e script missing {required}"
         );
     }
+
+    let scoring = python3_command()
+        .arg(repo_root.join("scripts/agent_run_scoring.py"))
+        .output()
+        .unwrap();
+    assert!(
+        scoring.status.success(),
+        "outcome scoring self-check failed: {}",
+        String::from_utf8_lossy(&scoring.stderr)
+    );
 }
 
 #[test]
@@ -3103,7 +3057,7 @@ fn codex_agent_run_e2e_script_contract() {
         "checkpointDirSha256",
         "reusedCheckpoint",
         "reusedTaskCount",
-        "ctxhelm-agent-run-codex-runner-v1",
+        "ctxhelm-agent-run-codex-runner-v2",
         "runner_fingerprint_v1",
         "scriptSha256",
         "contractVersion",
@@ -3115,59 +3069,22 @@ fn codex_agent_run_e2e_script_contract() {
         "commandExecutionDeltaSum",
         "readFileDeltaSum",
         "laneSummaries",
-        "target-consumption retry",
-        "retryAttempted",
-        "retrySelected",
-        "retryReason",
-        "retryCost",
         "readEfficiency",
         "targetReadPrecision",
         "irrelevantReadRate",
         "readsPerTargetRead",
         "extraReadsPerRecoveredTarget",
         "extraIrrelevantReadsPerRecoveredTarget",
-        "retryTriggeredLanes",
-        "retrySelectedLanes",
         "optimize_agent_read_efficiency",
-        "avgReadFilesBeforeRetry",
-        "avgReadFilesAfterRetry",
-        "avgIrrelevantReadsBeforeRetry",
-        "avgIrrelevantReadsAfterRetry",
-        "targetReadCoverageBeforeRetry",
-        "targetReadCoverageAfterRetry",
-        "evidenceOnlyTargetCountBeforeRetry",
-        "evidenceOnlyTargetCountAfterRetry",
-        "discoveredOnlyTargetCountBeforeRetry",
-        "discoveredOnlyTargetCountAfterRetry",
-        "discoveredOnlyTargetsBeforeRetry",
-        "discoveredOnlyTargetsAfterRetry",
-        "readFileCountDelta",
-        "irrelevantReadCountDelta",
         "ctxhelm_evidence_only_targets",
-        "target_discovered_only_targets",
         "\"client\": {\"name\": \"codex\"",
         "rawCommandOutputStored",
         "forbiddenCommandCount",
         "harden_codex_read_only_prompt",
         "prepare_task",
         "get_pack",
-        "targetFiles first",
-        "consume every targetFiles path as the first shell reads after ctxhelm calls",
-        "read those non-source targets before source-code targets",
-        "first-class targets",
-        "target-first efficiency probe",
-        "Use at most 6 shell commands total after ctxhelm calls",
-        "Read no more than 6 current files total",
-        "Do not batch-read broad context-area, pack-neighbor, or planning/doc lists",
-        "Stop immediately after target-backed reads are enough to name the key files",
-        "Do not read extra non-target files just to fill the command budget",
-        "selectedMemory sourceLinks",
-        "memory-efficiency probe",
-        "Use at most 6 shell commands total",
-        "Memory evidence may prioritize targetFiles, but it must not displace targetFiles",
-        "do not read selectedMemory, docs, or planning paths before the returned targetFiles",
-        "Consume targetFiles and high-confidence target paths first",
-        "Do not keep exploring just to fill the command budget",
+        "Every lane shares these rules",
+        "Use at most 8 shell commands total",
         "mcp_servers.ctxhelm.command",
         "CTXHELM_RUN_REAL_CLIENT=1",
         "source edits",
@@ -3178,6 +3095,12 @@ fn codex_agent_run_e2e_script_contract() {
         assert!(
             script_text.contains(required),
             "codex agent-run script missing {required}"
+        );
+    }
+    for forbidden in ["target_list", "Target paths:", "maybe_retry_lane"] {
+        assert!(
+            !script_text.contains(forbidden),
+            "codex agent-run script leaks expected targets via {forbidden}"
         );
     }
 }

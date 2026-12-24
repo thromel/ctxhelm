@@ -31,16 +31,21 @@ Current proof snapshot:
 
 - Public `v2.4.7` archive install is current and verified through checksum,
   archive, temporary install, version/help, doctor, and first-pack checks.
-- The four-repo product proof reports zero protected target misses across
-  RefactoringMiner, ctxhelm, ReAgent, and VeriSchema.
-- The agent-evidence retrieval channel beats or matches lexical on every
-  measured corpus, with average Recall@10 delta `+0.19379663`.
-- Codex CLI `0.137.0` currently produces real explicit-repo `prepare_task` and
-  `get_pack` MCP calls and a source-free outcome lift in the retry-enabled
-  Codex R&D breadth suite: all ctxhelm lanes reach `1.00` average target-read
-  coverage versus baseline `0.7083333333333333`, with no evidence misses,
-  evidence-only targets, under-read targets, forbidden commands, client
-  failures, or rate limits.
+- Better retrieval than plain lexical search is not established. The earlier
+  Recall@10 gain of `+0.19` came from 16 commits in four repositories, one of them
+  this one, measured with ranking rules written for this repository. Those rules are
+  gone. On 386 recent commits from pydantic, vite, uv, and hugo, ctxhelm's
+  Recall@10 averages 0.50 and plain lexical search 0.48, which is within noise. See
+  [the measurements](research/2026-12-24-contribution.md).
+- Codex CLI `0.137.0` produces real explicit-repo `prepare_task` and `get_pack`
+  MCP calls. No agent outcome lift is established. Earlier versions of this page
+  reported `1.00` target-read coverage for ctxhelm lanes. That figure is
+  withdrawn: the harness retried ctxhelm lanes, and not the baseline, with the
+  expected target files listed in the prompt. The planner then also boosted hard-coded
+  file lists that contain 9 of the suite's 13 expected files. The retry is gone,
+  but no fair run exists yet. The suite is only four read-only tasks on this
+  repository, so task success was never measured. See
+  [the direction review](research/2026-12-24-direction-review.md).
 - Claude Code `2.1.163` is currently rate-limited in source-free availability
   and in the preflight-disabled four-task paired suite; older Claude workflow
   proof remains historical evidence only.
@@ -219,7 +224,7 @@ Implemented MCP resources include `ctxhelm://repo/summary`, package-aware `ctxhe
 Current local smoke status:
 
 - Deterministic protocol proof is the required release gate: direct JSON-RPC/MCP calls verify `prepare_task`, `get_pack`, `search`, `related`, `related_tests`, `current_diff`, and same-session pack-resource reads with an explicit `repo`.
-- Codex CLI `0.137.0`: current local real-client MCP smoke produces source-free server-side evidence for explicit-repo `prepare_task` and `get_pack` calls with strict MCP config, and the Codex agent-run matrix produces outcome claim `ctxhelm_improved`.
+- Codex CLI `0.137.0`: current local real-client MCP smoke produces source-free server-side evidence for explicit-repo `prepare_task` and `get_pack` calls with strict MCP config. Earlier agent-run outcome claims are withdrawn; see the proof snapshot above.
 - Claude Code `2.1.163`: current availability preflight is source-free but rate-limited with API status `429`; earlier Claude workflow evidence remains historical rather than current availability proof.
 
 When using ctxhelm through MCP, pass the active repository path as `repo` whenever the client knows it. Some clients launch MCP servers from a different working directory than the project they expose.

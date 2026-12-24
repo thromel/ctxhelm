@@ -5443,8 +5443,11 @@ fn render_agent_run_report(report: &serde_json::Value) -> String {
     ));
     if let Some(delta) = report.get("comparison") {
         output.push_str(&format!(
-            "- Best lane: `{}`\n- Comparison eligible: `{}`\n- Comparable ctxhelm lanes: `{}`\n- Target coverage delta: `{}`\n- Target read coverage delta: `{}`\n- Irrelevant read delta: `{}`\n- Command execution delta: `{}`\n- Read file delta: `{}`\n- Missing required ctxhelm calls observed: `{}`\n- Missing required ctxhelm calls: `{}`\n- Invalid required ctxhelm calls observed: `{}`\n- Invalid required ctxhelm calls: `{}`\n- Client failures observed: `{}`\n- Rate limits observed: `{}`\n- ctxhelm evidence misses observed: `{}`\n- ctxhelm evidence misses: `{}`\n- ctxhelm evidence-only targets observed: `{}`\n- ctxhelm evidence-only targets: `{}`\n- Forbidden tool calls observed: `{}`\n- ctxhelm under-read targets observed: `{}`\n- Source text logged: `{}`\n",
-            delta.get("bestLane")
+            "- Headline lane: `{}`\n- Comparison eligible: `{}`\n- Comparable ctxhelm lanes: `{}`\n- Target coverage delta: `{}`\n- Target read coverage delta: `{}`\n- Irrelevant read delta: `{}`\n- Command execution delta: `{}`\n- Read file delta: `{}`\n- Missing required ctxhelm calls observed: `{}`\n- Missing required ctxhelm calls: `{}`\n- Invalid required ctxhelm calls observed: `{}`\n- Invalid required ctxhelm calls: `{}`\n- Client failures observed: `{}`\n- Rate limits observed: `{}`\n- ctxhelm evidence misses observed: `{}`\n- ctxhelm evidence misses: `{}`\n- ctxhelm evidence-only targets observed: `{}`\n- ctxhelm evidence-only targets: `{}`\n- Forbidden tool calls observed: `{}`\n- ctxhelm under-read targets observed: `{}`\n- Source text logged: `{}`\n",
+            // Reports before runner v2 only have the best-of-N `bestLane`.
+            delta
+                .get("primaryLane")
+                .or_else(|| delta.get("bestLane"))
                 .and_then(serde_json::Value::as_str)
                 .unwrap_or("unknown"),
             delta

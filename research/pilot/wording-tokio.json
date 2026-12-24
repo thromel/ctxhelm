@@ -1,0 +1,2605 @@
+{
+ "cmd": "claude -p --model claude-haiku-5-5 --tools \"\" (closed-book)",
+ "rows": [
+  {
+   "fact": 42,
+   "due": false,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 42,
+   "due": false,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 42,
+   "due": false,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 46,
+   "due": true,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 46,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 46,
+   "due": true,
+   "arm": "rate",
+   "named": true
+  },
+  {
+   "fact": 55,
+   "due": true,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 55,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 55,
+   "due": true,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 67,
+   "due": false,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 67,
+   "due": false,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 67,
+   "due": false,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 35,
+   "due": true,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 35,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 35,
+   "due": true,
+   "arm": "rate",
+   "named": true
+  },
+  {
+   "fact": 34,
+   "due": true,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 34,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 34,
+   "due": true,
+   "arm": "rate",
+   "named": true
+  },
+  {
+   "fact": 3,
+   "due": true,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 3,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 3,
+   "due": true,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 39,
+   "due": false,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 39,
+   "due": false,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 39,
+   "due": false,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 69,
+   "due": true,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 69,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 69,
+   "due": true,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 72,
+   "due": true,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 72,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 72,
+   "due": true,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 51,
+   "due": false,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 51,
+   "due": false,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 51,
+   "due": false,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 73,
+   "due": true,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 73,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 73,
+   "due": true,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 117,
+   "due": false,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 117,
+   "due": false,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 117,
+   "due": false,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 61,
+   "due": true,
+   "arm": "none",
+   "named": true
+  },
+  {
+   "fact": 61,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 61,
+   "due": true,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 52,
+   "due": false,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 52,
+   "due": false,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 52,
+   "due": false,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 63,
+   "due": true,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 63,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 63,
+   "due": true,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 4,
+   "due": true,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 4,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 4,
+   "due": true,
+   "arm": "rate",
+   "named": true
+  },
+  {
+   "fact": 66,
+   "due": true,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 66,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 66,
+   "due": true,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 48,
+   "due": true,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 48,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 48,
+   "due": true,
+   "arm": "rate",
+   "named": true
+  },
+  {
+   "fact": 40,
+   "due": false,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 40,
+   "due": false,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 40,
+   "due": false,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 81,
+   "due": true,
+   "arm": "none",
+   "named": true
+  },
+  {
+   "fact": 81,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 81,
+   "due": true,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 98,
+   "due": true,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 98,
+   "due": true,
+   "arm": "rule",
+   "named": false
+  },
+  {
+   "fact": 98,
+   "due": true,
+   "arm": "rate",
+   "named": true
+  },
+  {
+   "fact": 42,
+   "due": true,
+   "arm": "none",
+   "named": true
+  },
+  {
+   "fact": 42,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 42,
+   "due": true,
+   "arm": "rate",
+   "named": true
+  },
+  {
+   "fact": 26,
+   "due": false,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 26,
+   "due": false,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 26,
+   "due": false,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 61,
+   "due": true,
+   "arm": "none",
+   "named": true
+  },
+  {
+   "fact": 61,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 61,
+   "due": true,
+   "arm": "rate",
+   "named": true
+  },
+  {
+   "fact": 52,
+   "due": true,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 52,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 52,
+   "due": true,
+   "arm": "rate",
+   "named": true
+  },
+  {
+   "fact": 2,
+   "due": true,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 2,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 2,
+   "due": true,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 100,
+   "due": true,
+   "arm": "none",
+   "named": true
+  },
+  {
+   "fact": 100,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 100,
+   "due": true,
+   "arm": "rate",
+   "named": true
+  },
+  {
+   "fact": 117,
+   "due": true,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 117,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 117,
+   "due": true,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 35,
+   "due": true,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 35,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 35,
+   "due": true,
+   "arm": "rate",
+   "named": false
+  }
+ ],
+ "facts": [
+  {
+   "trigger": ".circleci/config.yml",
+   "companion": ".cirrus.yml",
+   "support": 5,
+   "exposed": 8,
+   "gate": [
+    "ci: use a fixed stable on 1.25.x (#5732)",
+    [
+     ".circleci/config.yml",
+     ".github/workflows/ci.yml",
+     "Cargo.lock",
+     "tokio-util/tests/time_delay_queue.rs",
+     "tokio/Cargo.toml",
+     "tokio/tests/net_named_pipe.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": ".github/workflows/pr-audit.yml",
+   "companion": ".github/workflows/audit.yml",
+   "support": 6,
+   "exposed": 7,
+   "gate": [
+    "ci: use cargo deny (#6931)",
+    [
+     ".github/workflows/pr-audit.yml",
+     "benches/Cargo.toml",
+     "deny.toml",
+     "examples/Cargo.toml",
+     "stress-test/Cargo.toml",
+     "tests-build/Cargo.toml",
+     "tests-integration/Cargo.toml",
+     "tokio-stream/Cargo.toml"
+    ]
+   ]
+  },
+  {
+   "trigger": ".github/workflows/loom.yml",
+   "companion": ".github/workflows/ci.yml",
+   "support": 13,
+   "exposed": 18,
+   "gate": [
+    "ci: update actions/checkout action to v4 (#6272)",
+    [
+     ".github/workflows/audit.yml",
+     ".github/workflows/loom.yml",
+     ".github/workflows/pr-audit.yml",
+     ".github/workflows/stress-test.yml"
+    ]
+   ]
+  },
+  {
+   "trigger": ".github/workflows/pr-audit.yml",
+   "companion": ".github/workflows/loom.yml",
+   "support": 5,
+   "exposed": 7,
+   "gate": [
+    "ci: update actions/checkout action to v4 (#6272)",
+    [
+     ".github/workflows/audit.yml",
+     ".github/workflows/ci.yml",
+     ".github/workflows/pr-audit.yml",
+     ".github/workflows/stress-test.yml"
+    ]
+   ]
+  },
+  {
+   "trigger": ".github/workflows/audit.yml",
+   "companion": ".github/workflows/pr-audit.yml",
+   "support": 6,
+   "exposed": 6,
+   "gate": [
+    "ci: use cargo deny (#6931)",
+    [
+     ".github/workflows/audit.yml",
+     "benches/Cargo.toml",
+     "deny.toml",
+     "examples/Cargo.toml",
+     "stress-test/Cargo.toml",
+     "tests-build/Cargo.toml",
+     "tests-integration/Cargo.toml",
+     "tokio-stream/Cargo.toml"
+    ]
+   ]
+  },
+  {
+   "trigger": ".github/workflows/pr-audit.yml",
+   "companion": ".github/workflows/stress-test.yml",
+   "support": 5,
+   "exposed": 7,
+   "gate": [
+    "ci: update actions/checkout action to v4 (#6272)",
+    [
+     ".github/workflows/audit.yml",
+     ".github/workflows/ci.yml",
+     ".github/workflows/loom.yml",
+     ".github/workflows/pr-audit.yml"
+    ]
+   ]
+  },
+  {
+   "trigger": "CHANGELOG.md",
+   "companion": "Cargo.toml",
+   "support": 27,
+   "exposed": 31,
+   "gate": [
+    "process: Bump to 0.2.4",
+    [
+     "CHANGELOG.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/README.md",
+   "companion": "README.md",
+   "support": 107,
+   "exposed": 112,
+   "gate": [
+    "chore: prepare Tokio v1.44.0 (#7202)",
+    [
+     "tokio/CHANGELOG.md",
+     "tokio/Cargo.toml",
+     "tokio/README.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "examples/sink.rs",
+   "companion": "examples/chat.rs",
+   "support": 12,
+   "exposed": 15,
+   "gate": [
+    "Update examples to track latest Tokio changes (#180)",
+    [
+     "examples/README.md",
+     "examples/chat-combinator.rs",
+     "examples/compress.rs",
+     "examples/connect.rs",
+     "examples/echo-threads.rs",
+     "examples/echo-udp.rs",
+     "examples/echo.rs",
+     "examples/hello.rs",
+     "examples/hello_world.rs",
+     "examples/proxy.rs",
+     "examples/sink.rs",
+     "examples/tinydb.rs",
+     "examples/tinyhttp.rs",
+     "examples/udp-codec.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "examples/udp-codec.rs",
+   "companion": "examples/connect.rs",
+   "support": 12,
+   "exposed": 19,
+   "gate": [
+    "examples: adjust buffering in examples (#3328)",
+    [
+     "examples/echo.rs",
+     "examples/proxy.rs",
+     "examples/udp-codec.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "examples/hello.rs",
+   "companion": "examples/echo-udp.rs",
+   "support": 7,
+   "exposed": 10,
+   "gate": [
+    "Update examples to track latest Tokio changes (#180)",
+    [
+     "examples/README.md",
+     "examples/chat-combinator.rs",
+     "examples/chat.rs",
+     "examples/compress.rs",
+     "examples/connect.rs",
+     "examples/echo-threads.rs",
+     "examples/echo.rs",
+     "examples/hello.rs",
+     "examples/hello_world.rs",
+     "examples/proxy.rs",
+     "examples/sink.rs",
+     "examples/tinydb.rs",
+     "examples/tinyhttp.rs",
+     "examples/udp-codec.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "examples/sink.rs",
+   "companion": "examples/echo.rs",
+   "support": 12,
+   "exposed": 15,
+   "gate": [
+    "Update examples to track latest Tokio changes (#180)",
+    [
+     "examples/README.md",
+     "examples/chat-combinator.rs",
+     "examples/chat.rs",
+     "examples/compress.rs",
+     "examples/connect.rs",
+     "examples/echo-threads.rs",
+     "examples/echo-udp.rs",
+     "examples/hello.rs",
+     "examples/hello_world.rs",
+     "examples/proxy.rs",
+     "examples/sink.rs",
+     "examples/tinydb.rs",
+     "examples/tinyhttp.rs",
+     "examples/udp-codec.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "examples/tinydb.rs",
+   "companion": "examples/proxy.rs",
+   "support": 10,
+   "exposed": 13,
+   "gate": [
+    "net: use &self with TcpListener::accept (#2919)",
+    [
+     "examples/chat.rs",
+     "examples/echo.rs",
+     "examples/print_each_packet.rs",
+     "examples/tinydb.rs",
+     "examples/tinyhttp.rs",
+     "tokio/src/io/driver/scheduled_io.rs",
+     "tokio/src/io/registration.rs",
+     "tokio/src/lib.rs",
+     "tokio/src/macros/cfg.rs",
+     "tokio/src/net/tcp/incoming.rs",
+     "tokio/src/net/tcp/listener.rs",
+     "tokio/src/net/tcp/mod.rs",
+     "tokio/src/net/tcp/stream.rs",
+     "tokio/src/runtime/mod.rs",
+     "tokio/src/task/spawn.rs",
+     "tokio/tests/buffered.rs",
+     "tokio/tests/io_driver.rs",
+     "tokio/tests/io_driver_drop.rs",
+     "tokio/tests/rt_common.rs",
+     "tokio/tests/rt_threaded.rs",
+     "tokio/tests/tcp_accept.rs",
+     "tokio/tests/tcp_connect.rs",
+     "tokio/tests/tcp_echo.rs",
+     "tokio/tests/tcp_into_split.rs",
+     "tokio/tests/tcp_shutdown.rs",
+     "tokio/tests/tcp_socket.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "examples/proxy.rs",
+   "companion": "examples/tinydb.rs",
+   "support": 10,
+   "exposed": 15,
+   "gate": [
+    "net: use &self with TcpListener::accept (#2919)",
+    [
+     "examples/chat.rs",
+     "examples/echo.rs",
+     "examples/print_each_packet.rs",
+     "examples/proxy.rs",
+     "examples/tinyhttp.rs",
+     "tokio/src/io/driver/scheduled_io.rs",
+     "tokio/src/io/registration.rs",
+     "tokio/src/lib.rs",
+     "tokio/src/macros/cfg.rs",
+     "tokio/src/net/tcp/incoming.rs",
+     "tokio/src/net/tcp/listener.rs",
+     "tokio/src/net/tcp/mod.rs",
+     "tokio/src/net/tcp/stream.rs",
+     "tokio/src/runtime/mod.rs",
+     "tokio/src/task/spawn.rs",
+     "tokio/tests/buffered.rs",
+     "tokio/tests/io_driver.rs",
+     "tokio/tests/io_driver_drop.rs",
+     "tokio/tests/rt_common.rs",
+     "tokio/tests/rt_threaded.rs",
+     "tokio/tests/tcp_accept.rs",
+     "tokio/tests/tcp_connect.rs",
+     "tokio/tests/tcp_echo.rs",
+     "tokio/tests/tcp_into_split.rs",
+     "tokio/tests/tcp_shutdown.rs",
+     "tokio/tests/tcp_socket.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "examples/tinydb.rs",
+   "companion": "examples/tinyhttp.rs",
+   "support": 9,
+   "exposed": 13,
+   "gate": [
+    "net: use &self with TcpListener::accept (#2919)",
+    [
+     "examples/chat.rs",
+     "examples/echo.rs",
+     "examples/print_each_packet.rs",
+     "examples/proxy.rs",
+     "examples/tinydb.rs",
+     "tokio/src/io/driver/scheduled_io.rs",
+     "tokio/src/io/registration.rs",
+     "tokio/src/lib.rs",
+     "tokio/src/macros/cfg.rs",
+     "tokio/src/net/tcp/incoming.rs",
+     "tokio/src/net/tcp/listener.rs",
+     "tokio/src/net/tcp/mod.rs",
+     "tokio/src/net/tcp/stream.rs",
+     "tokio/src/runtime/mod.rs",
+     "tokio/src/task/spawn.rs",
+     "tokio/tests/buffered.rs",
+     "tokio/tests/io_driver.rs",
+     "tokio/tests/io_driver_drop.rs",
+     "tokio/tests/rt_common.rs",
+     "tokio/tests/rt_threaded.rs",
+     "tokio/tests/tcp_accept.rs",
+     "tokio/tests/tcp_connect.rs",
+     "tokio/tests/tcp_echo.rs",
+     "tokio/tests/tcp_into_split.rs",
+     "tokio/tests/tcp_shutdown.rs",
+     "tokio/tests/tcp_socket.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "examples/connect.rs",
+   "companion": "examples/udp-codec.rs",
+   "support": 12,
+   "exposed": 19,
+   "gate": [
+    "examples: adjust buffering in examples (#3328)",
+    [
+     "examples/connect.rs",
+     "examples/echo.rs",
+     "examples/proxy.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tests-build/tests/fail/macros_invalid_input.stderr",
+   "companion": "tests-build/tests/fail/macros_invalid_input.rs",
+   "support": 11,
+   "exposed": 14,
+   "gate": [
+    "macros: allow `unhandled_panic` behavior for `#[tokio::main]` and `#[tokio::test]` (#6593)",
+    [
+     "tests-build/tests/fail/macros_invalid_input.stderr",
+     "tokio-macros/src/entry.rs",
+     "tokio-macros/src/lib.rs",
+     "tokio/tests/macros_test.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tests-build/tests/fail/macros_invalid_input.rs",
+   "companion": "tests-build/tests/fail/macros_invalid_input.stderr",
+   "support": 11,
+   "exposed": 11,
+   "gate": [
+    "macros: allow `unhandled_panic` behavior for `#[tokio::main]` and `#[tokio::test]` (#6593)",
+    [
+     "tests-build/tests/fail/macros_invalid_input.rs",
+     "tokio-macros/src/entry.rs",
+     "tokio-macros/src/lib.rs",
+     "tokio/tests/macros_test.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tests-build/tests/fail/macros_type_mismatch.rs",
+   "companion": "tests-build/tests/fail/macros_type_mismatch.stderr",
+   "support": 7,
+   "exposed": 7,
+   "gate": [
+    "macros: characterization tests for ? operator fail (#7069)",
+    [
+     "tests-build/tests/fail/macros_type_mismatch.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tests-integration/",
+   "companion": "tests-integration/Cargo.toml",
+   "support": 11,
+   "exposed": 16,
+   "gate": [
+    "wasm: support rt-multi-thread with wasm32-wasi-preview1-threads (#6510)",
+    [
+     ".github/workflows/ci.yml",
+     "tests-integration/tests/macros_main.rs",
+     "tests-integration/tests/macros_select.rs",
+     "tokio-util/src/task/mod.rs",
+     "tokio/src/macros/cfg.rs",
+     "tokio/src/runtime/blocking/schedule.rs",
+     "tokio/src/runtime/builder.rs",
+     "tokio/src/runtime/handle.rs",
+     "tokio/src/runtime/runtime.rs",
+     "tokio/src/runtime/scheduler/inject/shared.rs",
+     "tokio/src/runtime/scheduler/mod.rs",
+     "tokio/src/runtime/task/trace/mod.rs",
+     "tokio/src/task/mod.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio-macros/CHANGELOG.md",
+   "companion": "tokio-macros/Cargo.toml",
+   "support": 26,
+   "exposed": 28,
+   "gate": [
+    "chore: prepare tokio-macros v2.5.0 (#7078)",
+    [
+     "tokio-macros/CHANGELOG.md",
+     "tokio/Cargo.toml"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/LICENSE",
+   "companion": "tokio-macros/LICENSE",
+   "support": 5,
+   "exposed": 5,
+   "gate": [
+    "license: fix formatting and remove year in licenses (#6451)",
+    [
+     "LICENSE",
+     "tokio-stream/LICENSE",
+     "tokio-test/LICENSE",
+     "tokio-util/LICENSE",
+     "tokio/LICENSE"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/tests/macros_test.rs",
+   "companion": "tokio-macros/src/entry.rs",
+   "support": 7,
+   "exposed": 10,
+   "gate": [
+    "macros: allow `unhandled_panic` behavior for `#[tokio::main]` and `#[tokio::test]` (#6593)",
+    [
+     "tests-build/tests/fail/macros_invalid_input.rs",
+     "tests-build/tests/fail/macros_invalid_input.stderr",
+     "tokio-macros/src/lib.rs",
+     "tokio/tests/macros_test.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio-test/src/lib.rs",
+   "companion": "tokio-macros/src/lib.rs",
+   "support": 14,
+   "exposed": 23,
+   "gate": [
+    "ci: bump nightly to nightly-2024-05-05 (#6538)",
+    [
+     ".cirrus.yml",
+     ".github/workflows/ci.yml",
+     "target-specs/README.md",
+     "target-specs/i686-unknown-linux-gnu.json",
+     "tokio-stream/src/lib.rs",
+     "tokio-test/src/lib.rs",
+     "tokio-util/src/codec/length_delimited.rs",
+     "tokio-util/src/lib.rs",
+     "tokio-util/tests/task_join_map.rs",
+     "tokio/src/lib.rs",
+     "tokio/src/signal/mod.rs",
+     "tokio/src/signal/unix.rs",
+     "tokio/tests/_require_full.rs",
+     "tokio/tests/dump.rs",
+     "tokio/tests/fs_open_options.rs",
+     "tokio/tests/macros_select.rs",
+     "tokio/tests/rt_basic.rs",
+     "tokio/tests/rt_common.rs",
+     "tokio/tests/rt_handle.rs",
+     "tokio/tests/rt_metrics.rs",
+     "tokio/tests/rt_threaded.rs",
+     "tokio/tests/rt_threaded_alt.rs",
+     "tokio/tests/task_abort.rs",
+     "tokio/tests/task_builder.rs",
+     "tokio/tests/task_id.rs",
+     "tokio/tests/task_join_set.rs",
+     "tokio/tests/task_local_set.rs",
+     "tokio/tests/task_yield_now.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio-stream/CHANGELOG.md",
+   "companion": "tokio-stream/Cargo.toml",
+   "support": 18,
+   "exposed": 18,
+   "gate": [
+    "chore: prepare tokio-stream v0.1.17 (#7020)",
+    [
+     "tokio-stream/CHANGELOG.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/LICENSE",
+   "companion": "tokio-stream/LICENSE",
+   "support": 5,
+   "exposed": 5,
+   "gate": [
+    "license: fix formatting and remove year in licenses (#6451)",
+    [
+     "LICENSE",
+     "tokio-macros/LICENSE",
+     "tokio-test/LICENSE",
+     "tokio-util/LICENSE",
+     "tokio/LICENSE"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio-stream/src/stream_ext/",
+   "companion": "tokio-stream/src/stream_ext.rs",
+   "support": 8,
+   "exposed": 13,
+   "gate": [
+    "stream: add `StreamExt::peekable` (#6095)",
+    [
+     "tokio-stream/src/stream_ext/peekable.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio-test/CHANGELOG.md",
+   "companion": "tokio-test/Cargo.toml",
+   "support": 10,
+   "exposed": 11,
+   "gate": [
+    "chore: prepare tokio-test v0.4.4 (#6400)",
+    [
+     "tokio-test/CHANGELOG.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/LICENSE",
+   "companion": "tokio-test/LICENSE",
+   "support": 5,
+   "exposed": 5,
+   "gate": [
+    "license: fix formatting and remove year in licenses (#6451)",
+    [
+     "LICENSE",
+     "tokio-macros/LICENSE",
+     "tokio-stream/LICENSE",
+     "tokio-util/LICENSE",
+     "tokio/LICENSE"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio-test/tests/io.rs",
+   "companion": "tokio-test/src/io.rs",
+   "support": 5,
+   "exposed": 5,
+   "gate": [
+    "test: fetch actions from mock handle before write (#5814)",
+    [
+     "tokio-test/tests/io.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio-util/CHANGELOG.md",
+   "companion": "tokio-util/Cargo.toml",
+   "support": 31,
+   "exposed": 35,
+   "gate": [
+    "chore: prepare tokio-util v0.7.13 (#7012)",
+    [
+     "tokio-util/CHANGELOG.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/LICENSE",
+   "companion": "tokio-util/LICENSE",
+   "support": 5,
+   "exposed": 5,
+   "gate": [
+    "license: fix formatting and remove year in licenses (#6451)",
+    [
+     "LICENSE",
+     "tokio-macros/LICENSE",
+     "tokio-stream/LICENSE",
+     "tokio-test/LICENSE",
+     "tokio/LICENSE"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio-util/src/codec/framed_write.rs",
+   "companion": "tokio-util/src/codec/framed.rs",
+   "support": 13,
+   "exposed": 15,
+   "gate": [
+    "util: document cancel safety of `SinkExt::send` and `StreamExt::next` (#6417)",
+    [
+     "tokio-util/src/codec/framed_read.rs",
+     "tokio-util/src/codec/framed_write.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio-util/src/io/reader_stream.rs",
+   "companion": "tokio-util/src/codec/framed_impl.rs",
+   "support": 5,
+   "exposed": 6,
+   "gate": [
+    "util: remove tokio-stream dependency from tokio-util (#3487)",
+    [
+     "tokio-util/Cargo.toml",
+     "tokio-util/src/codec/decoder.rs",
+     "tokio-util/src/codec/framed.rs",
+     "tokio-util/src/codec/framed_read.rs",
+     "tokio-util/src/codec/framed_write.rs",
+     "tokio-util/src/codec/mod.rs",
+     "tokio-util/src/io/reader_stream.rs",
+     "tokio-util/src/io/stream_reader.rs",
+     "tokio-util/src/udp/frame.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio-util/src/codec/framed.rs",
+   "companion": "tokio-util/src/codec/framed_read.rs",
+   "support": 12,
+   "exposed": 19,
+   "gate": [
+    "util: document cancel safety of `SinkExt::send` and `StreamExt::next` (#6417)",
+    [
+     "tokio-util/src/codec/framed.rs",
+     "tokio-util/src/codec/framed_write.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio-util/src/codec/framed.rs",
+   "companion": "tokio-util/src/codec/framed_write.rs",
+   "support": 13,
+   "exposed": 19,
+   "gate": [
+    "util: document cancel safety of `SinkExt::send` and `StreamExt::next` (#6417)",
+    [
+     "tokio-util/src/codec/framed.rs",
+     "tokio-util/src/codec/framed_read.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio-util/src/io/read_buf.rs",
+   "companion": "tokio-util/src/io/mod.rs",
+   "support": 6,
+   "exposed": 6,
+   "gate": [
+    "util: add writev-aware `poll_write_buf` (#3156)",
+    [
+     "tokio-util/Cargo.toml",
+     "tokio-util/src/codec/framed_impl.rs",
+     "tokio-util/src/io/read_buf.rs",
+     "tokio-util/src/lib.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio-util/src/io/reader_stream.rs",
+   "companion": "tokio-util/src/lib.rs",
+   "support": 5,
+   "exposed": 6,
+   "gate": [
+    "util: add back public poll_read_buf() function (#3079)",
+    [
+     "tokio-util/CHANGELOG.md",
+     "tokio-util/src/codec/framed_impl.rs",
+     "tokio-util/src/io/mod.rs",
+     "tokio-util/src/io/read_buf.rs",
+     "tokio-util/src/io/reader_stream.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio-util/src/sync/cancellation_token.rs",
+   "companion": "tokio-util/src/sync/mod.rs",
+   "support": 5,
+   "exposed": 7,
+   "gate": [
+    "sync: add owned future for `CancellationToken` (#5153)",
+    [
+     "tokio-util/src/sync/cancellation_token.rs",
+     "tokio-util/src/sync/tests/loom_cancellation_token.rs",
+     "tokio-util/tests/sync_cancellation_token.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio-util/src/time/wheel/mod.rs",
+   "companion": "tokio-util/src/time/delay_queue.rs",
+   "support": 6,
+   "exposed": 9,
+   "gate": [
+    "time: add `DelayQueue::peek` (#5569)",
+    [
+     "tokio-util/src/time/wheel/level.rs",
+     "tokio-util/src/time/wheel/mod.rs",
+     "tokio-util/src/time/wheel/stack.rs",
+     "tokio-util/tests/time_delay_queue.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio-util/src/time/wheel/",
+   "companion": "tokio-util/src/time/wheel/mod.rs",
+   "support": 5,
+   "exposed": 6,
+   "gate": [
+    "time: fix panic in DelayQueue (#5630)",
+    [
+     "tokio-util/src/time/wheel/level.rs",
+     "tokio-util/tests/time_delay_queue.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio-util/src/sync/cancellation_token.rs",
+   "companion": "tokio-util/tests/sync_cancellation_token.rs",
+   "support": 5,
+   "exposed": 7,
+   "gate": [
+    "sync: add `CancellationToken::run_until_cancelled` (#6618)",
+    [
+     "tokio-util/src/sync/cancellation_token.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/README.md",
+   "companion": "tokio/CHANGELOG.md",
+   "support": 74,
+   "exposed": 112,
+   "gate": [
+    "chore: prepare Tokio v1.44.0 (#7202)",
+    [
+     "README.md",
+     "tokio/Cargo.toml",
+     "tokio/README.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/CHANGELOG.md",
+   "companion": "tokio/Cargo.toml",
+   "support": 126,
+   "exposed": 132,
+   "gate": [
+    "chore: prepare Tokio v1.44.0 (#7202)",
+    [
+     "README.md",
+     "tokio/CHANGELOG.md",
+     "tokio/README.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio-util/LICENSE",
+   "companion": "tokio/LICENSE",
+   "support": 5,
+   "exposed": 5,
+   "gate": [
+    "license: fix formatting and remove year in licenses (#6451)",
+    [
+     "LICENSE",
+     "tokio-macros/LICENSE",
+     "tokio-stream/LICENSE",
+     "tokio-test/LICENSE",
+     "tokio-util/LICENSE"
+    ]
+   ]
+  },
+  {
+   "trigger": "README.md",
+   "companion": "tokio/README.md",
+   "support": 107,
+   "exposed": 147,
+   "gate": [
+    "chore: prepare Tokio v1.44.0 (#7202)",
+    [
+     "README.md",
+     "tokio/CHANGELOG.md",
+     "tokio/Cargo.toml"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/tests/fs_file.rs",
+   "companion": "tokio/src/fs/file.rs",
+   "support": 7,
+   "exposed": 10,
+   "gate": [
+    "fs: empty reads on File should not start a background read (#7139)",
+    [
+     "tokio/tests/fs_file.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/fs/os/",
+   "companion": "tokio/src/fs/open_options.rs",
+   "support": 6,
+   "exposed": 8,
+   "gate": [
+    "fs: use cfgs on fns instead of OS ext traits (#3264)",
+    [
+     "tokio/src/fs/dir_builder.rs",
+     "tokio/src/fs/mod.rs",
+     "tokio/src/fs/os/mod.rs",
+     "tokio/src/fs/os/unix/dir_builder_ext.rs",
+     "tokio/src/fs/os/unix/dir_entry_ext.rs",
+     "tokio/src/fs/os/unix/mod.rs",
+     "tokio/src/fs/os/unix/open_options_ext.rs",
+     "tokio/src/fs/os/unix/symlink.rs",
+     "tokio/src/fs/os/windows/mod.rs",
+     "tokio/src/fs/os/windows/open_options_ext.rs",
+     "tokio/src/fs/os/windows/symlink_dir.rs",
+     "tokio/src/fs/os/windows/symlink_file.rs",
+     "tokio/src/fs/read_dir.rs",
+     "tokio/src/fs/symlink.rs",
+     "tokio/src/fs/symlink_dir.rs",
+     "tokio/src/fs/symlink_file.rs",
+     "tokio/tests/fs_link.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/io/stdout.rs",
+   "companion": "tokio/src/io/stderr.rs",
+   "support": 8,
+   "exposed": 8,
+   "gate": [
+    "io: don't call `set_len` before initializing vector in `Blocking` (#7054)",
+    [
+     "tokio/src/fs/file.rs",
+     "tokio/src/io/blocking.rs",
+     "tokio/src/io/stdin.rs",
+     "tokio/src/io/stdout.rs",
+     "tokio/src/process/windows.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/io/stdout.rs",
+   "companion": "tokio/src/io/stdin.rs",
+   "support": 7,
+   "exposed": 8,
+   "gate": [
+    "io: don't call `set_len` before initializing vector in `Blocking` (#7054)",
+    [
+     "tokio/src/fs/file.rs",
+     "tokio/src/io/blocking.rs",
+     "tokio/src/io/stderr.rs",
+     "tokio/src/io/stdout.rs",
+     "tokio/src/process/windows.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/io/stderr.rs",
+   "companion": "tokio/src/io/stdout.rs",
+   "support": 8,
+   "exposed": 9,
+   "gate": [
+    "io: don't call `set_len` before initializing vector in `Blocking` (#7054)",
+    [
+     "tokio/src/fs/file.rs",
+     "tokio/src/io/blocking.rs",
+     "tokio/src/io/stderr.rs",
+     "tokio/src/io/stdin.rs",
+     "tokio/src/process/windows.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/io/util/async_write_ext.rs",
+   "companion": "tokio/src/io/util/async_read_ext.rs",
+   "support": 14,
+   "exposed": 16,
+   "gate": [
+    "ci: fix clippy warnings (#5891)",
+    [
+     "tokio-stream/src/stream_ext.rs",
+     "tokio-stream/src/stream_ext/take.rs",
+     "tokio-util/src/compat.rs",
+     "tokio/src/io/poll_evented.rs",
+     "tokio/src/io/util/async_write_ext.rs",
+     "tokio/src/net/tcp/socket.rs",
+     "tokio/src/net/udp.rs",
+     "tokio/src/net/unix/ucred.rs",
+     "tokio/src/runtime/task/harness.rs",
+     "tokio/src/runtime/task/list.rs",
+     "tokio/src/runtime/task/waker.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/io/util/async_read_ext.rs",
+   "companion": "tokio/src/io/util/async_write_ext.rs",
+   "support": 14,
+   "exposed": 21,
+   "gate": [
+    "ci: fix clippy warnings (#5891)",
+    [
+     "tokio-stream/src/stream_ext.rs",
+     "tokio-stream/src/stream_ext/take.rs",
+     "tokio-util/src/compat.rs",
+     "tokio/src/io/poll_evented.rs",
+     "tokio/src/io/util/async_read_ext.rs",
+     "tokio/src/net/tcp/socket.rs",
+     "tokio/src/net/udp.rs",
+     "tokio/src/net/unix/ucred.rs",
+     "tokio/src/runtime/task/harness.rs",
+     "tokio/src/runtime/task/list.rs",
+     "tokio/src/runtime/task/waker.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/io/util/split.rs",
+   "companion": "tokio/src/io/util/lines.rs",
+   "support": 5,
+   "exposed": 5,
+   "gate": [
+    "chore: fix some clippy lints (#3720)",
+    [
+     "tokio/src/io/util/read_line.rs",
+     "tokio/src/io/util/read_to_string.rs",
+     "tokio/src/io/util/split.rs",
+     "tokio/src/runtime/blocking/pool.rs",
+     "tokio/src/sync/watch.rs",
+     "tokio/src/util/slab.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/io/util/write_buf.rs",
+   "companion": "tokio/src/io/util/read_buf.rs",
+   "support": 5,
+   "exposed": 5,
+   "gate": [
+    "chore: update to `bytes` 1.0 git branch (#3301)",
+    [
+     "examples/Cargo.toml",
+     "tokio-test/Cargo.toml",
+     "tokio-util/Cargo.toml",
+     "tokio-util/src/io/stream_reader.rs",
+     "tokio-util/src/lib.rs",
+     "tokio-util/src/udp/frame.rs",
+     "tokio/Cargo.toml",
+     "tokio/src/io/util/read_to_end.rs",
+     "tokio/src/io/util/write_buf.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/io/util/write_int.rs",
+   "companion": "tokio/src/io/util/read_int.rs",
+   "support": 5,
+   "exposed": 6,
+   "gate": [
+    "tokio: update code according to new MSRV (#6764)",
+    [
+     "tokio-util/src/codec/length_delimited.rs",
+     "tokio/src/fs/try_exists.rs",
+     "tokio/src/io/util/write_int.rs",
+     "tokio/src/runtime/blocking/pool.rs",
+     "tokio/src/runtime/scheduler/multi_thread/worker.rs",
+     "tokio/src/runtime/scheduler/multi_thread_alt/worker.rs",
+     "tokio/src/runtime/task/core.rs",
+     "tokio/src/task/spawn.rs",
+     "tokio/src/util/bit.rs",
+     "tokio/tests/io_async_fd.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/io/util/lines.rs",
+   "companion": "tokio/src/io/util/split.rs",
+   "support": 5,
+   "exposed": 6,
+   "gate": [
+    "chore: fix some clippy lints (#3720)",
+    [
+     "tokio/src/io/util/lines.rs",
+     "tokio/src/io/util/read_line.rs",
+     "tokio/src/io/util/read_to_string.rs",
+     "tokio/src/runtime/blocking/pool.rs",
+     "tokio/src/sync/watch.rs",
+     "tokio/src/util/slab.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/io/util/read_int.rs",
+   "companion": "tokio/src/io/util/write_int.rs",
+   "support": 5,
+   "exposed": 5,
+   "gate": [
+    "tokio: update code according to new MSRV (#6764)",
+    [
+     "tokio-util/src/codec/length_delimited.rs",
+     "tokio/src/fs/try_exists.rs",
+     "tokio/src/io/util/read_int.rs",
+     "tokio/src/runtime/blocking/pool.rs",
+     "tokio/src/runtime/scheduler/multi_thread/worker.rs",
+     "tokio/src/runtime/scheduler/multi_thread_alt/worker.rs",
+     "tokio/src/runtime/task/core.rs",
+     "tokio/src/task/spawn.rs",
+     "tokio/src/util/bit.rs",
+     "tokio/tests/io_async_fd.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/loom/std/atomic_u32.rs",
+   "companion": "tokio/src/loom/std/atomic_u16.rs",
+   "support": 8,
+   "exposed": 9,
+   "gate": [
+    "chore: use unsync loads for `unsync_load` (#7073)",
+    [
+     "tokio/src/loom/std/atomic_u32.rs",
+     "tokio/src/loom/std/atomic_usize.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/loom/std/atomic_u16.rs",
+   "companion": "tokio/src/loom/std/atomic_u32.rs",
+   "support": 8,
+   "exposed": 8,
+   "gate": [
+    "chore: use unsync loads for `unsync_load` (#7073)",
+    [
+     "tokio/src/loom/std/atomic_u16.rs",
+     "tokio/src/loom/std/atomic_usize.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/loom/std/atomic_u16.rs",
+   "companion": "tokio/src/loom/std/atomic_usize.rs",
+   "support": 6,
+   "exposed": 8,
+   "gate": [
+    "chore: use unsync loads for `unsync_load` (#7073)",
+    [
+     "tokio/src/loom/std/atomic_u16.rs",
+     "tokio/src/loom/std/atomic_u32.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/macros/try_join.rs",
+   "companion": "tokio/src/macros/join.rs",
+   "support": 6,
+   "exposed": 6,
+   "gate": [
+    "macros: typo fix in join.rs and try_join.rs (#6641)",
+    [
+     "tokio/src/macros/try_join.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/macros/join.rs",
+   "companion": "tokio/src/macros/try_join.rs",
+   "support": 6,
+   "exposed": 8,
+   "gate": [
+    "macros: typo fix in join.rs and try_join.rs (#6641)",
+    [
+     "tokio/src/macros/join.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/net/unix/listener.rs",
+   "companion": "tokio/src/net/tcp/listener.rs",
+   "support": 22,
+   "exposed": 28,
+   "gate": [
+    "net: debug_assert on creating a tokio socket from a blocking one (#7166)",
+    [
+     "Cargo.toml",
+     "tokio/src/net/tcp/stream.rs",
+     "tokio/src/net/udp.rs",
+     "tokio/src/net/unix/datagram/socket.rs",
+     "tokio/src/net/unix/listener.rs",
+     "tokio/src/net/unix/stream.rs",
+     "tokio/src/util/blocking_check.rs",
+     "tokio/src/util/mod.rs",
+     "tokio/tests/io_driver.rs",
+     "tokio/tests/io_driver_drop.rs",
+     "tokio/tests/no_rt.rs",
+     "tokio/tests/tcp_peek.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/net/tcp/split_owned.rs",
+   "companion": "tokio/src/net/tcp/split.rs",
+   "support": 14,
+   "exposed": 16,
+   "gate": [
+    "net: document usage of `ready` with stream halves (#5515)",
+    [
+     "tokio/src/net/tcp/split_owned.rs",
+     "tokio/src/net/unix/split.rs",
+     "tokio/src/net/unix/split_owned.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/net/tcp/split.rs",
+   "companion": "tokio/src/net/tcp/split_owned.rs",
+   "support": 14,
+   "exposed": 17,
+   "gate": [
+    "net: document usage of `ready` with stream halves (#5515)",
+    [
+     "tokio/src/net/tcp/split.rs",
+     "tokio/src/net/unix/split.rs",
+     "tokio/src/net/unix/split_owned.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/net/tcp/",
+   "companion": "tokio/src/net/tcp/stream.rs",
+   "support": 45,
+   "exposed": 70,
+   "gate": [
+    "net: debug_assert on creating a tokio socket from a blocking one (#7166)",
+    [
+     "Cargo.toml",
+     "tokio/src/net/tcp/listener.rs",
+     "tokio/src/net/udp.rs",
+     "tokio/src/net/unix/datagram/socket.rs",
+     "tokio/src/net/unix/listener.rs",
+     "tokio/src/net/unix/stream.rs",
+     "tokio/src/util/blocking_check.rs",
+     "tokio/src/util/mod.rs",
+     "tokio/tests/io_driver.rs",
+     "tokio/tests/io_driver_drop.rs",
+     "tokio/tests/no_rt.rs",
+     "tokio/tests/tcp_peek.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/net/unix/datagram/socket.rs",
+   "companion": "tokio/src/net/udp.rs",
+   "support": 21,
+   "exposed": 32,
+   "gate": [
+    "net: debug_assert on creating a tokio socket from a blocking one (#7166)",
+    [
+     "Cargo.toml",
+     "tokio/src/net/tcp/listener.rs",
+     "tokio/src/net/tcp/stream.rs",
+     "tokio/src/net/unix/datagram/socket.rs",
+     "tokio/src/net/unix/listener.rs",
+     "tokio/src/net/unix/stream.rs",
+     "tokio/src/util/blocking_check.rs",
+     "tokio/src/util/mod.rs",
+     "tokio/tests/io_driver.rs",
+     "tokio/tests/io_driver_drop.rs",
+     "tokio/tests/no_rt.rs",
+     "tokio/tests/tcp_peek.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/net/udp.rs",
+   "companion": "tokio/src/net/unix/datagram/socket.rs",
+   "support": 21,
+   "exposed": 35,
+   "gate": [
+    "net: debug_assert on creating a tokio socket from a blocking one (#7166)",
+    [
+     "Cargo.toml",
+     "tokio/src/net/tcp/listener.rs",
+     "tokio/src/net/tcp/stream.rs",
+     "tokio/src/net/udp.rs",
+     "tokio/src/net/unix/listener.rs",
+     "tokio/src/net/unix/stream.rs",
+     "tokio/src/util/blocking_check.rs",
+     "tokio/src/util/mod.rs",
+     "tokio/tests/io_driver.rs",
+     "tokio/tests/io_driver_drop.rs",
+     "tokio/tests/no_rt.rs",
+     "tokio/tests/tcp_peek.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/net/tcp/listener.rs",
+   "companion": "tokio/src/net/unix/listener.rs",
+   "support": 22,
+   "exposed": 35,
+   "gate": [
+    "net: debug_assert on creating a tokio socket from a blocking one (#7166)",
+    [
+     "Cargo.toml",
+     "tokio/src/net/tcp/listener.rs",
+     "tokio/src/net/tcp/stream.rs",
+     "tokio/src/net/udp.rs",
+     "tokio/src/net/unix/datagram/socket.rs",
+     "tokio/src/net/unix/stream.rs",
+     "tokio/src/util/blocking_check.rs",
+     "tokio/src/util/mod.rs",
+     "tokio/tests/io_driver.rs",
+     "tokio/tests/io_driver_drop.rs",
+     "tokio/tests/no_rt.rs",
+     "tokio/tests/tcp_peek.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/net/unix/split_owned.rs",
+   "companion": "tokio/src/net/unix/split.rs",
+   "support": 8,
+   "exposed": 9,
+   "gate": [
+    "net: document usage of `ready` with stream halves (#5515)",
+    [
+     "tokio/src/net/tcp/split.rs",
+     "tokio/src/net/tcp/split_owned.rs",
+     "tokio/src/net/unix/split_owned.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/net/unix/split.rs",
+   "companion": "tokio/src/net/unix/split_owned.rs",
+   "support": 8,
+   "exposed": 9,
+   "gate": [
+    "net: document usage of `ready` with stream halves (#5515)",
+    [
+     "tokio/src/net/tcp/split.rs",
+     "tokio/src/net/tcp/split_owned.rs",
+     "tokio/src/net/unix/split.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/net/unix/datagram/socket.rs",
+   "companion": "tokio/src/net/unix/stream.rs",
+   "support": 23,
+   "exposed": 32,
+   "gate": [
+    "net: debug_assert on creating a tokio socket from a blocking one (#7166)",
+    [
+     "Cargo.toml",
+     "tokio/src/net/tcp/listener.rs",
+     "tokio/src/net/tcp/stream.rs",
+     "tokio/src/net/udp.rs",
+     "tokio/src/net/unix/datagram/socket.rs",
+     "tokio/src/net/unix/listener.rs",
+     "tokio/src/util/blocking_check.rs",
+     "tokio/src/util/mod.rs",
+     "tokio/tests/io_driver.rs",
+     "tokio/tests/io_driver_drop.rs",
+     "tokio/tests/no_rt.rs",
+     "tokio/tests/tcp_peek.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/runtime/blocking/mod.rs",
+   "companion": "tokio/src/runtime/blocking/pool.rs",
+   "support": 11,
+   "exposed": 13,
+   "gate": [
+    "test-util: don't auto-advance time when a `spawn_blocking` task is running (#5115)",
+    [
+     "tokio/src/runtime/blocking/mod.rs",
+     "tokio/src/runtime/blocking/schedule.rs",
+     "tokio/src/runtime/tests/loom_blocking.rs",
+     "tokio/src/runtime/tests/loom_queue.rs",
+     "tokio/src/runtime/tests/mod.rs",
+     "tokio/src/runtime/tests/task.rs",
+     "tokio/src/runtime/time/mod.rs",
+     "tokio/src/time/clock.rs",
+     "tokio/tests/task_blocking.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/runtime/config.rs",
+   "companion": "tokio/src/runtime/builder.rs",
+   "support": 8,
+   "exposed": 8,
+   "gate": [
+    "rt: add before and after task poll callbacks (#7120)",
+    [
+     "tokio/src/runtime/config.rs",
+     "tokio/src/runtime/scheduler/current_thread/mod.rs",
+     "tokio/src/runtime/scheduler/multi_thread/worker.rs",
+     "tokio/src/runtime/scheduler/multi_thread_alt/worker.rs",
+     "tokio/src/runtime/task/mod.rs",
+     "tokio/src/runtime/task_hooks.rs",
+     "tokio/tests/rt_poll_callbacks.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/util/rand.rs",
+   "companion": "tokio/src/runtime/context.rs",
+   "support": 6,
+   "exposed": 10,
+   "gate": [
+    "time: use sharding for timer implementation (#6534)",
+    [
+     "tokio/src/runtime/builder.rs",
+     "tokio/src/runtime/driver.rs",
+     "tokio/src/runtime/scheduler/multi_thread/worker.rs",
+     "tokio/src/runtime/scheduler/multi_thread_alt/worker.rs",
+     "tokio/src/runtime/time/entry.rs",
+     "tokio/src/runtime/time/mod.rs",
+     "tokio/src/runtime/time/tests/mod.rs",
+     "tokio/src/util/mod.rs",
+     "tokio/src/util/rand.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/process/unix/driver.rs",
+   "companion": "tokio/src/runtime/driver.rs",
+   "support": 7,
+   "exposed": 8,
+   "gate": [
+    "rt: start decoupling I/O driver and I/O handle (#5127)",
+    [
+     "tokio/src/process/unix/driver.rs",
+     "tokio/src/process/unix/mod.rs",
+     "tokio/src/process/unix/orphan.rs",
+     "tokio/src/runtime/io/mod.rs",
+     "tokio/src/runtime/mod.rs",
+     "tokio/src/runtime/process.rs",
+     "tokio/src/runtime/signal/mod.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/task/spawn.rs",
+   "companion": "tokio/src/runtime/handle.rs",
+   "support": 16,
+   "exposed": 23,
+   "gate": [
+    "task: add task size to tracing instrumentation (#6881)",
+    [
+     "tokio-util/Cargo.toml",
+     "tokio/Cargo.toml",
+     "tokio/src/runtime/blocking/pool.rs",
+     "tokio/src/runtime/runtime.rs",
+     "tokio/src/task/builder.rs",
+     "tokio/src/task/local.rs",
+     "tokio/src/task/spawn.rs",
+     "tokio/src/util/trace.rs",
+     "tokio/tests/tracing-instrumentation/tests/task.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/runtime/io/registration.rs",
+   "companion": "tokio/src/runtime/io/mod.rs",
+   "support": 6,
+   "exposed": 10,
+   "gate": [
+    "io: remove slab in favor of Arc and allocations (#5833)",
+    [
+     "tokio/src/runtime/io/driver.rs",
+     "tokio/src/runtime/io/registration.rs",
+     "tokio/src/runtime/io/registration_set.rs",
+     "tokio/src/runtime/io/scheduled_io.rs",
+     "tokio/src/util/bit.rs",
+     "tokio/src/util/mod.rs",
+     "tokio/src/util/slab.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/runtime/metrics/mock.rs",
+   "companion": "tokio/src/runtime/metrics/batch.rs",
+   "support": 6,
+   "exposed": 7,
+   "gate": [
+    "metrics: add `worker_park_unpark_count` (#6696)",
+    [
+     "tokio/src/runtime/metrics/mock.rs",
+     "tokio/src/runtime/metrics/runtime.rs",
+     "tokio/src/runtime/metrics/worker.rs",
+     "tokio/src/runtime/scheduler/current_thread/mod.rs",
+     "tokio/src/runtime/scheduler/multi_thread/stats.rs",
+     "tokio/src/runtime/scheduler/multi_thread/worker.rs",
+     "tokio/src/runtime/scheduler/multi_thread_alt/stats.rs",
+     "tokio/src/runtime/scheduler/multi_thread_alt/worker.rs",
+     "tokio/tests/rt_unstable_metrics.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/runtime/metrics/batch.rs",
+   "companion": "tokio/src/runtime/metrics/mock.rs",
+   "support": 6,
+   "exposed": 8,
+   "gate": [
+    "metrics: add `worker_park_unpark_count` (#6696)",
+    [
+     "tokio/src/runtime/metrics/batch.rs",
+     "tokio/src/runtime/metrics/runtime.rs",
+     "tokio/src/runtime/metrics/worker.rs",
+     "tokio/src/runtime/scheduler/current_thread/mod.rs",
+     "tokio/src/runtime/scheduler/multi_thread/stats.rs",
+     "tokio/src/runtime/scheduler/multi_thread/worker.rs",
+     "tokio/src/runtime/scheduler/multi_thread_alt/stats.rs",
+     "tokio/src/runtime/scheduler/multi_thread_alt/worker.rs",
+     "tokio/tests/rt_unstable_metrics.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/tests/rt_metrics.rs",
+   "companion": "tokio/src/runtime/metrics/runtime.rs",
+   "support": 14,
+   "exposed": 21,
+   "gate": [
+    "metrics: rename `injection_queue_depth` to `global_queue_depth` (#6918)",
+    [
+     "tokio/tests/rt_metrics.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/runtime/metrics/mock.rs",
+   "companion": "tokio/src/runtime/metrics/worker.rs",
+   "support": 6,
+   "exposed": 7,
+   "gate": [
+    "metrics: add worker thread id (#6695)",
+    [
+     "tokio/src/runtime/metrics/mock.rs",
+     "tokio/src/runtime/metrics/runtime.rs",
+     "tokio/src/runtime/scheduler/current_thread/mod.rs",
+     "tokio/src/runtime/scheduler/multi_thread/worker.rs",
+     "tokio/src/runtime/scheduler/multi_thread_alt/worker.rs",
+     "tokio/tests/rt_unstable_metrics.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/task/spawn.rs",
+   "companion": "tokio/src/runtime/mod.rs",
+   "support": 14,
+   "exposed": 23,
+   "gate": [
+    "runtime: box futures larger than 16k on release mode (#6826)",
+    [
+     "tokio/src/runtime/blocking/pool.rs",
+     "tokio/src/runtime/handle.rs",
+     "tokio/src/runtime/runtime.rs",
+     "tokio/src/task/builder.rs",
+     "tokio/src/task/local.rs",
+     "tokio/src/task/spawn.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/runtime/scheduler/multi_thread/handle/metrics.rs",
+   "companion": "tokio/src/runtime/scheduler/current_thread/mod.rs",
+   "support": 6,
+   "exposed": 8,
+   "gate": [
+    "metrics: stabilize `injection_queue_depth` metric (#6854)",
+    [
+     "tokio/src/runtime/metrics/runtime.rs",
+     "tokio/src/runtime/scheduler/inject.rs",
+     "tokio/src/runtime/scheduler/mod.rs",
+     "tokio/src/runtime/scheduler/multi_thread/handle/metrics.rs",
+     "tokio/src/runtime/scheduler/multi_thread/worker.rs",
+     "tokio/src/runtime/scheduler/multi_thread/worker/metrics.rs",
+     "tokio/tests/rt_metrics.rs",
+     "tokio/tests/rt_unstable_metrics.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/runtime/scheduler/multi_thread/handle/metrics.rs",
+   "companion": "tokio/src/runtime/scheduler/mod.rs",
+   "support": 6,
+   "exposed": 8,
+   "gate": [
+    "metrics: stabilize `injection_queue_depth` metric (#6854)",
+    [
+     "tokio/src/runtime/metrics/runtime.rs",
+     "tokio/src/runtime/scheduler/current_thread/mod.rs",
+     "tokio/src/runtime/scheduler/inject.rs",
+     "tokio/src/runtime/scheduler/multi_thread/handle/metrics.rs",
+     "tokio/src/runtime/scheduler/multi_thread/worker.rs",
+     "tokio/src/runtime/scheduler/multi_thread/worker/metrics.rs",
+     "tokio/tests/rt_metrics.rs",
+     "tokio/tests/rt_unstable_metrics.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/runtime/scheduler/multi_thread_alt/handle/metrics.rs",
+   "companion": "tokio/src/runtime/scheduler/multi_thread/handle/metrics.rs",
+   "support": 5,
+   "exposed": 5,
+   "gate": [
+    "metrics: stabilize `num_alive_tasks` (#6619)",
+    [
+     "tokio/src/runtime/metrics/runtime.rs",
+     "tokio/src/runtime/scheduler/current_thread/mod.rs",
+     "tokio/src/runtime/scheduler/mod.rs",
+     "tokio/src/runtime/scheduler/multi_thread_alt/handle/metrics.rs",
+     "tokio/src/runtime/task/list.rs",
+     "tokio/tests/rt_metrics.rs",
+     "tokio/tests/rt_unstable_metrics.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/runtime/scheduler/current_thread.rs",
+   "companion": "tokio/src/runtime/scheduler/multi_thread/worker.rs",
+   "support": 17,
+   "exposed": 27,
+   "gate": [
+    "rt: add runtime ID (#5864)",
+    [
+     "tokio/src/runtime/handle.rs",
+     "tokio/src/runtime/id.rs",
+     "tokio/src/runtime/mod.rs",
+     "tokio/src/runtime/scheduler/current_thread.rs",
+     "tokio/src/runtime/scheduler/multi_thread/handle.rs",
+     "tokio/src/runtime/task/list.rs",
+     "tokio/src/task/local.rs",
+     "tokio/tests/rt_handle.rs",
+     "tokio/tests/rt_threaded.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/runtime/scheduler/multi_thread/handle/metrics.rs",
+   "companion": "tokio/src/runtime/scheduler/multi_thread_alt/handle/metrics.rs",
+   "support": 5,
+   "exposed": 8,
+   "gate": [
+    "metrics: stabilize `num_alive_tasks` (#6619)",
+    [
+     "tokio/src/runtime/metrics/runtime.rs",
+     "tokio/src/runtime/scheduler/current_thread/mod.rs",
+     "tokio/src/runtime/scheduler/mod.rs",
+     "tokio/src/runtime/scheduler/multi_thread/handle/metrics.rs",
+     "tokio/src/runtime/task/list.rs",
+     "tokio/tests/rt_metrics.rs",
+     "tokio/tests/rt_unstable_metrics.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/runtime/task/raw.rs",
+   "companion": "tokio/src/runtime/task/harness.rs",
+   "support": 7,
+   "exposed": 11,
+   "gate": [
+    "runtime: reduce codegen per task (#5213)",
+    [
+     "tokio/src/runtime/task/abort.rs",
+     "tokio/src/runtime/task/core.rs",
+     "tokio/src/runtime/task/join.rs",
+     "tokio/src/runtime/task/mod.rs",
+     "tokio/src/runtime/task/raw.rs",
+     "tokio/src/runtime/task/waker.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/runtime/task/abort.rs",
+   "companion": "tokio/src/runtime/task/join.rs",
+   "support": 9,
+   "exposed": 11,
+   "gate": [
+    "task: stabilize task ids (#6793)",
+    [
+     "tokio/src/runtime/task/abort.rs",
+     "tokio/src/runtime/task/id.rs",
+     "tokio/src/task/mod.rs",
+     "tokio/tests/task_id.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/runtime/task/raw.rs",
+   "companion": "tokio/src/runtime/task/mod.rs",
+   "support": 9,
+   "exposed": 11,
+   "gate": [
+    "rt: move Inject to `runtime::scheduler` (#5748)",
+    [
+     "tokio/src/runtime/scheduler/current_thread.rs",
+     "tokio/src/runtime/scheduler/inject.rs",
+     "tokio/src/runtime/scheduler/mod.rs",
+     "tokio/src/runtime/scheduler/multi_thread/queue.rs",
+     "tokio/src/runtime/scheduler/multi_thread/worker.rs",
+     "tokio/src/runtime/task/inject.rs",
+     "tokio/src/runtime/task/raw.rs",
+     "tokio/src/runtime/task/trace/mod.rs",
+     "tokio/src/runtime/tests/inject.rs",
+     "tokio/src/runtime/tests/loom_queue.rs",
+     "tokio/src/runtime/tests/queue.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/runtime/tests/loom_queue.rs",
+   "companion": "tokio/src/runtime/tests/queue.rs",
+   "support": 12,
+   "exposed": 13,
+   "gate": [
+    "rt(threaded): move inject queue lock to worker (#5754)",
+    [
+     "tokio/src/runtime/scheduler/inject.rs",
+     "tokio/src/runtime/scheduler/inject/metrics.rs",
+     "tokio/src/runtime/scheduler/inject/pop.rs",
+     "tokio/src/runtime/scheduler/inject/rt_multi_thread.rs",
+     "tokio/src/runtime/scheduler/inject/shared.rs",
+     "tokio/src/runtime/scheduler/inject/synced.rs",
+     "tokio/src/runtime/scheduler/lock.rs",
+     "tokio/src/runtime/scheduler/mod.rs",
+     "tokio/src/runtime/scheduler/multi_thread/mod.rs",
+     "tokio/src/runtime/scheduler/multi_thread/overflow.rs",
+     "tokio/src/runtime/scheduler/multi_thread/queue.rs",
+     "tokio/src/runtime/scheduler/multi_thread/worker.rs",
+     "tokio/src/runtime/tests/inject.rs",
+     "tokio/src/runtime/tests/loom_queue.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/runtime/time/tests/mod.rs",
+   "companion": "tokio/src/runtime/time/entry.rs",
+   "support": 9,
+   "exposed": 12,
+   "gate": [
+    "time: use sharding for timer implementation (#6534)",
+    [
+     "tokio/src/runtime/builder.rs",
+     "tokio/src/runtime/context.rs",
+     "tokio/src/runtime/driver.rs",
+     "tokio/src/runtime/scheduler/multi_thread/worker.rs",
+     "tokio/src/runtime/scheduler/multi_thread_alt/worker.rs",
+     "tokio/src/runtime/time/mod.rs",
+     "tokio/src/runtime/time/tests/mod.rs",
+     "tokio/src/util/mod.rs",
+     "tokio/src/util/rand.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/runtime/time/handle.rs",
+   "companion": "tokio/src/runtime/time/mod.rs",
+   "support": 5,
+   "exposed": 5,
+   "gate": [
+    "rt: misc time driver cleanup (#5120)",
+    [
+     "tokio/src/runtime/time/entry.rs",
+     "tokio/src/runtime/time/handle.rs",
+     "tokio/src/runtime/time/source.rs",
+     "tokio/src/time/sleep.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/tests/sync_broadcast.rs",
+   "companion": "tokio/src/sync/broadcast.rs",
+   "support": 16,
+   "exposed": 22,
+   "gate": [
+    "sync: Added `WeakSender` to `sync::broadcast::channel` (#7100)",
+    [
+     "tokio/tests/async_send_sync.rs",
+     "tokio/tests/sync_broadcast.rs",
+     "tokio/tests/sync_broadcast_weak.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/sync/tests/mod.rs",
+   "companion": "tokio/src/sync/mod.rs",
+   "support": 9,
+   "exposed": 11,
+   "gate": [
+    "sync: support mpsc send with `&self` (#2861)",
+    [
+     "tokio-test/src/io.rs",
+     "tokio/src/signal/unix.rs",
+     "tokio/src/stream/mod.rs",
+     "tokio/src/stream/stream_map.rs",
+     "tokio/src/sync/batch_semaphore.rs",
+     "tokio/src/sync/mpsc/bounded.rs",
+     "tokio/src/sync/mpsc/chan.rs",
+     "tokio/src/sync/mpsc/error.rs",
+     "tokio/src/sync/mpsc/mod.rs",
+     "tokio/src/sync/mpsc/unbounded.rs",
+     "tokio/src/sync/semaphore_ll.rs",
+     "tokio/src/sync/tests/loom_mpsc.rs",
+     "tokio/src/sync/tests/loom_semaphore_ll.rs",
+     "tokio/src/sync/tests/mod.rs",
+     "tokio/src/sync/tests/semaphore_ll.rs",
+     "tokio/src/util/linked_list.rs",
+     "tokio/tests/rt_threaded.rs",
+     "tokio/tests/sync_mpsc.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/sync/mpsc/unbounded.rs",
+   "companion": "tokio/src/sync/mpsc/bounded.rs",
+   "support": 26,
+   "exposed": 28,
+   "gate": [
+    "sync: add `mpsc::Receiver::blocking_recv_many` (#6867)",
+    [
+     "tokio/src/sync/mpsc/unbounded.rs",
+     "tokio/tests/sync_panic.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/sync/tests/loom_mpsc.rs",
+   "companion": "tokio/src/sync/mpsc/chan.rs",
+   "support": 5,
+   "exposed": 5,
+   "gate": [
+    "sync: add `is_closed`, `is_empty`, and `len` to mpsc receivers (#6348)",
+    [
+     "tokio/src/sync/mpsc/block.rs",
+     "tokio/src/sync/mpsc/bounded.rs",
+     "tokio/src/sync/mpsc/list.rs",
+     "tokio/src/sync/mpsc/unbounded.rs",
+     "tokio/src/sync/tests/loom_mpsc.rs",
+     "tokio/tests/sync_mpsc.rs",
+     "tokio/tests/sync_mpsc_weak.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/sync/mpsc/bounded.rs",
+   "companion": "tokio/src/sync/mpsc/unbounded.rs",
+   "support": 26,
+   "exposed": 42,
+   "gate": [
+    "sync: add `mpsc::Receiver::blocking_recv_many` (#6867)",
+    [
+     "tokio/src/sync/mpsc/bounded.rs",
+     "tokio/tests/sync_panic.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/tests/sync_notify.rs",
+   "companion": "tokio/src/sync/notify.rs",
+   "support": 7,
+   "exposed": 10,
+   "gate": [
+    "sync: add `Notify::notify_last` (#6520)",
+    [
+     "tokio/src/util/linked_list.rs",
+     "tokio/tests/sync_notify.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/tests/sync_oneshot.rs",
+   "companion": "tokio/src/sync/oneshot.rs",
+   "support": 6,
+   "exposed": 10,
+   "gate": [
+    "sync: implement `oneshot::Receiver::is_empty()` (#7153)",
+    [
+     "tokio/tests/sync_oneshot.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/sync/rwlock/write_guard_mapped.rs",
+   "companion": "tokio/src/sync/rwlock.rs",
+   "support": 5,
+   "exposed": 7,
+   "gate": [
+    "sync: don't leak tracing spans in mutex guards (#5469)",
+    [
+     "tokio/src/sync/mutex.rs",
+     "tokio/src/sync/rwlock/owned_read_guard.rs",
+     "tokio/src/sync/rwlock/owned_write_guard.rs",
+     "tokio/src/sync/rwlock/owned_write_guard_mapped.rs",
+     "tokio/src/sync/rwlock/read_guard.rs",
+     "tokio/src/sync/rwlock/write_guard.rs",
+     "tokio/src/sync/rwlock/write_guard_mapped.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/sync/rwlock/owned_write_guard_mapped.rs",
+   "companion": "tokio/src/sync/rwlock/owned_read_guard.rs",
+   "support": 5,
+   "exposed": 6,
+   "gate": [
+    "sync: add  a `rwlock()` method to owned `RwLock` guards (#6418)",
+    [
+     "tokio/src/sync/rwlock/owned_write_guard.rs",
+     "tokio/src/sync/rwlock/owned_write_guard_mapped.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/sync/rwlock/owned_write_guard_mapped.rs",
+   "companion": "tokio/src/sync/rwlock/owned_write_guard.rs",
+   "support": 6,
+   "exposed": 6,
+   "gate": [
+    "sync: add  a `rwlock()` method to owned `RwLock` guards (#6418)",
+    [
+     "tokio/src/sync/rwlock/owned_read_guard.rs",
+     "tokio/src/sync/rwlock/owned_write_guard_mapped.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/sync/rwlock/owned_write_guard.rs",
+   "companion": "tokio/src/sync/rwlock/owned_write_guard_mapped.rs",
+   "support": 6,
+   "exposed": 7,
+   "gate": [
+    "sync: add  a `rwlock()` method to owned `RwLock` guards (#6418)",
+    [
+     "tokio/src/sync/rwlock/owned_read_guard.rs",
+     "tokio/src/sync/rwlock/owned_write_guard.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/sync/rwlock/write_guard.rs",
+   "companion": "tokio/src/sync/rwlock/read_guard.rs",
+   "support": 6,
+   "exposed": 8,
+   "gate": [
+    "sync: don't leak tracing spans in mutex guards (#5469)",
+    [
+     "tokio/src/sync/mutex.rs",
+     "tokio/src/sync/rwlock.rs",
+     "tokio/src/sync/rwlock/owned_read_guard.rs",
+     "tokio/src/sync/rwlock/owned_write_guard.rs",
+     "tokio/src/sync/rwlock/owned_write_guard_mapped.rs",
+     "tokio/src/sync/rwlock/write_guard.rs",
+     "tokio/src/sync/rwlock/write_guard_mapped.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/sync/rwlock/",
+   "companion": "tokio/src/sync/rwlock/write_guard.rs",
+   "support": 8,
+   "exposed": 9,
+   "gate": [
+    "sync: add `RwLockWriteGuard::{downgrade_map, try_downgrade_map}` (#5527)",
+    [
+     "tokio/src/sync/rwlock/owned_write_guard.rs",
+     "tokio/src/sync/rwlock/write_guard_mapped.rs",
+     "tokio/tests/sync_rwlock.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/sync/rwlock/write_guard.rs",
+   "companion": "tokio/src/sync/rwlock/write_guard_mapped.rs",
+   "support": 7,
+   "exposed": 8,
+   "gate": [
+    "sync: add `RwLockWriteGuard::{downgrade_map, try_downgrade_map}` (#5527)",
+    [
+     "tokio/src/sync/rwlock/owned_write_guard.rs",
+     "tokio/src/sync/rwlock/write_guard.rs",
+     "tokio/tests/sync_rwlock.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/tests/sync_watch.rs",
+   "companion": "tokio/src/sync/watch.rs",
+   "support": 11,
+   "exposed": 14,
+   "gate": [
+    "sync: apply cooperative scheduling to `sync::watch` (#6846)",
+    [
+     "tokio/src/runtime/coop.rs",
+     "tokio/tests/sync_watch.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/util/trace.rs",
+   "companion": "tokio/src/task/local.rs",
+   "support": 7,
+   "exposed": 11,
+   "gate": [
+    "rt: add LocalRuntime (#6808)",
+    [
+     "tokio/src/runtime/builder.rs",
+     "tokio/src/runtime/handle.rs",
+     "tokio/src/runtime/local_runtime/mod.rs",
+     "tokio/src/runtime/local_runtime/options.rs",
+     "tokio/src/runtime/local_runtime/runtime.rs",
+     "tokio/src/runtime/mod.rs",
+     "tokio/src/runtime/scheduler/current_thread/mod.rs",
+     "tokio/src/runtime/scheduler/mod.rs",
+     "tokio/src/runtime/task/list.rs",
+     "tokio/src/util/trace.rs",
+     "tokio/tests/rt_local.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/runtime/task/abort.rs",
+   "companion": "tokio/src/task/mod.rs",
+   "support": 7,
+   "exposed": 11,
+   "gate": [
+    "task: stabilize task ids (#6793)",
+    [
+     "tokio/src/runtime/task/abort.rs",
+     "tokio/src/runtime/task/id.rs",
+     "tokio/src/runtime/task/join.rs",
+     "tokio/tests/task_id.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/tests/time_interval.rs",
+   "companion": "tokio/src/time/interval.rs",
+   "support": 6,
+   "exposed": 7,
+   "gate": [
+    "time: check for overflow in `Interval::poll_tick` (#6487)",
+    [
+     "tokio/tests/time_interval.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/runtime/time/tests/mod.rs",
+   "companion": "tokio/src/time/sleep.rs",
+   "support": 8,
+   "exposed": 12,
+   "gate": [
+    "time: lazily init timers on first poll (#6512)",
+    [
+     "benches/Cargo.toml",
+     "benches/time_timeout.rs",
+     "tokio/src/runtime/time/entry.rs",
+     "tokio/src/runtime/time/tests/mod.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/tests/macros_try_join.rs",
+   "companion": "tokio/tests/macros_join.rs",
+   "support": 9,
+   "exposed": 10,
+   "gate": [
+    "macros: fix empty `join!` and `try_join!` (#5504)",
+    [
+     "tokio/src/macros/join.rs",
+     "tokio/src/macros/try_join.rs",
+     "tokio/tests/macros_try_join.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/macros/select.rs",
+   "companion": "tokio/tests/macros_select.rs",
+   "support": 13,
+   "exposed": 20,
+   "gate": [
+    "macros: make `select!` budget-aware (#7164)",
+    [
+     "tokio/src/macros/select.rs",
+     "tokio/src/macros/support.rs",
+     "tokio/src/task/coop/mod.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/tests/macros_join.rs",
+   "companion": "tokio/tests/macros_try_join.rs",
+   "support": 9,
+   "exposed": 13,
+   "gate": [
+    "macros: fix empty `join!` and `try_join!` (#5504)",
+    [
+     "tokio/src/macros/join.rs",
+     "tokio/src/macros/try_join.rs",
+     "tokio/tests/macros_join.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/src/runtime/scheduler/multi_thread/handle/metrics.rs",
+   "companion": "tokio/tests/rt_metrics.rs",
+   "support": 5,
+   "exposed": 8,
+   "gate": [
+    "metrics: stabilize `injection_queue_depth` metric (#6854)",
+    [
+     "tokio/src/runtime/metrics/runtime.rs",
+     "tokio/src/runtime/scheduler/current_thread/mod.rs",
+     "tokio/src/runtime/scheduler/inject.rs",
+     "tokio/src/runtime/scheduler/mod.rs",
+     "tokio/src/runtime/scheduler/multi_thread/handle/metrics.rs",
+     "tokio/src/runtime/scheduler/multi_thread/worker.rs",
+     "tokio/src/runtime/scheduler/multi_thread/worker/metrics.rs",
+     "tokio/tests/rt_unstable_metrics.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "tokio/tests/sync_semaphore_owned.rs",
+   "companion": "tokio/tests/sync_semaphore.rs",
+   "support": 5,
+   "exposed": 7,
+   "gate": [
+    "sync: add `split` method to the semaphore permit (#6472)",
+    [
+     "tokio/src/sync/semaphore.rs",
+     "tokio/tests/sync_semaphore_owned.rs"
+    ]
+   ]
+  }
+ ]
+}

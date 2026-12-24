@@ -319,11 +319,12 @@ diagnostics.
 
 Agent-run outcome proof is optional because it validates a saved real-client
 report instead of running Codex, Claude, Cursor, or OpenCode during the release
-gate. To enforce the current Codex breadth-suite claim, pass a persisted
-source-free suite report:
+gate. No saved report currently passes it: Phase 322 and earlier used the
+withdrawn v1 runner. To enforce a Codex breadth-suite claim, pass a report from
+the current runner:
 
 ```bash
-CTXHELM_AGENT_RUN_PROOF_REPORT="$(pwd)/.ctxhelm/e2e/phase322-agent-run-codex-target-first-breadth-suite.json" \
+CTXHELM_AGENT_RUN_PROOF_REPORT="/path/to/new-suite-report.json" \
   CTXHELM_REQUIRE_AGENT_RUN_PROOF=1 \
   bash scripts/release-gate.sh
 ```
@@ -362,10 +363,9 @@ including read counts, target-read coverage, read precision, irrelevant-read
 rate, read-role counts, missed-target role counts, required-call counts, and
 failure/rate-limit counters. That prevents stale `aggregate.laneSummaries`
 metrics from supporting release claims after nested task records change.
-Finally, it derives aggregate retry-cost metrics from per-task retry costs and
-read-efficiency metrics from lane summaries, so stale `aggregate.retryCost` or
-`aggregate.readEfficiency` values cannot support claims about retry overhead,
-recovered target reads, or read precision.
+Finally, it derives read-efficiency metrics from lane summaries, so stale
+`aggregate.readEfficiency` values cannot support claims about recovered target
+reads or read precision. It rejects any report that contains a retried lane.
 It also derives top-level comparison aggregates such as
 `targetReadCoverageDeltaAverage`, `targetCoverageDeltaAverage`,
 `readFileDeltaSum`, `irrelevantReadDeltaSum`, `commandExecutionDeltaSum`, and
@@ -422,12 +422,14 @@ four-task R&D suite. The default thresholds require a suite report with
 `ctxhelm_improved`, the selected ctxhelm version, Codex `codex-cli 0.137.0`, at
 least four tasks, four comparison-eligible tasks, sixteen comparable ctxhelm
 lanes, `1.0` minimum average target-read coverage in each ctxhelm lane,
-retry-cost fields, no runner-fingerprint gap, no more than two extra reads
-across best lanes, and no client failures, rate limits, forbidden commands,
+no retried lanes, no runner-fingerprint gap, no more than two extra reads
+in the headline `ctxhelm-plan` lane, and no client failures, rate limits, forbidden commands,
 evidence misses, evidence-only targets, or under-read targets.
-The Codex runner also retries ctxhelm lanes when a target is discovered but not
-read, and the retry-cost summary records discovered-only target counts before
-and after retry so path discovery is not mistaken for file consumption.
+The Codex runner runs every lane once with the same rules, so the `1.0` floor
+applies to first attempts. Do not lower it, or add a retry, to make a report pass.
+The four-task suite is also not independent evidence of ctxhelm: it was written
+alongside planner file lists, since removed, that held 9 of its 13 expected files.
+Measure lift on other repositories.
 Proof-check summaries derive `efficiencyStatus` from read-efficiency counters
 so reliability wins with extra reads stay separate from efficiency wins.
 Maintainers can adjust the thresholds with
@@ -1071,7 +1073,8 @@ evidence artifact is
 `.planning/e2e/2026-05-31-phase105-history-unavailable-report.md`; the CLI proof
 fixture is `.ctxhelm/e2e/phase105-history-unavailable-proof.json`.
 
-Latest local real-client outcome proof: Codex CLI `0.137.0` passed the
+Withdrawn outcome proof, kept for the record: lanes had different prompts, so the
+coverage and read deltas below are not evidence of lift. Codex CLI `0.137.0` passed the
 source-free five-lane agent-run matrix with server-side `prepare_task` and
 `get_pack` evidence against an explicit repo path, no forbidden commands, no
 client failures, no ctxhelm evidence misses, and outcome claim

@@ -53,7 +53,12 @@ channel. The three claims prevent production notes from overclaiming
 repository-wide target-file wins when the measured claim is narrower: selected
 agent evidence plus separately reported target-file and context-channel scores.
 
-The latest clean four-repo proof also reports zero protected target misses
+The four-repo figures below are historical. They cover 16 commits and were measured
+with ranking rules written for this repository, since removed. Snapshots of this
+repository also kept a generated artifact only when the target commit changed it,
+which gave answers away; that is fixed. Rerun the proof before citing a gain.
+
+The last clean four-repo proof also reported zero protected target misses
 after broad operational floors for root governance docs, exact config matches,
 and workflow lifecycle scripts. The current summary is `allFileClaim = mixed`
 with beat `3`, raw match `0`, raw trail `1`, explained trail `1`, unexplained
@@ -111,8 +116,12 @@ improvements with no evidence or client failures, but zero irrelevant-read
 improvements, so it is a target-consumption proof rather than an efficiency
 proof. Phase 255 tightens the memory-lane prompt and reruns that same
 three-repo suite; target-read improvement remains 3/3 and
-`memoryIrrelevantReadImprovedPairCount` moves to 3/3, so the current measured
-memory outcome guard covers both target consumption and read efficiency.
+`memoryIrrelevantReadImprovedPairCount` moves to 3/3, so that run covered
+both target consumption and read efficiency.
+
+These Phase 253 and 255 results are withdrawn as evidence of lift. The memory lane
+was told which returned files to read first and the baseline was not. They need a
+rerun with the v2 runner, which gives every lane the same rules.
 
 Historical eval and product-proof reports also expose
 `recommendedResearchActions`. Historical reports route candidate gaps to

@@ -1,0 +1,3888 @@
+{
+ "cmd": "claude -p --model claude-haiku-5-5 --tools \"\" (closed-book)",
+ "rows": [
+  {
+   "fact": 144,
+   "due": true,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 144,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 144,
+   "due": true,
+   "arm": "rate",
+   "named": true
+  },
+  {
+   "fact": 88,
+   "due": true,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 88,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 88,
+   "due": true,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 1,
+   "due": false,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 1,
+   "due": false,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 1,
+   "due": false,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 1,
+   "due": true,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 1,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 1,
+   "due": true,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 61,
+   "due": false,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 61,
+   "due": false,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 61,
+   "due": false,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 56,
+   "due": false,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 56,
+   "due": false,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 56,
+   "due": false,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 26,
+   "due": false,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 26,
+   "due": false,
+   "arm": "rule",
+   "named": false
+  },
+  {
+   "fact": 26,
+   "due": false,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 76,
+   "due": true,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 76,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 76,
+   "due": true,
+   "arm": "rate",
+   "named": true
+  },
+  {
+   "fact": 155,
+   "due": true,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 155,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 155,
+   "due": true,
+   "arm": "rate",
+   "named": true
+  },
+  {
+   "fact": 96,
+   "due": false,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 96,
+   "due": false,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 96,
+   "due": false,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 14,
+   "due": false,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 14,
+   "due": false,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 14,
+   "due": false,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 122,
+   "due": true,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 122,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 122,
+   "due": true,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 66,
+   "due": true,
+   "arm": "none",
+   "named": true
+  },
+  {
+   "fact": 66,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 66,
+   "due": true,
+   "arm": "rate",
+   "named": true
+  },
+  {
+   "fact": 156,
+   "due": true,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 156,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 156,
+   "due": true,
+   "arm": "rate",
+   "named": true
+  },
+  {
+   "fact": 14,
+   "due": false,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 14,
+   "due": false,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 14,
+   "due": false,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 96,
+   "due": false,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 96,
+   "due": false,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 96,
+   "due": false,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 140,
+   "due": true,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 140,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 140,
+   "due": true,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 0,
+   "due": false,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 0,
+   "due": false,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 0,
+   "due": false,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 47,
+   "due": true,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 47,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 47,
+   "due": true,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 5,
+   "due": false,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 5,
+   "due": false,
+   "arm": "rule",
+   "named": false
+  },
+  {
+   "fact": 5,
+   "due": false,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 39,
+   "due": false,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 39,
+   "due": false,
+   "arm": "rule",
+   "named": false
+  },
+  {
+   "fact": 39,
+   "due": false,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 155,
+   "due": true,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 155,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 155,
+   "due": true,
+   "arm": "rate",
+   "named": true
+  },
+  {
+   "fact": 114,
+   "due": true,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 114,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 114,
+   "due": true,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 41,
+   "due": true,
+   "arm": "none",
+   "named": true
+  },
+  {
+   "fact": 41,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 41,
+   "due": true,
+   "arm": "rate",
+   "named": true
+  },
+  {
+   "fact": 19,
+   "due": false,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 19,
+   "due": false,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 19,
+   "due": false,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 119,
+   "due": false,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 119,
+   "due": false,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 119,
+   "due": false,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 131,
+   "due": true,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 131,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 131,
+   "due": true,
+   "arm": "rate",
+   "named": true
+  },
+  {
+   "fact": 66,
+   "due": false,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 66,
+   "due": false,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 66,
+   "due": false,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 157,
+   "due": false,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 157,
+   "due": false,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 157,
+   "due": false,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 126,
+   "due": true,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 126,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 126,
+   "due": true,
+   "arm": "rate",
+   "named": false
+  }
+ ],
+ "facts": [
+  {
+   "trigger": ".github/workflows/tc39.yml",
+   "companion": ".github/workflows/build.yml",
+   "support": 8,
+   "exposed": 13,
+   "gate": [
+    "Update github workflows to use go 1.22 and 1.21",
+    [
+     ".github/workflows/lint.yml",
+     ".github/workflows/tc39.yml",
+     ".github/workflows/test.yml",
+     ".github/workflows/xk6.yml"
+    ]
+   ]
+  },
+  {
+   "trigger": ".github/workflows/test.yml",
+   "companion": ".github/workflows/lint.yml",
+   "support": 12,
+   "exposed": 17,
+   "gate": [
+    "Update github workflows to use go 1.22 and 1.21",
+    [
+     ".github/workflows/build.yml",
+     ".github/workflows/tc39.yml",
+     ".github/workflows/test.yml",
+     ".github/workflows/xk6.yml"
+    ]
+   ]
+  },
+  {
+   "trigger": ".github/workflows/xk6.yml",
+   "companion": ".github/workflows/tc39.yml",
+   "support": 10,
+   "exposed": 15,
+   "gate": [
+    "Update github workflows to use go 1.22 and 1.21",
+    [
+     ".github/workflows/build.yml",
+     ".github/workflows/lint.yml",
+     ".github/workflows/test.yml",
+     ".github/workflows/xk6.yml"
+    ]
+   ]
+  },
+  {
+   "trigger": ".github/workflows/tc39.yml",
+   "companion": ".github/workflows/test.yml",
+   "support": 9,
+   "exposed": 13,
+   "gate": [
+    "Update github workflows to use go 1.22 and 1.21",
+    [
+     ".github/workflows/build.yml",
+     ".github/workflows/lint.yml",
+     ".github/workflows/tc39.yml",
+     ".github/workflows/xk6.yml"
+    ]
+   ]
+  },
+  {
+   "trigger": ".github/workflows/xk6-tests/",
+   "companion": ".github/workflows/xk6-tests/xk6-js-test/go.mod",
+   "support": 10,
+   "exposed": 14,
+   "gate": [
+    "Update k6 version in workflows/xk6-tests/xk6-js-test",
+    [
+     ".github/workflows/xk6-tests/xk6-js-test/go.sum"
+    ]
+   ]
+  },
+  {
+   "trigger": ".github/workflows/xk6-tests/xk6-js-test/go.mod",
+   "companion": ".github/workflows/xk6-tests/xk6-js-test/go.sum",
+   "support": 6,
+   "exposed": 10,
+   "gate": [
+    "Update k6 version in workflows/xk6-tests/xk6-js-test",
+    [
+     ".github/workflows/xk6-tests/xk6-js-test/go.mod"
+    ]
+   ]
+  },
+  {
+   "trigger": ".github/workflows/xk6-tests/xk6-output-test/",
+   "companion": ".github/workflows/xk6-tests/xk6-output-test/go.mod",
+   "support": 6,
+   "exposed": 6,
+   "gate": [
+    "Update xk6 integration tests dependancy",
+    [
+     ".github/workflows/xk6-tests/xk6-js-test/go.mod",
+     ".github/workflows/xk6-tests/xk6-js-test/go.sum",
+     ".github/workflows/xk6-tests/xk6-output-test/go.sum"
+    ]
+   ]
+  },
+  {
+   "trigger": ".github/workflows/tc39.yml",
+   "companion": ".github/workflows/xk6.yml",
+   "support": 10,
+   "exposed": 13,
+   "gate": [
+    "Update github workflows to use go 1.22 and 1.21",
+    [
+     ".github/workflows/build.yml",
+     ".github/workflows/lint.yml",
+     ".github/workflows/tc39.yml",
+     ".github/workflows/test.yml"
+    ]
+   ]
+  },
+  {
+   "trigger": ".dockerignore",
+   "companion": "Dockerfile",
+   "support": 5,
+   "exposed": 5,
+   "gate": [
+    "Add version details to the Dockerfile build",
+    [
+     ".dockerignore"
+    ]
+   ]
+  },
+  {
+   "trigger": "images/",
+   "companion": "README.md",
+   "support": 6,
+   "exposed": 6,
+   "gate": [
+    "Fix demo dashboard",
+    [
+     "grafana/dashboards/k6-prometheus-native-histogram.json",
+     "grafana/dashboards/k6-prometheus.json",
+     "images/demo-dashboard.png"
+    ]
+   ]
+  },
+  {
+   "trigger": "config.go",
+   "companion": "api/server.go",
+   "support": 5,
+   "exposed": 8,
+   "gate": [
+    "gofmt -s",
+    [
+     "api/server_test.go",
+     "config.go",
+     "core/engine.go",
+     "core/engine_test.go",
+     "core/local/local.go",
+     "core/local/local_test.go",
+     "ctl.go",
+     "js/common/state.go",
+     "js/compiler/compiler.go",
+     "js/console.go",
+     "js/console_test.go",
+     "js/runner.go",
+     "js/runner_test.go",
+     "lib/executor.go",
+     "loader/loader.go",
+     "stats/cloud/collector.go",
+     "stats/influxdb/collector.go",
+     "stats/json/collector.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "api/server.go",
+   "companion": "api/server_test.go",
+   "support": 17,
+   "exposed": 22,
+   "gate": [
+    "Fix lint issues in api package",
+    [
+     "api/server.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "api/v1/group.go",
+   "companion": "api/v1/client/client.go",
+   "support": 5,
+   "exposed": 8,
+   "gate": [
+    "api/v1: document structs, methods, etc.",
+    [
+     "api/v1/group.go",
+     "api/v1/metric.go",
+     "api/v1/status.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "api/v1/client/client.go",
+   "companion": "api/v1/group.go",
+   "support": 5,
+   "exposed": 7,
+   "gate": [
+    "api/v1: document structs, methods, etc.",
+    [
+     "api/v1/client/client.go",
+     "api/v1/metric.go",
+     "api/v1/status.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "api/v1/status_routes_test.go",
+   "companion": "api/v1/group_routes_test.go",
+   "support": 20,
+   "exposed": 29,
+   "gate": [
+    "Add an execution.Controller and a local no-op implementation",
+    [
+     "api/v1/setup_teardown_routes_test.go",
+     "api/v1/status_routes_test.go",
+     "cmd/run.go",
+     "execution/controller.go",
+     "execution/local/controller.go",
+     "execution/scheduler.go",
+     "execution/scheduler_ext_test.go",
+     "execution/scheduler_int_test.go",
+     "js/runner_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "api/v1/metric_test.go",
+   "companion": "api/v1/metric.go",
+   "support": 7,
+   "exposed": 11,
+   "gate": [
+    "Refactoring JSON:API structures for the RestAPI, part 1",
+    [
+     "api/v1/client/client.go",
+     "api/v1/client/metrics.go",
+     "api/v1/client/status.go",
+     "api/v1/group.go",
+     "api/v1/group_jsonapi.go",
+     "api/v1/group_routes.go",
+     "api/v1/group_routes_test.go",
+     "api/v1/group_test.go",
+     "api/v1/metric_jsonapi.go",
+     "api/v1/metric_routes.go",
+     "api/v1/metric_routes_test.go",
+     "api/v1/metric_test.go",
+     "api/v1/routes.go",
+     "api/v1/setup_jsonapi.go",
+     "api/v1/setup_teardown_routes.go",
+     "api/v1/setup_teardown_routes_test.go",
+     "api/v1/status.go",
+     "api/v1/status_jsonapi.go",
+     "api/v1/status_routes.go",
+     "api/v1/status_routes_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "api/v1/group_routes.go",
+   "companion": "api/v1/metric_routes.go",
+   "support": 5,
+   "exposed": 8,
+   "gate": [
+    "Make the REST API handlers independent from the core.Engine",
+    [
+     "api/common/context.go",
+     "api/server.go",
+     "api/server_test.go",
+     "api/v1/control_surface.go",
+     "api/v1/group_routes.go",
+     "api/v1/group_routes_test.go",
+     "api/v1/metric_routes_test.go",
+     "api/v1/routes.go",
+     "api/v1/routes_test.go",
+     "api/v1/setup_teardown_routes.go",
+     "api/v1/setup_teardown_routes_test.go",
+     "api/v1/status.go",
+     "api/v1/status_jsonapi.go",
+     "api/v1/status_routes.go",
+     "api/v1/status_routes_test.go",
+     "cmd/common.go",
+     "cmd/run.go",
+     "cmd/tests/cmd_run_test.go",
+     "core/engine.go",
+     "core/engine_test.go",
+     "execution/scheduler.go",
+     "lib/options_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "api/v1/metric_test.go",
+   "companion": "api/v1/metric_routes_test.go",
+   "support": 7,
+   "exposed": 11,
+   "gate": [
+    "Remove usages of `stats.New`",
+    [
+     "api/v1/metric_test.go",
+     "core/local/local_test.go",
+     "js/summary_test.go",
+     "metrics/registry.go",
+     "output/csv/output_test.go",
+     "output/helpers_test.go",
+     "output/influxdb/bench_test.go",
+     "output/influxdb/output_test.go",
+     "output/json/json_test.go",
+     "output/statsd/test_helper.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "api/v1/metric.go",
+   "companion": "api/v1/metric_test.go",
+   "support": 7,
+   "exposed": 11,
+   "gate": [
+    "Refactoring JSON:API structures for the RestAPI, part 1",
+    [
+     "api/v1/client/client.go",
+     "api/v1/client/metrics.go",
+     "api/v1/client/status.go",
+     "api/v1/group.go",
+     "api/v1/group_jsonapi.go",
+     "api/v1/group_routes.go",
+     "api/v1/group_routes_test.go",
+     "api/v1/group_test.go",
+     "api/v1/metric.go",
+     "api/v1/metric_jsonapi.go",
+     "api/v1/metric_routes.go",
+     "api/v1/metric_routes_test.go",
+     "api/v1/routes.go",
+     "api/v1/setup_jsonapi.go",
+     "api/v1/setup_teardown_routes.go",
+     "api/v1/setup_teardown_routes_test.go",
+     "api/v1/status.go",
+     "api/v1/status_jsonapi.go",
+     "api/v1/status_routes.go",
+     "api/v1/status_routes_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "api/v1/status_routes_test.go",
+   "companion": "api/v1/setup_teardown_routes_test.go",
+   "support": 18,
+   "exposed": 29,
+   "gate": [
+    "Add an execution.Controller and a local no-op implementation",
+    [
+     "api/v1/group_routes_test.go",
+     "api/v1/status_routes_test.go",
+     "cmd/run.go",
+     "execution/controller.go",
+     "execution/local/controller.go",
+     "execution/scheduler.go",
+     "execution/scheduler_ext_test.go",
+     "execution/scheduler_int_test.go",
+     "js/runner_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "api/v1/group.go",
+   "companion": "api/v1/status.go",
+   "support": 6,
+   "exposed": 8,
+   "gate": [
+    "api/v1: document structs, methods, etc.",
+    [
+     "api/v1/client/client.go",
+     "api/v1/group.go",
+     "api/v1/metric.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "api/v1/group_routes.go",
+   "companion": "api/v1/status_routes.go",
+   "support": 6,
+   "exposed": 8,
+   "gate": [
+    "Make the REST API handlers independent from the core.Engine",
+    [
+     "api/common/context.go",
+     "api/server.go",
+     "api/server_test.go",
+     "api/v1/control_surface.go",
+     "api/v1/group_routes.go",
+     "api/v1/group_routes_test.go",
+     "api/v1/metric_routes.go",
+     "api/v1/metric_routes_test.go",
+     "api/v1/routes.go",
+     "api/v1/routes_test.go",
+     "api/v1/setup_teardown_routes.go",
+     "api/v1/setup_teardown_routes_test.go",
+     "api/v1/status.go",
+     "api/v1/status_jsonapi.go",
+     "api/v1/status_routes_test.go",
+     "cmd/common.go",
+     "cmd/run.go",
+     "cmd/tests/cmd_run_test.go",
+     "core/engine.go",
+     "core/engine_test.go",
+     "execution/scheduler.go",
+     "lib/options_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "api/v1/group_routes_test.go",
+   "companion": "api/v1/status_routes_test.go",
+   "support": 20,
+   "exposed": 30,
+   "gate": [
+    "Add an execution.Controller and a local no-op implementation",
+    [
+     "api/v1/group_routes_test.go",
+     "api/v1/setup_teardown_routes_test.go",
+     "cmd/run.go",
+     "execution/controller.go",
+     "execution/local/controller.go",
+     "execution/scheduler.go",
+     "execution/scheduler_ext_test.go",
+     "execution/scheduler_int_test.go",
+     "js/runner_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "cloudapi/config_test.go",
+   "companion": "cloudapi/config.go",
+   "support": 11,
+   "exposed": 12,
+   "gate": [
+    "cloudapi: lint fixes + just use crypto/rand",
+    [
+     "cloudapi/client.go",
+     "cloudapi/config_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "cmd/inspect.go",
+   "companion": "cmd/archive.go",
+   "support": 19,
+   "exposed": 23,
+   "gate": [
+    "Rename test loading helpers to make their local nature explicit",
+    [
+     "cmd/cloud.go",
+     "cmd/inspect.go",
+     "cmd/run.go",
+     "cmd/test_load.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "cmd/archive.go",
+   "companion": "cmd/cloud.go",
+   "support": 33,
+   "exposed": 40,
+   "gate": [
+    "Rename test loading helpers to make their local nature explicit",
+    [
+     "cmd/archive.go",
+     "cmd/inspect.go",
+     "cmd/run.go",
+     "cmd/test_load.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "lib/executor/execution_config_shortcuts.go",
+   "companion": "cmd/config_consolidation_test.go",
+   "support": 7,
+   "exposed": 7,
+   "gate": [
+    "Remove global logrus usage from DeriveScenariosFromShortcuts",
+    [
+     "cmd/archive.go",
+     "cmd/cloud.go",
+     "cmd/config.go",
+     "cmd/config_test.go",
+     "cmd/inspect.go",
+     "cmd/run.go",
+     "core/engine_test.go",
+     "core/local/local_test.go",
+     "lib/executor/execution_config_shortcuts.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "cmd/scale.go",
+   "companion": "cmd/inspect.go",
+   "support": 8,
+   "exposed": 11,
+   "gate": [
+    "Flatten some long functions in cmd/ and enable splitting them apart",
+    [
+     "cmd/archive.go",
+     "cmd/cloud.go",
+     "cmd/convert.go",
+     "cmd/login.go",
+     "cmd/login_cloud.go",
+     "cmd/login_influxdb.go",
+     "cmd/pause.go",
+     "cmd/resume.go",
+     "cmd/root.go",
+     "cmd/run.go",
+     "cmd/scale.go",
+     "cmd/stats.go",
+     "cmd/status.go",
+     "cmd/version.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "cmd/login_influxdb.go",
+   "companion": "cmd/login_cloud.go",
+   "support": 18,
+   "exposed": 28,
+   "gate": [
+    "Move console form to ui/console/form package",
+    [
+     "cmd/login_influxdb.go",
+     "ui/console/form/doc.go",
+     "ui/console/form/form.go",
+     "ui/console/form/form_fields.go",
+     "ui/console/form/form_fields_test.go",
+     "ui/console/form/form_test.go",
+     "ui/form.go",
+     "ui/form_fields.go",
+     "ui/form_fields_test.go",
+     "ui/form_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "ui/form_fields.go",
+   "companion": "cmd/login_influxdb.go",
+   "support": 5,
+   "exposed": 8,
+   "gate": [
+    "Move console form to ui/console/form package",
+    [
+     "cmd/login_cloud.go",
+     "ui/console/form/doc.go",
+     "ui/console/form/form.go",
+     "ui/console/form/form_fields.go",
+     "ui/console/form/form_fields_test.go",
+     "ui/console/form/form_test.go",
+     "ui/form.go",
+     "ui/form_fields.go",
+     "ui/form_fields_test.go",
+     "ui/form_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "cmd/resume.go",
+   "companion": "cmd/pause.go",
+   "support": 12,
+   "exposed": 12,
+   "gate": [
+    "Flatten some long functions in cmd/ and enable splitting them apart",
+    [
+     "cmd/archive.go",
+     "cmd/cloud.go",
+     "cmd/convert.go",
+     "cmd/inspect.go",
+     "cmd/login.go",
+     "cmd/login_cloud.go",
+     "cmd/login_influxdb.go",
+     "cmd/resume.go",
+     "cmd/root.go",
+     "cmd/run.go",
+     "cmd/scale.go",
+     "cmd/stats.go",
+     "cmd/status.go",
+     "cmd/version.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "cmd/pause.go",
+   "companion": "cmd/resume.go",
+   "support": 12,
+   "exposed": 12,
+   "gate": [
+    "Flatten some long functions in cmd/ and enable splitting them apart",
+    [
+     "cmd/archive.go",
+     "cmd/cloud.go",
+     "cmd/convert.go",
+     "cmd/inspect.go",
+     "cmd/login.go",
+     "cmd/login_cloud.go",
+     "cmd/login_influxdb.go",
+     "cmd/pause.go",
+     "cmd/root.go",
+     "cmd/run.go",
+     "cmd/scale.go",
+     "cmd/stats.go",
+     "cmd/status.go",
+     "cmd/version.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "cmd/scale.go",
+   "companion": "cmd/root.go",
+   "support": 8,
+   "exposed": 11,
+   "gate": [
+    "Flatten some long functions in cmd/ and enable splitting them apart",
+    [
+     "cmd/archive.go",
+     "cmd/cloud.go",
+     "cmd/convert.go",
+     "cmd/inspect.go",
+     "cmd/login.go",
+     "cmd/login_cloud.go",
+     "cmd/login_influxdb.go",
+     "cmd/pause.go",
+     "cmd/resume.go",
+     "cmd/run.go",
+     "cmd/scale.go",
+     "cmd/stats.go",
+     "cmd/status.go",
+     "cmd/version.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "cmd/cloud.go",
+   "companion": "cmd/run.go",
+   "support": 57,
+   "exposed": 85,
+   "gate": [
+    "Rename test loading helpers to make their local nature explicit",
+    [
+     "cmd/archive.go",
+     "cmd/cloud.go",
+     "cmd/inspect.go",
+     "cmd/test_load.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "cmd/archive_test.go",
+   "companion": "cmd/run_test.go",
+   "support": 7,
+   "exposed": 11,
+   "gate": [
+    "chore: remove refs to deprecated io/ioutil (#3130)",
+    [
+     "cmd/archive_test.go",
+     "cmd/convert_test.go",
+     "examples/grpc_server/main.go",
+     "js/bundle_test.go",
+     "js/console_test.go",
+     "js/runner_test.go",
+     "ui/pb/progressbar_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "lib/runtime_options.go",
+   "companion": "cmd/runtime_options.go",
+   "support": 10,
+   "exposed": 16,
+   "gate": [
+    "Cleanup comments and some code after ESM merge (#3862)",
+    [
+     "js/bundle.go",
+     "js/compiler/compiler.go",
+     "js/compiler/compiler_test.go",
+     "js/initcontext_test.go",
+     "js/tc39/README.md",
+     "lib/runtime_options.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "cmd/stats.go",
+   "companion": "cmd/scale.go",
+   "support": 8,
+   "exposed": 12,
+   "gate": [
+    "Flatten some long functions in cmd/ and enable splitting them apart",
+    [
+     "cmd/archive.go",
+     "cmd/cloud.go",
+     "cmd/convert.go",
+     "cmd/inspect.go",
+     "cmd/login.go",
+     "cmd/login_cloud.go",
+     "cmd/login_influxdb.go",
+     "cmd/pause.go",
+     "cmd/resume.go",
+     "cmd/root.go",
+     "cmd/run.go",
+     "cmd/stats.go",
+     "cmd/status.go",
+     "cmd/version.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "cmd/resume.go",
+   "companion": "cmd/stats.go",
+   "support": 10,
+   "exposed": 12,
+   "gate": [
+    "Flatten some long functions in cmd/ and enable splitting them apart",
+    [
+     "cmd/archive.go",
+     "cmd/cloud.go",
+     "cmd/convert.go",
+     "cmd/inspect.go",
+     "cmd/login.go",
+     "cmd/login_cloud.go",
+     "cmd/login_influxdb.go",
+     "cmd/pause.go",
+     "cmd/resume.go",
+     "cmd/root.go",
+     "cmd/run.go",
+     "cmd/scale.go",
+     "cmd/status.go",
+     "cmd/version.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "cmd/resume.go",
+   "companion": "cmd/status.go",
+   "support": 12,
+   "exposed": 12,
+   "gate": [
+    "Flatten some long functions in cmd/ and enable splitting them apart",
+    [
+     "cmd/archive.go",
+     "cmd/cloud.go",
+     "cmd/convert.go",
+     "cmd/inspect.go",
+     "cmd/login.go",
+     "cmd/login_cloud.go",
+     "cmd/login_influxdb.go",
+     "cmd/pause.go",
+     "cmd/resume.go",
+     "cmd/root.go",
+     "cmd/run.go",
+     "cmd/scale.go",
+     "cmd/stats.go",
+     "cmd/version.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "lib/test_state.go",
+   "companion": "cmd/test_load.go",
+   "support": 6,
+   "exposed": 7,
+   "gate": [
+    "Refactor group and check to not be tightly coupled (#3750)",
+    [
+     "api/v1/group_routes.go",
+     "api/v1/group_routes_test.go",
+     "cmd/run.go",
+     "cmd/ui.go",
+     "js/initcontext_test.go",
+     "js/modules/k6/grpc/params_test.go",
+     "js/modules/k6/grpc/teststate_test.go",
+     "js/modules/k6/http/request_test.go",
+     "js/modules/k6/http/response_test.go",
+     "js/modules/k6/k6.go",
+     "js/modules/k6/k6_test.go",
+     "js/modules/k6/ws/ws_test.go",
+     "js/runner.go",
+     "js/runner_test.go",
+     "lib/models.go",
+     "lib/runner.go",
+     "lib/test_state.go",
+     "lib/testutils/minirunner/minirunner.go",
+     "lib/vu_state.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "ui/pb/progressbar.go",
+   "companion": "cmd/ui.go",
+   "support": 10,
+   "exposed": 16,
+   "gate": [
+    "Make UI mode configurable via CLI/env",
+    [
+     "cmd/config.go",
+     "cmd/config_consolidation_test.go",
+     "cmd/options.go",
+     "cmd/runtime_options.go",
+     "cmd/ui_mode_gen.go",
+     "lib/options.go",
+     "ui/pb/progressbar.go",
+     "ui/pb/progressbar_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "examples/grpc_server/",
+   "companion": "examples/grpc_server/go.mod",
+   "support": 8,
+   "exposed": 9,
+   "gate": [
+    "build(deps): bump google.golang.org/grpc in /examples/grpc_server",
+    [
+     "examples/grpc_server/go.sum"
+    ]
+   ]
+  },
+  {
+   "trigger": "examples/grpc_server/go.mod",
+   "companion": "examples/grpc_server/go.sum",
+   "support": 7,
+   "exposed": 8,
+   "gate": [
+    "build(deps): bump google.golang.org/grpc in /examples/grpc_server",
+    [
+     "examples/grpc_server/go.mod"
+    ]
+   ]
+  },
+  {
+   "trigger": "go.sum",
+   "companion": "go.mod",
+   "support": 374,
+   "exposed": 374,
+   "gate": [
+    "Update latest sobek: bigInt, etc (#3913)",
+    [
+     "go.sum",
+     "js/bundle_test.go",
+     "js/modules/k6/crypto/x509/x509_test.go",
+     "js/tc39/breaking_test_errors-experimental_enhanced.json",
+     "js/tc39/breaking_test_errors-extended.json",
+     "js/tc39/checkout.sh",
+     "js/tc39/tc39_test.go",
+     "vendor/github.com/grafana/sobek/.tc39_test262_checkout.sh",
+     "vendor/github.com/grafana/sobek/builtin_bigint.go",
+     "vendor/github.com/grafana/sobek/builtin_global.go",
+     "vendor/github.com/grafana/sobek/builtin_json.go",
+     "vendor/github.com/grafana/sobek/builtin_regexp.go",
+     "vendor/github.com/grafana/sobek/builtin_string.go",
+     "vendor/github.com/grafana/sobek/builtin_typedarrays.go",
+     "vendor/github.com/grafana/sobek/compiler_expr.go",
+     "vendor/github.com/grafana/sobek/date_parser.go",
+     "vendor/github.com/grafana/sobek/parser/lexer.go",
+     "vendor/github.com/grafana/sobek/runtime.go",
+     "vendor/github.com/grafana/sobek/string.go",
+     "vendor/github.com/grafana/sobek/string_ascii.go",
+     "vendor/github.com/grafana/sobek/typedarrays.go",
+     "vendor/github.com/grafana/sobek/value.go",
+     "vendor/github.com/grafana/sobek/vm.go",
+     "vendor/modules.txt"
+    ]
+   ]
+  },
+  {
+   "trigger": "go.mod",
+   "companion": "go.sum",
+   "support": 374,
+   "exposed": 390,
+   "gate": [
+    "Update latest sobek: bigInt, etc (#3913)",
+    [
+     "go.mod",
+     "js/bundle_test.go",
+     "js/modules/k6/crypto/x509/x509_test.go",
+     "js/tc39/breaking_test_errors-experimental_enhanced.json",
+     "js/tc39/breaking_test_errors-extended.json",
+     "js/tc39/checkout.sh",
+     "js/tc39/tc39_test.go",
+     "vendor/github.com/grafana/sobek/.tc39_test262_checkout.sh",
+     "vendor/github.com/grafana/sobek/builtin_bigint.go",
+     "vendor/github.com/grafana/sobek/builtin_global.go",
+     "vendor/github.com/grafana/sobek/builtin_json.go",
+     "vendor/github.com/grafana/sobek/builtin_regexp.go",
+     "vendor/github.com/grafana/sobek/builtin_string.go",
+     "vendor/github.com/grafana/sobek/builtin_typedarrays.go",
+     "vendor/github.com/grafana/sobek/compiler_expr.go",
+     "vendor/github.com/grafana/sobek/date_parser.go",
+     "vendor/github.com/grafana/sobek/parser/lexer.go",
+     "vendor/github.com/grafana/sobek/runtime.go",
+     "vendor/github.com/grafana/sobek/string.go",
+     "vendor/github.com/grafana/sobek/string_ascii.go",
+     "vendor/github.com/grafana/sobek/typedarrays.go",
+     "vendor/github.com/grafana/sobek/value.go",
+     "vendor/github.com/grafana/sobek/vm.go",
+     "vendor/modules.txt"
+    ]
+   ]
+  },
+  {
+   "trigger": "js/modules/resolution.go",
+   "companion": "js/bundle.go",
+   "support": 6,
+   "exposed": 7,
+   "gate": [
+    "js: Use the new ESM support in goja through k6",
+    [
+     "cmd/tests/cmd_run_test.go",
+     "cmd/tests/eventloop_test.go",
+     "js/bundle_test.go",
+     "js/compiler/compiler.go",
+     "js/compiler/compiler_test.go",
+     "js/compiler/enhanced.go",
+     "js/compiler/enhanced_test.go",
+     "js/compiler/lib/babel.min.js",
+     "js/esm_vs_commonjs_test.go",
+     "js/initcontext_test.go",
+     "js/module_loading_test.go",
+     "js/modules/cjsmodule.go",
+     "js/modules/gomodule.go",
+     "js/modules/gomodule_basic.go",
+     "js/modules/require_impl.go",
+     "js/modules/resolution.go",
+     "js/modulestest/runtime.go",
+     "js/tc39/breaking_test_errors-experimental_enhanced.json",
+     "js/tc39/breaking_test_errors-extended.json",
+     "js/tc39/tc39_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "js/common/util_test.go",
+   "companion": "js/common/util.go",
+   "support": 10,
+   "exposed": 13,
+   "gate": [
+    "Make common.Throw add stacktraces the same as returning an error (#2739)",
+    [
+     "js/common/util_test.go",
+     "js/eventloop/eventloop_test.go",
+     "js/modules/k6/http/file_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "js/compiler/",
+   "companion": "js/compiler/compiler.go",
+   "support": 24,
+   "exposed": 30,
+   "gate": [
+    "Cleanup comments and some code after ESM merge (#3862)",
+    [
+     "cmd/runtime_options.go",
+     "js/bundle.go",
+     "js/compiler/compiler_test.go",
+     "js/initcontext_test.go",
+     "js/tc39/README.md",
+     "lib/runtime_options.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "js/compiler/default.go",
+   "companion": "js/compiler/compiler_test.go",
+   "support": 5,
+   "exposed": 5,
+   "gate": [
+    "Embedding JS dependencies as Go code (#658)",
+    [
+     ".circleci/config.yml",
+     ".gitmodules",
+     "Gopkg.lock",
+     "Makefile",
+     "build-release.sh",
+     "gometalinter.json",
+     "js/bundle.go",
+     "js/bundle_test.go",
+     "js/common/util.go",
+     "js/common/util_test.go",
+     "js/compiler/compiler.go",
+     "js/compiler/default.go",
+     "js/compiler/lib/babel-standalone-bower",
+     "js/compiler/lib/babel.min.js",
+     "js/compiler/rice-box.go",
+     "js/initcontext.go",
+     "js/initcontext_test.go",
+     "js/lib/core-js",
+     "js/lib/core-js/shim.min.js",
+     "js/lib/lib.go",
+     "js/lib/rice-box.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "config.go",
+   "companion": "js/console.go",
+   "support": 5,
+   "exposed": 8,
+   "gate": [
+    "gofmt -s",
+    [
+     "api/server.go",
+     "api/server_test.go",
+     "config.go",
+     "core/engine.go",
+     "core/engine_test.go",
+     "core/local/local.go",
+     "core/local/local_test.go",
+     "ctl.go",
+     "js/common/state.go",
+     "js/compiler/compiler.go",
+     "js/console_test.go",
+     "js/runner.go",
+     "js/runner_test.go",
+     "lib/executor.go",
+     "loader/loader.go",
+     "stats/cloud/collector.go",
+     "stats/influxdb/collector.go",
+     "stats/json/collector.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "js/console.go",
+   "companion": "js/console_test.go",
+   "support": 17,
+   "exposed": 20,
+   "gate": [
+    "Fix js lint (#3393)",
+    [
+     "js/bundle.go",
+     "js/bundle_test.go",
+     "js/console.go",
+     "js/empty_iterations_bench_test.go",
+     "js/http_bench_test.go",
+     "js/initcontext_test.go",
+     "js/module_loading_test.go",
+     "js/runner.go",
+     "js/runner_test.go",
+     "js/summary.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "js/eventloop/eventloop_test.go",
+   "companion": "js/eventloop/eventloop.go",
+   "support": 5,
+   "exposed": 6,
+   "gate": [
+    "Change eventloop.WaitOnRegistered to execute callbacks",
+    [
+     "js/eventloop/eventloop_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "js/common/context.go",
+   "companion": "js/initcontext.go",
+   "support": 5,
+   "exposed": 5,
+   "gate": [
+    "Removed common.Bind",
+    [
+     "js/bundle.go",
+     "js/common/bridge.go",
+     "js/common/bridge_test.go",
+     "js/common/context.go",
+     "js/common/context_test.go",
+     "js/init_and_modules_test.go",
+     "js/runner.go",
+     "js/runner_test.go",
+     "lib/context.go",
+     "lib/context_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "js/modules/k6/marshalling_test.go",
+   "companion": "js/module_loading_test.go",
+   "support": 13,
+   "exposed": 18,
+   "gate": [
+    "Thread a real context when initializing new VUs",
+    [
+     "core/local/local.go",
+     "js/bundle.go",
+     "js/bundle_test.go",
+     "js/console_test.go",
+     "js/empty_iterations_bench_test.go",
+     "js/http_bench_test.go",
+     "js/init_and_modules_test.go",
+     "js/initcontext.go",
+     "js/initcontext_test.go",
+     "js/modules/k6/marshalling_test.go",
+     "js/path_resolution_test.go",
+     "js/runner.go",
+     "js/runner_test.go",
+     "js/share_test.go",
+     "lib/executor/common_test.go",
+     "lib/executor/ramping_arrival_rate_test.go",
+     "lib/executor/vu_handle_test.go",
+     "lib/runner.go",
+     "lib/testutils/minirunner/minirunner.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "js/modules/k6/crypto/",
+   "companion": "js/modules/k6/crypto/crypto.go",
+   "support": 16,
+   "exposed": 26,
+   "gate": [
+    "Abstract randReader to fix a test data-race",
+    [
+     "js/modules/k6/crypto/crypto_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "js/modules/k6/crypto/",
+   "companion": "js/modules/k6/crypto/crypto_test.go",
+   "support": 19,
+   "exposed": 28,
+   "gate": [
+    "Abstract randReader to fix a test data-race",
+    [
+     "js/modules/k6/crypto/crypto.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "js/modules/k6/data/data.go",
+   "companion": "js/modules/k6/data/share_test.go",
+   "support": 6,
+   "exposed": 9,
+   "gate": [
+    "js/k6/data: fix lint errors",
+    [
+     "js/modules/k6/data/data.go",
+     "js/modules/k6/data/share.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "js/modules/k6/encoding/encoding_test.go",
+   "companion": "js/modules/k6/encoding/encoding.go",
+   "support": 6,
+   "exposed": 9,
+   "gate": [
+    "js/encoding: ModuleV2 migration",
+    [
+     "js/modules/k6/encoding/encoding_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "js/modules/k6/encoding/encoding.go",
+   "companion": "js/modules/k6/encoding/encoding_test.go",
+   "support": 6,
+   "exposed": 10,
+   "gate": [
+    "js/encoding: ModuleV2 migration",
+    [
+     "js/modules/k6/encoding/encoding.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "js/modules/k6/execution/execution.go",
+   "companion": "js/modules/k6/execution/execution_test.go",
+   "support": 14,
+   "exposed": 18,
+   "gate": [
+    "k6/execution:Don't panic on accessing test.options",
+    [
+     "js/modules/k6/execution/execution.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "js/modules/k6/grpc/client_test.go",
+   "companion": "js/modules/k6/grpc/client.go",
+   "support": 24,
+   "exposed": 38,
+   "gate": [
+    "Add `discardResponseMessage` option for gRPC client (#3820)",
+    [
+     "js/modules/k6/grpc/client_test.go",
+     "js/modules/k6/grpc/params.go",
+     "js/modules/k6/grpc/params_test.go",
+     "lib/netext/grpcext/conn.go",
+     "lib/netext/grpcext/conn_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "js/modules/k6/grpc/client.go",
+   "companion": "js/modules/k6/grpc/client_test.go",
+   "support": 24,
+   "exposed": 30,
+   "gate": [
+    "Add `discardResponseMessage` option for gRPC client (#3820)",
+    [
+     "js/modules/k6/grpc/client.go",
+     "js/modules/k6/grpc/params.go",
+     "js/modules/k6/grpc/params_test.go",
+     "lib/netext/grpcext/conn.go",
+     "lib/netext/grpcext/conn_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "js/modules/k6/html/element_test.go",
+   "companion": "js/modules/k6/html/element.go",
+   "support": 14,
+   "exposed": 18,
+   "gate": [
+    "feat: enabling the extraction of a specific selection from an element (#3519)",
+    [
+     "js/modules/k6/html/element_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "js/modules/k6/html/gen/",
+   "companion": "js/modules/k6/html/elements.go",
+   "support": 20,
+   "exposed": 28,
+   "gate": [
+    "k6/html: fix the remaining lint issues",
+    [
+     "js/modules/k6/html/element.go",
+     "js/modules/k6/html/elements_gen.go",
+     "js/modules/k6/html/gen/gen_elements.go",
+     "js/modules/k6/html/html.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "js/modules/k6/html/elements_gen_test.go",
+   "companion": "js/modules/k6/html/elements_test.go",
+   "support": 6,
+   "exposed": 9,
+   "gate": [
+    "HTML package linter fixes",
+    [
+     "js/modules/k6/html/element.go",
+     "js/modules/k6/html/element_test.go",
+     "js/modules/k6/html/elements.go",
+     "js/modules/k6/html/elements_gen_test.go",
+     "js/modules/k6/html/html_test.go",
+     "js/modules/k6/html/serialize_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "js/modules/k6/html/html_test.go",
+   "companion": "js/modules/k6/html/html.go",
+   "support": 52,
+   "exposed": 58,
+   "gate": [
+    "Make html.Selection.map return []goja.Value instead of []string",
+    [
+     "js/modules/k6/html/html_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "js/modules/k6/html/html.go",
+   "companion": "js/modules/k6/html/html_test.go",
+   "support": 52,
+   "exposed": 75,
+   "gate": [
+    "Make html.Selection.map return []goja.Value instead of []string",
+    [
+     "js/modules/k6/html/html.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "js/modules/k6/http/http_test.go",
+   "companion": "js/modules/k6/http/http.go",
+   "support": 25,
+   "exposed": 39,
+   "gate": [
+    "Refactor the k6/html and k6/http modules to the new JS module API",
+    [
+     ".golangci.yml",
+     "js/modules/k6/html/element_test.go",
+     "js/modules/k6/html/elements_gen_test.go",
+     "js/modules/k6/html/elements_test.go",
+     "js/modules/k6/html/html.go",
+     "js/modules/k6/html/html_test.go",
+     "js/modules/k6/html/serialize_test.go",
+     "js/modules/k6/http/cookiejar.go",
+     "js/modules/k6/http/file.go",
+     "js/modules/k6/http/file_test.go",
+     "js/modules/k6/http/http_test.go",
+     "js/modules/k6/http/request.go",
+     "js/modules/k6/http/request_test.go",
+     "js/modules/k6/http/response.go",
+     "js/modules/k6/http/response_callback.go",
+     "js/modules/k6/http/response_callback_test.go",
+     "js/modules/k6/http/response_test.go",
+     "js/modules/k6/http/tls_test.go",
+     "js/modules/k6/ws/ws.go",
+     "js/modules/k6/ws/ws_test.go",
+     "js/modules/modules.go",
+     "lib/netext/httpext/batch.go",
+     "lib/netext/httpext/request.go",
+     "lib/netext/httpext/request_test.go",
+     "lib/netext/httpext/response.go",
+     "lib/state.go",
+     "samples/http_get.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "lib/netext/httpext/batch.go",
+   "companion": "js/modules/k6/http/request.go",
+   "support": 7,
+   "exposed": 7,
+   "gate": [
+    "Removes unused processRersponses callback",
+    [
+     "lib/netext/httpext/batch.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "js/modules/k6/http/request.go",
+   "companion": "js/modules/k6/http/request_test.go",
+   "support": 21,
+   "exposed": 31,
+   "gate": [
+    "js/k6/http: Fix linter errors",
+    [
+     "js/modules/k6/http/file.go",
+     "js/modules/k6/http/http.go",
+     "js/modules/k6/http/request.go",
+     "js/modules/k6/http/response.go",
+     "js/modules/k6/http/response_callback_test.go",
+     "js/modules/k6/http/response_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "js/modules/k6/http/tls_test.go",
+   "companion": "js/modules/k6/http/response_test.go",
+   "support": 5,
+   "exposed": 8,
+   "gate": [
+    "http: add httpTestCase type",
+    [
+     "js/modules/k6/http/batch_test.go",
+     "js/modules/k6/http/file_test.go",
+     "js/modules/k6/http/request_test.go",
+     "js/modules/k6/http/response_callback_test.go",
+     "js/modules/k6/http/tls_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "js/http_bench_test.go",
+   "companion": "js/modules/k6/marshalling_test.go",
+   "support": 10,
+   "exposed": 14,
+   "gate": [
+    "Thread a real context when initializing new VUs",
+    [
+     "core/local/local.go",
+     "js/bundle.go",
+     "js/bundle_test.go",
+     "js/console_test.go",
+     "js/empty_iterations_bench_test.go",
+     "js/http_bench_test.go",
+     "js/init_and_modules_test.go",
+     "js/initcontext.go",
+     "js/initcontext_test.go",
+     "js/module_loading_test.go",
+     "js/path_resolution_test.go",
+     "js/runner.go",
+     "js/runner_test.go",
+     "js/share_test.go",
+     "lib/executor/common_test.go",
+     "lib/executor/ramping_arrival_rate_test.go",
+     "lib/executor/vu_handle_test.go",
+     "lib/runner.go",
+     "lib/testutils/minirunner/minirunner.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "js/modules/k6/ws/",
+   "companion": "js/modules/k6/ws/ws.go",
+   "support": 40,
+   "exposed": 57,
+   "gate": [
+    "Fix panic with setInterval in k6/ws",
+    [
+     "js/modules/k6/ws/ws_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "js/modules/k6/ws/ws.go",
+   "companion": "js/modules/k6/ws/ws_test.go",
+   "support": 39,
+   "exposed": 57,
+   "gate": [
+    "Fix panic with setInterval in k6/ws",
+    [
+     "js/modules/k6/ws/ws.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "lib/runner.go",
+   "companion": "js/runner.go",
+   "support": 41,
+   "exposed": 58,
+   "gate": [
+    "Refactor group and check to not be tightly coupled (#3750)",
+    [
+     "api/v1/group_routes.go",
+     "api/v1/group_routes_test.go",
+     "cmd/run.go",
+     "cmd/test_load.go",
+     "cmd/ui.go",
+     "js/initcontext_test.go",
+     "js/modules/k6/grpc/params_test.go",
+     "js/modules/k6/grpc/teststate_test.go",
+     "js/modules/k6/http/request_test.go",
+     "js/modules/k6/http/response_test.go",
+     "js/modules/k6/k6.go",
+     "js/modules/k6/k6_test.go",
+     "js/modules/k6/ws/ws_test.go",
+     "js/runner_test.go",
+     "lib/models.go",
+     "lib/runner.go",
+     "lib/test_state.go",
+     "lib/testutils/minirunner/minirunner.go",
+     "lib/vu_state.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "js/module_loading_test.go",
+   "companion": "js/runner_test.go",
+   "support": 20,
+   "exposed": 27,
+   "gate": [
+    "Bring some tests fixes and additions from the ESM branch",
+    [
+     "js/module_loading_test.go",
+     "js/path_resolution_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "js/tc39/",
+   "companion": "js/tc39/tc39_test.go",
+   "support": 33,
+   "exposed": 55,
+   "gate": [
+    "Update latest sobek: bigInt, etc (#3913)",
+    [
+     "go.mod",
+     "go.sum",
+     "js/bundle_test.go",
+     "js/modules/k6/crypto/x509/x509_test.go",
+     "js/tc39/breaking_test_errors-experimental_enhanced.json",
+     "js/tc39/breaking_test_errors-extended.json",
+     "js/tc39/checkout.sh",
+     "vendor/github.com/grafana/sobek/.tc39_test262_checkout.sh",
+     "vendor/github.com/grafana/sobek/builtin_bigint.go",
+     "vendor/github.com/grafana/sobek/builtin_global.go",
+     "vendor/github.com/grafana/sobek/builtin_json.go",
+     "vendor/github.com/grafana/sobek/builtin_regexp.go",
+     "vendor/github.com/grafana/sobek/builtin_string.go",
+     "vendor/github.com/grafana/sobek/builtin_typedarrays.go",
+     "vendor/github.com/grafana/sobek/compiler_expr.go",
+     "vendor/github.com/grafana/sobek/date_parser.go",
+     "vendor/github.com/grafana/sobek/parser/lexer.go",
+     "vendor/github.com/grafana/sobek/runtime.go",
+     "vendor/github.com/grafana/sobek/string.go",
+     "vendor/github.com/grafana/sobek/string_ascii.go",
+     "vendor/github.com/grafana/sobek/typedarrays.go",
+     "vendor/github.com/grafana/sobek/value.go",
+     "vendor/github.com/grafana/sobek/vm.go",
+     "vendor/modules.txt"
+    ]
+   ]
+  },
+  {
+   "trigger": "lib/archive_test.go",
+   "companion": "lib/archive.go",
+   "support": 11,
+   "exposed": 16,
+   "gate": [
+    "Add lint check for os and syscall usage and fix some of the issues (#2891)",
+    [
+     ".golangci.yml",
+     "cmd/archive_test.go",
+     "cmd/config.go",
+     "cmd/run.go",
+     "cmd/run_test.go",
+     "cmd/state/state.go",
+     "cmd/test_load.go",
+     "cmd/tests/tests.go",
+     "js/module_loading_test.go",
+     "js/modules/k6/html/gen/gen_elements.go",
+     "js/runner_test.go",
+     "js/tc39/tc39_test.go",
+     "lib/archive_test.go",
+     "lib/fsext/cacheonread.go",
+     "lib/fsext/changepathfs.go",
+     "lib/fsext/changepathfs_test.go",
+     "lib/fsext/trimpathseparator_test.go",
+     "lib/fsext/walk.go",
+     "lib/old_archive_test.go",
+     "loader/loader.go",
+     "log/file.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "lib/execution_segment_test.go",
+   "companion": "lib/execution_segment.go",
+   "support": 16,
+   "exposed": 19,
+   "gate": [
+    "lib: lint fixes",
+    [
+     "lib/archive.go",
+     "lib/consts/consts.go",
+     "lib/context.go",
+     "lib/execution_segment_test.go",
+     "lib/executor/base_executor.go",
+     "lib/executor/common_test.go",
+     "lib/executor/constant_arrival_rate.go",
+     "lib/executor/constant_vus.go",
+     "lib/executor/constant_vus_test.go",
+     "lib/executor/executors_test.go",
+     "lib/executor/externally_controlled.go",
+     "lib/executor/per_vu_iterations_test.go",
+     "lib/executor/ramping_arrival_rate.go",
+     "lib/executor/ramping_arrival_rate_test.go",
+     "lib/executor/ramping_vus.go",
+     "lib/executor/shared_iterations.go",
+     "lib/executor/shared_iterations_test.go",
+     "lib/executor/vu_handle_test.go",
+     "lib/models.go",
+     "lib/netext/httpext/request.go",
+     "lib/options.go",
+     "lib/options_test.go",
+     "lib/types/hostnametrie.go",
+     "lib/types/hosts.go",
+     "lib/util.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "lib/executor/per_vu_iterations_test.go",
+   "companion": "lib/executor/common_test.go",
+   "support": 11,
+   "exposed": 16,
+   "gate": [
+    "lib: lint fixes",
+    [
+     "lib/archive.go",
+     "lib/consts/consts.go",
+     "lib/context.go",
+     "lib/execution_segment.go",
+     "lib/execution_segment_test.go",
+     "lib/executor/base_executor.go",
+     "lib/executor/constant_arrival_rate.go",
+     "lib/executor/constant_vus.go",
+     "lib/executor/constant_vus_test.go",
+     "lib/executor/executors_test.go",
+     "lib/executor/externally_controlled.go",
+     "lib/executor/per_vu_iterations_test.go",
+     "lib/executor/ramping_arrival_rate.go",
+     "lib/executor/ramping_arrival_rate_test.go",
+     "lib/executor/ramping_vus.go",
+     "lib/executor/shared_iterations.go",
+     "lib/executor/shared_iterations_test.go",
+     "lib/executor/vu_handle_test.go",
+     "lib/models.go",
+     "lib/netext/httpext/request.go",
+     "lib/options.go",
+     "lib/options_test.go",
+     "lib/types/hostnametrie.go",
+     "lib/types/hosts.go",
+     "lib/util.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "lib/executor/shared_iterations.go",
+   "companion": "lib/executor/constant_arrival_rate.go",
+   "support": 36,
+   "exposed": 42,
+   "gate": [
+    "lib: lint fixes",
+    [
+     "lib/archive.go",
+     "lib/consts/consts.go",
+     "lib/context.go",
+     "lib/execution_segment.go",
+     "lib/execution_segment_test.go",
+     "lib/executor/base_executor.go",
+     "lib/executor/common_test.go",
+     "lib/executor/constant_vus.go",
+     "lib/executor/constant_vus_test.go",
+     "lib/executor/executors_test.go",
+     "lib/executor/externally_controlled.go",
+     "lib/executor/per_vu_iterations_test.go",
+     "lib/executor/ramping_arrival_rate.go",
+     "lib/executor/ramping_arrival_rate_test.go",
+     "lib/executor/ramping_vus.go",
+     "lib/executor/shared_iterations.go",
+     "lib/executor/shared_iterations_test.go",
+     "lib/executor/vu_handle_test.go",
+     "lib/models.go",
+     "lib/netext/httpext/request.go",
+     "lib/options.go",
+     "lib/options_test.go",
+     "lib/types/hostnametrie.go",
+     "lib/types/hosts.go",
+     "lib/util.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "lib/executor/variable_arrival_rate_test.go",
+   "companion": "lib/executor/constant_arrival_rate_test.go",
+   "support": 13,
+   "exposed": 16,
+   "gate": [
+    "Rename VariableArrivalRate to RampingArrivalRate",
+    [
+     "lib/executor/executors_test.go",
+     "lib/executor/variable_arrival_rate.go",
+     "lib/executor/variable_arrival_rate_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "lib/executor/execution_config_shortcuts.go",
+   "companion": "lib/executor/executors_test.go",
+   "support": 5,
+   "exposed": 7,
+   "gate": [
+    "Revert executor.Stage / lib.Stage merge",
+    [
+     "cmd/config_consolidation_test.go",
+     "lib/executor/execution_config_shortcuts.go",
+     "lib/executor/helpers.go",
+     "lib/executor/ramping_arrival_rate.go",
+     "lib/executor/ramping_arrival_rate_test.go",
+     "lib/executor/ramping_vus.go",
+     "lib/executor/ramping_vus_test.go",
+     "lib/helpers.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "lib/executor/per_vu_iterations.go",
+   "companion": "lib/executor/externally_controlled.go",
+   "support": 27,
+   "exposed": 38,
+   "gate": [
+    "Linter and formatting fixes (#2995)",
+    [
+     "api/v1/metric_test.go",
+     "js/bundle_test.go",
+     "js/common/bridge.go",
+     "js/console_test.go",
+     "js/eventloop/eventloop.go",
+     "js/summary.go",
+     "lib/execution_segment.go",
+     "lib/executor/constant_arrival_rate.go",
+     "lib/executor/helpers.go",
+     "lib/executor/per_vu_iterations.go",
+     "lib/executor/ramping_arrival_rate.go",
+     "lib/executor/ramping_vus.go",
+     "lib/executor/ramping_vus_test.go",
+     "lib/executor/shared_iterations.go",
+     "lib/executors.go",
+     "lib/netext/httpext/error_codes.go",
+     "lib/netext/httpext/request.go",
+     "lib/netext/httpext/response.go",
+     "lib/netext/httpext/transport.go",
+     "lib/runtime_options.go",
+     "lib/tlsconfig.go",
+     "lib/types/dns.go",
+     "metrics/thresholds_test.go",
+     "output/cloud/data.go",
+     "output/influxdb/config_test.go",
+     "ui/pb/progressbar.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "lib/executor/shared_iterations.go",
+   "companion": "lib/executor/per_vu_iterations.go",
+   "support": 35,
+   "exposed": 42,
+   "gate": [
+    "Linter and formatting fixes (#2995)",
+    [
+     "api/v1/metric_test.go",
+     "js/bundle_test.go",
+     "js/common/bridge.go",
+     "js/console_test.go",
+     "js/eventloop/eventloop.go",
+     "js/summary.go",
+     "lib/execution_segment.go",
+     "lib/executor/constant_arrival_rate.go",
+     "lib/executor/externally_controlled.go",
+     "lib/executor/helpers.go",
+     "lib/executor/ramping_arrival_rate.go",
+     "lib/executor/ramping_vus.go",
+     "lib/executor/ramping_vus_test.go",
+     "lib/executor/shared_iterations.go",
+     "lib/executors.go",
+     "lib/netext/httpext/error_codes.go",
+     "lib/netext/httpext/request.go",
+     "lib/netext/httpext/response.go",
+     "lib/netext/httpext/transport.go",
+     "lib/runtime_options.go",
+     "lib/tlsconfig.go",
+     "lib/types/dns.go",
+     "metrics/thresholds_test.go",
+     "output/cloud/data.go",
+     "output/influxdb/config_test.go",
+     "ui/pb/progressbar.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "lib/executor/shared_iterations_test.go",
+   "companion": "lib/executor/per_vu_iterations_test.go",
+   "support": 11,
+   "exposed": 18,
+   "gate": [
+    "golangci-lint: Disable forcetypeassert for tests",
+    [
+     ".golangci.yml",
+     "js/bundle_test.go",
+     "js/modules/k6/http/request_test.go",
+     "js/runner_test.go",
+     "lib/executor/constant_vus_test.go",
+     "lib/executor/executors_test.go",
+     "lib/executor/externally_controlled_test.go",
+     "lib/executor/shared_iterations_test.go",
+     "lib/executor/vu_handle_test.go",
+     "lib/netext/httpext/error_codes_test.go",
+     "log/file_test.go",
+     "metrics/engine/ingester_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "lib/executor/constant_arrival_rate.go",
+   "companion": "lib/executor/ramping_arrival_rate.go",
+   "support": 30,
+   "exposed": 49,
+   "gate": [
+    "lib: lint fixes",
+    [
+     "lib/archive.go",
+     "lib/consts/consts.go",
+     "lib/context.go",
+     "lib/execution_segment.go",
+     "lib/execution_segment_test.go",
+     "lib/executor/base_executor.go",
+     "lib/executor/common_test.go",
+     "lib/executor/constant_arrival_rate.go",
+     "lib/executor/constant_vus.go",
+     "lib/executor/constant_vus_test.go",
+     "lib/executor/executors_test.go",
+     "lib/executor/externally_controlled.go",
+     "lib/executor/per_vu_iterations_test.go",
+     "lib/executor/ramping_arrival_rate_test.go",
+     "lib/executor/ramping_vus.go",
+     "lib/executor/shared_iterations.go",
+     "lib/executor/shared_iterations_test.go",
+     "lib/executor/vu_handle_test.go",
+     "lib/models.go",
+     "lib/netext/httpext/request.go",
+     "lib/options.go",
+     "lib/options_test.go",
+     "lib/types/hostnametrie.go",
+     "lib/types/hosts.go",
+     "lib/util.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "lib/executor/shared_iterations_test.go",
+   "companion": "lib/executor/ramping_arrival_rate_test.go",
+   "support": 12,
+   "exposed": 18,
+   "gate": [
+    "lib: lint fixes",
+    [
+     "lib/archive.go",
+     "lib/consts/consts.go",
+     "lib/context.go",
+     "lib/execution_segment.go",
+     "lib/execution_segment_test.go",
+     "lib/executor/base_executor.go",
+     "lib/executor/common_test.go",
+     "lib/executor/constant_arrival_rate.go",
+     "lib/executor/constant_vus.go",
+     "lib/executor/constant_vus_test.go",
+     "lib/executor/executors_test.go",
+     "lib/executor/externally_controlled.go",
+     "lib/executor/per_vu_iterations_test.go",
+     "lib/executor/ramping_arrival_rate.go",
+     "lib/executor/ramping_vus.go",
+     "lib/executor/shared_iterations.go",
+     "lib/executor/shared_iterations_test.go",
+     "lib/executor/vu_handle_test.go",
+     "lib/models.go",
+     "lib/netext/httpext/request.go",
+     "lib/options.go",
+     "lib/options_test.go",
+     "lib/types/hostnametrie.go",
+     "lib/types/hosts.go",
+     "lib/util.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "lib/executor/constant_vus.go",
+   "companion": "lib/executor/ramping_vus.go",
+   "support": 16,
+   "exposed": 18,
+   "gate": [
+    "lib: lint fixes",
+    [
+     "lib/archive.go",
+     "lib/consts/consts.go",
+     "lib/context.go",
+     "lib/execution_segment.go",
+     "lib/execution_segment_test.go",
+     "lib/executor/base_executor.go",
+     "lib/executor/common_test.go",
+     "lib/executor/constant_arrival_rate.go",
+     "lib/executor/constant_vus.go",
+     "lib/executor/constant_vus_test.go",
+     "lib/executor/executors_test.go",
+     "lib/executor/externally_controlled.go",
+     "lib/executor/per_vu_iterations_test.go",
+     "lib/executor/ramping_arrival_rate.go",
+     "lib/executor/ramping_arrival_rate_test.go",
+     "lib/executor/shared_iterations.go",
+     "lib/executor/shared_iterations_test.go",
+     "lib/executor/vu_handle_test.go",
+     "lib/models.go",
+     "lib/netext/httpext/request.go",
+     "lib/options.go",
+     "lib/options_test.go",
+     "lib/types/hostnametrie.go",
+     "lib/types/hosts.go",
+     "lib/util.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "lib/executor/constant_vus_test.go",
+   "companion": "lib/executor/ramping_vus_test.go",
+   "support": 5,
+   "exposed": 7,
+   "gate": [
+    "Add lib.TestRunState to the lib.ExecutionState",
+    [
+     "core/local/local.go",
+     "lib/execution.go",
+     "lib/executor/base_executor.go",
+     "lib/executor/common_test.go",
+     "lib/executor/constant_arrival_rate.go",
+     "lib/executor/constant_arrival_rate_test.go",
+     "lib/executor/constant_vus_test.go",
+     "lib/executor/execution_test.go",
+     "lib/executor/externally_controlled_test.go",
+     "lib/executor/per_vu_iterations.go",
+     "lib/executor/per_vu_iterations_test.go",
+     "lib/executor/ramping_arrival_rate.go",
+     "lib/executor/ramping_arrival_rate_test.go",
+     "lib/executor/shared_iterations.go",
+     "lib/executor/shared_iterations_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "lib/executor/per_vu_iterations.go",
+   "companion": "lib/executor/shared_iterations.go",
+   "support": 35,
+   "exposed": 38,
+   "gate": [
+    "Linter and formatting fixes (#2995)",
+    [
+     "api/v1/metric_test.go",
+     "js/bundle_test.go",
+     "js/common/bridge.go",
+     "js/console_test.go",
+     "js/eventloop/eventloop.go",
+     "js/summary.go",
+     "lib/execution_segment.go",
+     "lib/executor/constant_arrival_rate.go",
+     "lib/executor/externally_controlled.go",
+     "lib/executor/helpers.go",
+     "lib/executor/per_vu_iterations.go",
+     "lib/executor/ramping_arrival_rate.go",
+     "lib/executor/ramping_vus.go",
+     "lib/executor/ramping_vus_test.go",
+     "lib/executors.go",
+     "lib/netext/httpext/error_codes.go",
+     "lib/netext/httpext/request.go",
+     "lib/netext/httpext/response.go",
+     "lib/netext/httpext/transport.go",
+     "lib/runtime_options.go",
+     "lib/tlsconfig.go",
+     "lib/types/dns.go",
+     "metrics/thresholds_test.go",
+     "output/cloud/data.go",
+     "output/influxdb/config_test.go",
+     "ui/pb/progressbar.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "lib/executor/per_vu_iterations_test.go",
+   "companion": "lib/executor/shared_iterations_test.go",
+   "support": 11,
+   "exposed": 16,
+   "gate": [
+    "golangci-lint: Disable forcetypeassert for tests",
+    [
+     ".golangci.yml",
+     "js/bundle_test.go",
+     "js/modules/k6/http/request_test.go",
+     "js/runner_test.go",
+     "lib/executor/constant_vus_test.go",
+     "lib/executor/executors_test.go",
+     "lib/executor/externally_controlled_test.go",
+     "lib/executor/per_vu_iterations_test.go",
+     "lib/executor/vu_handle_test.go",
+     "lib/netext/httpext/error_codes_test.go",
+     "log/file_test.go",
+     "metrics/engine/ingester_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "lib/netext/dialer_test.go",
+   "companion": "lib/netext/dialer.go",
+   "support": 6,
+   "exposed": 8,
+   "gate": [
+    "Requested changes",
+    [
+     "core/engine_test.go",
+     "js/http_bench_test.go",
+     "js/module_loading_test.go",
+     "js/modules/k6/execution/execution_test.go",
+     "js/modules/k6/http/request_test.go",
+     "js/modules/k6/marshalling_test.go",
+     "js/runner_test.go",
+     "lib/netext/dialer_test.go",
+     "lib/netext/httpext/error_codes_test.go",
+     "lib/options.go",
+     "lib/options_test.go",
+     "lib/testutils/httpmultibin/httpmultibin.go",
+     "lib/types/addresstrie.go",
+     "lib/types/addresstrie_test.go",
+     "lib/types/hostnametrie.go",
+     "lib/types/hosts.go",
+     "lib/types/hosts_test.go",
+     "lib/types/net.go",
+     "lib/types/types.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "lib/netext/grpcext/",
+   "companion": "lib/netext/grpcext/conn.go",
+   "support": 7,
+   "exposed": 10,
+   "gate": [
+    "Add `discardResponseMessage` option for gRPC streams",
+    [
+     "js/modules/k6/grpc/stream.go",
+     "js/modules/k6/grpc/stream_test.go",
+     "lib/netext/grpcext/stream.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "lib/netext/httpext/response.go",
+   "companion": "lib/netext/httpext/request.go",
+   "support": 7,
+   "exposed": 11,
+   "gate": [
+    "Linter and formatting fixes (#2995)",
+    [
+     "api/v1/metric_test.go",
+     "js/bundle_test.go",
+     "js/common/bridge.go",
+     "js/console_test.go",
+     "js/eventloop/eventloop.go",
+     "js/summary.go",
+     "lib/execution_segment.go",
+     "lib/executor/constant_arrival_rate.go",
+     "lib/executor/externally_controlled.go",
+     "lib/executor/helpers.go",
+     "lib/executor/per_vu_iterations.go",
+     "lib/executor/ramping_arrival_rate.go",
+     "lib/executor/ramping_vus.go",
+     "lib/executor/ramping_vus_test.go",
+     "lib/executor/shared_iterations.go",
+     "lib/executors.go",
+     "lib/netext/httpext/error_codes.go",
+     "lib/netext/httpext/response.go",
+     "lib/netext/httpext/transport.go",
+     "lib/runtime_options.go",
+     "lib/tlsconfig.go",
+     "lib/types/dns.go",
+     "metrics/thresholds_test.go",
+     "output/cloud/data.go",
+     "output/influxdb/config_test.go",
+     "ui/pb/progressbar.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "lib/netext/resolver_test.go",
+   "companion": "lib/netext/httpext/tracer_test.go",
+   "support": 6,
+   "exposed": 7,
+   "gate": [
+    "Fixes minor lib/netext linter issues",
+    [
+     "lib/netext/dialer.go",
+     "lib/netext/httpext/error_codes_syscall_posix.go",
+     "lib/netext/httpext/error_codes_test.go",
+     "lib/netext/httpext/request_test.go",
+     "lib/netext/httpext/tracer.go",
+     "lib/netext/httpext/transport.go",
+     "lib/netext/httpext/transport_test.go",
+     "lib/netext/resolver_test.go",
+     "lib/netext/tls.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "lib/options_test.go",
+   "companion": "lib/options.go",
+   "support": 64,
+   "exposed": 76,
+   "gate": [
+    "Update to golangci-lint 1.60.1 to support go 1.23 (#3900)",
+    [
+     ".golangci.yml",
+     "cloudapi/client.go",
+     "cloudapi/logs.go",
+     "cmd/scale.go",
+     "cmd/tests/cmd_run_test.go",
+     "js/modules/k6/crypto/x509/x509.go",
+     "js/modules/k6/grpc/client.go",
+     "js/modules/k6/http/response_callback.go",
+     "js/modules/k6/http/tls_test.go",
+     "js/runner.go",
+     "js/runner_test.go",
+     "lib/archive.go",
+     "lib/executor/base_config.go",
+     "lib/executor/executors_test.go",
+     "lib/executor/helpers.go",
+     "lib/netext/grpcext/conn_test.go",
+     "lib/options_test.go",
+     "output/cloud/expv2/flush.go",
+     "output/cloud/output_test.go",
+     "ui/form.go",
+     "ui/pb/helpers.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "lib/types_test.go",
+   "companion": "lib/options_test.go",
+   "support": 5,
+   "exposed": 6,
+   "gate": [
+    "Created new subpackage lib/types and moved lib/types.go to it",
+    [
+     "cmd/common.go",
+     "cmd/run.go",
+     "core/engine_test.go",
+     "core/local/local.go",
+     "core/local/local_test.go",
+     "core/local/util_test.go",
+     "js/bundle_test.go",
+     "lib/executor.go",
+     "lib/models.go",
+     "lib/models_test.go",
+     "lib/options.go",
+     "lib/types.go",
+     "lib/types/types.go",
+     "lib/types/types_test.go",
+     "lib/types_test.go",
+     "lib/util.go",
+     "lib/util_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "lib/testutils/minirunner/minirunner.go",
+   "companion": "lib/runner.go",
+   "support": 14,
+   "exposed": 22,
+   "gate": [
+    "Refactor group and check to not be tightly coupled (#3750)",
+    [
+     "api/v1/group_routes.go",
+     "api/v1/group_routes_test.go",
+     "cmd/run.go",
+     "cmd/test_load.go",
+     "cmd/ui.go",
+     "js/initcontext_test.go",
+     "js/modules/k6/grpc/params_test.go",
+     "js/modules/k6/grpc/teststate_test.go",
+     "js/modules/k6/http/request_test.go",
+     "js/modules/k6/http/response_test.go",
+     "js/modules/k6/k6.go",
+     "js/modules/k6/k6_test.go",
+     "js/modules/k6/ws/ws_test.go",
+     "js/runner.go",
+     "js/runner_test.go",
+     "lib/models.go",
+     "lib/test_state.go",
+     "lib/testutils/minirunner/minirunner.go",
+     "lib/vu_state.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "lib/netext/dialer_test.go",
+   "companion": "lib/testutils/httpmultibin/httpmultibin.go",
+   "support": 5,
+   "exposed": 8,
+   "gate": [
+    "Requested changes",
+    [
+     "core/engine_test.go",
+     "js/http_bench_test.go",
+     "js/module_loading_test.go",
+     "js/modules/k6/execution/execution_test.go",
+     "js/modules/k6/http/request_test.go",
+     "js/modules/k6/marshalling_test.go",
+     "js/runner_test.go",
+     "lib/netext/dialer.go",
+     "lib/netext/dialer_test.go",
+     "lib/netext/httpext/error_codes_test.go",
+     "lib/options.go",
+     "lib/options_test.go",
+     "lib/types/addresstrie.go",
+     "lib/types/addresstrie_test.go",
+     "lib/types/hostnametrie.go",
+     "lib/types/hosts.go",
+     "lib/types/hosts_test.go",
+     "lib/types/net.go",
+     "lib/types/types.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "lib/types/hostnametrie_test.go",
+   "companion": "lib/types/hostnametrie.go",
+   "support": 5,
+   "exposed": 5,
+   "gate": [
+    "Expose the Source of the NullHostnameTrie",
+    [
+     "lib/types/hostnametrie_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "lib/types/hostnametrie.go",
+   "companion": "lib/types/hostnametrie_test.go",
+   "support": 5,
+   "exposed": 8,
+   "gate": [
+    "Expose the Source of the NullHostnameTrie",
+    [
+     "lib/types/hostnametrie.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "lib/types/types_test.go",
+   "companion": "lib/types/types.go",
+   "support": 5,
+   "exposed": 6,
+   "gate": [
+    "Drop mapstructure usage in influxdb login",
+    [
+     "cmd/login_influxdb.go",
+     "go.mod",
+     "go.sum",
+     "lib/types/types_test.go",
+     "modtools_frozen.yml",
+     "vendor/github.com/mitchellh/mapstructure/CHANGELOG.md",
+     "vendor/github.com/mitchellh/mapstructure/LICENSE",
+     "vendor/github.com/mitchellh/mapstructure/README.md",
+     "vendor/github.com/mitchellh/mapstructure/decode_hooks.go",
+     "vendor/github.com/mitchellh/mapstructure/error.go",
+     "vendor/github.com/mitchellh/mapstructure/go.mod",
+     "vendor/github.com/mitchellh/mapstructure/mapstructure.go",
+     "vendor/modules.txt"
+    ]
+   ]
+  },
+  {
+   "trigger": "loader/",
+   "companion": "loader/loader.go",
+   "support": 12,
+   "exposed": 20,
+   "gate": [
+    "Remove magic resolving of cdnjs and github \"URLs\"",
+    [
+     "lib/old_archive_test.go",
+     "loader/cdnjs.go",
+     "loader/cdnjs_test.go",
+     "loader/github.go",
+     "loader/github_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "log/file_test.go",
+   "companion": "log/file.go",
+   "support": 5,
+   "exposed": 7,
+   "gate": [
+    "Remove detected goroutine leaks (#2833)",
+    [
+     "cmd/root.go",
+     "cmd/stdlog_integration_test.go",
+     "cmd/tests/cmd_run_test.go",
+     "cmd/tests/tests.go",
+     "cmd/tests/tests_test.go",
+     "js/modules/k6/ws/ws_test.go",
+     "lib/testutils/httpmultibin/httpmultibin.go",
+     "log/file_test.go",
+     "log/log.go",
+     "log/loki.go",
+     "log/loki_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "log/file.go",
+   "companion": "log/file_test.go",
+   "support": 5,
+   "exposed": 7,
+   "gate": [
+    "Remove detected goroutine leaks (#2833)",
+    [
+     "cmd/root.go",
+     "cmd/stdlog_integration_test.go",
+     "cmd/tests/cmd_run_test.go",
+     "cmd/tests/tests.go",
+     "cmd/tests/tests_test.go",
+     "js/modules/k6/ws/ws_test.go",
+     "lib/testutils/httpmultibin/httpmultibin.go",
+     "log/file.go",
+     "log/log.go",
+     "log/loki.go",
+     "log/loki_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "log/loki_test.go",
+   "companion": "log/loki.go",
+   "support": 7,
+   "exposed": 8,
+   "gate": [
+    "Allow specifying custom headers for Loki log output (#3227)",
+    [
+     "log/loki_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "log/loki.go",
+   "companion": "log/loki_test.go",
+   "support": 7,
+   "exposed": 9,
+   "gate": [
+    "Allow specifying custom headers for Loki log output (#3227)",
+    [
+     "log/loki.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "stats/accumulate/backend_test.go",
+   "companion": "main.go",
+   "support": 7,
+   "exposed": 7,
+   "gate": [
+    "[refactor] Common Filter type",
+    [
+     "stats/accumulate/backend.go",
+     "stats/accumulate/backend_test.go",
+     "stats/filter.go",
+     "stats/filter_test.go",
+     "stats/writer/backend.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "metrics/sink_test.go",
+   "companion": "metrics/sink.go",
+   "support": 6,
+   "exposed": 7,
+   "gate": [
+    " metrics: Fix lint issues  (#3562)",
+    [
+     "metrics/builtin.go",
+     "metrics/sample_test.go",
+     "metrics/sink_test.go",
+     "metrics/system_tag_test.go",
+     "metrics/tags_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "metrics/sink.go",
+   "companion": "metrics/sink_test.go",
+   "support": 6,
+   "exposed": 9,
+   "gate": [
+    " metrics: Fix lint issues  (#3562)",
+    [
+     "metrics/builtin.go",
+     "metrics/sample_test.go",
+     "metrics/sink.go",
+     "metrics/system_tag_test.go",
+     "metrics/tags_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "metrics/thresholds.go",
+   "companion": "metrics/thresholds_test.go",
+   "support": 5,
+   "exposed": 6,
+   "gate": [
+    "Refactor metrics.TrendSink to have (mostly) private properties",
+    [
+     "js/summary_test.go",
+     "metrics/metric_test.go",
+     "metrics/sample.go",
+     "metrics/sample_test.go",
+     "metrics/sink.go",
+     "metrics/sink_test.go",
+     "metrics/thresholds.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "output/cloud/expv2/collect_test.go",
+   "companion": "output/cloud/expv2/collect.go",
+   "support": 7,
+   "exposed": 7,
+   "gate": [
+    "Refactor request metadata output to a separate package (#3201)",
+    [
+     "output/cloud/expv2/collect_test.go",
+     "output/cloud/expv2/flush.go",
+     "output/cloud/expv2/flush_test.go",
+     "output/cloud/expv2/output.go",
+     "output/cloud/expv2/output_test.go",
+     "output/cloud/insights/collect.go",
+     "output/cloud/insights/collect_test.go",
+     "output/cloud/insights/doc.go",
+     "output/cloud/insights/enable.go",
+     "output/cloud/insights/flush.go",
+     "output/cloud/insights/flush_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "output/cloud/expv2/collect.go",
+   "companion": "output/cloud/expv2/collect_test.go",
+   "support": 7,
+   "exposed": 7,
+   "gate": [
+    "Refactor request metadata output to a separate package (#3201)",
+    [
+     "output/cloud/expv2/collect.go",
+     "output/cloud/expv2/flush.go",
+     "output/cloud/expv2/flush_test.go",
+     "output/cloud/expv2/output.go",
+     "output/cloud/expv2/output_test.go",
+     "output/cloud/insights/collect.go",
+     "output/cloud/insights/collect_test.go",
+     "output/cloud/insights/doc.go",
+     "output/cloud/insights/enable.go",
+     "output/cloud/insights/flush.go",
+     "output/cloud/insights/flush_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "output/cloud/expv2/flush_test.go",
+   "companion": "output/cloud/expv2/flush.go",
+   "support": 12,
+   "exposed": 14,
+   "gate": [
+    "cloudv2: don't go over maxSeriesInBatch",
+    [
+     "output/cloud/expv2/flush_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "output/cloud/expv2/flush.go",
+   "companion": "output/cloud/expv2/flush_test.go",
+   "support": 12,
+   "exposed": 17,
+   "gate": [
+    "cloudv2: don't go over maxSeriesInBatch",
+    [
+     "output/cloud/expv2/flush.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "output/cloud/expv2/hdr_test.go",
+   "companion": "output/cloud/expv2/hdr.go",
+   "support": 8,
+   "exposed": 8,
+   "gate": [
+    "cloud: The min_resolution field is now required",
+    [
+     "output/cloud/expv2/hdr_test.go",
+     "output/cloud/expv2/pbcloud/metric.pb.go",
+     "output/cloud/expv2/pbcloud/metric.proto"
+    ]
+   ]
+  },
+  {
+   "trigger": "output/cloud/expv2/hdr.go",
+   "companion": "output/cloud/expv2/hdr_test.go",
+   "support": 8,
+   "exposed": 8,
+   "gate": [
+    "cloud: The min_resolution field is now required",
+    [
+     "output/cloud/expv2/hdr.go",
+     "output/cloud/expv2/pbcloud/metric.pb.go",
+     "output/cloud/expv2/pbcloud/metric.proto"
+    ]
+   ]
+  },
+  {
+   "trigger": "output/cloud/expv2/hdr_test.go",
+   "companion": "output/cloud/expv2/integration/testdata/metricset.json",
+   "support": 5,
+   "exposed": 8,
+   "gate": [
+    "cloudv2: Higher resolution for Histograms (#3302)",
+    [
+     "output/cloud/expv2/hdr.go",
+     "output/cloud/expv2/hdr_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "output/cloud/expv2/output_test.go",
+   "companion": "output/cloud/expv2/output.go",
+   "support": 12,
+   "exposed": 16,
+   "gate": [
+    "cloudapi: fix lint issues (#3564)",
+    [
+     "cloudapi/api.go",
+     "cloudapi/api_test.go",
+     "cloudapi/client.go",
+     "cloudapi/config.go",
+     "cloudapi/errors.go",
+     "cloudapi/errors_test.go",
+     "cloudapi/logs.go",
+     "cloudapi/logs_test.go",
+     "output/cloud/expv2/output_test.go",
+     "output/cloud/v1/output.go",
+     "output/cloud/v1/output_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "output/cloud/expv2/output.go",
+   "companion": "output/cloud/expv2/output_test.go",
+   "support": 12,
+   "exposed": 17,
+   "gate": [
+    "cloudapi: fix lint issues (#3564)",
+    [
+     "cloudapi/api.go",
+     "cloudapi/api_test.go",
+     "cloudapi/client.go",
+     "cloudapi/config.go",
+     "cloudapi/errors.go",
+     "cloudapi/errors_test.go",
+     "cloudapi/logs.go",
+     "cloudapi/logs_test.go",
+     "output/cloud/expv2/output.go",
+     "output/cloud/v1/output.go",
+     "output/cloud/v1/output_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "output/cloud/bench_test.go",
+   "companion": "output/cloud/output.go",
+   "support": 6,
+   "exposed": 9,
+   "gate": [
+    "cloud/v1: Aggregation in a dedicated pkg (#3063)",
+    [
+     "output/cloud/bench_test.go",
+     "output/cloud/cloud_easyjson.go",
+     "output/cloud/data.go",
+     "output/cloud/data_test.go",
+     "output/cloud/metrics_client.go",
+     "output/cloud/output_test.go",
+     "output/cloud/v1/bench_test.go",
+     "output/cloud/v1/cloud_easyjson.go",
+     "output/cloud/v1/data.go",
+     "output/cloud/v1/data_test.go",
+     "output/cloud/v1/metrics_client.go",
+     "output/cloud/v1/output.go",
+     "output/cloud/v1/output_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "output/cloud/output.go",
+   "companion": "output/cloud/output_test.go",
+   "support": 17,
+   "exposed": 26,
+   "gate": [
+    "output/cloud: Drop version 1 (#3092)",
+    [
+     "cloudapi/api_test.go",
+     "cloudapi/config.go",
+     "cloudapi/config_test.go",
+     "output/cloud/output.go",
+     "output/cloud/v1/bench_test.go",
+     "output/cloud/v1/cloud_easyjson.go",
+     "output/cloud/v1/data.go",
+     "output/cloud/v1/data_test.go",
+     "output/cloud/v1/metrics_client.go",
+     "output/cloud/v1/output.go",
+     "output/cloud/v1/output_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "output/csv/config_test.go",
+   "companion": "output/csv/config.go",
+   "support": 6,
+   "exposed": 8,
+   "gate": [
+    "CSV output: minor refactoring and clean up",
+    [
+     "output/csv/config_test.go",
+     "output/csv/output.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "output/csv/config.go",
+   "companion": "output/csv/config_test.go",
+   "support": 6,
+   "exposed": 7,
+   "gate": [
+    "CSV output: minor refactoring and clean up",
+    [
+     "output/csv/config.go",
+     "output/csv/output.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "output/csv/config.go",
+   "companion": "output/csv/output.go",
+   "support": 6,
+   "exposed": 7,
+   "gate": [
+    "CSV output: minor refactoring and clean up",
+    [
+     "output/csv/config.go",
+     "output/csv/config_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "output/csv/output.go",
+   "companion": "output/csv/output_test.go",
+   "support": 6,
+   "exposed": 9,
+   "gate": [
+    "output/csv: Support more time formats",
+    [
+     "output/csv/config.go",
+     "output/csv/output.go",
+     "output/csv/time_format_gen.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "output/influxdb/bench_test.go",
+   "companion": "output/helpers_test.go",
+   "support": 5,
+   "exposed": 8,
+   "gate": [
+    "Rename TagSet.SortAndAddTags() to WithTagsFromMap() and improve comments",
+    [
+     "api/v1/group_routes_test.go",
+     "cmd/integration_tests/eventloop/eventloop_test.go",
+     "cmd/test_load.go",
+     "core/engine_test.go",
+     "core/local/local_test.go",
+     "js/modules/k6/execution/execution_test.go",
+     "js/modules/k6/grpc/client.go",
+     "js/modules/k6/http/request_test.go",
+     "js/modules/k6/k6_test.go",
+     "js/modules/k6/metrics/metrics_test.go",
+     "js/runner.go",
+     "js/runner_test.go",
+     "lib/executor/common_test.go",
+     "lib/netext/grpcext/conn.go",
+     "lib/netext/httpext/tracer_test.go",
+     "lib/state_test.go",
+     "lib/testutils/minirunner/minirunner.go",
+     "lib/vu_state.go",
+     "metrics/registry_test.go",
+     "metrics/sample.go",
+     "metrics/tags.go",
+     "metrics/tags_test.go",
+     "output/cloud/bench_test.go",
+     "output/cloud/output_test.go",
+     "output/csv/output_test.go",
+     "output/influxdb/bench_test.go",
+     "output/influxdb/output_test.go",
+     "output/json/json_test.go",
+     "output/statsd/helper_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "output/influxdb/output_test.go",
+   "companion": "output/influxdb/bench_test.go",
+   "support": 8,
+   "exposed": 9,
+   "gate": [
+    "Fixes linter issues of the output/influxdb",
+    [
+     "output/influxdb/config.go",
+     "output/influxdb/output.go",
+     "output/influxdb/output_test.go",
+     "output/influxdb/util.go",
+     "output/influxdb/util_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "output/influxdb/bench_test.go",
+   "companion": "output/influxdb/output_test.go",
+   "support": 8,
+   "exposed": 8,
+   "gate": [
+    "Fixes linter issues of the output/influxdb",
+    [
+     "output/influxdb/bench_test.go",
+     "output/influxdb/config.go",
+     "output/influxdb/output.go",
+     "output/influxdb/util.go",
+     "output/influxdb/util_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "output/json/",
+   "companion": "output/json/json_test.go",
+   "support": 8,
+   "exposed": 11,
+   "gate": [
+    "Add support for metadata (non-indexable tags) in the JSON output",
+    [
+     "output/json/json_easyjson.go",
+     "output/json/wrapper.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "packaging/bin/create-msi-repo.sh",
+   "companion": "packaging/bin/create-deb-repo.sh",
+   "support": 11,
+   "exposed": 12,
+   "gate": [
+    "Switch back to s3cmd for S3 operations",
+    [
+     "packaging/Dockerfile",
+     "packaging/bin/create-msi-repo.sh",
+     "packaging/bin/create-rpm-repo.sh",
+     "packaging/bin/entrypoint.sh"
+    ]
+   ]
+  },
+  {
+   "trigger": "packaging/bin/create-deb-repo.sh",
+   "companion": "packaging/bin/create-msi-repo.sh",
+   "support": 11,
+   "exposed": 11,
+   "gate": [
+    "Switch back to s3cmd for S3 operations",
+    [
+     "packaging/Dockerfile",
+     "packaging/bin/create-deb-repo.sh",
+     "packaging/bin/create-rpm-repo.sh",
+     "packaging/bin/entrypoint.sh"
+    ]
+   ]
+  },
+  {
+   "trigger": "packaging/bin/create-deb-repo.sh",
+   "companion": "packaging/bin/create-rpm-repo.sh",
+   "support": 10,
+   "exposed": 11,
+   "gate": [
+    "Switch back to s3cmd for S3 operations",
+    [
+     "packaging/Dockerfile",
+     "packaging/bin/create-deb-repo.sh",
+     "packaging/bin/create-msi-repo.sh",
+     "packaging/bin/entrypoint.sh"
+    ]
+   ]
+  },
+  {
+   "trigger": "packaging/bin/",
+   "companion": "packaging/bin/entrypoint.sh",
+   "support": 9,
+   "exposed": 13,
+   "gate": [
+    "Move RPM signing setup and repo package generation to RPM script",
+    [
+     "packaging/bin/create-rpm-repo.sh"
+    ]
+   ]
+  },
+  {
+   "trigger": "ui/form_fields.go",
+   "companion": "ui/form.go",
+   "support": 5,
+   "exposed": 8,
+   "gate": [
+    "Move console form to ui/console/form package",
+    [
+     "cmd/login_cloud.go",
+     "cmd/login_influxdb.go",
+     "ui/console/form/doc.go",
+     "ui/console/form/form.go",
+     "ui/console/form/form_fields.go",
+     "ui/console/form/form_fields_test.go",
+     "ui/console/form/form_test.go",
+     "ui/form_fields.go",
+     "ui/form_fields_test.go",
+     "ui/form_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "ui/form_test.go",
+   "companion": "ui/form_fields.go",
+   "support": 5,
+   "exposed": 5,
+   "gate": [
+    "Move console form to ui/console/form package",
+    [
+     "cmd/login_cloud.go",
+     "cmd/login_influxdb.go",
+     "ui/console/form/doc.go",
+     "ui/console/form/form.go",
+     "ui/console/form/form_fields.go",
+     "ui/console/form/form_fields_test.go",
+     "ui/console/form/form_test.go",
+     "ui/form.go",
+     "ui/form_fields_test.go",
+     "ui/form_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "ui/form_fields.go",
+   "companion": "ui/form_test.go",
+   "support": 5,
+   "exposed": 8,
+   "gate": [
+    "Move console form to ui/console/form package",
+    [
+     "cmd/login_cloud.go",
+     "cmd/login_influxdb.go",
+     "ui/console/form/doc.go",
+     "ui/console/form/form.go",
+     "ui/console/form/form_fields.go",
+     "ui/console/form/form_fields_test.go",
+     "ui/console/form/form_test.go",
+     "ui/form.go",
+     "ui/form_fields.go",
+     "ui/form_fields_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "ui/pb/",
+   "companion": "ui/pb/progressbar.go",
+   "support": 10,
+   "exposed": 14,
+   "gate": [
+    "Move ui/pb package to ui/console/pb",
+    [
+     "cmd/cloud.go",
+     "cmd/run.go",
+     "core/local/local.go",
+     "lib/executor/base_executor.go",
+     "lib/executor/constant_arrival_rate.go",
+     "lib/executor/constant_vus.go",
+     "lib/executor/externally_controlled.go",
+     "lib/executor/helpers.go",
+     "lib/executor/per_vu_iterations.go",
+     "lib/executor/ramping_arrival_rate.go",
+     "lib/executor/ramping_vus.go",
+     "lib/executor/shared_iterations.go",
+     "lib/executors.go",
+     "ui/console/console_test.go",
+     "ui/console/pb/consts.go",
+     "ui/console/pb/doc.go",
+     "ui/console/pb/helpers.go",
+     "ui/console/pb/helpers_test.go",
+     "ui/console/pb/progressbar.go",
+     "ui/console/pb/progressbar_test.go",
+     "ui/console/progressbar.go",
+     "ui/pb/doc.go",
+     "ui/pb/helpers.go",
+     "ui/pb/helpers_test.go",
+     "ui/pb/progressbar_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "vendor/github.com/dlclark/regexp2/",
+   "companion": "vendor/github.com/dlclark/regexp2/README.md",
+   "support": 6,
+   "exposed": 7,
+   "gate": [
+    "Update sobek",
+    [
+     "go.mod",
+     "go.sum",
+     "vendor/github.com/dlclark/regexp2/match.go",
+     "vendor/github.com/dlclark/regexp2/regexp.go",
+     "vendor/github.com/dlclark/regexp2/runner.go",
+     "vendor/github.com/dlclark/regexp2/syntax/parser.go",
+     "vendor/github.com/grafana/sobek/builtin_array.go",
+     "vendor/github.com/grafana/sobek/builtin_error.go",
+     "vendor/github.com/grafana/sobek/builtin_regexp.go",
+     "vendor/github.com/grafana/sobek/builtin_typedarrays.go",
+     "vendor/github.com/grafana/sobek/object_gomap_reflect.go",
+     "vendor/github.com/grafana/sobek/parser/regexp.go",
+     "vendor/github.com/grafana/sobek/regexp.go",
+     "vendor/github.com/grafana/sobek/runtime.go",
+     "vendor/modules.txt"
+    ]
+   ]
+  },
+  {
+   "trigger": "vendor/github.com/grafana/xk6-browser/browser/",
+   "companion": "vendor/github.com/grafana/xk6-browser/common/browser.go",
+   "support": 6,
+   "exposed": 8,
+   "gate": [
+    "Update to latest browser",
+    [
+     "go.mod",
+     "go.sum",
+     "vendor/github.com/grafana/xk6-browser/browser/browser_mapping.go",
+     "vendor/github.com/grafana/xk6-browser/browser/sync_browser_mapping.go",
+     "vendor/github.com/grafana/xk6-browser/common/browser_context.go",
+     "vendor/github.com/grafana/xk6-browser/common/helpers.go",
+     "vendor/modules.txt"
+    ]
+   ]
+  },
+  {
+   "trigger": "vendor/github.com/grafana/xk6-websockets/",
+   "companion": "vendor/github.com/grafana/xk6-websockets/websockets/websockets.go",
+   "support": 7,
+   "exposed": 7,
+   "gate": [
+    "Update to xk6-websockets@v0.6.0 (#3824)",
+    [
+     "go.mod",
+     "go.sum",
+     "vendor/github.com/grafana/xk6-websockets/websockets/blob.go",
+     "vendor/github.com/grafana/xk6-websockets/websockets/helpers.go",
+     "vendor/modules.txt"
+    ]
+   ]
+  },
+  {
+   "trigger": "vendor/github.com/klauspost/compress/zstd/",
+   "companion": "vendor/github.com/klauspost/compress/README.md",
+   "support": 9,
+   "exposed": 12,
+   "gate": [
+    "Update github.com/klauspost/compress v1.17.7 => v1.17.9",
+    [
+     "go.mod",
+     "go.sum",
+     "vendor/github.com/klauspost/compress/flate/matchlen_amd64.s",
+     "vendor/github.com/klauspost/compress/internal/snapref/encode_other.go",
+     "vendor/github.com/klauspost/compress/s2/decode_arm64.s",
+     "vendor/github.com/klauspost/compress/s2/index.go",
+     "vendor/github.com/klauspost/compress/s2/s2.go",
+     "vendor/github.com/klauspost/compress/s2/writer.go",
+     "vendor/github.com/klauspost/compress/zstd/blockdec.go",
+     "vendor/github.com/klauspost/compress/zstd/blockenc.go",
+     "vendor/github.com/klauspost/compress/zstd/decoder.go",
+     "vendor/github.com/klauspost/compress/zstd/dict.go",
+     "vendor/github.com/klauspost/compress/zstd/enc_best.go",
+     "vendor/github.com/klauspost/compress/zstd/enc_better.go",
+     "vendor/github.com/klauspost/compress/zstd/internal/xxhash/xxhash_arm64.s",
+     "vendor/github.com/klauspost/compress/zstd/matchlen_amd64.s",
+     "vendor/modules.txt"
+    ]
+   ]
+  },
+  {
+   "trigger": "vendor/github.com/stretchr/testify/require/require_forward.go",
+   "companion": "vendor/github.com/stretchr/testify/assert/assertion_compare.go",
+   "support": 5,
+   "exposed": 5,
+   "gate": [
+    "Updating webcrypto to v0.2.1",
+    [
+     "go.mod",
+     "go.sum",
+     "vendor/github.com/lestrrat-go/httprc/Changes",
+     "vendor/github.com/lestrrat-go/httprc/README.md",
+     "vendor/github.com/lestrrat-go/httprc/cache.go",
+     "vendor/github.com/lestrrat-go/httprc/queue.go",
+     "vendor/github.com/stretchr/testify/assert/assertion_compare_can_convert.go",
+     "vendor/github.com/stretchr/testify/assert/assertion_compare_legacy.go",
+     "vendor/github.com/stretchr/testify/assert/assertion_format.go",
+     "vendor/github.com/stretchr/testify/assert/assertion_forward.go",
+     "vendor/github.com/stretchr/testify/assert/assertions.go",
+     "vendor/github.com/stretchr/testify/assert/http_assertions.go",
+     "vendor/github.com/stretchr/testify/require/require.go",
+     "vendor/github.com/stretchr/testify/require/require_forward.go",
+     "vendor/golang.org/x/crypto/ocsp/ocsp.go",
+     "vendor/golang.org/x/sys/unix/aliases.go",
+     "vendor/golang.org/x/sys/unix/syscall_darwin_libSystem.go",
+     "vendor/golang.org/x/sys/unix/syscall_freebsd.go",
+     "vendor/golang.org/x/sys/unix/syscall_linux.go",
+     "vendor/golang.org/x/sys/unix/zsyscall_linux.go",
+     "vendor/golang.org/x/sys/unix/ztypes_linux.go",
+     "vendor/modules.txt"
+    ]
+   ]
+  },
+  {
+   "trigger": "vendor/github.com/stretchr/testify/assert/assertion_forward.go",
+   "companion": "vendor/github.com/stretchr/testify/assert/assertion_format.go",
+   "support": 7,
+   "exposed": 7,
+   "gate": [
+    "Updating webcrypto to v0.2.1",
+    [
+     "go.mod",
+     "go.sum",
+     "vendor/github.com/lestrrat-go/httprc/Changes",
+     "vendor/github.com/lestrrat-go/httprc/README.md",
+     "vendor/github.com/lestrrat-go/httprc/cache.go",
+     "vendor/github.com/lestrrat-go/httprc/queue.go",
+     "vendor/github.com/stretchr/testify/assert/assertion_compare.go",
+     "vendor/github.com/stretchr/testify/assert/assertion_compare_can_convert.go",
+     "vendor/github.com/stretchr/testify/assert/assertion_compare_legacy.go",
+     "vendor/github.com/stretchr/testify/assert/assertion_forward.go",
+     "vendor/github.com/stretchr/testify/assert/assertions.go",
+     "vendor/github.com/stretchr/testify/assert/http_assertions.go",
+     "vendor/github.com/stretchr/testify/require/require.go",
+     "vendor/github.com/stretchr/testify/require/require_forward.go",
+     "vendor/golang.org/x/crypto/ocsp/ocsp.go",
+     "vendor/golang.org/x/sys/unix/aliases.go",
+     "vendor/golang.org/x/sys/unix/syscall_darwin_libSystem.go",
+     "vendor/golang.org/x/sys/unix/syscall_freebsd.go",
+     "vendor/golang.org/x/sys/unix/syscall_linux.go",
+     "vendor/golang.org/x/sys/unix/zsyscall_linux.go",
+     "vendor/golang.org/x/sys/unix/ztypes_linux.go",
+     "vendor/modules.txt"
+    ]
+   ]
+  },
+  {
+   "trigger": "vendor/github.com/stretchr/testify/assert/assertion_format.go",
+   "companion": "vendor/github.com/stretchr/testify/assert/assertion_forward.go",
+   "support": 7,
+   "exposed": 7,
+   "gate": [
+    "Updating webcrypto to v0.2.1",
+    [
+     "go.mod",
+     "go.sum",
+     "vendor/github.com/lestrrat-go/httprc/Changes",
+     "vendor/github.com/lestrrat-go/httprc/README.md",
+     "vendor/github.com/lestrrat-go/httprc/cache.go",
+     "vendor/github.com/lestrrat-go/httprc/queue.go",
+     "vendor/github.com/stretchr/testify/assert/assertion_compare.go",
+     "vendor/github.com/stretchr/testify/assert/assertion_compare_can_convert.go",
+     "vendor/github.com/stretchr/testify/assert/assertion_compare_legacy.go",
+     "vendor/github.com/stretchr/testify/assert/assertion_format.go",
+     "vendor/github.com/stretchr/testify/assert/assertions.go",
+     "vendor/github.com/stretchr/testify/assert/http_assertions.go",
+     "vendor/github.com/stretchr/testify/require/require.go",
+     "vendor/github.com/stretchr/testify/require/require_forward.go",
+     "vendor/golang.org/x/crypto/ocsp/ocsp.go",
+     "vendor/golang.org/x/sys/unix/aliases.go",
+     "vendor/golang.org/x/sys/unix/syscall_darwin_libSystem.go",
+     "vendor/golang.org/x/sys/unix/syscall_freebsd.go",
+     "vendor/golang.org/x/sys/unix/syscall_linux.go",
+     "vendor/golang.org/x/sys/unix/zsyscall_linux.go",
+     "vendor/golang.org/x/sys/unix/ztypes_linux.go",
+     "vendor/modules.txt"
+    ]
+   ]
+  },
+  {
+   "trigger": "vendor/github.com/stretchr/testify/assert/assertion_forward.go",
+   "companion": "vendor/github.com/stretchr/testify/assert/assertions.go",
+   "support": 7,
+   "exposed": 7,
+   "gate": [
+    "Updating webcrypto to v0.2.1",
+    [
+     "go.mod",
+     "go.sum",
+     "vendor/github.com/lestrrat-go/httprc/Changes",
+     "vendor/github.com/lestrrat-go/httprc/README.md",
+     "vendor/github.com/lestrrat-go/httprc/cache.go",
+     "vendor/github.com/lestrrat-go/httprc/queue.go",
+     "vendor/github.com/stretchr/testify/assert/assertion_compare.go",
+     "vendor/github.com/stretchr/testify/assert/assertion_compare_can_convert.go",
+     "vendor/github.com/stretchr/testify/assert/assertion_compare_legacy.go",
+     "vendor/github.com/stretchr/testify/assert/assertion_format.go",
+     "vendor/github.com/stretchr/testify/assert/assertion_forward.go",
+     "vendor/github.com/stretchr/testify/assert/http_assertions.go",
+     "vendor/github.com/stretchr/testify/require/require.go",
+     "vendor/github.com/stretchr/testify/require/require_forward.go",
+     "vendor/golang.org/x/crypto/ocsp/ocsp.go",
+     "vendor/golang.org/x/sys/unix/aliases.go",
+     "vendor/golang.org/x/sys/unix/syscall_darwin_libSystem.go",
+     "vendor/golang.org/x/sys/unix/syscall_freebsd.go",
+     "vendor/golang.org/x/sys/unix/syscall_linux.go",
+     "vendor/golang.org/x/sys/unix/zsyscall_linux.go",
+     "vendor/golang.org/x/sys/unix/ztypes_linux.go",
+     "vendor/modules.txt"
+    ]
+   ]
+  },
+  {
+   "trigger": "vendor/github.com/stretchr/testify/assert/assertion_forward.go",
+   "companion": "vendor/github.com/stretchr/testify/assert/http_assertions.go",
+   "support": 5,
+   "exposed": 7,
+   "gate": [
+    "Updating webcrypto to v0.2.1",
+    [
+     "go.mod",
+     "go.sum",
+     "vendor/github.com/lestrrat-go/httprc/Changes",
+     "vendor/github.com/lestrrat-go/httprc/README.md",
+     "vendor/github.com/lestrrat-go/httprc/cache.go",
+     "vendor/github.com/lestrrat-go/httprc/queue.go",
+     "vendor/github.com/stretchr/testify/assert/assertion_compare.go",
+     "vendor/github.com/stretchr/testify/assert/assertion_compare_can_convert.go",
+     "vendor/github.com/stretchr/testify/assert/assertion_compare_legacy.go",
+     "vendor/github.com/stretchr/testify/assert/assertion_format.go",
+     "vendor/github.com/stretchr/testify/assert/assertion_forward.go",
+     "vendor/github.com/stretchr/testify/assert/assertions.go",
+     "vendor/github.com/stretchr/testify/require/require.go",
+     "vendor/github.com/stretchr/testify/require/require_forward.go",
+     "vendor/golang.org/x/crypto/ocsp/ocsp.go",
+     "vendor/golang.org/x/sys/unix/aliases.go",
+     "vendor/golang.org/x/sys/unix/syscall_darwin_libSystem.go",
+     "vendor/golang.org/x/sys/unix/syscall_freebsd.go",
+     "vendor/golang.org/x/sys/unix/syscall_linux.go",
+     "vendor/golang.org/x/sys/unix/zsyscall_linux.go",
+     "vendor/golang.org/x/sys/unix/ztypes_linux.go",
+     "vendor/modules.txt"
+    ]
+   ]
+  },
+  {
+   "trigger": "vendor/github.com/stretchr/testify/require/require_forward.go",
+   "companion": "vendor/github.com/stretchr/testify/require/require.go",
+   "support": 5,
+   "exposed": 5,
+   "gate": [
+    "Updating webcrypto to v0.2.1",
+    [
+     "go.mod",
+     "go.sum",
+     "vendor/github.com/lestrrat-go/httprc/Changes",
+     "vendor/github.com/lestrrat-go/httprc/README.md",
+     "vendor/github.com/lestrrat-go/httprc/cache.go",
+     "vendor/github.com/lestrrat-go/httprc/queue.go",
+     "vendor/github.com/stretchr/testify/assert/assertion_compare.go",
+     "vendor/github.com/stretchr/testify/assert/assertion_compare_can_convert.go",
+     "vendor/github.com/stretchr/testify/assert/assertion_compare_legacy.go",
+     "vendor/github.com/stretchr/testify/assert/assertion_format.go",
+     "vendor/github.com/stretchr/testify/assert/assertion_forward.go",
+     "vendor/github.com/stretchr/testify/assert/assertions.go",
+     "vendor/github.com/stretchr/testify/assert/http_assertions.go",
+     "vendor/github.com/stretchr/testify/require/require_forward.go",
+     "vendor/golang.org/x/crypto/ocsp/ocsp.go",
+     "vendor/golang.org/x/sys/unix/aliases.go",
+     "vendor/golang.org/x/sys/unix/syscall_darwin_libSystem.go",
+     "vendor/golang.org/x/sys/unix/syscall_freebsd.go",
+     "vendor/golang.org/x/sys/unix/syscall_linux.go",
+     "vendor/golang.org/x/sys/unix/zsyscall_linux.go",
+     "vendor/golang.org/x/sys/unix/ztypes_linux.go",
+     "vendor/modules.txt"
+    ]
+   ]
+  },
+  {
+   "trigger": "vendor/github.com/stretchr/testify/require/require.go",
+   "companion": "vendor/github.com/stretchr/testify/require/require_forward.go",
+   "support": 5,
+   "exposed": 5,
+   "gate": [
+    "Updating webcrypto to v0.2.1",
+    [
+     "go.mod",
+     "go.sum",
+     "vendor/github.com/lestrrat-go/httprc/Changes",
+     "vendor/github.com/lestrrat-go/httprc/README.md",
+     "vendor/github.com/lestrrat-go/httprc/cache.go",
+     "vendor/github.com/lestrrat-go/httprc/queue.go",
+     "vendor/github.com/stretchr/testify/assert/assertion_compare.go",
+     "vendor/github.com/stretchr/testify/assert/assertion_compare_can_convert.go",
+     "vendor/github.com/stretchr/testify/assert/assertion_compare_legacy.go",
+     "vendor/github.com/stretchr/testify/assert/assertion_format.go",
+     "vendor/github.com/stretchr/testify/assert/assertion_forward.go",
+     "vendor/github.com/stretchr/testify/assert/assertions.go",
+     "vendor/github.com/stretchr/testify/assert/http_assertions.go",
+     "vendor/github.com/stretchr/testify/require/require.go",
+     "vendor/golang.org/x/crypto/ocsp/ocsp.go",
+     "vendor/golang.org/x/sys/unix/aliases.go",
+     "vendor/golang.org/x/sys/unix/syscall_darwin_libSystem.go",
+     "vendor/golang.org/x/sys/unix/syscall_freebsd.go",
+     "vendor/golang.org/x/sys/unix/syscall_linux.go",
+     "vendor/golang.org/x/sys/unix/zsyscall_linux.go",
+     "vendor/golang.org/x/sys/unix/ztypes_linux.go",
+     "vendor/modules.txt"
+    ]
+   ]
+  },
+  {
+   "trigger": "vendor/github.com/tidwall/gjson/gjson.go",
+   "companion": "vendor/github.com/tidwall/gjson/README.md",
+   "support": 9,
+   "exposed": 13,
+   "gate": [
+    "deps: upgraded github.com/tidwall/gjson v1.16.0 => v1.17.0",
+    [
+     "go.mod",
+     "go.sum",
+     "vendor/github.com/tidwall/gjson/gjson.go",
+     "vendor/modules.txt"
+    ]
+   ]
+  },
+  {
+   "trigger": "vendor/github.com/tidwall/gjson/README.md",
+   "companion": "vendor/github.com/tidwall/gjson/SYNTAX.md",
+   "support": 6,
+   "exposed": 9,
+   "gate": [
+    "Update github.com/tidwall/gjson from v1.14.4 to v1.16.0",
+    [
+     "go.mod",
+     "go.sum",
+     "vendor/github.com/tidwall/gjson/README.md",
+     "vendor/github.com/tidwall/gjson/gjson.go",
+     "vendor/modules.txt"
+    ]
+   ]
+  },
+  {
+   "trigger": "vendor/github.com/tidwall/gjson/",
+   "companion": "vendor/github.com/tidwall/gjson/gjson.go",
+   "support": 11,
+   "exposed": 11,
+   "gate": [
+    "deps: upgraded github.com/tidwall/gjson v1.16.0 => v1.17.0",
+    [
+     "go.mod",
+     "go.sum",
+     "vendor/github.com/tidwall/gjson/README.md",
+     "vendor/modules.txt"
+    ]
+   ]
+  },
+  {
+   "trigger": "vendor/github.com/tidwall/pretty/pretty.go",
+   "companion": "vendor/github.com/tidwall/pretty/README.md",
+   "support": 5,
+   "exposed": 5,
+   "gate": [
+    "Update github.com/tidwall/pretty to v1.2.1 from v1.2.0",
+    [
+     "go.mod",
+     "go.sum",
+     "vendor/github.com/tidwall/pretty/pretty.go",
+     "vendor/modules.txt"
+    ]
+   ]
+  },
+  {
+   "trigger": "vendor/github.com/tidwall/pretty/README.md",
+   "companion": "vendor/github.com/tidwall/pretty/pretty.go",
+   "support": 5,
+   "exposed": 5,
+   "gate": [
+    "Update github.com/tidwall/pretty to v1.2.1 from v1.2.0",
+    [
+     "go.mod",
+     "go.sum",
+     "vendor/github.com/tidwall/pretty/README.md",
+     "vendor/modules.txt"
+    ]
+   ]
+  },
+  {
+   "trigger": "vendor/golang.org/x/net/http2/transport.go",
+   "companion": "vendor/golang.org/x/net/http2/server.go",
+   "support": 7,
+   "exposed": 10,
+   "gate": [
+    "Update golang.org/x/net v0.22.0 to v0.23.0",
+    [
+     "go.mod",
+     "go.sum",
+     "vendor/golang.org/x/net/http2/frame.go",
+     "vendor/golang.org/x/net/http2/pipe.go",
+     "vendor/golang.org/x/net/http2/testsync.go",
+     "vendor/golang.org/x/net/http2/transport.go",
+     "vendor/modules.txt"
+    ]
+   ]
+  },
+  {
+   "trigger": "vendor/golang.org/x/net/http2/server.go",
+   "companion": "vendor/golang.org/x/net/http2/transport.go",
+   "support": 7,
+   "exposed": 7,
+   "gate": [
+    "Update golang.org/x/net v0.22.0 to v0.23.0",
+    [
+     "go.mod",
+     "go.sum",
+     "vendor/golang.org/x/net/http2/frame.go",
+     "vendor/golang.org/x/net/http2/pipe.go",
+     "vendor/golang.org/x/net/http2/server.go",
+     "vendor/golang.org/x/net/http2/testsync.go",
+     "vendor/modules.txt"
+    ]
+   ]
+  },
+  {
+   "trigger": "vendor/",
+   "companion": "vendor/modules.txt",
+   "support": 248,
+   "exposed": 277,
+   "gate": [
+    "Update latest sobek: bigInt, etc (#3913)",
+    [
+     "go.mod",
+     "go.sum",
+     "js/bundle_test.go",
+     "js/modules/k6/crypto/x509/x509_test.go",
+     "js/tc39/breaking_test_errors-experimental_enhanced.json",
+     "js/tc39/breaking_test_errors-extended.json",
+     "js/tc39/checkout.sh",
+     "js/tc39/tc39_test.go",
+     "vendor/github.com/grafana/sobek/.tc39_test262_checkout.sh",
+     "vendor/github.com/grafana/sobek/builtin_bigint.go",
+     "vendor/github.com/grafana/sobek/builtin_global.go",
+     "vendor/github.com/grafana/sobek/builtin_json.go",
+     "vendor/github.com/grafana/sobek/builtin_regexp.go",
+     "vendor/github.com/grafana/sobek/builtin_string.go",
+     "vendor/github.com/grafana/sobek/builtin_typedarrays.go",
+     "vendor/github.com/grafana/sobek/compiler_expr.go",
+     "vendor/github.com/grafana/sobek/date_parser.go",
+     "vendor/github.com/grafana/sobek/parser/lexer.go",
+     "vendor/github.com/grafana/sobek/runtime.go",
+     "vendor/github.com/grafana/sobek/string.go",
+     "vendor/github.com/grafana/sobek/string_ascii.go",
+     "vendor/github.com/grafana/sobek/typedarrays.go",
+     "vendor/github.com/grafana/sobek/value.go",
+     "vendor/github.com/grafana/sobek/vm.go"
+    ]
+   ]
+  }
+ ]
+}

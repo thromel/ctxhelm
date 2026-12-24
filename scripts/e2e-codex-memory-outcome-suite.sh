@@ -329,12 +329,12 @@ def aggregate_pair(pair_result):
     comparison = report.get("comparison", {})
     baseline = lane_summary(report, "baseline")
     memory = lane_summary(report, "ctxhelm-memory")
-    best = comparison.get("bestLane")
+    scored = next((row for row in comparison.get("laneComparisons", []) if row["lane"] == "ctxhelm-memory"), {})
     return {
         "status": report.get("status"),
-        "outcomeClaim": comparison.get("outcomeClaim"),
-        "comparisonEligible": comparison.get("comparisonEligible", False),
-        "bestLane": best,
+        "outcomeClaim": scored.get("outcomeClaim"),
+        "comparisonEligible": scored.get("comparable", False),
+        "scoredLane": "ctxhelm-memory",
         "baselineTargetReadCoverage": baseline.get("metrics", {}).get("targetReadCoverage"),
         "memoryTargetReadCoverage": memory.get("metrics", {}).get("targetReadCoverage"),
         "baselineIrrelevantReadCount": baseline.get("metrics", {}).get("irrelevantReadCount"),

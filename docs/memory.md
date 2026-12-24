@@ -222,5 +222,9 @@ probe: the lane reads at most two memory-backed current files first, stops early
 when those files answer the task, and avoids broad exploration unless the
 memory-backed path is missing, stale, or needs one immediate neighbor. The same
 three-repo suite then reports `memoryTargetReadImprovedPairCount = 3` and
-`memoryIrrelevantReadImprovedPairCount = 3`. Treat Phase 255 as the current
-memory outcome regression guard.
+`memoryIrrelevantReadImprovedPairCount = 3`. That run is no longer the memory
+outcome regression guard.
+
+These Phase 253 and 255 results are withdrawn as evidence of lift. The memory lane
+was told which returned files to read first and the baseline was not. They need a
+rerun with the v2 runner, which gives every lane the same rules.

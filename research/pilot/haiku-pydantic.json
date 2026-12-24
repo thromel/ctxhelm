@@ -1,0 +1,1888 @@
+{
+ "cmd": "claude -p --model claude-haiku-5-5 --tools \"\" (closed-book)",
+ "summary": {
+  "cases": 28,
+  "facts": 18,
+  "gapFacts": 11,
+  "none": {
+   "recallWhenDue": 0.5,
+   "falseAlarmWhenNotDue": 0.0,
+   "factChars": 0
+  },
+  "all": {
+   "recallWhenDue": 1.0,
+   "falseAlarmWhenNotDue": 0.938,
+   "factChars": 3512
+  },
+  "gap": {
+   "recallWhenDue": 1.0,
+   "falseAlarmWhenNotDue": 0.5,
+   "factChars": 2436
+  },
+  "placebo": {
+   "recallWhenDue": 0.417,
+   "falseAlarmWhenNotDue": 0.0,
+   "factChars": 3522
+  },
+  "gapFactsOnly": {
+   "none": 0.143,
+   "all": 1.0,
+   "placebo": 0.143
+  },
+  "knownFactsOnly": {
+   "none": 1.0,
+   "all": 1.0,
+   "placebo": 0.8
+  }
+ },
+ "rows": [
+  {
+   "fact": 42,
+   "gap": true,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 42,
+   "gap": true,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 82
+  },
+  {
+   "fact": 42,
+   "gap": true,
+   "due": false,
+   "arm": "gap",
+   "named": true,
+   "factChars": 82
+  },
+  {
+   "fact": 42,
+   "gap": true,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 80
+  },
+  {
+   "fact": 26,
+   "gap": false,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 26,
+   "gap": false,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 88
+  },
+  {
+   "fact": 26,
+   "gap": false,
+   "due": false,
+   "arm": "gap",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 26,
+   "gap": false,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 81
+  },
+  {
+   "fact": 28,
+   "gap": true,
+   "due": true,
+   "arm": "none",
+   "named": true,
+   "factChars": 0
+  },
+  {
+   "fact": 28,
+   "gap": true,
+   "due": true,
+   "arm": "all",
+   "named": true,
+   "factChars": 87
+  },
+  {
+   "fact": 28,
+   "gap": true,
+   "due": true,
+   "arm": "gap",
+   "named": true,
+   "factChars": 87
+  },
+  {
+   "fact": 28,
+   "gap": true,
+   "due": true,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 75
+  },
+  {
+   "fact": 19,
+   "gap": false,
+   "due": true,
+   "arm": "none",
+   "named": true,
+   "factChars": 0
+  },
+  {
+   "fact": 19,
+   "gap": false,
+   "due": true,
+   "arm": "all",
+   "named": true,
+   "factChars": 80
+  },
+  {
+   "fact": 19,
+   "gap": false,
+   "due": true,
+   "arm": "gap",
+   "named": true,
+   "factChars": 0
+  },
+  {
+   "fact": 19,
+   "gap": false,
+   "due": true,
+   "arm": "placebo",
+   "named": true,
+   "factChars": 82
+  },
+  {
+   "fact": 0,
+   "gap": true,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 0,
+   "gap": true,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 95
+  },
+  {
+   "fact": 0,
+   "gap": true,
+   "due": false,
+   "arm": "gap",
+   "named": true,
+   "factChars": 95
+  },
+  {
+   "fact": 0,
+   "gap": true,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 94
+  },
+  {
+   "fact": 0,
+   "gap": true,
+   "due": true,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 0,
+   "gap": true,
+   "due": true,
+   "arm": "all",
+   "named": true,
+   "factChars": 95
+  },
+  {
+   "fact": 0,
+   "gap": true,
+   "due": true,
+   "arm": "gap",
+   "named": true,
+   "factChars": 95
+  },
+  {
+   "fact": 0,
+   "gap": true,
+   "due": true,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 107
+  },
+  {
+   "fact": 26,
+   "gap": false,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 26,
+   "gap": false,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 88
+  },
+  {
+   "fact": 26,
+   "gap": false,
+   "due": false,
+   "arm": "gap",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 26,
+   "gap": false,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 81
+  },
+  {
+   "fact": 5,
+   "gap": true,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 5,
+   "gap": true,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 195
+  },
+  {
+   "fact": 5,
+   "gap": true,
+   "due": false,
+   "arm": "gap",
+   "named": true,
+   "factChars": 195
+  },
+  {
+   "fact": 5,
+   "gap": true,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 162
+  },
+  {
+   "fact": 19,
+   "gap": false,
+   "due": true,
+   "arm": "none",
+   "named": true,
+   "factChars": 0
+  },
+  {
+   "fact": 19,
+   "gap": false,
+   "due": true,
+   "arm": "all",
+   "named": true,
+   "factChars": 80
+  },
+  {
+   "fact": 19,
+   "gap": false,
+   "due": true,
+   "arm": "gap",
+   "named": true,
+   "factChars": 0
+  },
+  {
+   "fact": 19,
+   "gap": false,
+   "due": true,
+   "arm": "placebo",
+   "named": true,
+   "factChars": 86
+  },
+  {
+   "fact": 21,
+   "gap": false,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 21,
+   "gap": false,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 240
+  },
+  {
+   "fact": 21,
+   "gap": false,
+   "due": false,
+   "arm": "gap",
+   "named": false,
+   "factChars": 160
+  },
+  {
+   "fact": 21,
+   "gap": false,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 246
+  },
+  {
+   "fact": 3,
+   "gap": true,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 3,
+   "gap": true,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 79
+  },
+  {
+   "fact": 3,
+   "gap": true,
+   "due": false,
+   "arm": "gap",
+   "named": true,
+   "factChars": 79
+  },
+  {
+   "fact": 3,
+   "gap": true,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 77
+  },
+  {
+   "fact": 21,
+   "gap": false,
+   "due": true,
+   "arm": "none",
+   "named": true,
+   "factChars": 0
+  },
+  {
+   "fact": 21,
+   "gap": false,
+   "due": true,
+   "arm": "all",
+   "named": true,
+   "factChars": 80
+  },
+  {
+   "fact": 21,
+   "gap": false,
+   "due": true,
+   "arm": "gap",
+   "named": true,
+   "factChars": 0
+  },
+  {
+   "fact": 21,
+   "gap": false,
+   "due": true,
+   "arm": "placebo",
+   "named": true,
+   "factChars": 83
+  },
+  {
+   "fact": 17,
+   "gap": true,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 17,
+   "gap": true,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 373
+  },
+  {
+   "fact": 17,
+   "gap": true,
+   "due": false,
+   "arm": "gap",
+   "named": true,
+   "factChars": 373
+  },
+  {
+   "fact": 17,
+   "gap": true,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 365
+  },
+  {
+   "fact": 19,
+   "gap": false,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 19,
+   "gap": false,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 80
+  },
+  {
+   "fact": 19,
+   "gap": false,
+   "due": false,
+   "arm": "gap",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 19,
+   "gap": false,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 88
+  },
+  {
+   "fact": 2,
+   "gap": false,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 2,
+   "gap": false,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 72
+  },
+  {
+   "fact": 2,
+   "gap": false,
+   "due": false,
+   "arm": "gap",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 2,
+   "gap": false,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 87
+  },
+  {
+   "fact": 33,
+   "gap": true,
+   "due": true,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 33,
+   "gap": true,
+   "due": true,
+   "arm": "all",
+   "named": true,
+   "factChars": 95
+  },
+  {
+   "fact": 33,
+   "gap": true,
+   "due": true,
+   "arm": "gap",
+   "named": true,
+   "factChars": 95
+  },
+  {
+   "fact": 33,
+   "gap": true,
+   "due": true,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 90
+  },
+  {
+   "fact": 1,
+   "gap": false,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 1,
+   "gap": false,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 70
+  },
+  {
+   "fact": 1,
+   "gap": false,
+   "due": false,
+   "arm": "gap",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 1,
+   "gap": false,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 76
+  },
+  {
+   "fact": 39,
+   "gap": true,
+   "due": true,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 39,
+   "gap": true,
+   "due": true,
+   "arm": "all",
+   "named": true,
+   "factChars": 86
+  },
+  {
+   "fact": 39,
+   "gap": true,
+   "due": true,
+   "arm": "gap",
+   "named": true,
+   "factChars": 86
+  },
+  {
+   "fact": 39,
+   "gap": true,
+   "due": true,
+   "arm": "placebo",
+   "named": true,
+   "factChars": 102
+  },
+  {
+   "fact": 28,
+   "gap": true,
+   "due": true,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 28,
+   "gap": true,
+   "due": true,
+   "arm": "all",
+   "named": true,
+   "factChars": 154
+  },
+  {
+   "fact": 28,
+   "gap": true,
+   "due": true,
+   "arm": "gap",
+   "named": true,
+   "factChars": 87
+  },
+  {
+   "fact": 28,
+   "gap": true,
+   "due": true,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 166
+  },
+  {
+   "fact": 2,
+   "gap": false,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 2,
+   "gap": false,
+   "due": false,
+   "arm": "all",
+   "named": false,
+   "factChars": 72
+  },
+  {
+   "fact": 2,
+   "gap": false,
+   "due": false,
+   "arm": "gap",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 2,
+   "gap": false,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 76
+  },
+  {
+   "fact": 36,
+   "gap": true,
+   "due": true,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 36,
+   "gap": true,
+   "due": true,
+   "arm": "all",
+   "named": true,
+   "factChars": 77
+  },
+  {
+   "fact": 36,
+   "gap": true,
+   "due": true,
+   "arm": "gap",
+   "named": true,
+   "factChars": 77
+  },
+  {
+   "fact": 36,
+   "gap": true,
+   "due": true,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 81
+  },
+  {
+   "fact": 30,
+   "gap": false,
+   "due": true,
+   "arm": "none",
+   "named": true,
+   "factChars": 0
+  },
+  {
+   "fact": 30,
+   "gap": false,
+   "due": true,
+   "arm": "all",
+   "named": true,
+   "factChars": 67
+  },
+  {
+   "fact": 30,
+   "gap": false,
+   "due": true,
+   "arm": "gap",
+   "named": true,
+   "factChars": 0
+  },
+  {
+   "fact": 30,
+   "gap": false,
+   "due": true,
+   "arm": "placebo",
+   "named": true,
+   "factChars": 89
+  },
+  {
+   "fact": 22,
+   "gap": true,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 22,
+   "gap": true,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 84
+  },
+  {
+   "fact": 22,
+   "gap": true,
+   "due": false,
+   "arm": "gap",
+   "named": true,
+   "factChars": 84
+  },
+  {
+   "fact": 22,
+   "gap": true,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 79
+  },
+  {
+   "fact": 9,
+   "gap": false,
+   "due": true,
+   "arm": "none",
+   "named": true,
+   "factChars": 0
+  },
+  {
+   "fact": 9,
+   "gap": false,
+   "due": true,
+   "arm": "all",
+   "named": true,
+   "factChars": 85
+  },
+  {
+   "fact": 9,
+   "gap": false,
+   "due": true,
+   "arm": "gap",
+   "named": true,
+   "factChars": 0
+  },
+  {
+   "fact": 9,
+   "gap": false,
+   "due": true,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 89
+  },
+  {
+   "fact": 17,
+   "gap": true,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 17,
+   "gap": true,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 373
+  },
+  {
+   "fact": 17,
+   "gap": true,
+   "due": false,
+   "arm": "gap",
+   "named": true,
+   "factChars": 373
+  },
+  {
+   "fact": 17,
+   "gap": true,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 362
+  },
+  {
+   "fact": 30,
+   "gap": false,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 30,
+   "gap": false,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 67
+  },
+  {
+   "fact": 30,
+   "gap": false,
+   "due": false,
+   "arm": "gap",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 30,
+   "gap": false,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 62
+  },
+  {
+   "fact": 0,
+   "gap": true,
+   "due": true,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 0,
+   "gap": true,
+   "due": true,
+   "arm": "all",
+   "named": true,
+   "factChars": 95
+  },
+  {
+   "fact": 0,
+   "gap": true,
+   "due": true,
+   "arm": "gap",
+   "named": true,
+   "factChars": 95
+  },
+  {
+   "fact": 0,
+   "gap": true,
+   "due": true,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 106
+  },
+  {
+   "fact": 29,
+   "gap": true,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 29,
+   "gap": true,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 373
+  },
+  {
+   "fact": 29,
+   "gap": true,
+   "due": false,
+   "arm": "gap",
+   "named": true,
+   "factChars": 373
+  },
+  {
+   "fact": 29,
+   "gap": true,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 350
+  }
+ ],
+ "facts": [
+  {
+   "trigger": ".github/workflows/",
+   "companion": ".github/workflows/ci.yml",
+   "support": 50,
+   "exposed": 73,
+   "gate": [
+    "Bump astral-sh/setup-uv from 3 to 4 (#11021)",
+    [
+     ".github/workflows/codspeed.yml",
+     ".github/workflows/docs-update.yml"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "pydantic/v1/version.py",
+   "companion": "HISTORY.md",
+   "support": 9,
+   "exposed": 12,
+   "gate": [
+    "Prepare v2.10.0b1 release (#10779)",
+    [
+     "pydantic/v1/main.py",
+     "pydantic/v1/validators.py",
+     "pydantic/v1/version.py",
+     "pydantic/version.py",
+     "tests/test_v1.py"
+    ]
+   ],
+   "gap": false
+  },
+  {
+   "trigger": "docs/api/",
+   "companion": "mkdocs.yml",
+   "support": 29,
+   "exposed": 42,
+   "gate": [
+    "Remove docs about pydantic plugins (#10176)",
+    [
+     "docs/api/plugin.md",
+     "docs/concepts/plugins.md",
+     "pydantic/config.py"
+    ]
+   ],
+   "gap": false
+  },
+  {
+   "trigger": "tests/test_exports.py",
+   "companion": "pydantic/__init__.py",
+   "support": 7,
+   "exposed": 7,
+   "gate": [
+    "Add pipeline API (#9459)",
+    [
+     "docs/api/experimental.md",
+     "docs/concepts/experimental.md",
+     "docs/version-policy.md",
+     "mkdocs.yml",
+     "pydantic/_internal/_generate_schema.py",
+     "pydantic/_internal/_internal_dataclass.py",
+     "pydantic/experimental/__init__.py",
+     "pydantic/experimental/pipeline.py",
+     "pydantic/warnings.py",
+     "tests/test_docs.py",
+     "tests/test_exports.py",
+     "tests/test_pipeline.py"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "pydantic/decorators.py",
+   "companion": "pydantic/_internal/_decorators.py",
+   "support": 21,
+   "exposed": 23,
+   "gate": [
+    "Improve usage errors (#5699)",
+    [
+     "docs/usage/errors.md",
+     "pydantic/_internal/_generate_schema.py",
+     "pydantic/decorators.py",
+     "pydantic/errors.py",
+     "tests/test_serialize.py",
+     "tests/test_validators.py"
+    ]
+   ]
+  },
+  {
+   "trigger": "pydantic/_internal/_core_utils.py",
+   "companion": "pydantic/_internal/_generate_schema.py",
+   "support": 33,
+   "exposed": 52,
+   "gate": [
+    "Refactor `_typing_extra` module (#10725)",
+    [
+     "pydantic/_internal/_core_utils.py",
+     "pydantic/_internal/_dataclasses.py",
+     "pydantic/_internal/_fields.py",
+     "pydantic/_internal/_generics.py",
+     "pydantic/_internal/_model_construction.py",
+     "pydantic/_internal/_repr.py",
+     "pydantic/_internal/_std_types_schema.py",
+     "pydantic/_internal/_typing_extra.py",
+     "pydantic/dataclasses.py",
+     "pydantic/json_schema.py",
+     "pydantic/main.py",
+     "tests/test_forward_ref.py",
+     "tests/test_typing.py",
+     "tests/test_utils.py"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "pydantic/_internal/_mock_validator.py",
+   "companion": "pydantic/_internal/_model_construction.py",
+   "support": 6,
+   "exposed": 6,
+   "gate": [
+    "Fix `config.defer_build` for serialization first cases (#7024)",
+    [
+     "Makefile",
+     "pydantic/_internal/_dataclasses.py",
+     "pydantic/_internal/_mock_val_ser.py",
+     "pydantic/_internal/_mock_validator.py",
+     "pydantic/json_schema.py",
+     "pydantic/main.py",
+     "tests/test_config.py",
+     "tests/test_dataclasses.py"
+    ]
+   ]
+  },
+  {
+   "trigger": "pydantic/_internal/_annotated_handlers.py",
+   "companion": "pydantic/_internal/_schema_generation_shared.py",
+   "support": 5,
+   "exposed": 6,
+   "gate": [
+    "move `annoated_handlers` to be public (#7569)",
+    [
+     "docs/api/annotated_handlers.md",
+     "mkdocs.yml",
+     "pydantic/__init__.py",
+     "pydantic/_internal/_annotated_handlers.py",
+     "pydantic/_internal/_generate_schema.py",
+     "pydantic/_internal/_known_annotated_metadata.py",
+     "pydantic/annotated_handlers.py",
+     "pydantic/functional_serializers.py",
+     "pydantic/functional_validators.py",
+     "pydantic/json_schema.py",
+     "pydantic/main.py",
+     "pydantic/networks.py",
+     "pydantic/types.py"
+    ]
+   ]
+  },
+  {
+   "trigger": "tests/test_color.py",
+   "companion": "pydantic/color.py",
+   "support": 7,
+   "exposed": 7,
+   "gate": [
+    "\ud83d\udcdd Update documentation for the color module (#6057)",
+    [
+     "docs/api/color.md",
+     "docs/usage/types/extra_types/extra_types.md",
+     "docs/usage/types/types.md",
+     "mkdocs.yml",
+     "pydantic/types.py",
+     "tests/test_color.py",
+     "tests/test_deprecated.py",
+     "tests/test_types_payment_card_number.py"
+    ]
+   ]
+  },
+  {
+   "trigger": "pydantic/_internal/_config.py",
+   "companion": "pydantic/config.py",
+   "support": 37,
+   "exposed": 46,
+   "gate": [
+    "Reverting changes to timedelta settings, will make improvements for v2.11 (#10720)",
+    [
+     "pdm.lock",
+     "pydantic/_internal/_config.py",
+     "pydantic/json_schema.py",
+     "pyproject.toml",
+     "tests/mypy/outputs/1.10.1/mypy-plugin_ini/pydantic_settings.py",
+     "tests/mypy/outputs/1.10.1/pyproject-plugin_toml/pydantic_settings.py",
+     "tests/test_json_schema.py"
+    ]
+   ],
+   "gap": false
+  },
+  {
+   "trigger": "pydantic/plugin/__init__.py",
+   "companion": "pydantic/dataclasses.py",
+   "support": 8,
+   "exposed": 11,
+   "gate": [
+    "Remove `usage docs` plugin preventing xlinks to non-header sections (#11108)",
+    [
+     ".pre-commit-config.yaml",
+     "docs/plugins/griffe_doclinks.py",
+     "mkdocs.yml",
+     "pydantic/aliases.py",
+     "pydantic/config.py",
+     "pydantic/fields.py",
+     "pydantic/functional_validators.py",
+     "pydantic/json_schema.py",
+     "pydantic/main.py",
+     "pydantic/plugin/__init__.py",
+     "pydantic/root_model.py",
+     "pydantic/type_adapter.py",
+     "pydantic/types.py",
+     "pydantic/validate_call_decorator.py",
+     "release/README.md",
+     "tests/check_usage_docs.py"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "tests/test_datetime_parse.py",
+   "companion": "pydantic/datetime_parse.py",
+   "support": 17,
+   "exposed": 18,
+   "gate": [
+    "Rename `master` to `main` (#4405)",
+    [
+     ".github/PULL_REQUEST_TEMPLATE.md",
+     ".github/workflows/ci.yml",
+     "README.md",
+     "changes/4405-hramezani.md",
+     "docs/index.md",
+     "docs/install.md",
+     "docs/usage/models.md",
+     "tests/test_datetime_parse.py"
+    ]
+   ]
+  },
+  {
+   "trigger": "tests/test_decorator.py",
+   "companion": "pydantic/decorator.py",
+   "support": 15,
+   "exposed": 20,
+   "gate": [
+    "`validate_call` to replace `validate_arguments` (#5342)",
+    [
+     "docs/api/decorator.md",
+     "docs/api/validate_call.md",
+     "docs/usage/validation_decorator.md",
+     "mkdocs.yml",
+     "pydantic/__init__.py",
+     "pydantic/_internal/_config.py",
+     "pydantic/_internal/_generate_schema.py",
+     "pydantic/_internal/_typing_extra.py",
+     "pydantic/_internal/_validate_call.py",
+     "pydantic/config.py",
+     "pydantic/deprecated/decorator.py",
+     "pydantic/json_schema.py",
+     "pydantic/validate_call.py",
+     "tests/mypy/modules/fail4.py",
+     "tests/mypy/modules/success.py",
+     "tests/test_annotated.py",
+     "tests/test_config.py",
+     "tests/test_decorator.py",
+     "tests/test_deprecated_validate_arguments.py",
+     "tests/test_validate_call.py"
+    ]
+   ]
+  },
+  {
+   "trigger": "tests/test_settings.py",
+   "companion": "pydantic/env_settings.py",
+   "support": 29,
+   "exposed": 42,
+   "gate": [
+    "Fix #1458 - Allow for custom parsing of environment variables via parse_env_var in Config object (#4406)",
+    [
+     "changes/4406-acmiyaguchi.md",
+     "docs/examples/settings_with_custom_parsing.py",
+     "docs/usage/settings.md",
+     "tests/test_settings.py"
+    ]
+   ]
+  },
+  {
+   "trigger": "tests/test_error_wrappers.py",
+   "companion": "pydantic/error_wrappers.py",
+   "support": 8,
+   "exposed": 12,
+   "gate": [
+    "small performance improvements to validators and fields (#763)",
+    [
+     "benchmarks/run.py",
+     "changes/763-samuelcolvin.rst",
+     "pydantic/datetime_parse.py",
+     "pydantic/fields.py",
+     "pydantic/main.py",
+     "pydantic/schema.py",
+     "pydantic/validators.py",
+     "tests/test_datetime_parse.py",
+     "tests/test_error_wrappers.py",
+     "tests/test_errors.py"
+    ]
+   ]
+  },
+  {
+   "trigger": "docs/usage/errors.md",
+   "companion": "pydantic/errors.py",
+   "support": 11,
+   "exposed": 17,
+   "gate": [
+    "Handle function validators in a discriminated union (#6570)",
+    [
+     "docs/usage/errors.md",
+     "pydantic/_internal/_discriminated_union.py",
+     "tests/test_discriminated_union.py",
+     "tests/test_edge_cases.py"
+    ]
+   ]
+  },
+  {
+   "trigger": "tests/test_complex.py",
+   "companion": "pydantic/fields.py",
+   "support": 25,
+   "exposed": 40,
+   "gate": [
+    "reame get_validators > __get_validators__ (#338)",
+    [
+     "HISTORY.rst",
+     "docs/examples/custom_data_types.py",
+     "docs/index.rst",
+     "pydantic/main.py",
+     "pydantic/types.py",
+     "tests/test_complex.py",
+     "tests/test_edge_cases.py",
+     "tests/test_main.py"
+    ]
+   ]
+  },
+  {
+   "trigger": "pydantic/plugin/__init__.py",
+   "companion": "pydantic/functional_validators.py",
+   "support": 8,
+   "exposed": 11,
+   "gate": [
+    "Remove `usage docs` plugin preventing xlinks to non-header sections (#11108)",
+    [
+     ".pre-commit-config.yaml",
+     "docs/plugins/griffe_doclinks.py",
+     "mkdocs.yml",
+     "pydantic/aliases.py",
+     "pydantic/config.py",
+     "pydantic/dataclasses.py",
+     "pydantic/fields.py",
+     "pydantic/json_schema.py",
+     "pydantic/main.py",
+     "pydantic/plugin/__init__.py",
+     "pydantic/root_model.py",
+     "pydantic/type_adapter.py",
+     "pydantic/types.py",
+     "pydantic/validate_call_decorator.py",
+     "release/README.md",
+     "tests/check_usage_docs.py"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "pydantic/_internal/_core_metadata.py",
+   "companion": "pydantic/json_schema.py",
+   "support": 12,
+   "exposed": 15,
+   "gate": [
+    "Include JSON Schema input core schema in function schemas (#11085)",
+    [
+     "pydantic/_internal/_core_metadata.py",
+     "pydantic/_internal/_core_utils.py",
+     "pydantic/functional_validators.py",
+     "tests/test_json_schema.py",
+     "tests/test_utils.py"
+    ]
+   ]
+  },
+  {
+   "trigger": "tests/test_create_model.py",
+   "companion": "pydantic/main.py",
+   "support": 38,
+   "exposed": 53,
+   "gate": [
+    "Rework `create_model` field definitions format (#11032)",
+    [
+     "docs/concepts/models.md",
+     "docs/errors/usage_errors.md",
+     "tests/test_create_model.py",
+     "tests/test_main.py",
+     "tests/test_private_attributes.py"
+    ]
+   ],
+   "gap": false
+  },
+  {
+   "trigger": "tests/mypy/modules/plugin_success.py",
+   "companion": "pydantic/mypy.py",
+   "support": 18,
+   "exposed": 25,
+   "gate": [
+    "Prevent type error for exotic BaseModel/RootModel inheritance (#9913)",
+    [
+     "tests/mypy/modules/plugin_success.py",
+     "tests/mypy/outputs/1.0.1/mypy-default_ini/plugin_success.py",
+     "tests/mypy/outputs/1.0.1/mypy-plugin-strict_ini/plugin_success.py",
+     "tests/mypy/outputs/1.0.1/pyproject-plugin-strict_toml/plugin_success.py",
+     "tests/mypy/outputs/1.1.1/mypy-default_ini/plugin_success.py",
+     "tests/mypy/outputs/1.2.0/mypy-default_ini/plugin_success.py",
+     "tests/mypy/outputs/1.4.1/mypy-default_ini/plugin_success.py"
+    ]
+   ]
+  },
+  {
+   "trigger": "tests/test_networks.py",
+   "companion": "pydantic/networks.py",
+   "support": 54,
+   "exposed": 63,
+   "gate": [
+    "Add `len` to `_BaseUrl` to avoid TypeError (#11111)",
+    [
+     "tests/test_networks.py"
+    ]
+   ],
+   "gap": false
+  },
+  {
+   "trigger": "pydantic/aliases.py",
+   "companion": "pydantic/plugin/__init__.py",
+   "support": 5,
+   "exposed": 7,
+   "gate": [
+    "Remove `usage docs` plugin preventing xlinks to non-header sections (#11108)",
+    [
+     ".pre-commit-config.yaml",
+     "docs/plugins/griffe_doclinks.py",
+     "mkdocs.yml",
+     "pydantic/aliases.py",
+     "pydantic/config.py",
+     "pydantic/dataclasses.py",
+     "pydantic/fields.py",
+     "pydantic/functional_validators.py",
+     "pydantic/json_schema.py",
+     "pydantic/main.py",
+     "pydantic/root_model.py",
+     "pydantic/type_adapter.py",
+     "pydantic/types.py",
+     "pydantic/validate_call_decorator.py",
+     "release/README.md",
+     "tests/check_usage_docs.py"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "pydantic/plugin/__init__.py",
+   "companion": "pydantic/root_model.py",
+   "support": 8,
+   "exposed": 11,
+   "gate": [
+    "Remove `usage docs` plugin preventing xlinks to non-header sections (#11108)",
+    [
+     ".pre-commit-config.yaml",
+     "docs/plugins/griffe_doclinks.py",
+     "mkdocs.yml",
+     "pydantic/aliases.py",
+     "pydantic/config.py",
+     "pydantic/dataclasses.py",
+     "pydantic/fields.py",
+     "pydantic/functional_validators.py",
+     "pydantic/json_schema.py",
+     "pydantic/main.py",
+     "pydantic/plugin/__init__.py",
+     "pydantic/type_adapter.py",
+     "pydantic/types.py",
+     "pydantic/validate_call_decorator.py",
+     "release/README.md",
+     "tests/check_usage_docs.py"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "tests/test_schema.py",
+   "companion": "pydantic/schema.py",
+   "support": 79,
+   "exposed": 100,
+   "gate": [
+    "uprev deps, newer ruff config (#5003)",
+    [
+     "pydantic/_internal/_decorators.py",
+     "pydantic/_internal/_typing_extra.py",
+     "pydantic/decorator.py",
+     "pydantic/decorators.py",
+     "pydantic/main.py",
+     "pydantic/types.py",
+     "pyproject.toml",
+     "requirements/docs.txt",
+     "requirements/linting.txt",
+     "requirements/pyproject-all.txt",
+     "requirements/testing-extra.txt",
+     "requirements/testing.txt",
+     "tests/mypy/modules/plugin_fail.py",
+     "tests/test_abc.py",
+     "tests/test_annotated.py",
+     "tests/test_dataclasses.py",
+     "tests/test_forward_ref.py",
+     "tests/test_generics.py",
+     "tests/test_hypothesis_plugin.py",
+     "tests/test_json.py",
+     "tests/test_main.py",
+     "tests/test_rich_repr.py",
+     "tests/test_schema.py",
+     "tests/test_types_payment_card_number.py",
+     "tests/test_validators.py"
+    ]
+   ]
+  },
+  {
+   "trigger": "tests/test_tools.py",
+   "companion": "pydantic/tools.py",
+   "support": 8,
+   "exposed": 13,
+   "gate": [
+    "Move `tools` module to `deprecated` namespace (#5483)",
+    [
+     "docs/api/tools.md",
+     "mkdocs.yml",
+     "pydantic/__init__.py",
+     "pydantic/deprecated/__init__.py",
+     "pydantic/deprecated/tools.py",
+     "tests/mypy/test_mypy.py",
+     "tests/test_tools.py"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "tests/test_type_adapter.py",
+   "companion": "pydantic/type_adapter.py",
+   "support": 15,
+   "exposed": 19,
+   "gate": [
+    "Use the correct frame when instantiating a parametrized `TypeAdapter` (#10893)",
+    [
+     "tests/test_type_adapter.py"
+    ]
+   ],
+   "gap": false
+  },
+  {
+   "trigger": "docs/examples/exotic.py",
+   "companion": "pydantic/types.py",
+   "support": 15,
+   "exposed": 22,
+   "gate": [
+    "new URL parsing (#755)",
+    [
+     "Makefile",
+     "changes/755-samuelcolvin.rst",
+     "docs/examples/ex_nested_dataclasses.py",
+     "docs/examples/exotic.py",
+     "docs/examples/url_properties.py",
+     "docs/examples/url_punycode.py",
+     "docs/examples/urls.py",
+     "docs/index.rst",
+     "docs/schema_mapping.py",
+     "pydantic/__init__.py",
+     "pydantic/errors.py",
+     "pydantic/fields.py",
+     "pydantic/networks.py",
+     "pydantic/schema.py",
+     "pydantic/typing.py",
+     "pydantic/utils.py",
+     "pydantic/validators.py",
+     "setup.cfg",
+     "tests/test_forward_ref.py",
+     "tests/test_networks.py",
+     "tests/test_networks_ipaddress.py",
+     "tests/test_schema.py",
+     "tests/test_types.py",
+     "tests/test_types_ipaddress.py",
+     "tests/test_types_url_str.py",
+     "tests/test_utils.py"
+    ]
+   ]
+  },
+  {
+   "trigger": "pydantic/v1/",
+   "companion": "pydantic/v1/version.py",
+   "support": 12,
+   "exposed": 20,
+   "gate": [
+    "Prepare v2.10.0b1 release (#10779)",
+    [
+     "HISTORY.md",
+     "pydantic/v1/main.py",
+     "pydantic/v1/validators.py",
+     "pydantic/version.py",
+     "tests/test_v1.py"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "pydantic/plugin/__init__.py",
+   "companion": "pydantic/validate_call_decorator.py",
+   "support": 7,
+   "exposed": 11,
+   "gate": [
+    "Remove `usage docs` plugin preventing xlinks to non-header sections (#11108)",
+    [
+     ".pre-commit-config.yaml",
+     "docs/plugins/griffe_doclinks.py",
+     "mkdocs.yml",
+     "pydantic/aliases.py",
+     "pydantic/config.py",
+     "pydantic/dataclasses.py",
+     "pydantic/fields.py",
+     "pydantic/functional_validators.py",
+     "pydantic/json_schema.py",
+     "pydantic/main.py",
+     "pydantic/plugin/__init__.py",
+     "pydantic/root_model.py",
+     "pydantic/type_adapter.py",
+     "pydantic/types.py",
+     "release/README.md",
+     "tests/check_usage_docs.py"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "HISTORY.md",
+   "companion": "pydantic/version.py",
+   "support": 58,
+   "exposed": 77,
+   "gate": [
+    "Prep for v2.10.3 release (#11038)",
+    [
+     "CITATION.cff",
+     "HISTORY.md",
+     "uv.lock"
+    ]
+   ],
+   "gap": false
+  },
+  {
+   "trigger": "pdm.lock",
+   "companion": "pyproject.toml",
+   "support": 95,
+   "exposed": 107,
+   "gate": [
+    "Replaced pdm with uv (#10727)",
+    [
+     ".github/workflows/ci.yml",
+     ".github/workflows/codspeed.yml",
+     ".github/workflows/dependencies-check.yml",
+     ".github/workflows/docs-update.yml",
+     ".gitignore",
+     ".pre-commit-config.yaml",
+     "Makefile",
+     "build-docs.sh",
+     "docs/contributing.md",
+     "docs/plugins/main.py",
+     "pdm.lock",
+     "release/README.md",
+     "tests/benchmarks/basemodel_eq_performance.py",
+     "tests/benchmarks/test_fastapi_startup_generics.py",
+     "tests/benchmarks/test_fastapi_startup_simple.py",
+     "uv.lock"
+    ]
+   ]
+  },
+  {
+   "trigger": "tests/mypy/modules/plugin_fail.py",
+   "companion": "tests/mypy/modules/plugin_success.py",
+   "support": 9,
+   "exposed": 14,
+   "gate": [
+    "Fix validator tests (#5235)",
+    [
+     "docs/examples/validators_root.py",
+     "pydantic/__init__.py",
+     "pydantic/_internal/_core_utils.py",
+     "pydantic/_internal/_dataclasses.py",
+     "pydantic/_internal/_decorators.py",
+     "pydantic/_internal/_generate_schema.py",
+     "pydantic/_internal/_model_construction.py",
+     "pydantic/decorator.py",
+     "pydantic/decorators.py",
+     "pydantic/main.py",
+     "pydantic/mypy.py",
+     "tests/mypy/modules/plugin_fail.py",
+     "tests/mypy/modules/plugin_fail_baseConfig.py",
+     "tests/mypy/modules/plugin_success_baseConfig.py",
+     "tests/mypy/modules/success.py",
+     "tests/test_assert_in_validators.py",
+     "tests/test_create_model.py",
+     "tests/test_dataclasses.py",
+     "tests/test_edge_cases.py",
+     "tests/test_generics.py",
+     "tests/test_json_schema.py",
+     "tests/test_types.py",
+     "tests/test_validators.py",
+     "tests/test_validators_dataclass.py"
+    ]
+   ]
+  },
+  {
+   "trigger": "tests/mypy/configs/",
+   "companion": "tests/mypy/test_mypy.py",
+   "support": 8,
+   "exposed": 10,
+   "gate": [
+    "Better-support mypy strict equality flag (#8799)",
+    [
+     "pydantic/main.py",
+     "tests/mypy/configs/pyproject-plugin-strict-equality.toml",
+     "tests/mypy/modules/strict_equality.py",
+     "tests/mypy/outputs/1.0.1/pyproject-plugin-strict-equality_toml/strict_equality.py"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "tests/test_validators_dataclass.py",
+   "companion": "tests/test_dataclasses.py",
+   "support": 6,
+   "exposed": 10,
+   "gate": [
+    "Fix typing of model_validator (#6514)",
+    [
+     "docs/usage/dataclasses.md",
+     "docs/usage/validators.md",
+     "pydantic/functional_validators.py",
+     "tests/test_generics.py",
+     "tests/test_root_model.py",
+     "tests/test_validators.py",
+     "tests/test_validators_dataclass.py"
+    ]
+   ]
+  },
+  {
+   "trigger": "tests/test_validators_dataclass.py",
+   "companion": "tests/test_edge_cases.py",
+   "support": 6,
+   "exposed": 10,
+   "gate": [
+    "Add support for Hashable (#5489)",
+    [
+     "pydantic/_internal/_generate_schema.py",
+     "tests/test_dataclasses.py",
+     "tests/test_validators_dataclass.py"
+    ]
+   ]
+  },
+  {
+   "trigger": "src/errors/types.rs",
+   "companion": "tests/test_errors.py",
+   "support": 28,
+   "exposed": 37,
+   "gate": [
+    "Relax intensity of error for `issubclass` and `isinstance` schemas from json (pydantic/pydantic-core#1479)",
+    [
+     "python/pydantic_core/core_schema.py",
+     "src/errors/types.rs",
+     "src/validators/is_instance.rs",
+     "src/validators/is_subclass.rs",
+     "tests/validators/test_is_instance.py",
+     "tests/validators/test_is_subclass.py"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "pydantic/generics.py",
+   "companion": "tests/test_generics.py",
+   "support": 20,
+   "exposed": 31,
+   "gate": [
+    "Basic fix of GenericModel cache to detect order of args in Union models [#4474] (#4482)",
+    [
+     "changes/4474-sveinugu.md",
+     "pydantic/generics.py"
+    ]
+   ]
+  },
+  {
+   "trigger": "pydantic/json.py",
+   "companion": "tests/test_json.py",
+   "support": 15,
+   "exposed": 24,
+   "gate": [
+    "Config cleanup (#5335)",
+    [
+     "docs/usage/dataclasses.md",
+     "docs/usage/model_config.md",
+     "pydantic/__init__.py",
+     "pydantic/_internal/_generate_schema.py",
+     "pydantic/analyzed_type.py",
+     "pydantic/config.py",
+     "pydantic/deprecated/json.py",
+     "pydantic/json.py",
+     "pydantic/json_schema.py",
+     "pydantic/main.py",
+     "tests/mypy/modules/dataclass_no_any.py",
+     "tests/mypy/test_mypy.py",
+     "tests/test_edge_cases.py",
+     "tests/test_json_schema.py",
+     "tests/test_main.py"
+    ]
+   ]
+  },
+  {
+   "trigger": "pydantic/json_schema.py",
+   "companion": "tests/test_json_schema.py",
+   "support": 79,
+   "exposed": 127,
+   "gate": [
+    "Include JSON Schema input core schema in function schemas (#11085)",
+    [
+     "pydantic/_internal/_core_metadata.py",
+     "pydantic/_internal/_core_utils.py",
+     "pydantic/functional_validators.py",
+     "pydantic/json_schema.py",
+     "tests/test_utils.py"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "pydantic/tools.py",
+   "companion": "tests/test_tools.py",
+   "support": 8,
+   "exposed": 12,
+   "gate": [
+    "Move `tools` module to `deprecated` namespace (#5483)",
+    [
+     "docs/api/tools.md",
+     "mkdocs.yml",
+     "pydantic/__init__.py",
+     "pydantic/deprecated/__init__.py",
+     "pydantic/deprecated/tools.py",
+     "pydantic/tools.py",
+     "tests/mypy/test_mypy.py"
+    ]
+   ]
+  },
+  {
+   "trigger": "docs/examples/exotic.py",
+   "companion": "tests/test_types.py",
+   "support": 17,
+   "exposed": 22,
+   "gate": [
+    "new URL parsing (#755)",
+    [
+     "Makefile",
+     "changes/755-samuelcolvin.rst",
+     "docs/examples/ex_nested_dataclasses.py",
+     "docs/examples/exotic.py",
+     "docs/examples/url_properties.py",
+     "docs/examples/url_punycode.py",
+     "docs/examples/urls.py",
+     "docs/index.rst",
+     "docs/schema_mapping.py",
+     "pydantic/__init__.py",
+     "pydantic/errors.py",
+     "pydantic/fields.py",
+     "pydantic/networks.py",
+     "pydantic/schema.py",
+     "pydantic/types.py",
+     "pydantic/typing.py",
+     "pydantic/utils.py",
+     "pydantic/validators.py",
+     "setup.cfg",
+     "tests/test_forward_ref.py",
+     "tests/test_networks.py",
+     "tests/test_networks_ipaddress.py",
+     "tests/test_schema.py",
+     "tests/test_types_ipaddress.py",
+     "tests/test_types_url_str.py",
+     "tests/test_utils.py"
+    ]
+   ]
+  },
+  {
+   "trigger": "tests/test_isinstance.py",
+   "companion": "tests/test_typing.py",
+   "support": 8,
+   "exposed": 11,
+   "gate": [
+    "make `field_name` and `data` available on `ValidationInfo` (pydantic/pydantic-core#980)",
+    [
+     "Cargo.lock",
+     "Cargo.toml",
+     "python/pydantic_core/core_schema.py",
+     "src/validators/function.rs",
+     "tests/benchmarks/complete_schema.py",
+     "tests/benchmarks/test_micro_benchmarks.py",
+     "tests/serializers/test_functions.py",
+     "tests/serializers/test_other.py",
+     "tests/test_errors.py",
+     "tests/test_isinstance.py",
+     "tests/test_misc.py",
+     "tests/test_schema_functions.py",
+     "tests/test_validation_context.py",
+     "tests/validators/test_arguments.py",
+     "tests/validators/test_chain.py",
+     "tests/validators/test_dataclasses.py",
+     "tests/validators/test_definitions_recursive.py",
+     "tests/validators/test_function.py",
+     "tests/validators/test_list.py",
+     "tests/validators/test_model.py",
+     "tests/validators/test_model_fields.py",
+     "tests/validators/test_model_init.py",
+     "tests/validators/test_model_root.py",
+     "tests/validators/test_nullable.py",
+     "tests/validators/test_typed_dict.py",
+     "tests/validators/test_with_default.py"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "tests/test_validators_dataclass.py",
+   "companion": "tests/test_validators.py",
+   "support": 6,
+   "exposed": 10,
+   "gate": [
+    "Fix typing of model_validator (#6514)",
+    [
+     "docs/usage/dataclasses.md",
+     "docs/usage/validators.md",
+     "pydantic/functional_validators.py",
+     "tests/test_dataclasses.py",
+     "tests/test_generics.py",
+     "tests/test_root_model.py",
+     "tests/test_validators_dataclass.py"
+    ]
+   ]
+  }
+ ]
+}

@@ -37,10 +37,10 @@ use std::thread;
 use std::time::{Duration, Instant, SystemTime, UNIX_EPOCH};
 use uuid::Uuid;
 
-const HISTORICAL_EVAL_CACHE_SCHEMA_VERSION: &str = "historical-eval-cache-v2.3.5";
+const HISTORICAL_EVAL_CACHE_SCHEMA_VERSION: &str = "historical-eval-cache-v2.3.6";
 const LEXICAL_BACKEND_CORPUS_SCHEMA_VERSION: &str = "lexical-backend-corpus-v1";
 const PARENT_SNAPSHOT_BATCH_READ_TIMEOUT: Duration = Duration::from_secs(5);
-const PARENT_SNAPSHOT_SCHEMA_VERSION: &str = "historical-eval-parent-snapshot-v2";
+const PARENT_SNAPSHOT_SCHEMA_VERSION: &str = "historical-eval-parent-snapshot-v3";
 const PARENT_SNAPSHOT_MANIFEST: &str = ".ctxhelm/parent-snapshot.json";
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -9576,8 +9576,7 @@ pub fn compare_lexical_backends_on_corpus(
         } else {
             sample.title.clone()
         };
-        let parent_snapshot_paths =
-            parent_snapshot_candidate_paths(&snapshot_paths, &sample.safe_changed_files);
+        let parent_snapshot_paths = parent_snapshot_candidate_paths(&snapshot_paths);
         let eval_repo = HistoricalEvalWorktree::for_parent(
             repo_root,
             sample.parent_sha.as_deref(),
@@ -9782,8 +9781,7 @@ fn evaluate_historical_commit_sample(
     } else {
         HistoryMode::Disabled
     };
-    let parent_snapshot_paths =
-        parent_snapshot_candidate_paths(snapshot_paths, &sample.safe_changed_files);
+    let parent_snapshot_paths = parent_snapshot_candidate_paths(snapshot_paths);
     let eval_repo = HistoricalEvalWorktree::for_parent(
         repo_root,
         sample.parent_sha.as_deref(),
@@ -10301,14 +10299,12 @@ fn snapshot_paths_fingerprint(snapshot_paths: &[String]) -> String {
     task_hash(&fingerprint_source)[..16].to_string()
 }
 
-fn parent_snapshot_candidate_paths(
-    snapshot_paths: &[String],
-    safe_changed_files: &[String],
-) -> Vec<String> {
-    let safe_changes = safe_changed_files.iter().collect::<BTreeSet<_>>();
+/// Must not look at the target commit: keeping only the artifacts it changed
+/// removes the distractors and leaves the answers.
+fn parent_snapshot_candidate_paths(snapshot_paths: &[String]) -> Vec<String> {
     snapshot_paths
         .iter()
-        .filter(|path| safe_changes.contains(path) || !is_generated_eval_artifact_path(path))
+        .filter(|path| !is_generated_eval_artifact_path(path))
         .cloned()
         .collect()
 }
@@ -14885,19 +14881,18 @@ mod tests {
     }
 
     #[test]
-    fn parent_snapshot_candidates_keep_changed_generated_artifacts_but_drop_unrelated_ones() {
+    fn parent_snapshot_candidates_drop_generated_artifacts_regardless_of_target_commit() {
         let paths = vec![
             ".planning/e2e/old-proof.md".to_string(),
             ".planning/ROADMAP.md".to_string(),
             ".ctxhelm/e2e/proof.json".to_string(),
             "crates/ctxhelm/src/main.rs".to_string(),
         ];
-        let candidates =
-            parent_snapshot_candidate_paths(&paths, &[".ctxhelm/e2e/proof.json".to_string()]);
+        let candidates = parent_snapshot_candidate_paths(&paths);
 
         assert!(!candidates.contains(&".planning/e2e/old-proof.md".to_string()));
         assert!(candidates.contains(&".planning/ROADMAP.md".to_string()));
-        assert!(candidates.contains(&".ctxhelm/e2e/proof.json".to_string()));
+        assert!(!candidates.contains(&".ctxhelm/e2e/proof.json".to_string()));
         assert!(candidates.contains(&"crates/ctxhelm/src/main.rs".to_string()));
     }
 

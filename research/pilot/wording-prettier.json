@@ -1,0 +1,2775 @@
+{
+ "cmd": "claude -p --model claude-haiku-5-5 --tools \"\" (closed-book)",
+ "rows": [
+  {
+   "fact": 99,
+   "due": false,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 99,
+   "due": false,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 99,
+   "due": false,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 38,
+   "due": true,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 38,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 38,
+   "due": true,
+   "arm": "rate",
+   "named": true
+  },
+  {
+   "fact": 70,
+   "due": false,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 70,
+   "due": false,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 70,
+   "due": false,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 98,
+   "due": false,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 98,
+   "due": false,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 98,
+   "due": false,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 16,
+   "due": true,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 16,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 16,
+   "due": true,
+   "arm": "rate",
+   "named": true
+  },
+  {
+   "fact": 93,
+   "due": true,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 93,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 93,
+   "due": true,
+   "arm": "rate",
+   "named": true
+  },
+  {
+   "fact": 39,
+   "due": true,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 39,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 39,
+   "due": true,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 62,
+   "due": false,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 62,
+   "due": false,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 62,
+   "due": false,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 97,
+   "due": true,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 97,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 97,
+   "due": true,
+   "arm": "rate",
+   "named": true
+  },
+  {
+   "fact": 100,
+   "due": true,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 100,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 100,
+   "due": true,
+   "arm": "rate",
+   "named": true
+  },
+  {
+   "fact": 78,
+   "due": true,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 78,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 78,
+   "due": true,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 101,
+   "due": true,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 101,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 101,
+   "due": true,
+   "arm": "rate",
+   "named": true
+  },
+  {
+   "fact": 83,
+   "due": false,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 83,
+   "due": false,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 83,
+   "due": false,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 73,
+   "due": false,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 73,
+   "due": false,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 73,
+   "due": false,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 9,
+   "due": false,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 9,
+   "due": false,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 9,
+   "due": false,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 97,
+   "due": false,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 97,
+   "due": false,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 97,
+   "due": false,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 79,
+   "due": true,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 79,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 79,
+   "due": true,
+   "arm": "rate",
+   "named": true
+  },
+  {
+   "fact": 97,
+   "due": true,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 97,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 97,
+   "due": true,
+   "arm": "rate",
+   "named": true
+  },
+  {
+   "fact": 7,
+   "due": true,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 7,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 7,
+   "due": true,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 60,
+   "due": true,
+   "arm": "none",
+   "named": true
+  },
+  {
+   "fact": 60,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 60,
+   "due": true,
+   "arm": "rate",
+   "named": true
+  },
+  {
+   "fact": 45,
+   "due": false,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 45,
+   "due": false,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 45,
+   "due": false,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 80,
+   "due": false,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 80,
+   "due": false,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 80,
+   "due": false,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 60,
+   "due": false,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 60,
+   "due": false,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 60,
+   "due": false,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 40,
+   "due": false,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 40,
+   "due": false,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 40,
+   "due": false,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 16,
+   "due": true,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 16,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 16,
+   "due": true,
+   "arm": "rate",
+   "named": true
+  },
+  {
+   "fact": 7,
+   "due": true,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 7,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 7,
+   "due": true,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 38,
+   "due": true,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 38,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 38,
+   "due": true,
+   "arm": "rate",
+   "named": true
+  },
+  {
+   "fact": 67,
+   "due": true,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 67,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 67,
+   "due": true,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 70,
+   "due": true,
+   "arm": "none",
+   "named": false
+  },
+  {
+   "fact": 70,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 70,
+   "due": true,
+   "arm": "rate",
+   "named": false
+  },
+  {
+   "fact": 14,
+   "due": true,
+   "arm": "none",
+   "named": true
+  },
+  {
+   "fact": 14,
+   "due": true,
+   "arm": "rule",
+   "named": true
+  },
+  {
+   "fact": 14,
+   "due": true,
+   "arm": "rate",
+   "named": false
+  }
+ ],
+ "facts": [
+  {
+   "trigger": ".github/ISSUE_TEMPLATE/integration.md",
+   "companion": ".github/ISSUE_TEMPLATE/formatting.md",
+   "support": 79,
+   "exposed": 79,
+   "gate": [
+    "Release 3.5.3",
+    [
+     ".github/ISSUE_TEMPLATE/integration.md",
+     "CHANGELOG.md",
+     "package.json",
+     "website/versioned_docs/version-stable/browser.md"
+    ]
+   ]
+  },
+  {
+   "trigger": ".github/ISSUE_TEMPLATE/formatting.md",
+   "companion": ".github/ISSUE_TEMPLATE/integration.md",
+   "support": 79,
+   "exposed": 80,
+   "gate": [
+    "Release 3.5.3",
+    [
+     ".github/ISSUE_TEMPLATE/formatting.md",
+     "CHANGELOG.md",
+     "package.json",
+     "website/versioned_docs/version-stable/browser.md"
+    ]
+   ]
+  },
+  {
+   "trigger": ".github/workflows/check-sizes.yml",
+   "companion": ".github/workflows/_build.yml",
+   "support": 16,
+   "exposed": 17,
+   "gate": [
+    "chore(deps): update actions/setup-node action to v4 (#15539)",
+    [
+     ".github/workflows/bundler-friendly.yml",
+     ".github/workflows/check-sizes.yml",
+     ".github/workflows/codeql.yml",
+     ".github/workflows/dev-package-test.yml",
+     ".github/workflows/dev-test.yml",
+     ".github/workflows/eslint-rules.yml",
+     ".github/workflows/lint.yml",
+     ".github/workflows/prevent-file-change.yml",
+     ".github/workflows/prod-test.yml",
+     ".github/workflows/release-script-test.yml"
+    ]
+   ]
+  },
+  {
+   "trigger": ".github/workflows/_build.yml",
+   "companion": ".github/workflows/bundler-friendly.yml",
+   "support": 17,
+   "exposed": 17,
+   "gate": [
+    "chore(deps): update actions/upload-artifact and actions/download-artifact action to v4 (#15798)",
+    [
+     ".github/renovate.json5",
+     ".github/workflows/_build.yml",
+     ".github/workflows/prod-test.yml"
+    ]
+   ]
+  },
+  {
+   "trigger": ".github/workflows/_build.yml",
+   "companion": ".github/workflows/check-sizes.yml",
+   "support": 16,
+   "exposed": 17,
+   "gate": [
+    "chore(deps): update actions/setup-node action to v4 (#15539)",
+    [
+     ".github/workflows/_build.yml",
+     ".github/workflows/bundler-friendly.yml",
+     ".github/workflows/codeql.yml",
+     ".github/workflows/dev-package-test.yml",
+     ".github/workflows/dev-test.yml",
+     ".github/workflows/eslint-rules.yml",
+     ".github/workflows/lint.yml",
+     ".github/workflows/prevent-file-change.yml",
+     ".github/workflows/prod-test.yml",
+     ".github/workflows/release-script-test.yml"
+    ]
+   ]
+  },
+  {
+   "trigger": ".github/workflows/prevent-file-change.yml",
+   "companion": ".github/workflows/codeql.yml",
+   "support": 11,
+   "exposed": 13,
+   "gate": [
+    "chore(deps): update actions/setup-node action to v4 (#15539)",
+    [
+     ".github/workflows/_build.yml",
+     ".github/workflows/bundler-friendly.yml",
+     ".github/workflows/check-sizes.yml",
+     ".github/workflows/dev-package-test.yml",
+     ".github/workflows/dev-test.yml",
+     ".github/workflows/eslint-rules.yml",
+     ".github/workflows/lint.yml",
+     ".github/workflows/prevent-file-change.yml",
+     ".github/workflows/prod-test.yml",
+     ".github/workflows/release-script-test.yml"
+    ]
+   ]
+  },
+  {
+   "trigger": ".github/workflows/lint.yml",
+   "companion": ".github/workflows/dev-package-test.yml",
+   "support": 43,
+   "exposed": 63,
+   "gate": [
+    "chore(deps): update actions/setup-node action to v4 (#15539)",
+    [
+     ".github/workflows/_build.yml",
+     ".github/workflows/bundler-friendly.yml",
+     ".github/workflows/check-sizes.yml",
+     ".github/workflows/codeql.yml",
+     ".github/workflows/dev-test.yml",
+     ".github/workflows/eslint-rules.yml",
+     ".github/workflows/lint.yml",
+     ".github/workflows/prevent-file-change.yml",
+     ".github/workflows/prod-test.yml",
+     ".github/workflows/release-script-test.yml"
+    ]
+   ]
+  },
+  {
+   "trigger": ".github/workflows/prod-test.yml",
+   "companion": ".github/workflows/dev-test.yml",
+   "support": 78,
+   "exposed": 119,
+   "gate": [
+    "Remove TLA from jest.config.js (#16938)",
+    [
+     ".github/workflows/prod-test.yml",
+     "tests/config/install-prettier.js",
+     "tests/config/run-format-test.js",
+     "tests/format/js/babel-plugins/__snapshots__/format.test.js.snap",
+     "tests/format/js/regex/__snapshots__/format.test.js.snap",
+     "tests/integration/run-cli.js"
+    ]
+   ]
+  },
+  {
+   "trigger": ".github/workflows/release-script-test.yml",
+   "companion": ".github/workflows/eslint-rules.yml",
+   "support": 25,
+   "exposed": 31,
+   "gate": [
+    "chore(deps): update actions/setup-node action to v4 (#15539)",
+    [
+     ".github/workflows/_build.yml",
+     ".github/workflows/bundler-friendly.yml",
+     ".github/workflows/check-sizes.yml",
+     ".github/workflows/codeql.yml",
+     ".github/workflows/dev-package-test.yml",
+     ".github/workflows/dev-test.yml",
+     ".github/workflows/lint.yml",
+     ".github/workflows/prevent-file-change.yml",
+     ".github/workflows/prod-test.yml",
+     ".github/workflows/release-script-test.yml"
+    ]
+   ]
+  },
+  {
+   "trigger": ".github/workflows/dev-package-test.yml",
+   "companion": ".github/workflows/lint.yml",
+   "support": 43,
+   "exposed": 58,
+   "gate": [
+    "chore(deps): update actions/setup-node action to v4 (#15539)",
+    [
+     ".github/workflows/_build.yml",
+     ".github/workflows/bundler-friendly.yml",
+     ".github/workflows/check-sizes.yml",
+     ".github/workflows/codeql.yml",
+     ".github/workflows/dev-package-test.yml",
+     ".github/workflows/dev-test.yml",
+     ".github/workflows/eslint-rules.yml",
+     ".github/workflows/prevent-file-change.yml",
+     ".github/workflows/prod-test.yml",
+     ".github/workflows/release-script-test.yml"
+    ]
+   ]
+  },
+  {
+   "trigger": ".github/workflows/codeql.yml",
+   "companion": ".github/workflows/prevent-file-change.yml",
+   "support": 11,
+   "exposed": 12,
+   "gate": [
+    "chore(deps): update actions/setup-node action to v4 (#15539)",
+    [
+     ".github/workflows/_build.yml",
+     ".github/workflows/bundler-friendly.yml",
+     ".github/workflows/check-sizes.yml",
+     ".github/workflows/codeql.yml",
+     ".github/workflows/dev-package-test.yml",
+     ".github/workflows/dev-test.yml",
+     ".github/workflows/eslint-rules.yml",
+     ".github/workflows/lint.yml",
+     ".github/workflows/prod-test.yml",
+     ".github/workflows/release-script-test.yml"
+    ]
+   ]
+  },
+  {
+   "trigger": ".github/workflows/dev-test.yml",
+   "companion": ".github/workflows/prod-test.yml",
+   "support": 78,
+   "exposed": 86,
+   "gate": [
+    "Remove TLA from jest.config.js (#16938)",
+    [
+     ".github/workflows/dev-test.yml",
+     "tests/config/install-prettier.js",
+     "tests/config/run-format-test.js",
+     "tests/format/js/babel-plugins/__snapshots__/format.test.js.snap",
+     "tests/format/js/regex/__snapshots__/format.test.js.snap",
+     "tests/integration/run-cli.js"
+    ]
+   ]
+  },
+  {
+   "trigger": ".github/workflows/eslint-rules.yml",
+   "companion": ".github/workflows/release-script-test.yml",
+   "support": 25,
+   "exposed": 33,
+   "gate": [
+    "chore(deps): update actions/setup-node action to v4 (#15539)",
+    [
+     ".github/workflows/_build.yml",
+     ".github/workflows/bundler-friendly.yml",
+     ".github/workflows/check-sizes.yml",
+     ".github/workflows/codeql.yml",
+     ".github/workflows/dev-package-test.yml",
+     ".github/workflows/dev-test.yml",
+     ".github/workflows/eslint-rules.yml",
+     ".github/workflows/lint.yml",
+     ".github/workflows/prevent-file-change.yml",
+     ".github/workflows/prod-test.yml"
+    ]
+   ]
+  },
+  {
+   "trigger": ".yarn/",
+   "companion": ".yarnrc.yml",
+   "support": 35,
+   "exposed": 36,
+   "gate": [
+    "Update yarn to v4.9.1 (#17357)",
+    [
+     ".yarn/releases/yarn-4.9.0.cjs",
+     ".yarn/releases/yarn-4.9.1.cjs",
+     "package.json",
+     "scripts/release/package.json",
+     "scripts/tools/bundle-test/package.json",
+     "scripts/tools/eslint-plugin-prettier-internal-rules/package.json",
+     "website/package.json"
+    ]
+   ]
+  },
+  {
+   "trigger": ".github/ISSUE_TEMPLATE/integration.md",
+   "companion": "CHANGELOG.md",
+   "support": 77,
+   "exposed": 79,
+   "gate": [
+    "Release 3.5.3",
+    [
+     ".github/ISSUE_TEMPLATE/formatting.md",
+     ".github/ISSUE_TEMPLATE/integration.md",
+     "package.json",
+     "website/versioned_docs/version-stable/browser.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "src/doc-debug.js",
+   "companion": "bin/prettier.js",
+   "support": 9,
+   "exposed": 15,
+   "gate": [
+    "Format prettier with newer prettier (#2431)",
+    [
+     "package.json",
+     "src/doc-debug.js",
+     "src/parser-json.js",
+     "src/printer-postcss.js",
+     "src/printer.js",
+     "website/core/Footer.js",
+     "website/pages/en/index.js",
+     "website/pages/en/users/index.js",
+     "website/static/playground.js",
+     "yarn.lock"
+    ]
+   ]
+  },
+  {
+   "trigger": "website/versioned_docs/version-stable/browser.md",
+   "companion": "docs/browser.md",
+   "support": 54,
+   "exposed": 66,
+   "gate": [
+    "Docs: Add example for module worker (#17126)",
+    [
+     "website/versioned_docs/version-stable/browser.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "tests/integration/__tests__/__snapshots__/schema.js.snap",
+   "companion": "docs/options.md",
+   "support": 6,
+   "exposed": 9,
+   "gate": [
+    "Add `mjml` parser (#17339)",
+    [
+     "changelog_unreleased/api/17339.md",
+     "changelog_unreleased/mjml/.gitkeep",
+     "scripts/generate-changelog.js",
+     "scripts/utils/changelog-categories.js",
+     "scripts/utils/changelog.js",
+     "src/index.d.ts",
+     "src/language-html/languages.evaluate.js",
+     "src/language-html/parser-html.js",
+     "src/main/core-options.evaluate.js",
+     "src/plugins/builtin-plugins-proxy.js",
+     "tests/config/utils/check-parsers.js",
+     "tests/dts/unit/cases/parsers.ts",
+     "tests/format/mjml/mjml/__snapshots__/format.test.js.snap",
+     "tests/format/mjml/mjml/format.test.js",
+     "tests/integration/__tests__/__snapshots__/early-exit.js.snap",
+     "tests/integration/__tests__/__snapshots__/help-options.js.snap",
+     "tests/integration/__tests__/__snapshots__/plugin-options-string.js.snap",
+     "tests/integration/__tests__/__snapshots__/plugin-options.js.snap",
+     "tests/integration/__tests__/__snapshots__/schema.js.snap",
+     "tests/integration/__tests__/__snapshots__/support-info.js.snap",
+     "tests/unit/builtin-plugins.js",
+     "website/playground/codeSamples.mjs",
+     "website/playground/markdown.js",
+     "website/playground/util.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "docs/assets/webstorm/",
+   "companion": "docs/webstorm.md",
+   "support": 5,
+   "exposed": 6,
+   "gate": [
+    "Updated Using prettier in WebStorm article. (#11909)",
+    [
+     "docs/assets/webstorm/external-tool-prettier.png",
+     "docs/assets/webstorm/prettier-settings.png"
+    ]
+   ]
+  },
+  {
+   "trigger": "tests/range/__snapshots__/jsfmt.spec.js.snap",
+   "companion": "index.js",
+   "support": 6,
+   "exposed": 8,
+   "gate": [
+    "Split source elements relative to their language. (#3069)",
+    [
+     "tests/range/__snapshots__/jsfmt.spec.js.snap",
+     "tests/range/object-expression.js",
+     "tests/range/object-expression2.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "scripts/install-prettier.js",
+   "companion": "jest.config.js",
+   "support": 5,
+   "exposed": 5,
+   "gate": [
+    "Refactor `installPrettier` (#11476)",
+    [
+     "scripts/install-prettier.js",
+     "tests/config/install-prettier.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "scripts/release/yarn.lock",
+   "companion": "scripts/release/package.json",
+   "support": 101,
+   "exposed": 104,
+   "gate": [
+    "Replace `execa` with `nano-spawn` in release script (#17129)",
+    [
+     "scripts/release/steps/install-dependencies.js",
+     "scripts/release/steps/publish-to-npm.js",
+     "scripts/release/steps/update-changelog.js",
+     "scripts/release/utils.js",
+     "scripts/release/yarn.lock"
+    ]
+   ]
+  },
+  {
+   "trigger": "scripts/release/steps/push-to-git.js",
+   "companion": "scripts/release/release.js",
+   "support": 5,
+   "exposed": 7,
+   "gate": [
+    "Refactor/Fix release script (#13619)",
+    [
+     ".eslintignore",
+     ".gitignore",
+     ".prettierignore",
+     "package.json",
+     "scripts/release/README.md",
+     "scripts/release/run.js",
+     "scripts/release/steps/generate-bundles.js",
+     "scripts/release/steps/index.js",
+     "scripts/release/steps/install-dependencies.js",
+     "scripts/release/steps/lint-files.js",
+     "scripts/release/steps/post-publish-steps.js",
+     "scripts/release/steps/publish-to-npm.js",
+     "scripts/release/steps/push-to-git.js",
+     "scripts/release/steps/run-tests.js",
+     "scripts/release/steps/show-instructions-after-npm-publish.js",
+     "scripts/release/steps/update-changelog.js",
+     "scripts/release/steps/update-dependents-count.js",
+     "scripts/release/steps/update-version.js",
+     "scripts/release/steps/validate-new-version.js",
+     "scripts/release/steps/wait-for-bot-release.js",
+     "scripts/release/tests/validate-new-version.test.js",
+     "scripts/release/utils.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "scripts/release/steps/index.js",
+   "companion": "scripts/release/run.js",
+   "support": 6,
+   "exposed": 6,
+   "gate": [
+    "Add `mergeBlogPost` step to release script (#17199)",
+    [
+     "scripts/release/steps/index.js",
+     "scripts/release/steps/merge-blog-post.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "scripts/release/steps/check-git-status.js",
+   "companion": "scripts/release/steps/bump-prettier.js",
+   "support": 6,
+   "exposed": 8,
+   "gate": [
+    "Add `--next` flag to release script (#15816)",
+    [
+     "scripts/release/README.md",
+     "scripts/release/parse-arguments.js",
+     "scripts/release/steps/check-git-status.js",
+     "scripts/release/steps/post-publish-steps.js",
+     "scripts/release/steps/show-instructions-after-npm-publish.js",
+     "scripts/release/steps/update-changelog.js",
+     "scripts/release/steps/update-dependents-count.js",
+     "scripts/release/steps/update-version.js",
+     "scripts/release/steps/validate-new-version.js",
+     "scripts/release/steps/wait-for-bot-release.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "scripts/release/steps/install-dependencies.js",
+   "companion": "scripts/release/steps/check-git-status.js",
+   "support": 6,
+   "exposed": 9,
+   "gate": [
+    "Enable `import/no-anonymous-default-export` (#11478)",
+    [
+     ".eslintrc.js",
+     "scripts/build/config.mjs",
+     "scripts/build/rollup-plugins/evaluate.mjs",
+     "scripts/build/rollup-plugins/executable.mjs",
+     "scripts/build/rollup-plugins/replace-module.mjs",
+     "scripts/build/shims/fs.mjs",
+     "scripts/build/shims/os.mjs",
+     "scripts/build/shims/tty.mjs",
+     "scripts/release/steps/bump-prettier.js",
+     "scripts/release/steps/generate-bundles.js",
+     "scripts/release/steps/install-dependencies.js",
+     "scripts/release/steps/post-publish-steps.js",
+     "scripts/release/steps/publish-to-npm.js",
+     "scripts/release/steps/push-to-git.js",
+     "scripts/release/steps/run-tests.js",
+     "scripts/release/steps/update-changelog.js",
+     "scripts/release/steps/update-dependents-count.js",
+     "scripts/release/steps/update-version.js",
+     "scripts/release/steps/validate-new-version.js",
+     "website/playground/BottomBar.js",
+     "website/playground/EditorState.js",
+     "website/playground/VersionLink.js",
+     "website/playground/WorkerApi.js",
+     "website/playground/codeSamples.js",
+     "website/playground/sidebar/SidebarOptions.js",
+     "website/playground/sidebar/options.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "scripts/release/steps/validate-new-version.js",
+   "companion": "scripts/release/steps/generate-bundles.js",
+   "support": 6,
+   "exposed": 9,
+   "gate": [
+    "Replace `chalk` with `node-style-text` in release script (#16984)",
+    [
+     "scripts/release/package.json",
+     "scripts/release/steps/post-publish-steps.js",
+     "scripts/release/steps/show-instructions-after-npm-publish.js",
+     "scripts/release/steps/update-changelog.js",
+     "scripts/release/steps/update-dependents-count.js",
+     "scripts/release/steps/validate-new-version.js",
+     "scripts/release/steps/wait-for-bot-release.js",
+     "scripts/release/tests/validate-new-version.test.js",
+     "scripts/release/utils.js",
+     "scripts/release/yarn.lock"
+    ]
+   ]
+  },
+  {
+   "trigger": "scripts/release/run.js",
+   "companion": "scripts/release/steps/index.js",
+   "support": 6,
+   "exposed": 9,
+   "gate": [
+    "Add `mergeBlogPost` step to release script (#17199)",
+    [
+     "scripts/release/run.js",
+     "scripts/release/steps/merge-blog-post.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "scripts/release/steps/push-to-git.js",
+   "companion": "scripts/release/steps/install-dependencies.js",
+   "support": 6,
+   "exposed": 7,
+   "gate": [
+    "Refactor/Fix release script (#13619)",
+    [
+     ".eslintignore",
+     ".gitignore",
+     ".prettierignore",
+     "package.json",
+     "scripts/release/README.md",
+     "scripts/release/release.js",
+     "scripts/release/run.js",
+     "scripts/release/steps/generate-bundles.js",
+     "scripts/release/steps/index.js",
+     "scripts/release/steps/lint-files.js",
+     "scripts/release/steps/post-publish-steps.js",
+     "scripts/release/steps/publish-to-npm.js",
+     "scripts/release/steps/push-to-git.js",
+     "scripts/release/steps/run-tests.js",
+     "scripts/release/steps/show-instructions-after-npm-publish.js",
+     "scripts/release/steps/update-changelog.js",
+     "scripts/release/steps/update-dependents-count.js",
+     "scripts/release/steps/update-version.js",
+     "scripts/release/steps/validate-new-version.js",
+     "scripts/release/steps/wait-for-bot-release.js",
+     "scripts/release/tests/validate-new-version.test.js",
+     "scripts/release/utils.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "scripts/release/steps/install-dependencies.js",
+   "companion": "scripts/release/steps/post-publish-steps.js",
+   "support": 7,
+   "exposed": 9,
+   "gate": [
+    "Refactor/Fix release script (#13619)",
+    [
+     ".eslintignore",
+     ".gitignore",
+     ".prettierignore",
+     "package.json",
+     "scripts/release/README.md",
+     "scripts/release/release.js",
+     "scripts/release/run.js",
+     "scripts/release/steps/generate-bundles.js",
+     "scripts/release/steps/index.js",
+     "scripts/release/steps/install-dependencies.js",
+     "scripts/release/steps/lint-files.js",
+     "scripts/release/steps/publish-to-npm.js",
+     "scripts/release/steps/push-to-git.js",
+     "scripts/release/steps/run-tests.js",
+     "scripts/release/steps/show-instructions-after-npm-publish.js",
+     "scripts/release/steps/update-changelog.js",
+     "scripts/release/steps/update-dependents-count.js",
+     "scripts/release/steps/update-version.js",
+     "scripts/release/steps/validate-new-version.js",
+     "scripts/release/steps/wait-for-bot-release.js",
+     "scripts/release/tests/validate-new-version.test.js",
+     "scripts/release/utils.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "scripts/release/steps/install-dependencies.js",
+   "companion": "scripts/release/steps/publish-to-npm.js",
+   "support": 7,
+   "exposed": 9,
+   "gate": [
+    "Replace `execa` with `nano-spawn` in release script (#17129)",
+    [
+     "scripts/release/package.json",
+     "scripts/release/steps/install-dependencies.js",
+     "scripts/release/steps/update-changelog.js",
+     "scripts/release/utils.js",
+     "scripts/release/yarn.lock"
+    ]
+   ]
+  },
+  {
+   "trigger": "scripts/release/steps/install-dependencies.js",
+   "companion": "scripts/release/steps/push-to-git.js",
+   "support": 6,
+   "exposed": 9,
+   "gate": [
+    "Refactor/Fix release script (#13619)",
+    [
+     ".eslintignore",
+     ".gitignore",
+     ".prettierignore",
+     "package.json",
+     "scripts/release/README.md",
+     "scripts/release/release.js",
+     "scripts/release/run.js",
+     "scripts/release/steps/generate-bundles.js",
+     "scripts/release/steps/index.js",
+     "scripts/release/steps/install-dependencies.js",
+     "scripts/release/steps/lint-files.js",
+     "scripts/release/steps/post-publish-steps.js",
+     "scripts/release/steps/publish-to-npm.js",
+     "scripts/release/steps/run-tests.js",
+     "scripts/release/steps/show-instructions-after-npm-publish.js",
+     "scripts/release/steps/update-changelog.js",
+     "scripts/release/steps/update-dependents-count.js",
+     "scripts/release/steps/update-version.js",
+     "scripts/release/steps/validate-new-version.js",
+     "scripts/release/steps/wait-for-bot-release.js",
+     "scripts/release/tests/validate-new-version.test.js",
+     "scripts/release/utils.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "scripts/release/steps/wait-for-bot-release.js",
+   "companion": "scripts/release/steps/show-instructions-after-npm-publish.js",
+   "support": 5,
+   "exposed": 5,
+   "gate": [
+    "Replace `chalk` with `node-style-text` in release script (#16984)",
+    [
+     "scripts/release/package.json",
+     "scripts/release/steps/generate-bundles.js",
+     "scripts/release/steps/post-publish-steps.js",
+     "scripts/release/steps/update-changelog.js",
+     "scripts/release/steps/update-dependents-count.js",
+     "scripts/release/steps/validate-new-version.js",
+     "scripts/release/steps/wait-for-bot-release.js",
+     "scripts/release/tests/validate-new-version.test.js",
+     "scripts/release/utils.js",
+     "scripts/release/yarn.lock"
+    ]
+   ]
+  },
+  {
+   "trigger": "scripts/release/steps/publish-to-npm.js",
+   "companion": "scripts/release/steps/update-changelog.js",
+   "support": 9,
+   "exposed": 15,
+   "gate": [
+    "Replace `execa` with `nano-spawn` in release script (#17129)",
+    [
+     "scripts/release/package.json",
+     "scripts/release/steps/install-dependencies.js",
+     "scripts/release/steps/publish-to-npm.js",
+     "scripts/release/utils.js",
+     "scripts/release/yarn.lock"
+    ]
+   ]
+  },
+  {
+   "trigger": "scripts/release/steps/push-to-git.js",
+   "companion": "scripts/release/steps/update-version.js",
+   "support": 6,
+   "exposed": 7,
+   "gate": [
+    "Refactor/Fix release script (#13619)",
+    [
+     ".eslintignore",
+     ".gitignore",
+     ".prettierignore",
+     "package.json",
+     "scripts/release/README.md",
+     "scripts/release/release.js",
+     "scripts/release/run.js",
+     "scripts/release/steps/generate-bundles.js",
+     "scripts/release/steps/index.js",
+     "scripts/release/steps/install-dependencies.js",
+     "scripts/release/steps/lint-files.js",
+     "scripts/release/steps/post-publish-steps.js",
+     "scripts/release/steps/publish-to-npm.js",
+     "scripts/release/steps/push-to-git.js",
+     "scripts/release/steps/run-tests.js",
+     "scripts/release/steps/show-instructions-after-npm-publish.js",
+     "scripts/release/steps/update-changelog.js",
+     "scripts/release/steps/update-dependents-count.js",
+     "scripts/release/steps/validate-new-version.js",
+     "scripts/release/steps/wait-for-bot-release.js",
+     "scripts/release/tests/validate-new-version.test.js",
+     "scripts/release/utils.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "scripts/release/steps/check-git-status.js",
+   "companion": "scripts/release/steps/validate-new-version.js",
+   "support": 5,
+   "exposed": 8,
+   "gate": [
+    "Add `--next` flag to release script (#15816)",
+    [
+     "scripts/release/README.md",
+     "scripts/release/parse-arguments.js",
+     "scripts/release/steps/bump-prettier.js",
+     "scripts/release/steps/check-git-status.js",
+     "scripts/release/steps/post-publish-steps.js",
+     "scripts/release/steps/show-instructions-after-npm-publish.js",
+     "scripts/release/steps/update-changelog.js",
+     "scripts/release/steps/update-dependents-count.js",
+     "scripts/release/steps/update-version.js",
+     "scripts/release/steps/wait-for-bot-release.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "scripts/release/steps/show-instructions-after-npm-publish.js",
+   "companion": "scripts/release/steps/wait-for-bot-release.js",
+   "support": 5,
+   "exposed": 5,
+   "gate": [
+    "Replace `chalk` with `node-style-text` in release script (#16984)",
+    [
+     "scripts/release/package.json",
+     "scripts/release/steps/generate-bundles.js",
+     "scripts/release/steps/post-publish-steps.js",
+     "scripts/release/steps/show-instructions-after-npm-publish.js",
+     "scripts/release/steps/update-changelog.js",
+     "scripts/release/steps/update-dependents-count.js",
+     "scripts/release/steps/validate-new-version.js",
+     "scripts/release/tests/validate-new-version.test.js",
+     "scripts/release/utils.js",
+     "scripts/release/yarn.lock"
+    ]
+   ]
+  },
+  {
+   "trigger": "scripts/release/steps/install-dependencies.js",
+   "companion": "scripts/release/utils.js",
+   "support": 8,
+   "exposed": 9,
+   "gate": [
+    "Replace `execa` with `nano-spawn` in release script (#17129)",
+    [
+     "scripts/release/package.json",
+     "scripts/release/steps/install-dependencies.js",
+     "scripts/release/steps/publish-to-npm.js",
+     "scripts/release/steps/update-changelog.js",
+     "scripts/release/yarn.lock"
+    ]
+   ]
+  },
+  {
+   "trigger": "scripts/release/package.json",
+   "companion": "scripts/release/yarn.lock",
+   "support": 101,
+   "exposed": 120,
+   "gate": [
+    "Replace `execa` with `nano-spawn` in release script (#17129)",
+    [
+     "scripts/release/package.json",
+     "scripts/release/steps/install-dependencies.js",
+     "scripts/release/steps/publish-to-npm.js",
+     "scripts/release/steps/update-changelog.js",
+     "scripts/release/utils.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "scripts/tools/bundle-test/yarn.lock",
+   "companion": "scripts/tools/bundle-test/package.json",
+   "support": 32,
+   "exposed": 34,
+   "gate": [
+    "chore(deps): update dependency webpack to v5.98.0 (#17118)",
+    [
+     "scripts/tools/bundle-test/yarn.lock"
+    ]
+   ]
+  },
+  {
+   "trigger": "scripts/tools/bundle-test/package.json",
+   "companion": "scripts/tools/bundle-test/yarn.lock",
+   "support": 32,
+   "exposed": 51,
+   "gate": [
+    "chore(deps): update dependency webpack to v5.98.0 (#17118)",
+    [
+     "scripts/tools/bundle-test/package.json"
+    ]
+   ]
+  },
+  {
+   "trigger": "scripts/tools/eslint-plugin-prettier-internal-rules/test.js",
+   "companion": "scripts/tools/eslint-plugin-prettier-internal-rules/index.js",
+   "support": 18,
+   "exposed": 28,
+   "gate": [
+    "Migrate internal ESLint rules to ESM (#17123)",
+    [
+     "eslint.config.js",
+     "scripts/tools/eslint-plugin-prettier-internal-rules/await-cli-tests.js",
+     "scripts/tools/eslint-plugin-prettier-internal-rules/better-parent-property-check-in-needs-parens.js",
+     "scripts/tools/eslint-plugin-prettier-internal-rules/directly-loc-start-end.js",
+     "scripts/tools/eslint-plugin-prettier-internal-rules/flat-ast-path-call.js",
+     "scripts/tools/eslint-plugin-prettier-internal-rules/jsx-identifier-case.js",
+     "scripts/tools/eslint-plugin-prettier-internal-rules/massage-ast-parameter-names.js",
+     "scripts/tools/eslint-plugin-prettier-internal-rules/no-conflicting-comment-check-flags.js",
+     "scripts/tools/eslint-plugin-prettier-internal-rules/no-doc-public-import.js",
+     "scripts/tools/eslint-plugin-prettier-internal-rules/no-empty-flat-contents-for-if-break.js",
+     "scripts/tools/eslint-plugin-prettier-internal-rules/no-identifier-n.js",
+     "scripts/tools/eslint-plugin-prettier-internal-rules/no-legacy-format-test.js",
+     "scripts/tools/eslint-plugin-prettier-internal-rules/no-node-comments.js",
+     "scripts/tools/eslint-plugin-prettier-internal-rules/no-unnecessary-ast-path-call.js",
+     "scripts/tools/eslint-plugin-prettier-internal-rules/package.json",
+     "scripts/tools/eslint-plugin-prettier-internal-rules/prefer-ast-path-each.js",
+     "scripts/tools/eslint-plugin-prettier-internal-rules/prefer-ast-path-getters.js",
+     "scripts/tools/eslint-plugin-prettier-internal-rules/prefer-create-type-check-function.js",
+     "scripts/tools/eslint-plugin-prettier-internal-rules/prefer-fs-promises-submodule.js",
+     "scripts/tools/eslint-plugin-prettier-internal-rules/prefer-indent-if-break.js",
+     "scripts/tools/eslint-plugin-prettier-internal-rules/prefer-is-non-empty-array.js",
+     "scripts/tools/eslint-plugin-prettier-internal-rules/test.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "scripts/tools/eslint-plugin-prettier-internal-rules/index.js",
+   "companion": "scripts/tools/eslint-plugin-prettier-internal-rules/test.js",
+   "support": 18,
+   "exposed": 26,
+   "gate": [
+    "Migrate internal ESLint rules to ESM (#17123)",
+    [
+     "eslint.config.js",
+     "scripts/tools/eslint-plugin-prettier-internal-rules/await-cli-tests.js",
+     "scripts/tools/eslint-plugin-prettier-internal-rules/better-parent-property-check-in-needs-parens.js",
+     "scripts/tools/eslint-plugin-prettier-internal-rules/directly-loc-start-end.js",
+     "scripts/tools/eslint-plugin-prettier-internal-rules/flat-ast-path-call.js",
+     "scripts/tools/eslint-plugin-prettier-internal-rules/index.js",
+     "scripts/tools/eslint-plugin-prettier-internal-rules/jsx-identifier-case.js",
+     "scripts/tools/eslint-plugin-prettier-internal-rules/massage-ast-parameter-names.js",
+     "scripts/tools/eslint-plugin-prettier-internal-rules/no-conflicting-comment-check-flags.js",
+     "scripts/tools/eslint-plugin-prettier-internal-rules/no-doc-public-import.js",
+     "scripts/tools/eslint-plugin-prettier-internal-rules/no-empty-flat-contents-for-if-break.js",
+     "scripts/tools/eslint-plugin-prettier-internal-rules/no-identifier-n.js",
+     "scripts/tools/eslint-plugin-prettier-internal-rules/no-legacy-format-test.js",
+     "scripts/tools/eslint-plugin-prettier-internal-rules/no-node-comments.js",
+     "scripts/tools/eslint-plugin-prettier-internal-rules/no-unnecessary-ast-path-call.js",
+     "scripts/tools/eslint-plugin-prettier-internal-rules/package.json",
+     "scripts/tools/eslint-plugin-prettier-internal-rules/prefer-ast-path-each.js",
+     "scripts/tools/eslint-plugin-prettier-internal-rules/prefer-ast-path-getters.js",
+     "scripts/tools/eslint-plugin-prettier-internal-rules/prefer-create-type-check-function.js",
+     "scripts/tools/eslint-plugin-prettier-internal-rules/prefer-fs-promises-submodule.js",
+     "scripts/tools/eslint-plugin-prettier-internal-rules/prefer-indent-if-break.js",
+     "scripts/tools/eslint-plugin-prettier-internal-rules/prefer-is-non-empty-array.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "tests/integration/__tests__/help-options.js",
+   "companion": "src/cli/context.js",
+   "support": 5,
+   "exposed": 5,
+   "gate": [
+    "Skip plugin loading when parsing `loglevel`, `plugins`, `pluginSearchDirs` (#12804)",
+    [
+     "src/cli/index.js",
+     "src/cli/options/get-context-options.js",
+     "src/cli/options/parse-cli-arguments.js",
+     "src/cli/prettier-internal.js",
+     "src/index.js",
+     "tests/integration/__tests__/help-options.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "src/cli/find-config-path.js",
+   "companion": "src/cli/file-info.js",
+   "support": 5,
+   "exposed": 5,
+   "gate": [
+    "Use named export instead of default export (#12740)",
+    [
+     ".eslintrc.cjs",
+     "changelog_unreleased/api/12740.md",
+     "docs/browser.md",
+     "index.js",
+     "scripts/build-website.mjs",
+     "scripts/build/config.mjs",
+     "scripts/generate-schema.mjs",
+     "src/cli/find-config-path.js",
+     "src/cli/format.js",
+     "src/cli/index.js",
+     "src/cli/options/get-context-options.js",
+     "src/cli/options/get-options-for-file.js",
+     "src/cli/prettier-internal.js",
+     "src/cli/utils.js",
+     "src/common/util.js",
+     "src/index.js",
+     "src/standalone.js",
+     "standalone.js",
+     "tests/config/get-prettier.js",
+     "tests/format/misc/empty/jsfmt.spec.js",
+     "tests/integration/__tests__/bundle.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "src/cli/file-info.js",
+   "companion": "src/cli/find-config-path.js",
+   "support": 5,
+   "exposed": 8,
+   "gate": [
+    "Use named export instead of default export (#12740)",
+    [
+     ".eslintrc.cjs",
+     "changelog_unreleased/api/12740.md",
+     "docs/browser.md",
+     "index.js",
+     "scripts/build-website.mjs",
+     "scripts/build/config.mjs",
+     "scripts/generate-schema.mjs",
+     "src/cli/file-info.js",
+     "src/cli/format.js",
+     "src/cli/index.js",
+     "src/cli/options/get-context-options.js",
+     "src/cli/options/get-options-for-file.js",
+     "src/cli/prettier-internal.js",
+     "src/cli/utils.js",
+     "src/common/util.js",
+     "src/index.js",
+     "src/standalone.js",
+     "standalone.js",
+     "tests/config/get-prettier.js",
+     "tests/format/misc/empty/jsfmt.spec.js",
+     "tests/integration/__tests__/bundle.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "src/cli/logger.js",
+   "companion": "src/cli/format.js",
+   "support": 8,
+   "exposed": 13,
+   "gate": [
+    "Refactor mockable functionalities (#17392)",
+    [
+     "src/cli/index.js",
+     "src/cli/is-tty.js",
+     "src/cli/logger.js",
+     "src/cli/mockable.js",
+     "src/cli/prettier-internal.js",
+     "src/cli/utilities/clear-stream-text.js",
+     "src/common/mockable.js",
+     "src/index.js",
+     "src/utils/create-mockable.js",
+     "tests/integration/__tests__/__snapshots__/line-after-filepath-with-errors.js.snap",
+     "tests/integration/__tests__/__snapshots__/piped-output.js.snap",
+     "tests/integration/__tests__/__snapshots__/print-code.js.snap",
+     "tests/integration/__tests__/cli.js",
+     "tests/integration/__tests__/mockable.js",
+     "tests/integration/cli-worker.js",
+     "tests/integration/env.js",
+     "tests/integration/run-cli.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "src/cli/context.js",
+   "companion": "src/cli/index.js",
+   "support": 11,
+   "exposed": 18,
+   "gate": [
+    "Skip plugin loading when parsing `loglevel`, `plugins`, `pluginSearchDirs` (#12804)",
+    [
+     "src/cli/context.js",
+     "src/cli/options/get-context-options.js",
+     "src/cli/options/parse-cli-arguments.js",
+     "src/cli/prettier-internal.js",
+     "src/index.js",
+     "tests/integration/__tests__/help-options.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "tests/integration/__tests__/help-options.js",
+   "companion": "src/cli/options/get-context-options.js",
+   "support": 5,
+   "exposed": 5,
+   "gate": [
+    "Skip plugin loading when parsing `loglevel`, `plugins`, `pluginSearchDirs` (#12804)",
+    [
+     "src/cli/context.js",
+     "src/cli/index.js",
+     "src/cli/options/parse-cli-arguments.js",
+     "src/cli/prettier-internal.js",
+     "src/index.js",
+     "tests/integration/__tests__/help-options.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "src/cli/options/parse-cli-arguments.js",
+   "companion": "src/cli/options/get-options-for-file.js",
+   "support": 9,
+   "exposed": 14,
+   "gate": [
+    "Load plugins asynchronously (#12790)",
+    [
+     "changelog_unreleased/api/12574.md",
+     "docs/api.md",
+     "src/cli/context.js",
+     "src/cli/index.js",
+     "src/cli/options/get-context-options.js",
+     "src/cli/options/parse-cli-arguments.js",
+     "src/common/load-plugins.js",
+     "src/index.js",
+     "src/standalone.js",
+     "tests/format/misc/empty/jsfmt.spec.js",
+     "tests/integration/__tests__/debug-api.js",
+     "tests/integration/__tests__/format-ast.js",
+     "tests/integration/__tests__/help-options.js",
+     "tests/integration/__tests__/schema.js",
+     "tests/integration/__tests__/support-info.js",
+     "tests/integration/run-prettier.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "src/cli/options/get-options-for-file.js",
+   "companion": "src/cli/options/parse-cli-arguments.js",
+   "support": 9,
+   "exposed": 15,
+   "gate": [
+    "Load plugins asynchronously (#12790)",
+    [
+     "changelog_unreleased/api/12574.md",
+     "docs/api.md",
+     "src/cli/context.js",
+     "src/cli/index.js",
+     "src/cli/options/get-context-options.js",
+     "src/cli/options/get-options-for-file.js",
+     "src/common/load-plugins.js",
+     "src/index.js",
+     "src/standalone.js",
+     "tests/format/misc/empty/jsfmt.spec.js",
+     "tests/integration/__tests__/debug-api.js",
+     "tests/integration/__tests__/format-ast.js",
+     "tests/integration/__tests__/help-options.js",
+     "tests/integration/__tests__/schema.js",
+     "tests/integration/__tests__/support-info.js",
+     "tests/integration/run-prettier.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "src/common/create-ignorer.js",
+   "companion": "src/common/get-file-info.js",
+   "support": 7,
+   "exposed": 9,
+   "gate": [
+    "Refactor ignore check (#14324)",
+    [
+     "src/cli/expand-patterns.js",
+     "src/cli/format.js",
+     "src/cli/prettier-internal.js",
+     "src/common/create-ignorer.js",
+     "src/index.js",
+     "src/utils/ignore.js",
+     "src/utils/read-file.js",
+     "tests/integration/__tests__/__snapshots__/invalid-ignore.js.snap"
+    ]
+   ]
+  },
+  {
+   "trigger": "src/config/resolve-config-editorconfig.js",
+   "companion": "src/config/resolve-config.js",
+   "support": 6,
+   "exposed": 10,
+   "gate": [
+    "Refactor `resolveConfig` (#13109)",
+    [
+     "src/config/get-prettier-config-explorer.js",
+     "src/config/resolve-config-editorconfig.js",
+     "src/config/resolve-editorconfig.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "tests/dts/unit/cases/",
+   "companion": "src/index.d.ts",
+   "support": 8,
+   "exposed": 11,
+   "gate": [
+    "Add `mjml` parser (#17339)",
+    [
+     "changelog_unreleased/api/17339.md",
+     "changelog_unreleased/mjml/.gitkeep",
+     "docs/options.md",
+     "scripts/generate-changelog.js",
+     "scripts/utils/changelog-categories.js",
+     "scripts/utils/changelog.js",
+     "src/language-html/languages.evaluate.js",
+     "src/language-html/parser-html.js",
+     "src/main/core-options.evaluate.js",
+     "src/plugins/builtin-plugins-proxy.js",
+     "tests/config/utils/check-parsers.js",
+     "tests/dts/unit/cases/parsers.ts",
+     "tests/format/mjml/mjml/__snapshots__/format.test.js.snap",
+     "tests/format/mjml/mjml/format.test.js",
+     "tests/integration/__tests__/__snapshots__/early-exit.js.snap",
+     "tests/integration/__tests__/__snapshots__/help-options.js.snap",
+     "tests/integration/__tests__/__snapshots__/plugin-options-string.js.snap",
+     "tests/integration/__tests__/__snapshots__/plugin-options.js.snap",
+     "tests/integration/__tests__/__snapshots__/schema.js.snap",
+     "tests/integration/__tests__/__snapshots__/support-info.js.snap",
+     "tests/unit/builtin-plugins.js",
+     "website/playground/codeSamples.mjs",
+     "website/playground/markdown.js",
+     "website/playground/util.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "src/standalone.js",
+   "companion": "src/index.js",
+   "support": 17,
+   "exposed": 22,
+   "gate": [
+    "Migrated version.evaluate.cjs to ES Module (#17347)",
+    [
+     "jest.config.js",
+     "scripts/build/esbuild-plugins/evaluate.js",
+     "src/index.cjs",
+     "src/main/version.evaluate.cjs",
+     "src/main/version.evaluate.js",
+     "src/standalone.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "src/language-graphql/index.js",
+   "companion": "src/language-css/index.js",
+   "support": 14,
+   "exposed": 15,
+   "gate": [
+    "Fix bultin plugins, keep public plugins sync (#14756)",
+    [
+     "changelog_unreleased/api/13268.md",
+     "package.json",
+     "scripts/benchmark/bench.js",
+     "src/index.d.ts",
+     "src/language-graphql/index.js",
+     "src/language-handlebars/index.js",
+     "src/language-html/index.js",
+     "src/language-js/traverse/visitor-keys.evaluate.js",
+     "src/language-markdown/index.js",
+     "src/language-yaml/index.js",
+     "src/main/normalize-format-options.js",
+     "src/main/parser-and-printer.js",
+     "src/main/plugins/load-builtin-plugins.js",
+     "src/plugins/acorn.js",
+     "src/plugins/angular.js",
+     "src/plugins/babel.js",
+     "src/plugins/builtin-plugins-proxy.js",
+     "src/plugins/flow.js",
+     "src/plugins/meriyah.js",
+     "src/plugins/typescript.js",
+     "src/utils/create-parsers.js",
+     "yarn.lock"
+    ]
+   ]
+  },
+  {
+   "trigger": "tests/css_less/__snapshots__/jsfmt.spec.js.snap",
+   "companion": "src/language-css/parser-postcss.js",
+   "support": 9,
+   "exposed": 12,
+   "gate": [
+    "Less: parser `:extend` as selector (#8178)",
+    [
+     "changelog_unreleased/less/pr-8178.md",
+     "src/language-css/printer-postcss.js",
+     "tests/css_less/__snapshots__/jsfmt.spec.js.snap",
+     "tests/css_less/less.less"
+    ]
+   ]
+  },
+  {
+   "trigger": "src/language-css/utils.js",
+   "companion": "src/language-css/printer-postcss.js",
+   "support": 22,
+   "exposed": 30,
+   "gate": [
+    "Reduce bundle size of  `parser-postcss.js` (#12204)",
+    [
+     "src/language-css/loc.js",
+     "src/language-css/parser-postcss.js",
+     "src/language-css/utils.js",
+     "src/language-css/utils/has-SCSS-interpolation.js",
+     "src/language-css/utils/has-string-or-function.js",
+     "src/language-css/utils/index.js",
+     "src/language-css/utils/is-SCSS-nested-property-node.js",
+     "src/language-css/utils/is-SCSS-variable.js",
+     "src/language-css/utils/is-less-parser.js",
+     "src/language-css/utils/is-module-rule-name.js",
+     "src/language-css/utils/is-scss.js",
+     "src/language-css/utils/stringify-node.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "src/language-css/index.js",
+   "companion": "src/language-graphql/index.js",
+   "support": 14,
+   "exposed": 17,
+   "gate": [
+    "Fix bultin plugins, keep public plugins sync (#14756)",
+    [
+     "changelog_unreleased/api/13268.md",
+     "package.json",
+     "scripts/benchmark/bench.js",
+     "src/index.d.ts",
+     "src/language-css/index.js",
+     "src/language-handlebars/index.js",
+     "src/language-html/index.js",
+     "src/language-js/traverse/visitor-keys.evaluate.js",
+     "src/language-markdown/index.js",
+     "src/language-yaml/index.js",
+     "src/main/normalize-format-options.js",
+     "src/main/parser-and-printer.js",
+     "src/main/plugins/load-builtin-plugins.js",
+     "src/plugins/acorn.js",
+     "src/plugins/angular.js",
+     "src/plugins/babel.js",
+     "src/plugins/builtin-plugins-proxy.js",
+     "src/plugins/flow.js",
+     "src/plugins/meriyah.js",
+     "src/plugins/typescript.js",
+     "src/utils/create-parsers.js",
+     "yarn.lock"
+    ]
+   ]
+  },
+  {
+   "trigger": "src/language-js/parse/angular.js",
+   "companion": "src/language-graphql/parser-graphql.js",
+   "support": 5,
+   "exposed": 7,
+   "gate": [
+    "Fix builtin plugins (#14502)",
+    [
+     "scripts/build/build-types.js",
+     "src/language-css/parser-postcss.js",
+     "src/language-handlebars/parser-glimmer.js",
+     "src/language-html/parser-html.js",
+     "src/language-js/parse/acorn-and-espree.js",
+     "src/language-js/parse/angular.js",
+     "src/language-js/parse/babel.js",
+     "src/language-js/parse/flow.js",
+     "src/language-js/parse/meriyah.js",
+     "src/language-js/parse/typescript.js",
+     "src/language-markdown/parser-markdown.js",
+     "src/language-yaml/parser-yaml.js",
+     "src/utils/create-parsers.js",
+     "tests/dts/unit/cases/parsers.ts",
+     "tests/integration/__tests__/plugin-parsers.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "tests/format/graphql/",
+   "companion": "src/language-graphql/printer-graphql.js",
+   "support": 6,
+   "exposed": 6,
+   "gate": [
+    "Improve GraphQL union types formatting (#15870)",
+    [
+     "changelog_unreleased/graphql/15870.md",
+     "tests/format/graphql/union-types/__snapshots__/jsfmt.spec.js.snap",
+     "tests/format/graphql/union-types/union_types.graphql"
+    ]
+   ]
+  },
+  {
+   "trigger": "src/language-html/index.js",
+   "companion": "src/language-handlebars/index.js",
+   "support": 14,
+   "exposed": 16,
+   "gate": [
+    "Fix bultin plugins, keep public plugins sync (#14756)",
+    [
+     "changelog_unreleased/api/13268.md",
+     "package.json",
+     "scripts/benchmark/bench.js",
+     "src/index.d.ts",
+     "src/language-css/index.js",
+     "src/language-graphql/index.js",
+     "src/language-html/index.js",
+     "src/language-js/traverse/visitor-keys.evaluate.js",
+     "src/language-markdown/index.js",
+     "src/language-yaml/index.js",
+     "src/main/normalize-format-options.js",
+     "src/main/parser-and-printer.js",
+     "src/main/plugins/load-builtin-plugins.js",
+     "src/plugins/acorn.js",
+     "src/plugins/angular.js",
+     "src/plugins/babel.js",
+     "src/plugins/builtin-plugins-proxy.js",
+     "src/plugins/flow.js",
+     "src/plugins/meriyah.js",
+     "src/plugins/typescript.js",
+     "src/utils/create-parsers.js",
+     "yarn.lock"
+    ]
+   ]
+  },
+  {
+   "trigger": "src/language-js/parse/angular.js",
+   "companion": "src/language-handlebars/parser-glimmer.js",
+   "support": 5,
+   "exposed": 7,
+   "gate": [
+    "Fix builtin plugins (#14502)",
+    [
+     "scripts/build/build-types.js",
+     "src/language-css/parser-postcss.js",
+     "src/language-graphql/parser-graphql.js",
+     "src/language-html/parser-html.js",
+     "src/language-js/parse/acorn-and-espree.js",
+     "src/language-js/parse/angular.js",
+     "src/language-js/parse/babel.js",
+     "src/language-js/parse/flow.js",
+     "src/language-js/parse/meriyah.js",
+     "src/language-js/parse/typescript.js",
+     "src/language-markdown/parser-markdown.js",
+     "src/language-yaml/parser-yaml.js",
+     "src/utils/create-parsers.js",
+     "tests/dts/unit/cases/parsers.ts",
+     "tests/integration/__tests__/plugin-parsers.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "tests/handlebars/",
+   "companion": "src/language-handlebars/printer-glimmer.js",
+   "support": 13,
+   "exposed": 18,
+   "gate": [
+    "Ember / Handlebars: Do not break opening mustache and path (#10586)",
+    [
+     "changelog_unreleased/handlebars/10586.md",
+     "tests/handlebars/concat-statement/__snapshots__/jsfmt.spec.js.snap",
+     "tests/handlebars/html-whitespace-sensitivity/__snapshots__/jsfmt.spec.js.snap",
+     "tests/handlebars/mustache-statement/__snapshots__/jsfmt.spec.js.snap",
+     "tests/handlebars/mustache-statement/basics.hbs",
+     "tests/handlebars/mustache-statement/issue-8691.hbs",
+     "tests/handlebars/text-wrap/__snapshots__/jsfmt.spec.js.snap",
+     "tests/handlebars/whitespace/__snapshots__/jsfmt.spec.js.snap"
+    ]
+   ]
+  },
+  {
+   "trigger": "src/language-handlebars/index.js",
+   "companion": "src/language-html/index.js",
+   "support": 14,
+   "exposed": 16,
+   "gate": [
+    "Fix bultin plugins, keep public plugins sync (#14756)",
+    [
+     "changelog_unreleased/api/13268.md",
+     "package.json",
+     "scripts/benchmark/bench.js",
+     "src/index.d.ts",
+     "src/language-css/index.js",
+     "src/language-graphql/index.js",
+     "src/language-handlebars/index.js",
+     "src/language-js/traverse/visitor-keys.evaluate.js",
+     "src/language-markdown/index.js",
+     "src/language-yaml/index.js",
+     "src/main/normalize-format-options.js",
+     "src/main/parser-and-printer.js",
+     "src/main/plugins/load-builtin-plugins.js",
+     "src/plugins/acorn.js",
+     "src/plugins/angular.js",
+     "src/plugins/babel.js",
+     "src/plugins/builtin-plugins-proxy.js",
+     "src/plugins/flow.js",
+     "src/plugins/meriyah.js",
+     "src/plugins/typescript.js",
+     "src/utils/create-parsers.js",
+     "yarn.lock"
+    ]
+   ]
+  },
+  {
+   "trigger": "src/language-html/conditional-comment.js",
+   "companion": "src/language-html/parser-html.js",
+   "support": 6,
+   "exposed": 8,
+   "gate": [
+    "Remove dynamic imports (#14369)",
+    [
+     "src/cli/format.js",
+     "src/language-css/parser-postcss.js",
+     "src/language-graphql/parser-graphql.js",
+     "src/language-handlebars/parser-glimmer.js",
+     "src/language-html/conditional-comment.js",
+     "src/language-js/parse/angular.js",
+     "src/language-js/parse/babel.js",
+     "src/language-js/parse/flow.js",
+     "src/language-js/parse/meriyah.js",
+     "src/language-js/parse/postprocess/typescript.js",
+     "src/language-js/parse/typescript.js",
+     "src/language-json/parser-json.js",
+     "src/language-yaml/parser-yaml.js",
+     "src/main/parser.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "tests/html_vue/__snapshots__/jsfmt.spec.js.snap",
+   "companion": "src/language-html/printer-html.js",
+   "support": 9,
+   "exposed": 15,
+   "gate": [
+    "Vue: don't print long single expression of `TemplateLiteral` and `StringLiteral` on new line (#7479)",
+    [
+     "changelog_unreleased/vue/pr-7479.md",
+     "src/language-js/html-binding.js",
+     "tests/html_vue/__snapshots__/jsfmt.spec.js.snap",
+     "tests/html_vue/expression-binding.vue"
+    ]
+   ]
+  },
+  {
+   "trigger": "src/language-js/embed/graphql.js",
+   "companion": "src/language-js/embed/html.js",
+   "support": 5,
+   "exposed": 6,
+   "gate": [
+    "Support embedded formatting in template literals annotated with `as const` (#15408)",
+    [
+     "changelog_unreleased/typescript/15408.md",
+     "src/language-js/embed/graphql.js",
+     "src/language-js/embed/utils.js",
+     "tests/format/flow/as-const/__snapshots__/jsfmt.spec.js.snap",
+     "tests/format/flow/as-const/embedded.js",
+     "tests/format/flow/as-const/jsfmt.spec.js",
+     "tests/format/typescript/as/__snapshots__/jsfmt.spec.js.snap",
+     "tests/format/typescript/as/as-const-embedded.ts"
+    ]
+   ]
+  },
+  {
+   "trigger": "tests/optional_chaining/chaining.js",
+   "companion": "src/language-js/needs-parens.js",
+   "support": 6,
+   "exposed": 9,
+   "gate": [
+    "Fix edge cases with parentheses around optional chaining (#7500)",
+    [
+     "changelog_unreleased/javascript/pr-7500.md",
+     "src/language-js/printer-estree.js",
+     "tests/optional_chaining/__snapshots__/jsfmt.spec.js.snap",
+     "tests/optional_chaining/chaining.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "src/common/common-options.js",
+   "companion": "src/language-js/options.js",
+   "support": 5,
+   "exposed": 7,
+   "gate": [
+    "Fix inconsistent option normalization (#14622)",
+    [
+     "src/cli/cli-options.evaluate.js",
+     "src/cli/constants.evaluate.js",
+     "src/cli/options/get-context-options.js",
+     "src/cli/prettier-internal.js",
+     "src/cli/utils.js",
+     "src/common/common-options.evaluate.js",
+     "src/common/common-options.js",
+     "src/index.js",
+     "src/language-css/options.js",
+     "src/language-graphql/options.js",
+     "src/language-html/options.js",
+     "src/language-markdown/options.js",
+     "src/language-yaml/options.js",
+     "src/main/core-options.evaluate.js",
+     "src/main/option-categories.js",
+     "src/main/support.js",
+     "src/utils/arrayify.js",
+     "tests/integration/__tests__/bundle.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "src/language-js/parse/espree.js",
+   "companion": "src/language-js/parse/acorn.js",
+   "support": 9,
+   "exposed": 14,
+   "gate": [
+    "Get ride of `require()` in `acorn` and `espree` parser (#15335)",
+    [
+     "scripts/build/config.js",
+     "src/language-js/parse/espree.js",
+     "src/utils/try-combinations.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "src/language-js/parse/meriyah.js",
+   "companion": "src/language-js/parse/babel.js",
+   "support": 10,
+   "exposed": 16,
+   "gate": [
+    "feat: enable strict type checking (#14984)",
+    [
+     "src/cli/utils.js",
+     "src/config/get-prettier-config-explorer.js",
+     "src/config/load-external-config.js",
+     "src/language-css/parser-postcss.js",
+     "src/language-js/parse/acorn.js",
+     "src/language-js/parse/espree.js",
+     "src/language-js/parse/meriyah.js",
+     "src/language-js/parse/typescript.js",
+     "src/language-json/parser-json.js",
+     "src/language-markdown/mdx.js",
+     "src/language-markdown/parser-markdown.js",
+     "src/language-markdown/unified-plugins/front-matter.js",
+     "src/language-markdown/unified-plugins/liquid.js",
+     "src/language-markdown/unified-plugins/wiki-link.js",
+     "src/language-yaml/parser-yaml.js",
+     "src/utils/read-file.js",
+     "tsconfig.json"
+    ]
+   ]
+  },
+  {
+   "trigger": "src/language-js/parse/acorn.js",
+   "companion": "src/language-js/parse/espree.js",
+   "support": 9,
+   "exposed": 9,
+   "gate": [
+    "Get ride of `require()` in `acorn` and `espree` parser (#15335)",
+    [
+     "scripts/build/config.js",
+     "src/language-js/parse/acorn.js",
+     "src/utils/try-combinations.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "src/language-js/parse/meriyah.js",
+   "companion": "src/language-js/parse/flow.js",
+   "support": 11,
+   "exposed": 16,
+   "gate": [
+    "Fix builtin plugins (#14502)",
+    [
+     "scripts/build/build-types.js",
+     "src/language-css/parser-postcss.js",
+     "src/language-graphql/parser-graphql.js",
+     "src/language-handlebars/parser-glimmer.js",
+     "src/language-html/parser-html.js",
+     "src/language-js/parse/acorn-and-espree.js",
+     "src/language-js/parse/angular.js",
+     "src/language-js/parse/babel.js",
+     "src/language-js/parse/meriyah.js",
+     "src/language-js/parse/typescript.js",
+     "src/language-markdown/parser-markdown.js",
+     "src/language-yaml/parser-yaml.js",
+     "src/utils/create-parsers.js",
+     "tests/dts/unit/cases/parsers.ts",
+     "tests/integration/__tests__/plugin-parsers.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "src/language-js/parse/flow.js",
+   "companion": "src/language-js/parse/meriyah.js",
+   "support": 11,
+   "exposed": 14,
+   "gate": [
+    "Fix builtin plugins (#14502)",
+    [
+     "scripts/build/build-types.js",
+     "src/language-css/parser-postcss.js",
+     "src/language-graphql/parser-graphql.js",
+     "src/language-handlebars/parser-glimmer.js",
+     "src/language-html/parser-html.js",
+     "src/language-js/parse/acorn-and-espree.js",
+     "src/language-js/parse/angular.js",
+     "src/language-js/parse/babel.js",
+     "src/language-js/parse/flow.js",
+     "src/language-js/parse/typescript.js",
+     "src/language-markdown/parser-markdown.js",
+     "src/language-yaml/parser-yaml.js",
+     "src/utils/create-parsers.js",
+     "tests/dts/unit/cases/parsers.ts",
+     "tests/integration/__tests__/plugin-parsers.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "src/language-js/parse/meriyah.js",
+   "companion": "src/language-js/parse/typescript.js",
+   "support": 14,
+   "exposed": 16,
+   "gate": [
+    "feat: enable strict type checking (#14984)",
+    [
+     "src/cli/utils.js",
+     "src/config/get-prettier-config-explorer.js",
+     "src/config/load-external-config.js",
+     "src/language-css/parser-postcss.js",
+     "src/language-js/parse/acorn.js",
+     "src/language-js/parse/babel.js",
+     "src/language-js/parse/espree.js",
+     "src/language-js/parse/meriyah.js",
+     "src/language-json/parser-json.js",
+     "src/language-markdown/mdx.js",
+     "src/language-markdown/parser-markdown.js",
+     "src/language-markdown/unified-plugins/front-matter.js",
+     "src/language-markdown/unified-plugins/liquid.js",
+     "src/language-markdown/unified-plugins/wiki-link.js",
+     "src/language-yaml/parser-yaml.js",
+     "src/utils/read-file.js",
+     "tsconfig.json"
+    ]
+   ]
+  },
+  {
+   "trigger": "src/language-js/print/interface.js",
+   "companion": "src/language-js/print/class.js",
+   "support": 5,
+   "exposed": 7,
+   "gate": [
+    "Add `printDeclareToken` (#14079)",
+    [
+     "src/language-js/print/enum.js",
+     "src/language-js/print/flow.js",
+     "src/language-js/print/function.js",
+     "src/language-js/print/interface.js",
+     "src/language-js/print/misc.js",
+     "src/language-js/print/module.js",
+     "src/language-js/print/type-annotation.js",
+     "src/language-js/print/typescript.js",
+     "src/language-js/printer-estree.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "src/language-js/print/interface.js",
+   "companion": "src/language-js/print/module.js",
+   "support": 5,
+   "exposed": 7,
+   "gate": [
+    "Add `printDeclareToken` (#14079)",
+    [
+     "src/language-js/print/class.js",
+     "src/language-js/print/enum.js",
+     "src/language-js/print/flow.js",
+     "src/language-js/print/function.js",
+     "src/language-js/print/interface.js",
+     "src/language-js/print/misc.js",
+     "src/language-js/print/type-annotation.js",
+     "src/language-js/print/typescript.js",
+     "src/language-js/printer-estree.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "src/language-js/comments/printer-methods.js",
+   "companion": "src/language-js/utils/index.js",
+   "support": 7,
+   "exposed": 8,
+   "gate": [
+    "Remove outdated node type \"Import\" (#16831)",
+    [
+     "src/language-js/comments/printer-methods.js",
+     "src/language-js/print/call-arguments.js",
+     "src/language-js/print/estree.js",
+     "src/language-js/traverse/visitor-keys.evaluate.js",
+     "tests/unit/__snapshots__/visitor-keys.js.snap"
+    ]
+   ]
+  },
+  {
+   "trigger": "src/language-css/embed.js",
+   "companion": "src/language-markdown/embed.js",
+   "support": 5,
+   "exposed": 7,
+   "gate": [
+    "build: fix tree shaking for front matter related functions (#10314)",
+    [
+     "src/language-css/embed.js",
+     "src/language-css/parser-postcss.js",
+     "src/language-css/pragma.js",
+     "src/language-html/parser-html.js",
+     "src/language-html/printer-html.js",
+     "src/language-markdown/parser-markdown.js",
+     "src/language-markdown/pragma.js",
+     "src/utils/front-matter.js",
+     "src/utils/front-matter/parse.js",
+     "src/utils/front-matter/print.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "src/language-graphql/index.js",
+   "companion": "src/language-markdown/index.js",
+   "support": 13,
+   "exposed": 15,
+   "gate": [
+    "Fix bultin plugins, keep public plugins sync (#14756)",
+    [
+     "changelog_unreleased/api/13268.md",
+     "package.json",
+     "scripts/benchmark/bench.js",
+     "src/index.d.ts",
+     "src/language-css/index.js",
+     "src/language-graphql/index.js",
+     "src/language-handlebars/index.js",
+     "src/language-html/index.js",
+     "src/language-js/traverse/visitor-keys.evaluate.js",
+     "src/language-yaml/index.js",
+     "src/main/normalize-format-options.js",
+     "src/main/parser-and-printer.js",
+     "src/main/plugins/load-builtin-plugins.js",
+     "src/plugins/acorn.js",
+     "src/plugins/angular.js",
+     "src/plugins/babel.js",
+     "src/plugins/builtin-plugins-proxy.js",
+     "src/plugins/flow.js",
+     "src/plugins/meriyah.js",
+     "src/plugins/typescript.js",
+     "src/utils/create-parsers.js",
+     "yarn.lock"
+    ]
+   ]
+  },
+  {
+   "trigger": "tests/mdx/__snapshots__/jsfmt.spec.js.snap",
+   "companion": "src/language-markdown/parser-markdown.js",
+   "support": 6,
+   "exposed": 9,
+   "gate": [
+    "Fix MDX html parsing errors (#6949)",
+    [
+     "changelog_unreleased/mdx/pr-6949.md",
+     "src/language-js/preprocess.js",
+     "src/language-js/printer-estree.js",
+     "src/language-markdown/embed.js",
+     "src/language-markdown/printer-markdown.js",
+     "src/language-markdown/utils.js",
+     "tests/mdx/__snapshots__/jsfmt.spec.js.snap",
+     "tests/mdx/levels.mdx"
+    ]
+   ]
+  },
+  {
+   "trigger": "src/language-markdown/parser-markdown.js",
+   "companion": "src/language-markdown/printer-markdown.js",
+   "support": 22,
+   "exposed": 33,
+   "gate": [
+    "Markdown: Remove loose-item plugin (#14372)",
+    [
+     "src/language-markdown/clean.js",
+     "src/language-markdown/parser-markdown.js",
+     "src/language-markdown/unified-plugins/loose-items.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "src/language-graphql/index.js",
+   "companion": "src/language-yaml/index.js",
+   "support": 12,
+   "exposed": 15,
+   "gate": [
+    "Fix bultin plugins, keep public plugins sync (#14756)",
+    [
+     "changelog_unreleased/api/13268.md",
+     "package.json",
+     "scripts/benchmark/bench.js",
+     "src/index.d.ts",
+     "src/language-css/index.js",
+     "src/language-graphql/index.js",
+     "src/language-handlebars/index.js",
+     "src/language-html/index.js",
+     "src/language-js/traverse/visitor-keys.evaluate.js",
+     "src/language-markdown/index.js",
+     "src/main/normalize-format-options.js",
+     "src/main/parser-and-printer.js",
+     "src/main/plugins/load-builtin-plugins.js",
+     "src/plugins/acorn.js",
+     "src/plugins/angular.js",
+     "src/plugins/babel.js",
+     "src/plugins/builtin-plugins-proxy.js",
+     "src/plugins/flow.js",
+     "src/plugins/meriyah.js",
+     "src/plugins/typescript.js",
+     "src/utils/create-parsers.js",
+     "yarn.lock"
+    ]
+   ]
+  },
+  {
+   "trigger": "tests/yaml_spec/__snapshots__/jsfmt.spec.js.snap",
+   "companion": "src/language-yaml/printer-yaml.js",
+   "support": 6,
+   "exposed": 6,
+   "gate": [
+    "feat(yaml): preserve the first document head end marker (#5502)",
+    [
+     "tests/yaml_document/__snapshots__/jsfmt.spec.js.snap",
+     "tests/yaml_document/with-document-head-like.yml",
+     "tests/yaml_document/with-document-head.yml",
+     "tests/yaml_document/without-document-head.yml",
+     "tests/yaml_mapping/__snapshots__/jsfmt.spec.js.snap",
+     "tests/yaml_root/__snapshots__/jsfmt.spec.js.snap",
+     "tests/yaml_sequence/__snapshots__/jsfmt.spec.js.snap",
+     "tests/yaml_spec/__snapshots__/jsfmt.spec.js.snap"
+    ]
+   ]
+  },
+  {
+   "trigger": "tests/integration/__tests__/__snapshots__/help-options.js.snap",
+   "companion": "tests/integration/__tests__/__snapshots__/early-exit.js.snap",
+   "support": 12,
+   "exposed": 12,
+   "gate": [
+    "Add `mjml` parser (#17339)",
+    [
+     "changelog_unreleased/api/17339.md",
+     "changelog_unreleased/mjml/.gitkeep",
+     "docs/options.md",
+     "scripts/generate-changelog.js",
+     "scripts/utils/changelog-categories.js",
+     "scripts/utils/changelog.js",
+     "src/index.d.ts",
+     "src/language-html/languages.evaluate.js",
+     "src/language-html/parser-html.js",
+     "src/main/core-options.evaluate.js",
+     "src/plugins/builtin-plugins-proxy.js",
+     "tests/config/utils/check-parsers.js",
+     "tests/dts/unit/cases/parsers.ts",
+     "tests/format/mjml/mjml/__snapshots__/format.test.js.snap",
+     "tests/format/mjml/mjml/format.test.js",
+     "tests/integration/__tests__/__snapshots__/help-options.js.snap",
+     "tests/integration/__tests__/__snapshots__/plugin-options-string.js.snap",
+     "tests/integration/__tests__/__snapshots__/plugin-options.js.snap",
+     "tests/integration/__tests__/__snapshots__/schema.js.snap",
+     "tests/integration/__tests__/__snapshots__/support-info.js.snap",
+     "tests/unit/builtin-plugins.js",
+     "website/playground/codeSamples.mjs",
+     "website/playground/markdown.js",
+     "website/playground/util.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "tests/integration/__tests__/__snapshots__/early-exit.js.snap",
+   "companion": "tests/integration/__tests__/__snapshots__/help-options.js.snap",
+   "support": 12,
+   "exposed": 16,
+   "gate": [
+    "Add `mjml` parser (#17339)",
+    [
+     "changelog_unreleased/api/17339.md",
+     "changelog_unreleased/mjml/.gitkeep",
+     "docs/options.md",
+     "scripts/generate-changelog.js",
+     "scripts/utils/changelog-categories.js",
+     "scripts/utils/changelog.js",
+     "src/index.d.ts",
+     "src/language-html/languages.evaluate.js",
+     "src/language-html/parser-html.js",
+     "src/main/core-options.evaluate.js",
+     "src/plugins/builtin-plugins-proxy.js",
+     "tests/config/utils/check-parsers.js",
+     "tests/dts/unit/cases/parsers.ts",
+     "tests/format/mjml/mjml/__snapshots__/format.test.js.snap",
+     "tests/format/mjml/mjml/format.test.js",
+     "tests/integration/__tests__/__snapshots__/early-exit.js.snap",
+     "tests/integration/__tests__/__snapshots__/plugin-options-string.js.snap",
+     "tests/integration/__tests__/__snapshots__/plugin-options.js.snap",
+     "tests/integration/__tests__/__snapshots__/schema.js.snap",
+     "tests/integration/__tests__/__snapshots__/support-info.js.snap",
+     "tests/unit/builtin-plugins.js",
+     "website/playground/codeSamples.mjs",
+     "website/playground/markdown.js",
+     "website/playground/util.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "tests/integration/__tests__/__snapshots__/plugin-options.js.snap",
+   "companion": "tests/integration/__tests__/__snapshots__/plugin-options-string.js.snap",
+   "support": 5,
+   "exposed": 5,
+   "gate": [
+    "Add `mjml` parser (#17339)",
+    [
+     "changelog_unreleased/api/17339.md",
+     "changelog_unreleased/mjml/.gitkeep",
+     "docs/options.md",
+     "scripts/generate-changelog.js",
+     "scripts/utils/changelog-categories.js",
+     "scripts/utils/changelog.js",
+     "src/index.d.ts",
+     "src/language-html/languages.evaluate.js",
+     "src/language-html/parser-html.js",
+     "src/main/core-options.evaluate.js",
+     "src/plugins/builtin-plugins-proxy.js",
+     "tests/config/utils/check-parsers.js",
+     "tests/dts/unit/cases/parsers.ts",
+     "tests/format/mjml/mjml/__snapshots__/format.test.js.snap",
+     "tests/format/mjml/mjml/format.test.js",
+     "tests/integration/__tests__/__snapshots__/early-exit.js.snap",
+     "tests/integration/__tests__/__snapshots__/help-options.js.snap",
+     "tests/integration/__tests__/__snapshots__/plugin-options.js.snap",
+     "tests/integration/__tests__/__snapshots__/schema.js.snap",
+     "tests/integration/__tests__/__snapshots__/support-info.js.snap",
+     "tests/unit/builtin-plugins.js",
+     "website/playground/codeSamples.mjs",
+     "website/playground/markdown.js",
+     "website/playground/util.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "tests/integration/__tests__/__snapshots__/plugin-options-string.js.snap",
+   "companion": "tests/integration/__tests__/__snapshots__/plugin-options.js.snap",
+   "support": 5,
+   "exposed": 5,
+   "gate": [
+    "Add `mjml` parser (#17339)",
+    [
+     "changelog_unreleased/api/17339.md",
+     "changelog_unreleased/mjml/.gitkeep",
+     "docs/options.md",
+     "scripts/generate-changelog.js",
+     "scripts/utils/changelog-categories.js",
+     "scripts/utils/changelog.js",
+     "src/index.d.ts",
+     "src/language-html/languages.evaluate.js",
+     "src/language-html/parser-html.js",
+     "src/main/core-options.evaluate.js",
+     "src/plugins/builtin-plugins-proxy.js",
+     "tests/config/utils/check-parsers.js",
+     "tests/dts/unit/cases/parsers.ts",
+     "tests/format/mjml/mjml/__snapshots__/format.test.js.snap",
+     "tests/format/mjml/mjml/format.test.js",
+     "tests/integration/__tests__/__snapshots__/early-exit.js.snap",
+     "tests/integration/__tests__/__snapshots__/help-options.js.snap",
+     "tests/integration/__tests__/__snapshots__/plugin-options-string.js.snap",
+     "tests/integration/__tests__/__snapshots__/schema.js.snap",
+     "tests/integration/__tests__/__snapshots__/support-info.js.snap",
+     "tests/unit/builtin-plugins.js",
+     "website/playground/codeSamples.mjs",
+     "website/playground/markdown.js",
+     "website/playground/util.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "tests/integration/__tests__/with-parser-inference.js",
+   "companion": "tests/integration/__tests__/__snapshots__/support-info.js.snap",
+   "support": 6,
+   "exposed": 9,
+   "gate": [
+    "Fix JSONC filenames list (#15947)",
+    [
+     "changelog_unreleased/json/15947.md",
+     "cspell.json",
+     "src/language-json/languages.evaluate.js",
+     "tests/integration/__tests__/with-parser-inference.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "src/common/mockable.js",
+   "companion": "tests/integration/cli-worker.js",
+   "support": 7,
+   "exposed": 8,
+   "gate": [
+    "Refactor mockable functionalities (#17392)",
+    [
+     "src/cli/format.js",
+     "src/cli/index.js",
+     "src/cli/is-tty.js",
+     "src/cli/logger.js",
+     "src/cli/mockable.js",
+     "src/cli/prettier-internal.js",
+     "src/cli/utilities/clear-stream-text.js",
+     "src/common/mockable.js",
+     "src/index.js",
+     "src/utils/create-mockable.js",
+     "tests/integration/__tests__/__snapshots__/line-after-filepath-with-errors.js.snap",
+     "tests/integration/__tests__/__snapshots__/piped-output.js.snap",
+     "tests/integration/__tests__/__snapshots__/print-code.js.snap",
+     "tests/integration/__tests__/cli.js",
+     "tests/integration/__tests__/mockable.js",
+     "tests/integration/env.js",
+     "tests/integration/run-cli.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "src/language-js/traverse/visitor-keys.evaluate.js",
+   "companion": "tests/unit/__snapshots__/visitor-keys.js.snap",
+   "support": 24,
+   "exposed": 31,
+   "gate": [
+    "chore(deps): update typescript-eslint to v8.13.0 (#16825)",
+    [
+     "package.json",
+     "src/language-js/traverse/visitor-keys.evaluate.js",
+     "src/language-js/utils/index.js",
+     "yarn.lock"
+    ]
+   ]
+  },
+  {
+   "trigger": "website/static/images/users/",
+   "companion": "website/data/users.yml",
+   "support": 45,
+   "exposed": 47,
+   "gate": [
+    "Update Vercel logo & link (#12456)",
+    [
+     "website/static/images/users/vercel-logotype-dark.svg",
+     "website/static/images/users/zeit-200x100.png"
+    ]
+   ]
+  },
+  {
+   "trigger": "website/yarn.lock",
+   "companion": "website/package.json",
+   "support": 403,
+   "exposed": 411,
+   "gate": [
+    "chore(deps): update dependency vite to v6.2.6 [security] (#17342)",
+    [
+     "website/yarn.lock"
+    ]
+   ]
+  },
+  {
+   "trigger": "docs/browser.md",
+   "companion": "website/versioned_docs/version-stable/browser.md",
+   "support": 54,
+   "exposed": 64,
+   "gate": [
+    "Docs: Add example for module worker (#17126)",
+    [
+     "docs/browser.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "website/versioned_docs/version-stable/webstorm.md",
+   "companion": "website/versioned_docs/version-stable/cli.md",
+   "support": 6,
+   "exposed": 6,
+   "gate": [
+    "Release 2.6.0",
+    [
+     ".github/ISSUE_TEMPLATE/formatting.md",
+     ".github/ISSUE_TEMPLATE/integration.md",
+     "CHANGELOG.md",
+     "docs/browser.md",
+     "package.json",
+     "website/versioned_docs/version-stable/browser.md",
+     "website/versioned_docs/version-stable/configuration.md",
+     "website/versioned_docs/version-stable/index.md",
+     "website/versioned_docs/version-stable/options.md",
+     "website/versioned_docs/version-stable/plugins.md",
+     "website/versioned_docs/version-stable/webstorm.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "website/versioned_docs/version-stable/webstorm.md",
+   "companion": "website/versioned_docs/version-stable/configuration.md",
+   "support": 5,
+   "exposed": 6,
+   "gate": [
+    "Release 2.6.0",
+    [
+     ".github/ISSUE_TEMPLATE/formatting.md",
+     ".github/ISSUE_TEMPLATE/integration.md",
+     "CHANGELOG.md",
+     "docs/browser.md",
+     "package.json",
+     "website/versioned_docs/version-stable/browser.md",
+     "website/versioned_docs/version-stable/cli.md",
+     "website/versioned_docs/version-stable/index.md",
+     "website/versioned_docs/version-stable/options.md",
+     "website/versioned_docs/version-stable/plugins.md",
+     "website/versioned_docs/version-stable/webstorm.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "docs/install.md",
+   "companion": "website/versioned_docs/version-stable/install.md",
+   "support": 9,
+   "exposed": 15,
+   "gate": [
+    "Docs: update cli commands (#17172)",
+    [
+     "docs/cli.md",
+     "docs/install.md",
+     "website/versioned_docs/version-stable/cli.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "website/versioned_docs/version-stable/cli.md",
+   "companion": "website/versioned_docs/version-stable/options.md",
+   "support": 11,
+   "exposed": 18,
+   "gate": [
+    "Release 3.0.0",
+    [
+     ".github/ISSUE_TEMPLATE/formatting.md",
+     ".github/ISSUE_TEMPLATE/integration.md",
+     "CHANGELOG.md",
+     "docs/browser.md",
+     "package.json",
+     "website/versioned_docs/version-stable/api.md",
+     "website/versioned_docs/version-stable/browser.md",
+     "website/versioned_docs/version-stable/cli.md",
+     "website/versioned_docs/version-stable/configuration.md",
+     "website/versioned_docs/version-stable/editors.md",
+     "website/versioned_docs/version-stable/ignore.md",
+     "website/versioned_docs/version-stable/install.md",
+     "website/versioned_docs/version-stable/plugins.md",
+     "website/versioned_docs/version-stable/precommit.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "website/versioned_docs/version-stable/cli.md",
+   "companion": "website/versioned_docs/version-stable/plugins.md",
+   "support": 13,
+   "exposed": 18,
+   "gate": [
+    "Release 3.0.0",
+    [
+     ".github/ISSUE_TEMPLATE/formatting.md",
+     ".github/ISSUE_TEMPLATE/integration.md",
+     "CHANGELOG.md",
+     "docs/browser.md",
+     "package.json",
+     "website/versioned_docs/version-stable/api.md",
+     "website/versioned_docs/version-stable/browser.md",
+     "website/versioned_docs/version-stable/cli.md",
+     "website/versioned_docs/version-stable/configuration.md",
+     "website/versioned_docs/version-stable/editors.md",
+     "website/versioned_docs/version-stable/ignore.md",
+     "website/versioned_docs/version-stable/install.md",
+     "website/versioned_docs/version-stable/options.md",
+     "website/versioned_docs/version-stable/precommit.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "docs/precommit.md",
+   "companion": "website/versioned_docs/version-stable/precommit.md",
+   "support": 9,
+   "exposed": 14,
+   "gate": [
+    "docs: add pretty-quick section back (#17214)",
+    [
+     "docs/precommit.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "website/package.json",
+   "companion": "website/yarn.lock",
+   "support": 403,
+   "exposed": 427,
+   "gate": [
+    "chore(deps): update dependency vite to v6.2.6 [security] (#17342)",
+    [
+     "website/package.json"
+    ]
+   ]
+  }
+ ]
+}

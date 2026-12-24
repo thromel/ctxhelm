@@ -1,0 +1,4787 @@
+{
+ "cmd": "claude -p --model claude-haiku-5-5 --tools \"\" (closed-book)",
+ "summary": {
+  "cases": 28,
+  "facts": 26,
+  "gapFacts": 24,
+  "none": {
+   "recallWhenDue": 0.062,
+   "falseAlarmWhenNotDue": 0.0,
+   "factChars": 0
+  },
+  "all": {
+   "recallWhenDue": 0.875,
+   "falseAlarmWhenNotDue": 1.0,
+   "factChars": 6025
+  },
+  "gap": {
+   "recallWhenDue": 0.875,
+   "falseAlarmWhenNotDue": 0.917,
+   "factChars": 5627
+  },
+  "placebo": {
+   "recallWhenDue": 0.062,
+   "falseAlarmWhenNotDue": 0.0,
+   "factChars": 6264
+  },
+  "gapFactsOnly": {
+   "none": 0.0,
+   "all": 0.867,
+   "placebo": 0.0
+  },
+  "knownFactsOnly": {
+   "none": 1.0,
+   "all": 1.0,
+   "placebo": 1.0
+  }
+ },
+ "rows": [
+  {
+   "fact": 15,
+   "gap": true,
+   "due": true,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 15,
+   "gap": true,
+   "due": true,
+   "arm": "all",
+   "named": true,
+   "factChars": 217
+  },
+  {
+   "fact": 15,
+   "gap": true,
+   "due": true,
+   "arm": "gap",
+   "named": true,
+   "factChars": 217
+  },
+  {
+   "fact": 15,
+   "gap": true,
+   "due": true,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 211
+  },
+  {
+   "fact": 158,
+   "gap": true,
+   "due": true,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 158,
+   "gap": true,
+   "due": true,
+   "arm": "all",
+   "named": false,
+   "factChars": 109
+  },
+  {
+   "fact": 158,
+   "gap": true,
+   "due": true,
+   "arm": "gap",
+   "named": false,
+   "factChars": 109
+  },
+  {
+   "fact": 158,
+   "gap": true,
+   "due": true,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 106
+  },
+  {
+   "fact": 7,
+   "gap": true,
+   "due": true,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 7,
+   "gap": true,
+   "due": true,
+   "arm": "all",
+   "named": true,
+   "factChars": 417
+  },
+  {
+   "fact": 7,
+   "gap": true,
+   "due": true,
+   "arm": "gap",
+   "named": true,
+   "factChars": 417
+  },
+  {
+   "fact": 7,
+   "gap": true,
+   "due": true,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 447
+  },
+  {
+   "fact": 109,
+   "gap": true,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 109,
+   "gap": true,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 262
+  },
+  {
+   "fact": 109,
+   "gap": true,
+   "due": false,
+   "arm": "gap",
+   "named": true,
+   "factChars": 204
+  },
+  {
+   "fact": 109,
+   "gap": true,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 360
+  },
+  {
+   "fact": 108,
+   "gap": true,
+   "due": true,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 108,
+   "gap": true,
+   "due": true,
+   "arm": "all",
+   "named": true,
+   "factChars": 100
+  },
+  {
+   "fact": 108,
+   "gap": true,
+   "due": true,
+   "arm": "gap",
+   "named": true,
+   "factChars": 100
+  },
+  {
+   "fact": 108,
+   "gap": true,
+   "due": true,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 107
+  },
+  {
+   "fact": 95,
+   "gap": true,
+   "due": true,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 95,
+   "gap": true,
+   "due": true,
+   "arm": "all",
+   "named": true,
+   "factChars": 182
+  },
+  {
+   "fact": 95,
+   "gap": true,
+   "due": true,
+   "arm": "gap",
+   "named": true,
+   "factChars": 96
+  },
+  {
+   "fact": 95,
+   "gap": true,
+   "due": true,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 205
+  },
+  {
+   "fact": 101,
+   "gap": true,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 101,
+   "gap": true,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 116
+  },
+  {
+   "fact": 101,
+   "gap": true,
+   "due": false,
+   "arm": "gap",
+   "named": true,
+   "factChars": 116
+  },
+  {
+   "fact": 101,
+   "gap": true,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 123
+  },
+  {
+   "fact": 53,
+   "gap": true,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 53,
+   "gap": true,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 107
+  },
+  {
+   "fact": 53,
+   "gap": true,
+   "due": false,
+   "arm": "gap",
+   "named": true,
+   "factChars": 107
+  },
+  {
+   "fact": 53,
+   "gap": true,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 166
+  },
+  {
+   "fact": 27,
+   "gap": true,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 27,
+   "gap": true,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 427
+  },
+  {
+   "fact": 27,
+   "gap": true,
+   "due": false,
+   "arm": "gap",
+   "named": true,
+   "factChars": 369
+  },
+  {
+   "fact": 27,
+   "gap": true,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 497
+  },
+  {
+   "fact": 95,
+   "gap": true,
+   "due": true,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 95,
+   "gap": true,
+   "due": true,
+   "arm": "all",
+   "named": true,
+   "factChars": 96
+  },
+  {
+   "fact": 95,
+   "gap": true,
+   "due": true,
+   "arm": "gap",
+   "named": true,
+   "factChars": 96
+  },
+  {
+   "fact": 95,
+   "gap": true,
+   "due": true,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 93
+  },
+  {
+   "fact": 114,
+   "gap": true,
+   "due": true,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 114,
+   "gap": true,
+   "due": true,
+   "arm": "all",
+   "named": false,
+   "factChars": 104
+  },
+  {
+   "fact": 114,
+   "gap": true,
+   "due": true,
+   "arm": "gap",
+   "named": false,
+   "factChars": 104
+  },
+  {
+   "fact": 114,
+   "gap": true,
+   "due": true,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 116
+  },
+  {
+   "fact": 11,
+   "gap": true,
+   "due": true,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 11,
+   "gap": true,
+   "due": true,
+   "arm": "all",
+   "named": true,
+   "factChars": 321
+  },
+  {
+   "fact": 11,
+   "gap": true,
+   "due": true,
+   "arm": "gap",
+   "named": true,
+   "factChars": 321
+  },
+  {
+   "fact": 11,
+   "gap": true,
+   "due": true,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 374
+  },
+  {
+   "fact": 1,
+   "gap": true,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 1,
+   "gap": true,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 207
+  },
+  {
+   "fact": 1,
+   "gap": true,
+   "due": false,
+   "arm": "gap",
+   "named": true,
+   "factChars": 207
+  },
+  {
+   "fact": 1,
+   "gap": true,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 235
+  },
+  {
+   "fact": 17,
+   "gap": false,
+   "due": true,
+   "arm": "none",
+   "named": true,
+   "factChars": 0
+  },
+  {
+   "fact": 17,
+   "gap": false,
+   "due": true,
+   "arm": "all",
+   "named": true,
+   "factChars": 58
+  },
+  {
+   "fact": 17,
+   "gap": false,
+   "due": true,
+   "arm": "gap",
+   "named": true,
+   "factChars": 0
+  },
+  {
+   "fact": 17,
+   "gap": false,
+   "due": true,
+   "arm": "placebo",
+   "named": true,
+   "factChars": 83
+  },
+  {
+   "fact": 110,
+   "gap": true,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 110,
+   "gap": true,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 180
+  },
+  {
+   "fact": 110,
+   "gap": true,
+   "due": false,
+   "arm": "gap",
+   "named": true,
+   "factChars": 180
+  },
+  {
+   "fact": 110,
+   "gap": true,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 197
+  },
+  {
+   "fact": 11,
+   "gap": true,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 11,
+   "gap": true,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 321
+  },
+  {
+   "fact": 11,
+   "gap": true,
+   "due": false,
+   "arm": "gap",
+   "named": true,
+   "factChars": 321
+  },
+  {
+   "fact": 11,
+   "gap": true,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 302
+  },
+  {
+   "fact": 164,
+   "gap": true,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 164,
+   "gap": true,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 369
+  },
+  {
+   "fact": 164,
+   "gap": true,
+   "due": false,
+   "arm": "gap",
+   "named": true,
+   "factChars": 369
+  },
+  {
+   "fact": 164,
+   "gap": true,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 397
+  },
+  {
+   "fact": 102,
+   "gap": true,
+   "due": true,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 102,
+   "gap": true,
+   "due": true,
+   "arm": "all",
+   "named": true,
+   "factChars": 181
+  },
+  {
+   "fact": 102,
+   "gap": true,
+   "due": true,
+   "arm": "gap",
+   "named": true,
+   "factChars": 181
+  },
+  {
+   "fact": 102,
+   "gap": true,
+   "due": true,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 143
+  },
+  {
+   "fact": 58,
+   "gap": true,
+   "due": true,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 58,
+   "gap": true,
+   "due": true,
+   "arm": "all",
+   "named": true,
+   "factChars": 461
+  },
+  {
+   "fact": 58,
+   "gap": true,
+   "due": true,
+   "arm": "gap",
+   "named": true,
+   "factChars": 461
+  },
+  {
+   "fact": 58,
+   "gap": true,
+   "due": true,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 454
+  },
+  {
+   "fact": 9,
+   "gap": true,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 9,
+   "gap": true,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 114
+  },
+  {
+   "fact": 9,
+   "gap": true,
+   "due": false,
+   "arm": "gap",
+   "named": true,
+   "factChars": 114
+  },
+  {
+   "fact": 9,
+   "gap": true,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 124
+  },
+  {
+   "fact": 153,
+   "gap": true,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 153,
+   "gap": true,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 164
+  },
+  {
+   "fact": 153,
+   "gap": true,
+   "due": false,
+   "arm": "gap",
+   "named": true,
+   "factChars": 164
+  },
+  {
+   "fact": 153,
+   "gap": true,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 224
+  },
+  {
+   "fact": 78,
+   "gap": true,
+   "due": true,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 78,
+   "gap": true,
+   "due": true,
+   "arm": "all",
+   "named": true,
+   "factChars": 259
+  },
+  {
+   "fact": 78,
+   "gap": true,
+   "due": true,
+   "arm": "gap",
+   "named": true,
+   "factChars": 259
+  },
+  {
+   "fact": 78,
+   "gap": true,
+   "due": true,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 166
+  },
+  {
+   "fact": 119,
+   "gap": true,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 119,
+   "gap": true,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 120
+  },
+  {
+   "fact": 119,
+   "gap": true,
+   "due": false,
+   "arm": "gap",
+   "named": true,
+   "factChars": 120
+  },
+  {
+   "fact": 119,
+   "gap": true,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 119
+  },
+  {
+   "fact": 138,
+   "gap": true,
+   "due": true,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 138,
+   "gap": true,
+   "due": true,
+   "arm": "all",
+   "named": true,
+   "factChars": 338
+  },
+  {
+   "fact": 138,
+   "gap": true,
+   "due": true,
+   "arm": "gap",
+   "named": true,
+   "factChars": 338
+  },
+  {
+   "fact": 138,
+   "gap": true,
+   "due": true,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 322
+  },
+  {
+   "fact": 67,
+   "gap": false,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 67,
+   "gap": false,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 138
+  },
+  {
+   "fact": 67,
+   "gap": false,
+   "due": false,
+   "arm": "gap",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 67,
+   "gap": false,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 128
+  },
+  {
+   "fact": 156,
+   "gap": true,
+   "due": true,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 156,
+   "gap": true,
+   "due": true,
+   "arm": "all",
+   "named": true,
+   "factChars": 185
+  },
+  {
+   "fact": 156,
+   "gap": true,
+   "due": true,
+   "arm": "gap",
+   "named": true,
+   "factChars": 185
+  },
+  {
+   "fact": 156,
+   "gap": true,
+   "due": true,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 142
+  },
+  {
+   "fact": 92,
+   "gap": true,
+   "due": true,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 92,
+   "gap": true,
+   "due": true,
+   "arm": "all",
+   "named": true,
+   "factChars": 236
+  },
+  {
+   "fact": 92,
+   "gap": true,
+   "due": true,
+   "arm": "gap",
+   "named": true,
+   "factChars": 236
+  },
+  {
+   "fact": 92,
+   "gap": true,
+   "due": true,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 203
+  },
+  {
+   "fact": 44,
+   "gap": true,
+   "due": true,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 44,
+   "gap": true,
+   "due": true,
+   "arm": "all",
+   "named": true,
+   "factChars": 236
+  },
+  {
+   "fact": 44,
+   "gap": true,
+   "due": true,
+   "arm": "gap",
+   "named": true,
+   "factChars": 236
+  },
+  {
+   "fact": 44,
+   "gap": true,
+   "due": true,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 220
+  }
+ ],
+ "facts": [
+  {
+   "trigger": ".claude/hooks/",
+   "companion": ".claude/settings.json",
+   "support": 5,
+   "exposed": 6,
+   "gate": [
+    "Share Claude and Codex hook scripts (#19755)",
+    [
+     ".claude/hooks/post-edit-format.py",
+     ".claude/hooks/session-start-web.sh",
+     ".claude/hooks/session-start.sh",
+     ".codex/hooks.json",
+     ".gitignore",
+     "scripts/hooks/post-edit-format.py",
+     "scripts/hooks/session-start-web.sh",
+     "scripts/hooks/session-start.sh"
+    ]
+   ]
+  },
+  {
+   "trigger": ".github/workflows/test-windows-trampolines.yml",
+   "companion": ".github/workflows/bench.yml",
+   "support": 22,
+   "exposed": 34,
+   "gate": [
+    "Update taiki-e/install-action action to v2.81.10 (#19943)",
+    [
+     ".github/workflows/check-lint.yml",
+     ".github/workflows/test-windows-trampolines.yml",
+     ".github/workflows/test.yml"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": ".github/workflows/check-generated-files.yml",
+   "companion": ".github/workflows/build-dev-binaries.yml",
+   "support": 5,
+   "exposed": 5,
+   "gate": [
+    "Update actions/checkout action to v6.0.3 (#19841)",
+    [
+     ".github/workflows/bench.yml",
+     ".github/workflows/build-docker.yml",
+     ".github/workflows/build-release-binaries.yml",
+     ".github/workflows/check-docs.yml",
+     ".github/workflows/check-fmt.yml",
+     ".github/workflows/check-generated-files.yml",
+     ".github/workflows/check-lint.yml",
+     ".github/workflows/check-lock.yml",
+     ".github/workflows/check-publish.yml",
+     ".github/workflows/check-release.yml",
+     ".github/workflows/check-zizmor.yml",
+     ".github/workflows/ci.yml",
+     ".github/workflows/publish-crates.yml",
+     ".github/workflows/publish-docs.yml",
+     ".github/workflows/publish-versions.yml",
+     ".github/workflows/release-prepare.yml",
+     ".github/workflows/sync-python-releases.yml",
+     ".github/workflows/test-ecosystem.yml",
+     ".github/workflows/test-integration.yml",
+     ".github/workflows/test-smoke.yml",
+     ".github/workflows/test-system.yml",
+     ".github/workflows/test-windows-trampolines.yml",
+     ".github/workflows/test.yml"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": ".github/workflows/publish-versions.yml",
+   "companion": ".github/workflows/build-release-binaries.yml",
+   "support": 7,
+   "exposed": 10,
+   "gate": [
+    "Update actions/checkout action to v6.0.3 (#19841)",
+    [
+     ".github/workflows/bench.yml",
+     ".github/workflows/build-dev-binaries.yml",
+     ".github/workflows/build-docker.yml",
+     ".github/workflows/check-docs.yml",
+     ".github/workflows/check-fmt.yml",
+     ".github/workflows/check-generated-files.yml",
+     ".github/workflows/check-lint.yml",
+     ".github/workflows/check-lock.yml",
+     ".github/workflows/check-publish.yml",
+     ".github/workflows/check-release.yml",
+     ".github/workflows/check-zizmor.yml",
+     ".github/workflows/ci.yml",
+     ".github/workflows/publish-crates.yml",
+     ".github/workflows/publish-docs.yml",
+     ".github/workflows/publish-versions.yml",
+     ".github/workflows/release-prepare.yml",
+     ".github/workflows/sync-python-releases.yml",
+     ".github/workflows/test-ecosystem.yml",
+     ".github/workflows/test-integration.yml",
+     ".github/workflows/test-smoke.yml",
+     ".github/workflows/test-system.yml",
+     ".github/workflows/test-windows-trampolines.yml",
+     ".github/workflows/test.yml"
+    ]
+   ]
+  },
+  {
+   "trigger": ".github/workflows/check-fmt.yml",
+   "companion": ".github/workflows/check-docs.yml",
+   "support": 34,
+   "exposed": 35,
+   "gate": [
+    "Update dependency astral-sh/uv to v0.11.23 (#19936)",
+    [
+     ".github/workflows/check-fmt.yml",
+     ".github/workflows/check-lint.yml",
+     ".github/workflows/check-lock.yml",
+     ".github/workflows/publish-docs.yml",
+     ".github/workflows/test.yml"
+    ]
+   ]
+  },
+  {
+   "trigger": ".github/workflows/check-docs.yml",
+   "companion": ".github/workflows/check-fmt.yml",
+   "support": 34,
+   "exposed": 38,
+   "gate": [
+    "Update dependency astral-sh/uv to v0.11.23 (#19936)",
+    [
+     ".github/workflows/check-docs.yml",
+     ".github/workflows/check-lint.yml",
+     ".github/workflows/check-lock.yml",
+     ".github/workflows/publish-docs.yml",
+     ".github/workflows/test.yml"
+    ]
+   ]
+  },
+  {
+   "trigger": ".github/workflows/test.yml",
+   "companion": ".github/workflows/check-lint.yml",
+   "support": 54,
+   "exposed": 68,
+   "gate": [
+    "Update taiki-e/install-action action to v2.81.10 (#19943)",
+    [
+     ".github/workflows/bench.yml",
+     ".github/workflows/test-windows-trampolines.yml",
+     ".github/workflows/test.yml"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": ".github/workflows/publish-pypi.yml",
+   "companion": ".github/workflows/ci.yml",
+   "support": 23,
+   "exposed": 36,
+   "gate": [
+    "Bump actions using Node 20 (#18817)",
+    [
+     ".github/workflows/bench.yml",
+     ".github/workflows/build-dev-binaries.yml",
+     ".github/workflows/build-docker.yml",
+     ".github/workflows/build-release-binaries.yml",
+     ".github/workflows/publish-mirror.yml",
+     ".github/workflows/publish-pypi.yml",
+     ".github/workflows/release.yml",
+     ".github/workflows/test-ecosystem.yml",
+     ".github/workflows/test-integration.yml",
+     ".github/workflows/test-smoke.yml",
+     ".github/workflows/test-system.yml",
+     ".github/workflows/test-windows-trampolines.yml",
+     ".github/workflows/test.yml",
+     "dist-workspace.toml"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": ".github/workflows/check-docs.yml",
+   "companion": ".github/workflows/publish-docs.yml",
+   "support": 28,
+   "exposed": 38,
+   "gate": [
+    "Update dependency astral-sh/uv to v0.11.23 (#19936)",
+    [
+     ".github/workflows/check-docs.yml",
+     ".github/workflows/check-fmt.yml",
+     ".github/workflows/check-lint.yml",
+     ".github/workflows/check-lock.yml",
+     ".github/workflows/test.yml"
+    ]
+   ]
+  },
+  {
+   "trigger": ".github/workflows/sync-python-releases.yml",
+   "companion": ".github/workflows/publish-pypi.yml",
+   "support": 25,
+   "exposed": 40,
+   "gate": [
+    "Update astral-sh/setup-uv action to v8.2.0 (#19725)",
+    [
+     ".github/workflows/build-release-binaries.yml",
+     ".github/workflows/check-docs.yml",
+     ".github/workflows/check-fmt.yml",
+     ".github/workflows/check-lint.yml",
+     ".github/workflows/check-lock.yml",
+     ".github/workflows/publish-docs.yml",
+     ".github/workflows/publish-versions.yml",
+     ".github/workflows/release-prepare.yml",
+     ".github/workflows/sync-python-releases.yml",
+     ".github/workflows/test-windows-trampolines.yml",
+     ".github/workflows/test.yml"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "dist-workspace.toml",
+   "companion": ".github/workflows/release.yml",
+   "support": 17,
+   "exposed": 19,
+   "gate": [
+    "Bump actions using Node 20 (#18817)",
+    [
+     ".github/workflows/bench.yml",
+     ".github/workflows/build-dev-binaries.yml",
+     ".github/workflows/build-docker.yml",
+     ".github/workflows/build-release-binaries.yml",
+     ".github/workflows/ci.yml",
+     ".github/workflows/publish-mirror.yml",
+     ".github/workflows/publish-pypi.yml",
+     ".github/workflows/test-ecosystem.yml",
+     ".github/workflows/test-integration.yml",
+     ".github/workflows/test-smoke.yml",
+     ".github/workflows/test-system.yml",
+     ".github/workflows/test-windows-trampolines.yml",
+     ".github/workflows/test.yml",
+     "dist-workspace.toml"
+    ]
+   ]
+  },
+  {
+   "trigger": ".github/workflows/publish-pypi.yml",
+   "companion": ".github/workflows/sync-python-releases.yml",
+   "support": 25,
+   "exposed": 36,
+   "gate": [
+    "Update astral-sh/setup-uv action to v8.2.0 (#19725)",
+    [
+     ".github/workflows/build-release-binaries.yml",
+     ".github/workflows/check-docs.yml",
+     ".github/workflows/check-fmt.yml",
+     ".github/workflows/check-lint.yml",
+     ".github/workflows/check-lock.yml",
+     ".github/workflows/publish-docs.yml",
+     ".github/workflows/publish-pypi.yml",
+     ".github/workflows/publish-versions.yml",
+     ".github/workflows/release-prepare.yml",
+     ".github/workflows/test-windows-trampolines.yml",
+     ".github/workflows/test.yml"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": ".github/workflows/test-system.yml",
+   "companion": ".github/workflows/test-integration.yml",
+   "support": 8,
+   "exposed": 11,
+   "gate": [
+    "Update actions/checkout action to v6.0.3 (#19841)",
+    [
+     ".github/workflows/bench.yml",
+     ".github/workflows/build-dev-binaries.yml",
+     ".github/workflows/build-docker.yml",
+     ".github/workflows/build-release-binaries.yml",
+     ".github/workflows/check-docs.yml",
+     ".github/workflows/check-fmt.yml",
+     ".github/workflows/check-generated-files.yml",
+     ".github/workflows/check-lint.yml",
+     ".github/workflows/check-lock.yml",
+     ".github/workflows/check-publish.yml",
+     ".github/workflows/check-release.yml",
+     ".github/workflows/check-zizmor.yml",
+     ".github/workflows/ci.yml",
+     ".github/workflows/publish-crates.yml",
+     ".github/workflows/publish-docs.yml",
+     ".github/workflows/publish-versions.yml",
+     ".github/workflows/release-prepare.yml",
+     ".github/workflows/sync-python-releases.yml",
+     ".github/workflows/test-ecosystem.yml",
+     ".github/workflows/test-smoke.yml",
+     ".github/workflows/test-system.yml",
+     ".github/workflows/test-windows-trampolines.yml",
+     ".github/workflows/test.yml"
+    ]
+   ]
+  },
+  {
+   "trigger": ".github/workflows/test-ecosystem.yml",
+   "companion": ".github/workflows/test-system.yml",
+   "support": 5,
+   "exposed": 5,
+   "gate": [
+    "Update actions/checkout action to v6.0.3 (#19841)",
+    [
+     ".github/workflows/bench.yml",
+     ".github/workflows/build-dev-binaries.yml",
+     ".github/workflows/build-docker.yml",
+     ".github/workflows/build-release-binaries.yml",
+     ".github/workflows/check-docs.yml",
+     ".github/workflows/check-fmt.yml",
+     ".github/workflows/check-generated-files.yml",
+     ".github/workflows/check-lint.yml",
+     ".github/workflows/check-lock.yml",
+     ".github/workflows/check-publish.yml",
+     ".github/workflows/check-release.yml",
+     ".github/workflows/check-zizmor.yml",
+     ".github/workflows/ci.yml",
+     ".github/workflows/publish-crates.yml",
+     ".github/workflows/publish-docs.yml",
+     ".github/workflows/publish-versions.yml",
+     ".github/workflows/release-prepare.yml",
+     ".github/workflows/sync-python-releases.yml",
+     ".github/workflows/test-ecosystem.yml",
+     ".github/workflows/test-integration.yml",
+     ".github/workflows/test-smoke.yml",
+     ".github/workflows/test-windows-trampolines.yml",
+     ".github/workflows/test.yml"
+    ]
+   ]
+  },
+  {
+   "trigger": ".github/workflows/bench.yml",
+   "companion": ".github/workflows/test-windows-trampolines.yml",
+   "support": 22,
+   "exposed": 26,
+   "gate": [
+    "Update taiki-e/install-action action to v2.81.10 (#19943)",
+    [
+     ".github/workflows/bench.yml",
+     ".github/workflows/check-lint.yml",
+     ".github/workflows/test.yml"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": ".github/workflows/check-lint.yml",
+   "companion": ".github/workflows/test.yml",
+   "support": 54,
+   "exposed": 60,
+   "gate": [
+    "Update taiki-e/install-action action to v2.81.10 (#19943)",
+    [
+     ".github/workflows/bench.yml",
+     ".github/workflows/check-lint.yml",
+     ".github/workflows/test-windows-trampolines.yml"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "crates/uv-version/Cargo.toml",
+   "companion": "CHANGELOG.md",
+   "support": 219,
+   "exposed": 220,
+   "gate": [
+    "Bump version to 0.9.19 (#17254)",
+    [
+     "Cargo.lock",
+     "crates/uv-build/Cargo.toml",
+     "crates/uv-build/pyproject.toml",
+     "crates/uv-version/Cargo.toml",
+     "crates/uv/Cargo.toml",
+     "docs/concepts/build-backend.md",
+     "docs/concepts/projects/init.md",
+     "docs/concepts/projects/workspaces.md",
+     "docs/getting-started/installation.md",
+     "docs/guides/integration/aws-lambda.md",
+     "docs/guides/integration/docker.md",
+     "docs/guides/integration/github.md",
+     "docs/guides/integration/gitlab.md",
+     "docs/guides/integration/pre-commit.md",
+     "pyproject.toml"
+    ]
+   ]
+  },
+  {
+   "trigger": "Cargo.toml",
+   "companion": "Cargo.lock",
+   "support": 415,
+   "exposed": 496,
+   "gate": [
+    "Upgrade astral-tokio-tar to 0.6.3 (#19992)",
+    [
+     "Cargo.toml"
+    ]
+   ],
+   "gap": false
+  },
+  {
+   "trigger": "crates/requirements-txt/Cargo.toml",
+   "companion": "Cargo.toml",
+   "support": 16,
+   "exposed": 26,
+   "gate": [
+    "Run `cargo upgrade` (#7448)",
+    [
+     ".github/workflows/ci.yml",
+     "Cargo.lock",
+     "crates/bench/Cargo.toml",
+     "crates/distribution-filename/Cargo.toml",
+     "crates/install-wheel-rs/Cargo.toml",
+     "crates/pep440-rs/Cargo.toml",
+     "crates/pep508-rs/Cargo.toml",
+     "crates/platform-tags/Cargo.toml",
+     "crates/requirements-txt/Cargo.toml",
+     "crates/uv-auth/Cargo.toml",
+     "crates/uv-build/Cargo.toml",
+     "crates/uv-cli/Cargo.toml",
+     "crates/uv-client/Cargo.toml",
+     "crates/uv-dev/Cargo.toml",
+     "crates/uv-distribution/Cargo.toml",
+     "crates/uv-python/Cargo.toml",
+     "crates/uv-resolver/Cargo.toml",
+     "crates/uv-trampoline/Cargo.lock",
+     "crates/uv-trampoline/Cargo.toml",
+     "crates/uv-trampoline/tests/harness.rs",
+     "crates/uv-workspace/Cargo.toml",
+     "crates/uv/Cargo.toml"
+    ]
+   ]
+  },
+  {
+   "trigger": "PREVIEW-CHANGELOG.md",
+   "companion": "README.md",
+   "support": 28,
+   "exposed": 30,
+   "gate": [
+    "Bump version to v0.2.37 (#6134)",
+    [
+     "CHANGELOG.md",
+     "Cargo.lock",
+     "PREVIEW-CHANGELOG.md",
+     "crates/uv-version/Cargo.toml",
+     "crates/uv/Cargo.toml",
+     "docs/guides/integration/pre-commit.md",
+     "pyproject.toml"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-audit/",
+   "companion": "crates/uv-audit/src/service/osv.rs",
+   "support": 6,
+   "exposed": 10,
+   "gate": [
+    "Reject locked malware installations (#18936)",
+    [
+     "Cargo.lock",
+     "crates/uv-audit/Cargo.toml",
+     "crates/uv-cache/src/lib.rs",
+     "crates/uv-configuration/src/extras.rs",
+     "crates/uv-distribution-types/src/index_url.rs",
+     "crates/uv-preview/src/lib.rs",
+     "crates/uv-resolver/src/lock/mod.rs",
+     "crates/uv-settings/src/lib.rs",
+     "crates/uv-settings/src/settings.rs",
+     "crates/uv-static/src/env_vars.rs",
+     "crates/uv/src/commands/project/add.rs",
+     "crates/uv/src/commands/project/audit.rs",
+     "crates/uv/src/commands/project/mod.rs",
+     "crates/uv/src/commands/project/remove.rs",
+     "crates/uv/src/commands/project/run.rs",
+     "crates/uv/src/commands/project/sync.rs",
+     "crates/uv/src/commands/project/version.rs",
+     "crates/uv/src/lib.rs",
+     "crates/uv/src/settings.rs",
+     "crates/uv/tests/it/edit.rs",
+     "crates/uv/tests/it/run.rs",
+     "crates/uv/tests/it/show_settings.rs",
+     "crates/uv/tests/it/sync.rs",
+     "docs/concepts/preview.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-auth/src/credentials.rs",
+   "companion": "crates/uv-auth/src/middleware.rs",
+   "support": 20,
+   "exposed": 31,
+   "gate": [
+    "Reject invalid UTF-8 URL credentials (#19814)",
+    [
+     "crates/uv-auth/src/cache.rs",
+     "crates/uv-auth/src/credentials.rs",
+     "crates/uv-auth/src/lib.rs",
+     "crates/uv-client/src/base_client.rs",
+     "crates/uv-client/src/registry_client.rs",
+     "crates/uv-distribution-types/src/index.rs",
+     "crates/uv-distribution/src/metadata/lowering.rs",
+     "crates/uv-git/src/credentials.rs",
+     "crates/uv-publish/src/lib.rs",
+     "crates/uv/src/commands/auth/helper.rs",
+     "crates/uv/src/commands/auth/login.rs",
+     "crates/uv/src/commands/auth/logout.rs",
+     "crates/uv/src/commands/auth/token.rs",
+     "crates/uv/src/commands/project/add.rs",
+     "crates/uv/src/commands/project/lock.rs",
+     "crates/uv/src/commands/project/mod.rs",
+     "crates/uv/src/commands/project/sync.rs",
+     "crates/uv/tests/pip_install/pip_install.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-bin-install/Cargo.toml",
+   "companion": "crates/uv-bin-install/src/lib.rs",
+   "support": 7,
+   "exposed": 7,
+   "gate": [
+    "Add Astral mirror URL override (#19206)",
+    [
+     "Cargo.lock",
+     "crates/uv-bin-install/Cargo.toml",
+     "crates/uv-python/src/downloads.rs",
+     "crates/uv-static/src/env_vars.rs",
+     "crates/uv-static/src/lib.rs",
+     "crates/uv/src/commands/self_update.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-build-backend/src/wheel.rs",
+   "companion": "crates/uv-build-backend/src/lib.rs",
+   "support": 27,
+   "exposed": 37,
+   "gate": [
+    "Skip empty directories in uv build outputs (#19437)",
+    [
+     "crates/uv-build-backend/src/source_dist.rs",
+     "crates/uv-build-backend/src/wheel.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-globfilter/src/main.rs",
+   "companion": "crates/uv-build-backend/src/metadata.rs",
+   "support": 5,
+   "exposed": 6,
+   "gate": [
+    "Build backend: Allow escaping in globs (#13313)",
+    [
+     "Cargo.lock",
+     "crates/uv-build-backend/src/source_dist.rs",
+     "crates/uv-build-backend/src/wheel.rs",
+     "crates/uv-globfilter/Cargo.toml",
+     "crates/uv-globfilter/src/glob_dir_filter.rs",
+     "crates/uv-globfilter/src/main.rs",
+     "crates/uv-globfilter/src/portable_glob.rs",
+     "docs/configuration/build-backend.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-build-backend/src/source_dist.rs",
+   "companion": "crates/uv-build-backend/src/wheel.rs",
+   "support": 22,
+   "exposed": 27,
+   "gate": [
+    "Skip empty directories in uv build outputs (#19437)",
+    [
+     "crates/uv-build-backend/src/lib.rs",
+     "crates/uv-build-backend/src/source_dist.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-build-frontend/",
+   "companion": "crates/uv-build-frontend/src/lib.rs",
+   "support": 13,
+   "exposed": 20,
+   "gate": [
+    "Validate PEP 517 backend paths (#19834)",
+    [
+     "crates/uv-build-frontend/src/error.rs",
+     "crates/uv/tests/build/build.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-build/pyproject.toml",
+   "companion": "crates/uv-build/Cargo.toml",
+   "support": 75,
+   "exposed": 76,
+   "gate": [
+    "Bump version to 0.9.19 (#17254)",
+    [
+     "CHANGELOG.md",
+     "Cargo.lock",
+     "crates/uv-build/pyproject.toml",
+     "crates/uv-version/Cargo.toml",
+     "crates/uv/Cargo.toml",
+     "docs/concepts/build-backend.md",
+     "docs/concepts/projects/init.md",
+     "docs/concepts/projects/workspaces.md",
+     "docs/getting-started/installation.md",
+     "docs/guides/integration/aws-lambda.md",
+     "docs/guides/integration/docker.md",
+     "docs/guides/integration/github.md",
+     "docs/guides/integration/gitlab.md",
+     "docs/guides/integration/pre-commit.md",
+     "pyproject.toml"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "crates/uv-build/Cargo.toml",
+   "companion": "crates/uv-build/pyproject.toml",
+   "support": 75,
+   "exposed": 94,
+   "gate": [
+    "Bump version to 0.9.19 (#17254)",
+    [
+     "CHANGELOG.md",
+     "Cargo.lock",
+     "crates/uv-build/Cargo.toml",
+     "crates/uv-version/Cargo.toml",
+     "crates/uv/Cargo.toml",
+     "docs/concepts/build-backend.md",
+     "docs/concepts/projects/init.md",
+     "docs/concepts/projects/workspaces.md",
+     "docs/getting-started/installation.md",
+     "docs/guides/integration/aws-lambda.md",
+     "docs/guides/integration/docker.md",
+     "docs/guides/integration/github.md",
+     "docs/guides/integration/gitlab.md",
+     "docs/guides/integration/pre-commit.md",
+     "pyproject.toml"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-cache-info/",
+   "companion": "crates/uv-cache-info/src/cache_info.rs",
+   "support": 7,
+   "exposed": 11,
+   "gate": [
+    "Log most recently modified file for cache-keys (#16338)",
+    [
+     "Cargo.lock",
+     "crates/uv-cache-info/Cargo.toml"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv/tests/it/cache_clean.rs",
+   "companion": "crates/uv-cache/src/lib.rs",
+   "support": 11,
+   "exposed": 15,
+   "gate": [
+    "Avoid following external symlinks during cache clean (#19682)",
+    [
+     "crates/uv/tests/it/cache_clean.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "docs/reference/cli.md",
+   "companion": "crates/uv-cli/src/lib.rs",
+   "support": 302,
+   "exposed": 333,
+   "gate": [
+    "Clarify `--project` flag help text to indicate project discovery (#16965)",
+    [
+     "crates/uv/tests/it/help.rs",
+     "docs/reference/cli.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-client/tests/user_agent_version.rs",
+   "companion": "crates/uv-client/Cargo.toml",
+   "support": 7,
+   "exposed": 11,
+   "gate": [
+    "Enable workspace lint configuration in remaining crates (#4329)",
+    [
+     "crates/pep440-rs/Cargo.toml",
+     "crates/pep440-rs/src/version.rs",
+     "crates/pep440-rs/src/version_specifier.rs",
+     "crates/pep508-rs/Cargo.toml",
+     "crates/pep508-rs/src/lib.rs",
+     "crates/pep508-rs/src/marker.rs",
+     "crates/pep508-rs/src/unnamed.rs",
+     "crates/pep508-rs/src/verbatim_url.rs",
+     "crates/uv-auth/Cargo.toml",
+     "crates/uv-auth/src/cache.rs",
+     "crates/uv-auth/src/credentials.rs",
+     "crates/uv-auth/src/keyring.rs",
+     "crates/uv-auth/src/middleware.rs",
+     "crates/uv-client/src/base_client.rs",
+     "crates/uv-client/src/cached_client.rs",
+     "crates/uv-client/src/html.rs",
+     "crates/uv-client/src/httpcache/control.rs",
+     "crates/uv-client/src/httpcache/mod.rs",
+     "crates/uv-client/src/linehaul.rs",
+     "crates/uv-client/src/middleware.rs",
+     "crates/uv-client/src/registry_client.rs",
+     "crates/uv-client/src/rkyvutil.rs",
+     "crates/uv-client/tests/user_agent_version.rs",
+     "crates/uv-macros/Cargo.toml",
+     "crates/uv-normalize/Cargo.toml",
+     "crates/uv-requirements/Cargo.toml",
+     "crates/uv-resolver/src/resolution/display.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-client/src/lib.rs",
+   "companion": "crates/uv-client/src/base_client.rs",
+   "support": 24,
+   "exposed": 35,
+   "gate": [
+    "Move retry logic into its own file (#19073)",
+    [
+     "crates/uv-client/src/cached_client.rs",
+     "crates/uv-client/src/lib.rs",
+     "crates/uv-client/src/retry.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-distribution/src/download.rs",
+   "companion": "crates/uv-client/src/registry_client.rs",
+   "support": 5,
+   "exposed": 8,
+   "gate": [
+    "Use `Box<Path>` in lieu of `PathBuf` for immutable structs (#12346)",
+    [
+     "crates/uv-cache/src/lib.rs",
+     "crates/uv-configuration/src/package_options.rs",
+     "crates/uv-distribution-types/src/cached.rs",
+     "crates/uv-distribution-types/src/installed.rs",
+     "crates/uv-distribution-types/src/lib.rs",
+     "crates/uv-distribution-types/src/requirement.rs",
+     "crates/uv-distribution/src/distribution_database.rs",
+     "crates/uv-distribution/src/download.rs",
+     "crates/uv-distribution/src/index/cached_wheel.rs",
+     "crates/uv-distribution/src/metadata/lowering.rs",
+     "crates/uv-distribution/src/source/built_wheel_metadata.rs",
+     "crates/uv-distribution/src/source/mod.rs",
+     "crates/uv-fs/src/path.rs",
+     "crates/uv-git/src/git.rs",
+     "crates/uv-installer/src/plan.rs",
+     "crates/uv-installer/src/satisfies.rs",
+     "crates/uv-pypi-types/src/direct_url.rs",
+     "crates/uv-pypi-types/src/parsed_url.rs",
+     "crates/uv-resolver/src/lock/mod.rs",
+     "crates/uv-resolver/src/lock/requirements_txt.rs",
+     "crates/uv-workspace/src/pyproject.rs",
+     "crates/uv-workspace/src/workspace.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-resolver/src/exclusions.rs",
+   "companion": "crates/uv-configuration/src/package_options.rs",
+   "support": 5,
+   "exposed": 5,
+   "gate": [
+    "Add support for `--upgrade-group` (#18266)",
+    [
+     "crates/uv-cli/src/lib.rs",
+     "crates/uv-cli/src/options.rs",
+     "crates/uv-requirements/src/upgrade.rs",
+     "crates/uv-resolver/src/exclusions.rs",
+     "crates/uv-resolver/src/lib.rs",
+     "crates/uv-resolver/src/upgrade.rs",
+     "crates/uv-settings/src/settings.rs",
+     "crates/uv/src/commands/pip/operations.rs",
+     "crates/uv/src/commands/project/export.rs",
+     "crates/uv/src/commands/project/lock.rs",
+     "crates/uv/src/settings.rs",
+     "crates/uv/tests/it/lock.rs",
+     "crates/uv/tests/it/pip_compile.rs",
+     "crates/uv/tests/it/pip_install.rs",
+     "crates/uv/tests/it/show_settings.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-dev/src/main.rs",
+   "companion": "crates/uv-dev/Cargo.toml",
+   "support": 12,
+   "exposed": 19,
+   "gate": [
+    "Improve the error printing API (#19581)",
+    [
+     "Cargo.lock",
+     "crates/uv-dev/src/main.rs",
+     "crates/uv-errors/Cargo.toml",
+     "crates/uv-errors/src/lib.rs",
+     "crates/uv-publish/Cargo.toml",
+     "crates/uv-publish/src/lib.rs",
+     "crates/uv-python/src/discovery.rs",
+     "crates/uv-warnings/Cargo.toml",
+     "crates/uv-warnings/src/lib.rs",
+     "crates/uv/src/commands/publish.rs",
+     "crates/uv/src/commands/python/install.rs",
+     "crates/uv/src/commands/tool/upgrade.rs",
+     "crates/uv/src/lib.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-python/src/sysconfig/generated_mappings.rs",
+   "companion": "crates/uv-dev/src/generate_sysconfig_mappings.rs",
+   "support": 42,
+   "exposed": 42,
+   "gate": [
+    "Sync latest Python releases (CPython 3.15.0b3) (#19964)",
+    [
+     "crates/uv-python/download-metadata.json",
+     "crates/uv-python/src/sysconfig/generated_mappings.rs",
+     "crates/uv-test/src/lib.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-types/src/traits.rs",
+   "companion": "crates/uv-dispatch/src/lib.rs",
+   "support": 34,
+   "exposed": 37,
+   "gate": [
+    "Fix stop-discovery-at regression (#19769)",
+    [
+     "crates/uv-build-frontend/src/lib.rs",
+     "crates/uv-distribution/src/metadata/build_requires.rs",
+     "crates/uv-distribution/src/source/mod.rs",
+     "crates/uv-types/src/traits.rs",
+     "crates/uv/src/commands/build_frontend.rs",
+     "crates/uv/tests/pip_install/pip_install.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-distribution-filename/Cargo.toml",
+   "companion": "crates/uv-distribution-filename/src/wheel.rs",
+   "support": 5,
+   "exposed": 7,
+   "gate": [
+    "Implement support for PEP 803 (#18767)",
+    [
+     "crates/uv-distribution-filename/Cargo.toml",
+     "crates/uv-distribution-filename/src/expanded_tags.rs",
+     "crates/uv-distribution-types/src/prioritized_distribution.rs",
+     "crates/uv-distribution-types/src/requires_python.rs",
+     "crates/uv-platform-tags/src/abi_tag.rs",
+     "crates/uv-platform-tags/src/tags.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-distribution-types/src/cached.rs",
+   "companion": "crates/uv-distribution-types/src/lib.rs",
+   "support": 5,
+   "exposed": 5,
+   "gate": [
+    "Use structured source data for version IDs (#18840)",
+    [
+     "crates/uv-distribution-types/src/cached.rs",
+     "crates/uv-distribution-types/src/id.rs",
+     "crates/uv-distribution-types/src/requested.rs",
+     "crates/uv-distribution-types/src/resolved.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-installer/src/downloader.rs",
+   "companion": "crates/uv-distribution/src/distribution_database.rs",
+   "support": 8,
+   "exposed": 12,
+   "gate": [
+    "Concurrent progress bars (#3252)",
+    [
+     "crates/uv-distribution/src/reporter.rs",
+     "crates/uv-installer/src/downloader.rs",
+     "crates/uv-resolver/src/resolver/reporter.rs",
+     "crates/uv/src/commands/reporters.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-distribution/src/archive.rs",
+   "companion": "crates/uv-distribution/src/index/cached_wheel.rs",
+   "support": 5,
+   "exposed": 6,
+   "gate": [
+    "Use hash instead of full wheel name in wheels bucket (#11738)",
+    [
+     "Cargo.lock",
+     "crates/uv-cache-key/src/digest.rs",
+     "crates/uv-cache/src/lib.rs",
+     "crates/uv-client/src/registry_client.rs",
+     "crates/uv-distribution-filename/Cargo.toml",
+     "crates/uv-distribution-filename/src/wheel.rs",
+     "crates/uv-distribution/src/archive.rs",
+     "crates/uv-distribution/src/distribution_database.rs",
+     "crates/uv-distribution/src/source/built_wheel_metadata.rs",
+     "crates/uv-installer/src/plan.rs",
+     "crates/uv/tests/it/cache_prune.rs"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "crates/uv-distribution/src/metadata/mod.rs",
+   "companion": "crates/uv-distribution/src/metadata/requires_dist.rs",
+   "support": 22,
+   "exposed": 34,
+   "gate": [
+    "Avoid installing tool workspace member dependencies as editable (#18891)",
+    [
+     "crates/uv-bench/benches/uv.rs",
+     "crates/uv-build-frontend/src/lib.rs",
+     "crates/uv-dispatch/src/lib.rs",
+     "crates/uv-distribution/src/metadata/build_requires.rs",
+     "crates/uv-distribution/src/metadata/dependency_groups.rs",
+     "crates/uv-distribution/src/metadata/lowering.rs",
+     "crates/uv-distribution/src/metadata/mod.rs",
+     "crates/uv-distribution/src/source/mod.rs",
+     "crates/uv-tool/src/tool.rs",
+     "crates/uv-types/src/traits.rs",
+     "crates/uv/src/commands/build_frontend.rs",
+     "crates/uv/src/commands/pip/compile.rs",
+     "crates/uv/src/commands/pip/install.rs",
+     "crates/uv/src/commands/pip/sync.rs",
+     "crates/uv/src/commands/project/add.rs",
+     "crates/uv/src/commands/project/environment.rs",
+     "crates/uv/src/commands/project/lock.rs",
+     "crates/uv/src/commands/project/mod.rs",
+     "crates/uv/src/commands/project/run.rs",
+     "crates/uv/src/commands/project/sync.rs",
+     "crates/uv/src/commands/tool/common.rs",
+     "crates/uv/src/commands/tool/install.rs",
+     "crates/uv/src/commands/tool/upgrade.rs",
+     "crates/uv/src/commands/venv.rs",
+     "crates/uv/tests/it/tool_install.rs",
+     "crates/uv/tests/it/tool_upgrade.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-distribution/src/error.rs",
+   "companion": "crates/uv-distribution/src/source/mod.rs",
+   "support": 34,
+   "exposed": 51,
+   "gate": [
+    "Infer Python version requests from source trees in `uv tool` invocations (#19577)",
+    [
+     "crates/uv-distribution/src/error.rs",
+     "crates/uv-distribution/src/lib.rs",
+     "crates/uv-pypi-types/src/metadata/pyproject_toml.rs",
+     "crates/uv/src/commands/tool/common.rs",
+     "crates/uv/src/commands/tool/install.rs",
+     "crates/uv/src/commands/tool/run.rs",
+     "crates/uv/tests/it/tool_install.rs",
+     "crates/uv/tests/it/tool_run.rs"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "crates/uv-extract/src/sync.rs",
+   "companion": "crates/uv-extract/src/stream.rs",
+   "support": 11,
+   "exposed": 16,
+   "gate": [
+    "Remove usages of `zip` crate (#19365)",
+    [
+     "Cargo.lock",
+     "Cargo.toml",
+     "crates/uv-build-backend/Cargo.toml",
+     "crates/uv-build-backend/src/lib.rs",
+     "crates/uv-build-backend/src/wheel.rs",
+     "crates/uv-distribution/Cargo.toml",
+     "crates/uv-distribution/src/error.rs",
+     "crates/uv-distribution/src/source/mod.rs",
+     "crates/uv-extract/Cargo.toml",
+     "crates/uv-extract/src/error.rs",
+     "crates/uv-extract/src/lib.rs",
+     "crates/uv-extract/src/sync.rs",
+     "crates/uv-extract/src/vendor/cloneable_seekable_reader.rs",
+     "crates/uv-metadata/Cargo.toml",
+     "crates/uv-metadata/src/lib.rs",
+     "crates/uv-trampoline-builder/Cargo.toml",
+     "crates/uv-trampoline-builder/src/lib.rs",
+     "crates/uv/Cargo.toml",
+     "crates/uv/src/commands/build_frontend.rs",
+     "crates/uv/src/commands/project/init.rs",
+     "crates/uv/src/commands/project/run.rs",
+     "crates/uv/src/lib.rs",
+     "crates/uv/tests/it/extract.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv/tests/it/extract.rs",
+   "companion": "crates/uv-extract/src/sync.rs",
+   "support": 6,
+   "exposed": 9,
+   "gate": [
+    "Remove usages of `zip` crate (#19365)",
+    [
+     "Cargo.lock",
+     "Cargo.toml",
+     "crates/uv-build-backend/Cargo.toml",
+     "crates/uv-build-backend/src/lib.rs",
+     "crates/uv-build-backend/src/wheel.rs",
+     "crates/uv-distribution/Cargo.toml",
+     "crates/uv-distribution/src/error.rs",
+     "crates/uv-distribution/src/source/mod.rs",
+     "crates/uv-extract/Cargo.toml",
+     "crates/uv-extract/src/error.rs",
+     "crates/uv-extract/src/lib.rs",
+     "crates/uv-extract/src/stream.rs",
+     "crates/uv-extract/src/vendor/cloneable_seekable_reader.rs",
+     "crates/uv-metadata/Cargo.toml",
+     "crates/uv-metadata/src/lib.rs",
+     "crates/uv-trampoline-builder/Cargo.toml",
+     "crates/uv-trampoline-builder/src/lib.rs",
+     "crates/uv/Cargo.toml",
+     "crates/uv/src/commands/build_frontend.rs",
+     "crates/uv/src/commands/project/init.rs",
+     "crates/uv/src/commands/project/run.rs",
+     "crates/uv/src/lib.rs",
+     "crates/uv/tests/it/extract.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-installer/src/satisfies.rs",
+   "companion": "crates/uv-installer/src/plan.rs",
+   "support": 18,
+   "exposed": 30,
+   "gate": [
+    " Support all CPython ABI tag suffixes properly  (#17817)",
+    [
+     "Cargo.lock",
+     "crates/uv-cache/src/lib.rs",
+     "crates/uv-distribution-filename/src/expanded_tags.rs",
+     "crates/uv-distribution-filename/src/snapshots/uv_distribution_filename__wheel__tests__ok_multiple_tags.snap",
+     "crates/uv-distribution-filename/src/wheel.rs",
+     "crates/uv-distribution-types/src/requires_python.rs",
+     "crates/uv-installer/src/satisfies.rs",
+     "crates/uv-platform-tags/Cargo.toml",
+     "crates/uv-platform-tags/src/abi_tag.rs",
+     "crates/uv-platform-tags/src/lib.rs",
+     "crates/uv-platform-tags/src/tags.rs",
+     "crates/uv/tests/it/cache_clean.rs",
+     "crates/uv/tests/it/cache_prune.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-distribution-types/src/dist_error.rs",
+   "companion": "crates/uv-installer/src/preparer.rs",
+   "support": 5,
+   "exposed": 7,
+   "gate": [
+    "Reduce overhead in converting resolutions (#11660)",
+    [
+     "crates/uv-distribution-types/src/dist_error.rs",
+     "crates/uv-distribution-types/src/resolution.rs",
+     "crates/uv-distribution-types/src/resolved.rs",
+     "crates/uv-installer/src/plan.rs",
+     "crates/uv-resolver/src/lock/installable.rs",
+     "crates/uv-resolver/src/resolution/mod.rs",
+     "crates/uv-resolver/src/resolution/output.rs",
+     "crates/uv-resolver/src/resolver/mod.rs",
+     "crates/uv/src/commands/project/sync.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-distribution-types/src/installed.rs",
+   "companion": "crates/uv-installer/src/site_packages.rs",
+   "support": 5,
+   "exposed": 8,
+   "gate": [
+    "Cache `WHEEL` and `METADATA` reads in installed distributions (#15489)",
+    [
+     "crates/uv-distribution-types/src/installed.rs",
+     "crates/uv-distribution/src/distribution_database.rs",
+     "crates/uv-installer/src/satisfies.rs",
+     "crates/uv-installer/src/uninstall.rs",
+     "crates/uv-resolver/src/preferences.rs",
+     "crates/uv/src/commands/pip/freeze.rs",
+     "crates/uv/src/commands/pip/operations.rs",
+     "crates/uv/src/commands/pip/show.rs",
+     "crates/uv/src/commands/pip/tree.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-normalize/src/package_name.rs",
+   "companion": "crates/uv-normalize/src/extra_name.rs",
+   "support": 7,
+   "exposed": 10,
+   "gate": [
+    "Avoid using owned `String` in deserializers (#11764)",
+    [
+     "crates/uv-configuration/src/required_version.rs",
+     "crates/uv-distribution-filename/src/wheel.rs",
+     "crates/uv-distribution-types/src/index_name.rs",
+     "crates/uv-distribution-types/src/index_url.rs",
+     "crates/uv-git-types/src/oid.rs",
+     "crates/uv-normalize/src/group_name.rs",
+     "crates/uv-normalize/src/package_name.rs",
+     "crates/uv-pep440/src/version.rs",
+     "crates/uv-pep440/src/version_specifier.rs",
+     "crates/uv-pep508/src/lib.rs",
+     "crates/uv-pep508/src/marker/tree.rs",
+     "crates/uv-pypi-types/src/lenient_requirement.rs",
+     "crates/uv-pypi-types/src/simple_json.rs",
+     "crates/uv-python/src/python_version.rs",
+     "crates/uv-resolver/src/lock/mod.rs",
+     "crates/uv-small-str/src/lib.rs",
+     "crates/uv-workspace/src/pyproject.rs",
+     "crates/uv/tests/it/pip_compile.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-normalize/src/extra_name.rs",
+   "companion": "crates/uv-normalize/src/group_name.rs",
+   "support": 6,
+   "exposed": 9,
+   "gate": [
+    "Add `rkyv` implementation for Core Metadata (#15532)",
+    [
+     "Cargo.lock",
+     "crates/uv-normalize/src/extra_name.rs",
+     "crates/uv-pep508/Cargo.toml",
+     "crates/uv-pep508/src/lib.rs",
+     "crates/uv-pypi-types/Cargo.toml",
+     "crates/uv-pypi-types/src/metadata/metadata_resolver.rs",
+     "crates/uv-pypi-types/src/simple_json.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-normalize/src/extra_name.rs",
+   "companion": "crates/uv-normalize/src/package_name.rs",
+   "support": 7,
+   "exposed": 9,
+   "gate": [
+    "Avoid using owned `String` in deserializers (#11764)",
+    [
+     "crates/uv-configuration/src/required_version.rs",
+     "crates/uv-distribution-filename/src/wheel.rs",
+     "crates/uv-distribution-types/src/index_name.rs",
+     "crates/uv-distribution-types/src/index_url.rs",
+     "crates/uv-git-types/src/oid.rs",
+     "crates/uv-normalize/src/extra_name.rs",
+     "crates/uv-normalize/src/group_name.rs",
+     "crates/uv-pep440/src/version.rs",
+     "crates/uv-pep440/src/version_specifier.rs",
+     "crates/uv-pep508/src/lib.rs",
+     "crates/uv-pep508/src/marker/tree.rs",
+     "crates/uv-pypi-types/src/lenient_requirement.rs",
+     "crates/uv-pypi-types/src/simple_json.rs",
+     "crates/uv-python/src/python_version.rs",
+     "crates/uv-resolver/src/lock/mod.rs",
+     "crates/uv-small-str/src/lib.rs",
+     "crates/uv-workspace/src/pyproject.rs",
+     "crates/uv/tests/it/pip_compile.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-pep440/src/version_ranges.rs",
+   "companion": "crates/uv-pep440/src/version.rs",
+   "support": 5,
+   "exposed": 8,
+   "gate": [
+    "Reject `u64::MAX` in version segments to prevent overflow (#17985)",
+    [
+     "crates/uv-pep440/src/version_ranges.rs",
+     "crates/uv-pep440/src/version_specifier.rs",
+     "crates/uv-pep508/src/marker/algebra.rs",
+     "crates/uv/tests/it/lock.rs"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "crates/uv-pep440/src/version_ranges.rs",
+   "companion": "crates/uv-pep440/src/version_specifier.rs",
+   "support": 6,
+   "exposed": 8,
+   "gate": [
+    "Reject `u64::MAX` in version segments to prevent overflow (#17985)",
+    [
+     "crates/uv-pep440/src/version.rs",
+     "crates/uv-pep440/src/version_ranges.rs",
+     "crates/uv-pep508/src/marker/algebra.rs",
+     "crates/uv/tests/it/lock.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-pep508/Cargo.toml",
+   "companion": "crates/uv-pep508/src/lib.rs",
+   "support": 6,
+   "exposed": 10,
+   "gate": [
+    "Add tests for `uv_pep508::verbatim_url::expand_env_vars` (#18676)",
+    [
+     "Cargo.lock",
+     "crates/uv-pep508/Cargo.toml",
+     "crates/uv-pep508/src/verbatim_url.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-pep508/src/marker/simplify.rs",
+   "companion": "crates/uv-pep508/src/marker/algebra.rs",
+   "support": 8,
+   "exposed": 10,
+   "gate": [
+    "Introduce a generic type for list operations (#14792)",
+    [
+     "crates/uv-pep508/src/lib.rs",
+     "crates/uv-pep508/src/marker/lowering.rs",
+     "crates/uv-pep508/src/marker/mod.rs",
+     "crates/uv-pep508/src/marker/parse.rs",
+     "crates/uv-pep508/src/marker/simplify.rs",
+     "crates/uv-pep508/src/marker/tree.rs",
+     "crates/uv-pep508/src/verbatim_url.rs",
+     "crates/uv-resolver/src/marker.rs",
+     "crates/uv-resolver/src/resolution/output.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-pep508/src/marker/parse.rs",
+   "companion": "crates/uv-pep508/src/marker/simplify.rs",
+   "support": 5,
+   "exposed": 8,
+   "gate": [
+    "Introduce a generic type for list operations (#14792)",
+    [
+     "crates/uv-pep508/src/lib.rs",
+     "crates/uv-pep508/src/marker/algebra.rs",
+     "crates/uv-pep508/src/marker/lowering.rs",
+     "crates/uv-pep508/src/marker/mod.rs",
+     "crates/uv-pep508/src/marker/parse.rs",
+     "crates/uv-pep508/src/marker/tree.rs",
+     "crates/uv-pep508/src/verbatim_url.rs",
+     "crates/uv-resolver/src/marker.rs",
+     "crates/uv-resolver/src/resolution/output.rs"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "crates/uv-pep508/src/marker/",
+   "companion": "crates/uv-pep508/src/marker/tree.rs",
+   "support": 19,
+   "exposed": 30,
+   "gate": [
+    "Factor supported environments out of lockfile markers (#19969)",
+    [
+     "crates/uv-distribution-types/src/requires_python.rs",
+     "crates/uv-pep508/src/marker/algebra.rs",
+     "crates/uv-resolver/src/lock/mod.rs",
+     "crates/uv/tests/lock/lock.rs",
+     "crates/uv/tests/lock_scenarios/lock_conflict.rs"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "crates/uv-platform-tags/src/language_tag.rs",
+   "companion": "crates/uv-platform-tags/src/abi_tag.rs",
+   "support": 5,
+   "exposed": 7,
+   "gate": [
+    "Store unsupported tags in wheel filename (#10665)",
+    [
+     "crates/uv-distribution-filename/src/lib.rs",
+     "crates/uv-distribution-filename/src/snapshots/uv_distribution_filename__wheel__tests__ok_build_tag.snap",
+     "crates/uv-distribution-filename/src/snapshots/uv_distribution_filename__wheel__tests__ok_multiple_tags.snap",
+     "crates/uv-distribution-filename/src/wheel.rs",
+     "crates/uv-distribution-filename/src/wheel_tag.rs",
+     "crates/uv-distribution-types/src/lib.rs",
+     "crates/uv-distribution-types/src/prioritized_distribution.rs",
+     "crates/uv-platform-tags/src/language_tag.rs",
+     "crates/uv-platform-tags/src/platform_tag.rs",
+     "crates/uv-platform-tags/src/tags.rs",
+     "crates/uv-resolver/src/pubgrub/report.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-platform-tags/src/",
+   "companion": "crates/uv-platform-tags/src/tags.rs",
+   "support": 21,
+   "exposed": 35,
+   "gate": [
+    "Add PyEmscripten platform (PEP 783) (#19629)",
+    [
+     "crates/uv-platform-tags/src/platform.rs",
+     "crates/uv-platform-tags/src/platform_tag.rs",
+     "crates/uv-platform/src/libc.rs",
+     "crates/uv-platform/src/os.rs",
+     "crates/uv-python/python/get_interpreter_info.py",
+     "crates/uv-python/src/interpreter.rs",
+     "crates/uv-torch/src/backend.rs",
+     "crates/uv-virtualenv/src/virtualenv.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "docs/concepts/preview.md",
+   "companion": "crates/uv-preview/src/lib.rs",
+   "support": 7,
+   "exposed": 11,
+   "gate": [
+    "Allow configuring preview features in `uv.toml` and `pyproject.toml` (#18437)",
+    [
+     "Cargo.lock",
+     "crates/uv-preview/Cargo.toml",
+     "crates/uv-settings/Cargo.toml",
+     "crates/uv-settings/src/combine.rs",
+     "crates/uv-settings/src/lib.rs",
+     "crates/uv-settings/src/settings.rs",
+     "crates/uv/src/lib.rs",
+     "crates/uv/src/settings.rs",
+     "crates/uv/tests/pip_install/pip_install.rs",
+     "crates/uv/tests/sync/show_settings.rs",
+     "docs/concepts/preview.md",
+     "uv.schema.json"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-publish/",
+   "companion": "crates/uv-publish/src/lib.rs",
+   "support": 17,
+   "exposed": 25,
+   "gate": [
+    "Improve the error printing API (#19581)",
+    [
+     "Cargo.lock",
+     "crates/uv-dev/Cargo.toml",
+     "crates/uv-dev/src/main.rs",
+     "crates/uv-errors/Cargo.toml",
+     "crates/uv-errors/src/lib.rs",
+     "crates/uv-publish/Cargo.toml",
+     "crates/uv-python/src/discovery.rs",
+     "crates/uv-warnings/Cargo.toml",
+     "crates/uv-warnings/src/lib.rs",
+     "crates/uv/src/commands/publish.rs",
+     "crates/uv/src/commands/python/install.rs",
+     "crates/uv/src/commands/tool/upgrade.rs",
+     "crates/uv/src/lib.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-pypi-types/src/metadata/metadata_resolver.rs",
+   "companion": "crates/uv-pypi-types/src/metadata/pyproject_toml.rs",
+   "support": 5,
+   "exposed": 8,
+   "gate": [
+    "Add spans for toml reading (#18305)",
+    [
+     "Cargo.lock",
+     "crates/uv-build-backend/src/metadata.rs",
+     "crates/uv-cache-info/src/cache_info.rs",
+     "crates/uv-distribution/src/metadata/lowering.rs",
+     "crates/uv-distribution/src/metadata/requires_dist.rs",
+     "crates/uv-distribution/src/source/mod.rs",
+     "crates/uv-pypi-types/src/metadata/metadata_resolver.rs",
+     "crates/uv-requirements/src/specification.rs",
+     "crates/uv-requirements/src/unnamed.rs",
+     "crates/uv-requirements/src/upgrade.rs",
+     "crates/uv-resolver/src/lock/mod.rs",
+     "crates/uv-scripts/Cargo.toml",
+     "crates/uv-scripts/src/lib.rs",
+     "crates/uv-settings/src/lib.rs",
+     "crates/uv-workspace/src/pyproject.rs",
+     "crates/uv-workspace/src/workspace.rs",
+     "crates/uv/src/commands/pip/install.rs",
+     "crates/uv/src/commands/pip/sync.rs",
+     "crates/uv/src/commands/project/lock_target.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-python/src/downloads.inc",
+   "companion": "crates/uv-python/download-metadata.json",
+   "support": 34,
+   "exposed": 38,
+   "gate": [
+    "Sync latest Python releases (#12251)",
+    [
+     "crates/uv-python/src/downloads.inc"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-python/src/implementation.rs",
+   "companion": "crates/uv-python/src/discovery.rs",
+   "support": 6,
+   "exposed": 10,
+   "gate": [
+    "Clean up ImplementationName (#19891)",
+    [
+     "crates/uv-python/src/implementation.rs",
+     "crates/uv-python/src/lib.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-python/python/get_interpreter_info.py",
+   "companion": "crates/uv-python/src/interpreter.rs",
+   "support": 11,
+   "exposed": 18,
+   "gate": [
+    "Add PyEmscripten platform (PEP 783) (#19629)",
+    [
+     "crates/uv-platform-tags/src/platform.rs",
+     "crates/uv-platform-tags/src/platform_tag.rs",
+     "crates/uv-platform-tags/src/tags.rs",
+     "crates/uv-platform/src/libc.rs",
+     "crates/uv-platform/src/os.rs",
+     "crates/uv-python/python/get_interpreter_info.py",
+     "crates/uv-torch/src/backend.rs",
+     "crates/uv-virtualenv/src/virtualenv.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-dev/src/generate_sysconfig_mappings.rs",
+   "companion": "crates/uv-python/src/sysconfig/generated_mappings.rs",
+   "support": 42,
+   "exposed": 44,
+   "gate": [
+    "Sync latest Python releases (CPython 3.15.0b3) (#19964)",
+    [
+     "crates/uv-dev/src/generate_sysconfig_mappings.rs",
+     "crates/uv-python/download-metadata.json",
+     "crates/uv-test/src/lib.rs"
+    ]
+   ],
+   "gap": false
+  },
+  {
+   "trigger": "crates/uv-requirements/src/extras.rs",
+   "companion": "crates/uv-requirements/src/lookahead.rs",
+   "support": 7,
+   "exposed": 9,
+   "gate": [
+    "Avoid sharing version metadata across indexes (#18373)",
+    [
+     "crates/uv-requirements/src/extras.rs",
+     "crates/uv-requirements/src/source_tree.rs",
+     "crates/uv-requirements/src/unnamed.rs",
+     "crates/uv-resolver/src/lock/mod.rs",
+     "crates/uv-resolver/src/pins.rs",
+     "crates/uv-resolver/src/pubgrub/distribution.rs",
+     "crates/uv-resolver/src/pubgrub/mod.rs",
+     "crates/uv-resolver/src/resolution/output.rs",
+     "crates/uv-resolver/src/resolver/batch_prefetch.rs",
+     "crates/uv-resolver/src/resolver/index.rs",
+     "crates/uv-resolver/src/resolver/mod.rs",
+     "crates/uv/src/commands/project/add.rs",
+     "crates/uv/tests/it/lock_conflict.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-requirements/src/sources.rs",
+   "companion": "crates/uv-requirements/src/specification.rs",
+   "support": 18,
+   "exposed": 30,
+   "gate": [
+    "Allow reading requirements from scripts with HTTP(S) paths (#16891)",
+    [
+     "crates/uv-requirements/src/sources.rs",
+     "crates/uv/tests/it/edit.rs",
+     "crates/uv/tests/it/tool_run.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-resolver/src/fork_urls.rs",
+   "companion": "crates/uv-resolver/src/error.rs",
+   "support": 5,
+   "exposed": 5,
+   "gate": [
+    "Use parsed URLs for conflicting URL error message (#14380)",
+    [
+     "crates/uv-resolver/src/fork_indexes.rs",
+     "crates/uv-resolver/src/fork_urls.rs",
+     "crates/uv-resolver/src/resolver/urls.rs",
+     "crates/uv/tests/it/pip_compile.rs",
+     "crates/uv/tests/it/pip_install.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-configuration/src/name_specifiers.rs",
+   "companion": "crates/uv-resolver/src/exclude_newer.rs",
+   "support": 5,
+   "exposed": 7,
+   "gate": [
+    "Fix optional cfg gates (#14448)",
+    [
+     "crates/uv-configuration/src/name_specifiers.rs",
+     "crates/uv-configuration/src/required_version.rs",
+     "crates/uv-configuration/src/trusted_host.rs",
+     "crates/uv-distribution-types/src/pip_index.rs",
+     "crates/uv-distribution-types/src/status_code_strategy.rs",
+     "crates/uv-python/src/python_version.rs",
+     "crates/uv-workspace/src/pyproject.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-resolver/src/lock/snapshots/",
+   "companion": "crates/uv-resolver/src/lock/mod.rs",
+   "support": 17,
+   "exposed": 21,
+   "gate": [
+    "Refactor to remove some cruft from `ExcludeNewer` propagation (#16641)",
+    [
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__hash_optional_missing.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__hash_optional_present.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__hash_required_present.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_source_unambiguous.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_source_version_unambiguous.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_version_dynamic.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_version_unambiguous.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_direct_has_subdir.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_direct_no_subdir.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_directory.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_editable.snap",
+     "crates/uv/src/commands/pip/latest.rs",
+     "crates/uv/src/commands/pip/list.rs",
+     "crates/uv/src/commands/pip/tree.rs",
+     "crates/uv/src/commands/project/tree.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__hash_required_present.snap",
+   "companion": "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__hash_optional_missing.snap",
+   "support": 13,
+   "exposed": 13,
+   "gate": [
+    "Refactor to remove some cruft from `ExcludeNewer` propagation (#16641)",
+    [
+     "crates/uv-resolver/src/lock/mod.rs",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__hash_optional_present.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__hash_required_present.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_source_unambiguous.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_source_version_unambiguous.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_version_dynamic.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_version_unambiguous.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_direct_has_subdir.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_direct_no_subdir.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_directory.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_editable.snap",
+     "crates/uv/src/commands/pip/latest.rs",
+     "crates/uv/src/commands/pip/list.rs",
+     "crates/uv/src/commands/pip/tree.rs",
+     "crates/uv/src/commands/project/tree.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__hash_required_present.snap",
+   "companion": "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__hash_optional_present.snap",
+   "support": 13,
+   "exposed": 13,
+   "gate": [
+    "Refactor to remove some cruft from `ExcludeNewer` propagation (#16641)",
+    [
+     "crates/uv-resolver/src/lock/mod.rs",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__hash_optional_missing.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__hash_required_present.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_source_unambiguous.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_source_version_unambiguous.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_version_dynamic.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_version_unambiguous.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_direct_has_subdir.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_direct_no_subdir.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_directory.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_editable.snap",
+     "crates/uv/src/commands/pip/latest.rs",
+     "crates/uv/src/commands/pip/list.rs",
+     "crates/uv/src/commands/pip/tree.rs",
+     "crates/uv/src/commands/project/tree.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__hash_optional_present.snap",
+   "companion": "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__hash_required_present.snap",
+   "support": 13,
+   "exposed": 13,
+   "gate": [
+    "Refactor to remove some cruft from `ExcludeNewer` propagation (#16641)",
+    [
+     "crates/uv-resolver/src/lock/mod.rs",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__hash_optional_missing.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__hash_optional_present.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_source_unambiguous.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_source_version_unambiguous.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_version_dynamic.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_version_unambiguous.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_direct_has_subdir.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_direct_no_subdir.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_directory.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_editable.snap",
+     "crates/uv/src/commands/pip/latest.rs",
+     "crates/uv/src/commands/pip/list.rs",
+     "crates/uv/src/commands/pip/tree.rs",
+     "crates/uv/src/commands/project/tree.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_version_unambiguous.snap",
+   "companion": "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_source_unambiguous.snap",
+   "support": 15,
+   "exposed": 15,
+   "gate": [
+    "Refactor to remove some cruft from `ExcludeNewer` propagation (#16641)",
+    [
+     "crates/uv-resolver/src/lock/mod.rs",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__hash_optional_missing.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__hash_optional_present.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__hash_required_present.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_source_version_unambiguous.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_version_dynamic.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_version_unambiguous.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_direct_has_subdir.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_direct_no_subdir.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_directory.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_editable.snap",
+     "crates/uv/src/commands/pip/latest.rs",
+     "crates/uv/src/commands/pip/list.rs",
+     "crates/uv/src/commands/pip/tree.rs",
+     "crates/uv/src/commands/project/tree.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_version_unambiguous.snap",
+   "companion": "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_source_version_unambiguous.snap",
+   "support": 15,
+   "exposed": 15,
+   "gate": [
+    "Refactor to remove some cruft from `ExcludeNewer` propagation (#16641)",
+    [
+     "crates/uv-resolver/src/lock/mod.rs",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__hash_optional_missing.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__hash_optional_present.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__hash_required_present.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_source_unambiguous.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_version_dynamic.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_version_unambiguous.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_direct_has_subdir.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_direct_no_subdir.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_directory.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_editable.snap",
+     "crates/uv/src/commands/pip/latest.rs",
+     "crates/uv/src/commands/pip/list.rs",
+     "crates/uv/src/commands/pip/tree.rs",
+     "crates/uv/src/commands/project/tree.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_source_version_unambiguous.snap",
+   "companion": "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_version_unambiguous.snap",
+   "support": 15,
+   "exposed": 15,
+   "gate": [
+    "Refactor to remove some cruft from `ExcludeNewer` propagation (#16641)",
+    [
+     "crates/uv-resolver/src/lock/mod.rs",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__hash_optional_missing.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__hash_optional_present.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__hash_required_present.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_source_unambiguous.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_source_version_unambiguous.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_version_dynamic.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_direct_has_subdir.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_direct_no_subdir.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_directory.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_editable.snap",
+     "crates/uv/src/commands/pip/latest.rs",
+     "crates/uv/src/commands/pip/list.rs",
+     "crates/uv/src/commands/pip/tree.rs",
+     "crates/uv/src/commands/project/tree.rs"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_editable.snap",
+   "companion": "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_direct_has_subdir.snap",
+   "support": 10,
+   "exposed": 10,
+   "gate": [
+    "Refactor to remove some cruft from `ExcludeNewer` propagation (#16641)",
+    [
+     "crates/uv-resolver/src/lock/mod.rs",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__hash_optional_missing.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__hash_optional_present.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__hash_required_present.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_source_unambiguous.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_source_version_unambiguous.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_version_dynamic.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_version_unambiguous.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_direct_no_subdir.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_directory.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_editable.snap",
+     "crates/uv/src/commands/pip/latest.rs",
+     "crates/uv/src/commands/pip/list.rs",
+     "crates/uv/src/commands/pip/tree.rs",
+     "crates/uv/src/commands/project/tree.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_editable.snap",
+   "companion": "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_direct_no_subdir.snap",
+   "support": 10,
+   "exposed": 10,
+   "gate": [
+    "Refactor to remove some cruft from `ExcludeNewer` propagation (#16641)",
+    [
+     "crates/uv-resolver/src/lock/mod.rs",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__hash_optional_missing.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__hash_optional_present.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__hash_required_present.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_source_unambiguous.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_source_version_unambiguous.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_version_dynamic.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_version_unambiguous.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_direct_has_subdir.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_directory.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_editable.snap",
+     "crates/uv/src/commands/pip/latest.rs",
+     "crates/uv/src/commands/pip/list.rs",
+     "crates/uv/src/commands/pip/tree.rs",
+     "crates/uv/src/commands/project/tree.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_editable.snap",
+   "companion": "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_directory.snap",
+   "support": 10,
+   "exposed": 10,
+   "gate": [
+    "Refactor to remove some cruft from `ExcludeNewer` propagation (#16641)",
+    [
+     "crates/uv-resolver/src/lock/mod.rs",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__hash_optional_missing.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__hash_optional_present.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__hash_required_present.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_source_unambiguous.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_source_version_unambiguous.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_version_dynamic.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_version_unambiguous.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_direct_has_subdir.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_direct_no_subdir.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_editable.snap",
+     "crates/uv/src/commands/pip/latest.rs",
+     "crates/uv/src/commands/pip/list.rs",
+     "crates/uv/src/commands/pip/tree.rs",
+     "crates/uv/src/commands/project/tree.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_directory.snap",
+   "companion": "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_editable.snap",
+   "support": 10,
+   "exposed": 10,
+   "gate": [
+    "Refactor to remove some cruft from `ExcludeNewer` propagation (#16641)",
+    [
+     "crates/uv-resolver/src/lock/mod.rs",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__hash_optional_missing.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__hash_optional_present.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__hash_required_present.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_source_unambiguous.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_source_version_unambiguous.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_version_dynamic.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_version_unambiguous.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_direct_has_subdir.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_direct_no_subdir.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_directory.snap",
+     "crates/uv/src/commands/pip/latest.rs",
+     "crates/uv/src/commands/pip/list.rs",
+     "crates/uv/src/commands/pip/tree.rs",
+     "crates/uv/src/commands/project/tree.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv/tests/it/tree.rs",
+   "companion": "crates/uv-resolver/src/lock/tree.rs",
+   "support": 14,
+   "exposed": 21,
+   "gate": [
+    "Fix `uv tree` showing extra-conditional deps for packages required without extras (#19332)",
+    [
+     "crates/uv/tests/it/tree.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-pep508/src/marker/lowering.rs",
+   "companion": "crates/uv-resolver/src/marker.rs",
+   "support": 5,
+   "exposed": 7,
+   "gate": [
+    "Introduce a generic type for list operations (#14792)",
+    [
+     "crates/uv-pep508/src/lib.rs",
+     "crates/uv-pep508/src/marker/algebra.rs",
+     "crates/uv-pep508/src/marker/lowering.rs",
+     "crates/uv-pep508/src/marker/mod.rs",
+     "crates/uv-pep508/src/marker/parse.rs",
+     "crates/uv-pep508/src/marker/simplify.rs",
+     "crates/uv-pep508/src/marker/tree.rs",
+     "crates/uv-pep508/src/verbatim_url.rs",
+     "crates/uv-resolver/src/resolution/output.rs"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "crates/uv-resolver/src/pubgrub/mod.rs",
+   "companion": "crates/uv-resolver/src/pubgrub/dependencies.rs",
+   "support": 6,
+   "exposed": 10,
+   "gate": [
+    "Make resolver dependency edges source-aware across forks (#18435)",
+    [
+     "crates/uv-resolver/src/pubgrub/mod.rs",
+     "crates/uv-resolver/src/resolver/fork_map.rs",
+     "crates/uv-resolver/src/resolver/indexes.rs",
+     "crates/uv-resolver/src/resolver/mod.rs",
+     "crates/uv-resolver/src/resolver/system.rs",
+     "crates/uv-resolver/src/resolver/urls.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-resolver/src/dependency_provider.rs",
+   "companion": "crates/uv-resolver/src/pubgrub/priority.rs",
+   "support": 7,
+   "exposed": 10,
+   "gate": [
+    "All (virtual) packages must have a priority (#10853)",
+    [
+     "crates/uv-resolver/src/dependency_provider.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-resolver/src/resolver/availability.rs",
+   "companion": "crates/uv-resolver/src/pubgrub/report.rs",
+   "support": 9,
+   "exposed": 14,
+   "gate": [
+    "Add error trace to invalid package format (#15626)",
+    [
+     "crates/uv-resolver/src/resolver/availability.rs",
+     "crates/uv-resolver/src/resolver/mod.rs",
+     "crates/uv/tests/it/pip_sync.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-resolver/src/resolution/requirements_txt.rs",
+   "companion": "crates/uv-resolver/src/resolution/display.rs",
+   "support": 10,
+   "exposed": 16,
+   "gate": [
+    "add conflict markers to the lock file (#9370)",
+    [
+     "crates/uv-pypi-types/src/conflicts.rs",
+     "crates/uv-resolver/src/graph_ops.rs",
+     "crates/uv-resolver/src/lib.rs",
+     "crates/uv-resolver/src/lock/mod.rs",
+     "crates/uv-resolver/src/lock/requirements_txt.rs",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_source_unambiguous.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_source_version_unambiguous.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_version_unambiguous.snap",
+     "crates/uv-resolver/src/lock/target.rs",
+     "crates/uv-resolver/src/lock/tree.rs",
+     "crates/uv-resolver/src/preferences.rs",
+     "crates/uv-resolver/src/resolution/output.rs",
+     "crates/uv-resolver/src/resolution/requirements_txt.rs",
+     "crates/uv-resolver/src/resolver/environment.rs",
+     "crates/uv-resolver/src/resolver/mod.rs",
+     "crates/uv-resolver/src/universal_marker.rs",
+     "crates/uv/tests/it/lock_conflict.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-pep508/src/marker/simplify.rs",
+   "companion": "crates/uv-resolver/src/resolution/output.rs",
+   "support": 6,
+   "exposed": 10,
+   "gate": [
+    "Introduce a generic type for list operations (#14792)",
+    [
+     "crates/uv-pep508/src/lib.rs",
+     "crates/uv-pep508/src/marker/algebra.rs",
+     "crates/uv-pep508/src/marker/lowering.rs",
+     "crates/uv-pep508/src/marker/mod.rs",
+     "crates/uv-pep508/src/marker/parse.rs",
+     "crates/uv-pep508/src/marker/simplify.rs",
+     "crates/uv-pep508/src/marker/tree.rs",
+     "crates/uv-pep508/src/verbatim_url.rs",
+     "crates/uv-resolver/src/marker.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-resolver/src/prerelease_mode.rs",
+   "companion": "crates/uv-resolver/src/resolution_mode.rs",
+   "support": 9,
+   "exposed": 13,
+   "gate": [
+    "Store resolution options in lockfile (#5264)",
+    [
+     "crates/uv-configuration/src/build_options.rs",
+     "crates/uv-resolver/src/dependency_mode.rs",
+     "crates/uv-resolver/src/exclude_newer.rs",
+     "crates/uv-resolver/src/lock.rs",
+     "crates/uv-resolver/src/options.rs",
+     "crates/uv-resolver/src/prerelease_mode.rs",
+     "crates/uv-resolver/src/resolution/graph.rs",
+     "crates/uv-resolver/src/resolver/mod.rs",
+     "crates/uv-resolver/src/snapshots/uv_resolver__lock__tests__hash_optional_missing.snap",
+     "crates/uv-resolver/src/snapshots/uv_resolver__lock__tests__hash_optional_present.snap",
+     "crates/uv-resolver/src/snapshots/uv_resolver__lock__tests__hash_required_present.snap",
+     "crates/uv-resolver/src/snapshots/uv_resolver__lock__tests__missing_dependency_source_unambiguous.snap",
+     "crates/uv-resolver/src/snapshots/uv_resolver__lock__tests__missing_dependency_source_version_unambiguous.snap",
+     "crates/uv-resolver/src/snapshots/uv_resolver__lock__tests__missing_dependency_version_unambiguous.snap",
+     "crates/uv-resolver/src/snapshots/uv_resolver__lock__tests__source_direct_has_subdir.snap",
+     "crates/uv-resolver/src/snapshots/uv_resolver__lock__tests__source_direct_no_subdir.snap",
+     "crates/uv-resolver/src/snapshots/uv_resolver__lock__tests__source_directory.snap",
+     "crates/uv-resolver/src/snapshots/uv_resolver__lock__tests__source_editable.snap",
+     "crates/uv/src/commands/project/lock.rs",
+     "crates/uv/tests/branching_urls.rs",
+     "crates/uv/tests/edit.rs",
+     "crates/uv/tests/lock.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/once-map/src/lib.rs",
+   "companion": "crates/uv-resolver/src/resolver/index.rs",
+   "support": 5,
+   "exposed": 8,
+   "gate": [
+    "Use `FxHash` in `uv-auth` (#6149)",
+    [
+     "Cargo.lock",
+     "crates/once-map/src/lib.rs",
+     "crates/uv-auth/Cargo.toml",
+     "crates/uv-auth/src/cache.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-resolver/src/resolver/",
+   "companion": "crates/uv-resolver/src/resolver/mod.rs",
+   "support": 108,
+   "exposed": 166,
+   "gate": [
+    "Avoid unwrapping from `OnceMap` (#19510)",
+    [
+     "crates/uv-auth/src/middleware.rs",
+     "crates/uv-installer/src/preparer.rs",
+     "crates/uv-once-map/Cargo.toml",
+     "crates/uv-once-map/src/lib.rs",
+     "crates/uv-requirements/src/lookahead.rs",
+     "crates/uv-requirements/src/source_tree.rs",
+     "crates/uv-resolver/src/resolver/batch_prefetch.rs"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "crates/uv-resolver/src/flat_index.rs",
+   "companion": "crates/uv-resolver/src/version_map.rs",
+   "support": 17,
+   "exposed": 18,
+   "gate": [
+    "Require all direct URL hash algorithms to match (#18842)",
+    [
+     "crates/uv-distribution-types/src/hash.rs",
+     "crates/uv-distribution/src/index/built_wheel_index.rs",
+     "crates/uv-distribution/src/source/mod.rs",
+     "crates/uv-resolver/src/flat_index.rs",
+     "crates/uv-types/src/hash.rs",
+     "crates/uv/tests/it/pip_sync.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-scripts/Cargo.toml",
+   "companion": "crates/uv-scripts/src/lib.rs",
+   "support": 8,
+   "exposed": 9,
+   "gate": [
+    "Add spans for toml reading (#18305)",
+    [
+     "Cargo.lock",
+     "crates/uv-build-backend/src/metadata.rs",
+     "crates/uv-cache-info/src/cache_info.rs",
+     "crates/uv-distribution/src/metadata/lowering.rs",
+     "crates/uv-distribution/src/metadata/requires_dist.rs",
+     "crates/uv-distribution/src/source/mod.rs",
+     "crates/uv-pypi-types/src/metadata/metadata_resolver.rs",
+     "crates/uv-pypi-types/src/metadata/pyproject_toml.rs",
+     "crates/uv-requirements/src/specification.rs",
+     "crates/uv-requirements/src/unnamed.rs",
+     "crates/uv-requirements/src/upgrade.rs",
+     "crates/uv-resolver/src/lock/mod.rs",
+     "crates/uv-scripts/Cargo.toml",
+     "crates/uv-settings/src/lib.rs",
+     "crates/uv-workspace/src/pyproject.rs",
+     "crates/uv-workspace/src/workspace.rs",
+     "crates/uv/src/commands/pip/install.rs",
+     "crates/uv/src/commands/pip/sync.rs",
+     "crates/uv/src/commands/project/lock_target.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-settings/Cargo.toml",
+   "companion": "crates/uv-settings/src/lib.rs",
+   "support": 12,
+   "exposed": 19,
+   "gate": [
+    "Allow configuring preview features in `uv.toml` and `pyproject.toml` (#18437)",
+    [
+     "Cargo.lock",
+     "crates/uv-preview/Cargo.toml",
+     "crates/uv-preview/src/lib.rs",
+     "crates/uv-settings/Cargo.toml",
+     "crates/uv-settings/src/combine.rs",
+     "crates/uv-settings/src/settings.rs",
+     "crates/uv/src/lib.rs",
+     "crates/uv/src/settings.rs",
+     "crates/uv/tests/pip_install/pip_install.rs",
+     "crates/uv/tests/sync/show_settings.rs",
+     "docs/concepts/preview.md",
+     "uv.schema.json"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "docs/reference/settings.md",
+   "companion": "crates/uv-settings/src/settings.rs",
+   "support": 58,
+   "exposed": 78,
+   "gate": [
+    "Support http/https URLs in `uv python --python-downloads-json-url` (#16542)",
+    [
+     "Cargo.lock",
+     "Cargo.toml",
+     "crates/uv-cli/src/lib.rs",
+     "crates/uv-python/Cargo.toml",
+     "crates/uv-python/src/downloads.rs",
+     "crates/uv-python/src/installation.rs",
+     "crates/uv-static/src/env_vars.rs",
+     "crates/uv/src/commands/pip/compile.rs",
+     "crates/uv/src/commands/python/find.rs",
+     "crates/uv/src/commands/python/install.rs",
+     "crates/uv/src/commands/python/list.rs",
+     "crates/uv/src/commands/python/pin.rs",
+     "crates/uv/src/lib.rs",
+     "crates/uv/tests/it/common/mod.rs",
+     "crates/uv/tests/it/help.rs",
+     "crates/uv/tests/it/python_list.rs",
+     "docs/reference/cli.md",
+     "docs/reference/environment.md",
+     "docs/reference/settings.md",
+     "uv.schema.json"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-shell/Cargo.toml",
+   "companion": "crates/uv-shell/src/lib.rs",
+   "support": 6,
+   "exposed": 10,
+   "gate": [
+    "Prefer updating existing `.zshenv` over creating a new one in `tool update-shell` (#16866)",
+    [
+     "Cargo.lock",
+     "crates/uv-shell/Cargo.toml"
+    ]
+   ]
+  },
+  {
+   "trigger": "docs/reference/environment.md",
+   "companion": "crates/uv-static/src/env_vars.rs",
+   "support": 41,
+   "exposed": 44,
+   "gate": [
+    "chore(\ud83e\uddf9): const env var usage cleanup (#16950)",
+    [
+     "crates/uv-python/Cargo.toml",
+     "crates/uv-python/build.rs",
+     "crates/uv-python/src/lib.rs",
+     "crates/uv-shell/src/lib.rs",
+     "crates/uv-trampoline/Cargo.lock",
+     "crates/uv-trampoline/Cargo.toml",
+     "crates/uv-trampoline/build.rs",
+     "crates/uv-trampoline/src/bounce.rs",
+     "crates/uv/Cargo.toml",
+     "crates/uv/build.rs",
+     "crates/uv/tests/it/pip_compile.rs",
+     "crates/uv/tests/it/pip_install.rs",
+     "crates/uv/tests/it/publish.rs",
+     "crates/uv/tests/it/python_install.rs",
+     "crates/uv/tests/it/run.rs",
+     "crates/uv/tests/it/sync.rs",
+     "docs/reference/environment.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-tool/Cargo.toml",
+   "companion": "crates/uv-tool/src/lib.rs",
+   "support": 13,
+   "exposed": 20,
+   "gate": [
+    "Skip over broken tool Python on Windows too (#17176)",
+    [
+     "Cargo.lock",
+     "crates/uv-python/src/discovery.rs",
+     "crates/uv-python/src/interpreter.rs",
+     "crates/uv-python/src/lib.rs",
+     "crates/uv-python/src/virtualenv.rs",
+     "crates/uv-tool/Cargo.toml",
+     "crates/uv/src/commands/project/mod.rs",
+     "crates/uv/tests/it/tool_install.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-torch/",
+   "companion": "crates/uv-torch/src/backend.rs",
+   "support": 7,
+   "exposed": 11,
+   "gate": [
+    "Move `UV_CUDA_DRIVER_VERSION` and `UV_AMD_GPU_ARCHITECTURE` parsing to `EnvironmentOptions` (#18846)",
+    [
+     "crates/uv-settings/src/lib.rs",
+     "crates/uv-torch/src/accelerator.rs",
+     "crates/uv/src/commands/build_frontend.rs",
+     "crates/uv/src/commands/pip/compile.rs",
+     "crates/uv/src/commands/pip/install.rs",
+     "crates/uv/src/commands/pip/sync.rs",
+     "crates/uv/src/commands/project/lock.rs",
+     "crates/uv/src/commands/project/mod.rs",
+     "crates/uv/src/commands/project/sync.rs",
+     "crates/uv/src/commands/project/tree.rs",
+     "crates/uv/src/lib.rs",
+     "crates/uv/src/settings.rs",
+     "crates/uv/tests/it/show_settings.rs",
+     "crates/uv/tests/it/venv.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-trampoline-builder/Cargo.toml",
+   "companion": "crates/uv-trampoline-builder/src/lib.rs",
+   "support": 6,
+   "exposed": 10,
+   "gate": [
+    "Remove usages of `zip` crate (#19365)",
+    [
+     "Cargo.lock",
+     "Cargo.toml",
+     "crates/uv-build-backend/Cargo.toml",
+     "crates/uv-build-backend/src/lib.rs",
+     "crates/uv-build-backend/src/wheel.rs",
+     "crates/uv-distribution/Cargo.toml",
+     "crates/uv-distribution/src/error.rs",
+     "crates/uv-distribution/src/source/mod.rs",
+     "crates/uv-extract/Cargo.toml",
+     "crates/uv-extract/src/error.rs",
+     "crates/uv-extract/src/lib.rs",
+     "crates/uv-extract/src/stream.rs",
+     "crates/uv-extract/src/sync.rs",
+     "crates/uv-extract/src/vendor/cloneable_seekable_reader.rs",
+     "crates/uv-metadata/Cargo.toml",
+     "crates/uv-metadata/src/lib.rs",
+     "crates/uv-trampoline-builder/Cargo.toml",
+     "crates/uv/Cargo.toml",
+     "crates/uv/src/commands/build_frontend.rs",
+     "crates/uv/src/commands/project/init.rs",
+     "crates/uv/src/commands/project/run.rs",
+     "crates/uv/src/lib.rs",
+     "crates/uv/tests/it/extract.rs"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "crates/uv-trampoline-builder/trampolines/uv-trampoline-x86_64-gui.exe",
+   "companion": "crates/uv-trampoline-builder/trampolines/uv-trampoline-aarch64-console.exe",
+   "support": 11,
+   "exposed": 11,
+   "gate": [
+    "Readjust the trampoline CI check (#19225)",
+    [
+     ".github/workflows/ci.yml",
+     ".github/workflows/test-windows-trampolines.yml",
+     "crates/uv-trampoline-builder/trampolines/uv-trampoline-aarch64-gui.exe",
+     "crates/uv-trampoline-builder/trampolines/uv-trampoline-i686-console.exe",
+     "crates/uv-trampoline-builder/trampolines/uv-trampoline-i686-gui.exe",
+     "crates/uv-trampoline-builder/trampolines/uv-trampoline-x86_64-console.exe",
+     "crates/uv-trampoline-builder/trampolines/uv-trampoline-x86_64-gui.exe",
+     "scripts/build-trampolines-in-docker.sh",
+     "scripts/build-trampolines.sh"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "crates/uv-trampoline-builder/trampolines/uv-trampoline-x86_64-gui.exe",
+   "companion": "crates/uv-trampoline-builder/trampolines/uv-trampoline-aarch64-gui.exe",
+   "support": 11,
+   "exposed": 11,
+   "gate": [
+    "Readjust the trampoline CI check (#19225)",
+    [
+     ".github/workflows/ci.yml",
+     ".github/workflows/test-windows-trampolines.yml",
+     "crates/uv-trampoline-builder/trampolines/uv-trampoline-aarch64-console.exe",
+     "crates/uv-trampoline-builder/trampolines/uv-trampoline-i686-console.exe",
+     "crates/uv-trampoline-builder/trampolines/uv-trampoline-i686-gui.exe",
+     "crates/uv-trampoline-builder/trampolines/uv-trampoline-x86_64-console.exe",
+     "crates/uv-trampoline-builder/trampolines/uv-trampoline-x86_64-gui.exe",
+     "scripts/build-trampolines-in-docker.sh",
+     "scripts/build-trampolines.sh"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-trampoline-builder/trampolines/uv-trampoline-x86_64-gui.exe",
+   "companion": "crates/uv-trampoline-builder/trampolines/uv-trampoline-i686-console.exe",
+   "support": 11,
+   "exposed": 11,
+   "gate": [
+    "Readjust the trampoline CI check (#19225)",
+    [
+     ".github/workflows/ci.yml",
+     ".github/workflows/test-windows-trampolines.yml",
+     "crates/uv-trampoline-builder/trampolines/uv-trampoline-aarch64-console.exe",
+     "crates/uv-trampoline-builder/trampolines/uv-trampoline-aarch64-gui.exe",
+     "crates/uv-trampoline-builder/trampolines/uv-trampoline-i686-gui.exe",
+     "crates/uv-trampoline-builder/trampolines/uv-trampoline-x86_64-console.exe",
+     "crates/uv-trampoline-builder/trampolines/uv-trampoline-x86_64-gui.exe",
+     "scripts/build-trampolines-in-docker.sh",
+     "scripts/build-trampolines.sh"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-trampoline-builder/trampolines/uv-trampoline-x86_64-gui.exe",
+   "companion": "crates/uv-trampoline-builder/trampolines/uv-trampoline-i686-gui.exe",
+   "support": 11,
+   "exposed": 11,
+   "gate": [
+    "Readjust the trampoline CI check (#19225)",
+    [
+     ".github/workflows/ci.yml",
+     ".github/workflows/test-windows-trampolines.yml",
+     "crates/uv-trampoline-builder/trampolines/uv-trampoline-aarch64-console.exe",
+     "crates/uv-trampoline-builder/trampolines/uv-trampoline-aarch64-gui.exe",
+     "crates/uv-trampoline-builder/trampolines/uv-trampoline-i686-console.exe",
+     "crates/uv-trampoline-builder/trampolines/uv-trampoline-x86_64-console.exe",
+     "crates/uv-trampoline-builder/trampolines/uv-trampoline-x86_64-gui.exe",
+     "scripts/build-trampolines-in-docker.sh",
+     "scripts/build-trampolines.sh"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-trampoline-builder/trampolines/uv-trampoline-x86_64-gui.exe",
+   "companion": "crates/uv-trampoline-builder/trampolines/uv-trampoline-x86_64-console.exe",
+   "support": 11,
+   "exposed": 11,
+   "gate": [
+    "Readjust the trampoline CI check (#19225)",
+    [
+     ".github/workflows/ci.yml",
+     ".github/workflows/test-windows-trampolines.yml",
+     "crates/uv-trampoline-builder/trampolines/uv-trampoline-aarch64-console.exe",
+     "crates/uv-trampoline-builder/trampolines/uv-trampoline-aarch64-gui.exe",
+     "crates/uv-trampoline-builder/trampolines/uv-trampoline-i686-console.exe",
+     "crates/uv-trampoline-builder/trampolines/uv-trampoline-i686-gui.exe",
+     "crates/uv-trampoline-builder/trampolines/uv-trampoline-x86_64-gui.exe",
+     "scripts/build-trampolines-in-docker.sh",
+     "scripts/build-trampolines.sh"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-trampoline-builder/trampolines/uv-trampoline-x86_64-console.exe",
+   "companion": "crates/uv-trampoline-builder/trampolines/uv-trampoline-x86_64-gui.exe",
+   "support": 11,
+   "exposed": 11,
+   "gate": [
+    "Readjust the trampoline CI check (#19225)",
+    [
+     ".github/workflows/ci.yml",
+     ".github/workflows/test-windows-trampolines.yml",
+     "crates/uv-trampoline-builder/trampolines/uv-trampoline-aarch64-console.exe",
+     "crates/uv-trampoline-builder/trampolines/uv-trampoline-aarch64-gui.exe",
+     "crates/uv-trampoline-builder/trampolines/uv-trampoline-i686-console.exe",
+     "crates/uv-trampoline-builder/trampolines/uv-trampoline-i686-gui.exe",
+     "crates/uv-trampoline-builder/trampolines/uv-trampoline-x86_64-console.exe",
+     "scripts/build-trampolines-in-docker.sh",
+     "scripts/build-trampolines.sh"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-trampoline/Cargo.toml",
+   "companion": "crates/uv-trampoline/Cargo.lock",
+   "support": 12,
+   "exposed": 15,
+   "gate": [
+    "Ensure `uv.exe` exits when `uvw.exe` or `uvx.exe` is killed (#17500)",
+    [
+     "Cargo.lock",
+     "Cargo.toml",
+     "crates/uv-trampoline-builder/trampolines/uv-trampoline-aarch64-console.exe",
+     "crates/uv-trampoline-builder/trampolines/uv-trampoline-aarch64-gui.exe",
+     "crates/uv-trampoline-builder/trampolines/uv-trampoline-i686-console.exe",
+     "crates/uv-trampoline-builder/trampolines/uv-trampoline-i686-gui.exe",
+     "crates/uv-trampoline-builder/trampolines/uv-trampoline-x86_64-console.exe",
+     "crates/uv-trampoline-builder/trampolines/uv-trampoline-x86_64-gui.exe",
+     "crates/uv-trampoline/Cargo.toml",
+     "crates/uv-trampoline/src/bounce.rs",
+     "crates/uv-windows/Cargo.toml",
+     "crates/uv-windows/src/ctrl_handler.rs",
+     "crates/uv-windows/src/job.rs",
+     "crates/uv-windows/src/lib.rs",
+     "crates/uv-windows/src/spawn.rs",
+     "crates/uv/Cargo.toml",
+     "crates/uv/src/bin/uvw.rs",
+     "crates/uv/src/bin/uvx.rs"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "crates/uv-trampoline/rust-toolchain.toml",
+   "companion": "crates/uv-trampoline/README.md",
+   "support": 9,
+   "exposed": 10,
+   "gate": [
+    "Upgrade the trampolines to nightly-2025-11-02 (#17538)",
+    [
+     "crates/uv-trampoline-builder/src/lib.rs",
+     "crates/uv-trampoline-builder/trampolines/uv-trampoline-aarch64-console.exe",
+     "crates/uv-trampoline-builder/trampolines/uv-trampoline-aarch64-gui.exe",
+     "crates/uv-trampoline-builder/trampolines/uv-trampoline-i686-console.exe",
+     "crates/uv-trampoline-builder/trampolines/uv-trampoline-i686-gui.exe",
+     "crates/uv-trampoline-builder/trampolines/uv-trampoline-x86_64-console.exe",
+     "crates/uv-trampoline-builder/trampolines/uv-trampoline-x86_64-gui.exe",
+     "crates/uv-trampoline/.cargo/config.toml",
+     "crates/uv-trampoline/Cargo.toml",
+     "crates/uv-trampoline/rust-toolchain.toml"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "crates/uv-trampoline/README.md",
+   "companion": "crates/uv-trampoline/rust-toolchain.toml",
+   "support": 9,
+   "exposed": 13,
+   "gate": [
+    "Upgrade the trampolines to nightly-2025-11-02 (#17538)",
+    [
+     "crates/uv-trampoline-builder/src/lib.rs",
+     "crates/uv-trampoline-builder/trampolines/uv-trampoline-aarch64-console.exe",
+     "crates/uv-trampoline-builder/trampolines/uv-trampoline-aarch64-gui.exe",
+     "crates/uv-trampoline-builder/trampolines/uv-trampoline-i686-console.exe",
+     "crates/uv-trampoline-builder/trampolines/uv-trampoline-i686-gui.exe",
+     "crates/uv-trampoline-builder/trampolines/uv-trampoline-x86_64-console.exe",
+     "crates/uv-trampoline-builder/trampolines/uv-trampoline-x86_64-gui.exe",
+     "crates/uv-trampoline/.cargo/config.toml",
+     "crates/uv-trampoline/Cargo.toml",
+     "crates/uv-trampoline/README.md"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "crates/uv-trampoline/trampolines/uv-trampoline-x86_64-gui.exe",
+   "companion": "crates/uv-trampoline/src/bounce.rs",
+   "support": 12,
+   "exposed": 15,
+   "gate": [
+    "Use `.rcdata` to store trampoline type + path to python binary (#15068)",
+    [
+     "Cargo.lock",
+     "Cargo.toml",
+     "crates/uv-python/src/managed.rs",
+     "crates/uv-trampoline-builder/Cargo.toml",
+     "crates/uv-trampoline-builder/src/lib.rs",
+     "crates/uv-trampoline/Cargo.toml",
+     "crates/uv-trampoline/README.md",
+     "crates/uv-trampoline/trampolines/uv-trampoline-aarch64-console.exe",
+     "crates/uv-trampoline/trampolines/uv-trampoline-aarch64-gui.exe",
+     "crates/uv-trampoline/trampolines/uv-trampoline-i686-console.exe",
+     "crates/uv-trampoline/trampolines/uv-trampoline-i686-gui.exe",
+     "crates/uv-trampoline/trampolines/uv-trampoline-x86_64-console.exe",
+     "crates/uv-trampoline/trampolines/uv-trampoline-x86_64-gui.exe",
+     "crates/uv/src/commands/project/run.rs",
+     "crates/uv/src/commands/python/install.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "CHANGELOG.md",
+   "companion": "crates/uv-version/Cargo.toml",
+   "support": 219,
+   "exposed": 244,
+   "gate": [
+    "Bump version to 0.9.19 (#17254)",
+    [
+     "CHANGELOG.md",
+     "Cargo.lock",
+     "crates/uv-build/Cargo.toml",
+     "crates/uv-build/pyproject.toml",
+     "crates/uv/Cargo.toml",
+     "docs/concepts/build-backend.md",
+     "docs/concepts/projects/init.md",
+     "docs/concepts/projects/workspaces.md",
+     "docs/getting-started/installation.md",
+     "docs/guides/integration/aws-lambda.md",
+     "docs/guides/integration/docker.md",
+     "docs/guides/integration/github.md",
+     "docs/guides/integration/gitlab.md",
+     "docs/guides/integration/pre-commit.md",
+     "pyproject.toml"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "crates/uv-workspace/src/workspace/tests.rs",
+   "companion": "crates/uv-workspace/src/pyproject.rs",
+   "support": 5,
+   "exposed": 6,
+   "gate": [
+    "*: update \"conflicting groups\" terminology everywhere else",
+    [
+     "crates/uv-bench/benches/uv.rs",
+     "crates/uv-pypi-types/src/conflicts.rs",
+     "crates/uv-resolver/src/lock/mod.rs",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__hash_optional_missing.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__hash_optional_present.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__hash_required_present.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_source_unambiguous.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_source_version_unambiguous.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__missing_dependency_version_unambiguous.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_direct_has_subdir.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_direct_no_subdir.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_directory.snap",
+     "crates/uv-resolver/src/lock/snapshots/uv_resolver__lock__tests__source_editable.snap",
+     "crates/uv-resolver/src/pubgrub/package.rs",
+     "crates/uv-resolver/src/resolution/graph.rs",
+     "crates/uv-resolver/src/resolver/environment.rs",
+     "crates/uv-resolver/src/resolver/mod.rs",
+     "crates/uv-settings/src/settings.rs",
+     "crates/uv-workspace/src/workspace.rs",
+     "crates/uv-workspace/src/workspace/tests.rs",
+     "crates/uv/src/commands/pip/compile.rs",
+     "crates/uv/src/commands/pip/operations.rs",
+     "crates/uv/src/commands/project/lock.rs",
+     "crates/uv/src/commands/project/sync.rs",
+     "crates/uv/tests/it/lock.rs",
+     "crates/uv/tests/it/pip_install.rs",
+     "crates/uv/tests/it/show_settings.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-workspace/src/lib.rs",
+   "companion": "crates/uv-workspace/src/workspace.rs",
+   "support": 14,
+   "exposed": 14,
+   "gate": [
+    "Allow `[project]` to be missing from a `pyproject.toml` (#14113)",
+    [
+     "crates/uv-distribution/src/metadata/dependency_groups.rs",
+     "crates/uv-distribution/src/metadata/requires_dist.rs",
+     "crates/uv-workspace/src/lib.rs",
+     "crates/uv/src/commands/project/version.rs",
+     "crates/uv/tests/it/edit.rs",
+     "crates/uv/tests/it/export.rs",
+     "crates/uv/tests/it/python_find.rs",
+     "crates/uv/tests/it/run.rs",
+     "crates/uv/tests/it/sync.rs",
+     "crates/uv/tests/it/venv.rs",
+     "crates/uv/tests/it/version.rs"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "pyproject.toml",
+   "companion": "crates/uv/Cargo.toml",
+   "support": 239,
+   "exposed": 268,
+   "gate": [
+    "Bump version to 0.9.19 (#17254)",
+    [
+     "CHANGELOG.md",
+     "Cargo.lock",
+     "crates/uv-build/Cargo.toml",
+     "crates/uv-build/pyproject.toml",
+     "crates/uv-version/Cargo.toml",
+     "docs/concepts/build-backend.md",
+     "docs/concepts/projects/init.md",
+     "docs/concepts/projects/workspaces.md",
+     "docs/getting-started/installation.md",
+     "docs/guides/integration/aws-lambda.md",
+     "docs/guides/integration/docker.md",
+     "docs/guides/integration/github.md",
+     "docs/guides/integration/gitlab.md",
+     "docs/guides/integration/pre-commit.md",
+     "pyproject.toml"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "crates/uv/src/commands/auth/logout.rs",
+   "companion": "crates/uv/src/commands/auth/login.rs",
+   "support": 15,
+   "exposed": 16,
+   "gate": [
+    "Reject invalid UTF-8 URL credentials (#19814)",
+    [
+     "crates/uv-auth/src/cache.rs",
+     "crates/uv-auth/src/credentials.rs",
+     "crates/uv-auth/src/lib.rs",
+     "crates/uv-auth/src/middleware.rs",
+     "crates/uv-client/src/base_client.rs",
+     "crates/uv-client/src/registry_client.rs",
+     "crates/uv-distribution-types/src/index.rs",
+     "crates/uv-distribution/src/metadata/lowering.rs",
+     "crates/uv-git/src/credentials.rs",
+     "crates/uv-publish/src/lib.rs",
+     "crates/uv/src/commands/auth/helper.rs",
+     "crates/uv/src/commands/auth/logout.rs",
+     "crates/uv/src/commands/auth/token.rs",
+     "crates/uv/src/commands/project/add.rs",
+     "crates/uv/src/commands/project/lock.rs",
+     "crates/uv/src/commands/project/mod.rs",
+     "crates/uv/src/commands/project/sync.rs",
+     "crates/uv/tests/pip_install/pip_install.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv/src/commands/auth/login.rs",
+   "companion": "crates/uv/src/commands/auth/logout.rs",
+   "support": 15,
+   "exposed": 17,
+   "gate": [
+    "Reject invalid UTF-8 URL credentials (#19814)",
+    [
+     "crates/uv-auth/src/cache.rs",
+     "crates/uv-auth/src/credentials.rs",
+     "crates/uv-auth/src/lib.rs",
+     "crates/uv-auth/src/middleware.rs",
+     "crates/uv-client/src/base_client.rs",
+     "crates/uv-client/src/registry_client.rs",
+     "crates/uv-distribution-types/src/index.rs",
+     "crates/uv-distribution/src/metadata/lowering.rs",
+     "crates/uv-git/src/credentials.rs",
+     "crates/uv-publish/src/lib.rs",
+     "crates/uv/src/commands/auth/helper.rs",
+     "crates/uv/src/commands/auth/login.rs",
+     "crates/uv/src/commands/auth/token.rs",
+     "crates/uv/src/commands/project/add.rs",
+     "crates/uv/src/commands/project/lock.rs",
+     "crates/uv/src/commands/project/mod.rs",
+     "crates/uv/src/commands/project/sync.rs",
+     "crates/uv/tests/pip_install/pip_install.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv/src/commands/auth/logout.rs",
+   "companion": "crates/uv/src/commands/auth/token.rs",
+   "support": 13,
+   "exposed": 16,
+   "gate": [
+    "Reject invalid UTF-8 URL credentials (#19814)",
+    [
+     "crates/uv-auth/src/cache.rs",
+     "crates/uv-auth/src/credentials.rs",
+     "crates/uv-auth/src/lib.rs",
+     "crates/uv-auth/src/middleware.rs",
+     "crates/uv-client/src/base_client.rs",
+     "crates/uv-client/src/registry_client.rs",
+     "crates/uv-distribution-types/src/index.rs",
+     "crates/uv-distribution/src/metadata/lowering.rs",
+     "crates/uv-git/src/credentials.rs",
+     "crates/uv-publish/src/lib.rs",
+     "crates/uv/src/commands/auth/helper.rs",
+     "crates/uv/src/commands/auth/login.rs",
+     "crates/uv/src/commands/auth/logout.rs",
+     "crates/uv/src/commands/project/add.rs",
+     "crates/uv/src/commands/project/lock.rs",
+     "crates/uv/src/commands/project/mod.rs",
+     "crates/uv/src/commands/project/sync.rs",
+     "crates/uv/tests/pip_install/pip_install.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-resolver/src/resolver/derivation.rs",
+   "companion": "crates/uv/src/commands/diagnostics.rs",
+   "support": 5,
+   "exposed": 8,
+   "gate": [
+    "Make `version` an optional field on installable distribution type (#10623)",
+    [
+     "crates/uv-distribution-types/src/dist_error.rs",
+     "crates/uv-distribution-types/src/resolution.rs",
+     "crates/uv-distribution-types/src/resolved.rs",
+     "crates/uv-resolver/src/lock/installable.rs",
+     "crates/uv-resolver/src/resolution/output.rs",
+     "crates/uv-resolver/src/resolver/derivation.rs"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "crates/uv/src/commands/toolchain/mod.rs",
+   "companion": "crates/uv/src/commands/mod.rs",
+   "support": 5,
+   "exposed": 5,
+   "gate": [
+    "Add `uv toolchain uninstall` (#4646)",
+    [
+     "crates/uv-cli/src/lib.rs",
+     "crates/uv-toolchain/src/implementation.rs",
+     "crates/uv-toolchain/src/managed.rs",
+     "crates/uv/src/commands/toolchain/install.rs",
+     "crates/uv/src/commands/toolchain/mod.rs",
+     "crates/uv/src/commands/toolchain/uninstall.rs",
+     "crates/uv/src/main.rs",
+     "crates/uv/src/settings.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv/src/commands/pip/show.rs",
+   "companion": "crates/uv/src/commands/pip/check.rs",
+   "support": 12,
+   "exposed": 19,
+   "gate": [
+    "Respect dependency metadata overrides in `uv pip check` (#18742)",
+    [
+     "crates/uv-installer/src/site_packages.rs",
+     "crates/uv/src/commands/pip/freeze.rs",
+     "crates/uv/src/commands/pip/install.rs",
+     "crates/uv/src/commands/pip/list.rs",
+     "crates/uv/src/commands/pip/operations.rs",
+     "crates/uv/src/commands/pip/show.rs",
+     "crates/uv/src/commands/pip/sync.rs",
+     "crates/uv/src/commands/pip/tree.rs",
+     "crates/uv/src/lib.rs",
+     "crates/uv/tests/it/pip_check.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv/src/commands/pip/sync.rs",
+   "companion": "crates/uv/src/commands/pip/compile.rs",
+   "support": 80,
+   "exposed": 128,
+   "gate": [
+    "Move `UV_CUDA_DRIVER_VERSION` and `UV_AMD_GPU_ARCHITECTURE` parsing to `EnvironmentOptions` (#18846)",
+    [
+     "crates/uv-settings/src/lib.rs",
+     "crates/uv-torch/src/accelerator.rs",
+     "crates/uv-torch/src/backend.rs",
+     "crates/uv/src/commands/build_frontend.rs",
+     "crates/uv/src/commands/pip/install.rs",
+     "crates/uv/src/commands/pip/sync.rs",
+     "crates/uv/src/commands/project/lock.rs",
+     "crates/uv/src/commands/project/mod.rs",
+     "crates/uv/src/commands/project/sync.rs",
+     "crates/uv/src/commands/project/tree.rs",
+     "crates/uv/src/lib.rs",
+     "crates/uv/src/settings.rs",
+     "crates/uv/tests/it/show_settings.rs",
+     "crates/uv/tests/it/venv.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv/src/commands/pip/show.rs",
+   "companion": "crates/uv/src/commands/pip/freeze.rs",
+   "support": 14,
+   "exposed": 19,
+   "gate": [
+    "Respect dependency metadata overrides in `uv pip check` (#18742)",
+    [
+     "crates/uv-installer/src/site_packages.rs",
+     "crates/uv/src/commands/pip/check.rs",
+     "crates/uv/src/commands/pip/install.rs",
+     "crates/uv/src/commands/pip/list.rs",
+     "crates/uv/src/commands/pip/operations.rs",
+     "crates/uv/src/commands/pip/show.rs",
+     "crates/uv/src/commands/pip/sync.rs",
+     "crates/uv/src/commands/pip/tree.rs",
+     "crates/uv/src/lib.rs",
+     "crates/uv/tests/it/pip_check.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv/src/commands/pip/sync.rs",
+   "companion": "crates/uv/src/commands/pip/install.rs",
+   "support": 125,
+   "exposed": 128,
+   "gate": [
+    "Move `UV_CUDA_DRIVER_VERSION` and `UV_AMD_GPU_ARCHITECTURE` parsing to `EnvironmentOptions` (#18846)",
+    [
+     "crates/uv-settings/src/lib.rs",
+     "crates/uv-torch/src/accelerator.rs",
+     "crates/uv-torch/src/backend.rs",
+     "crates/uv/src/commands/build_frontend.rs",
+     "crates/uv/src/commands/pip/compile.rs",
+     "crates/uv/src/commands/pip/sync.rs",
+     "crates/uv/src/commands/project/lock.rs",
+     "crates/uv/src/commands/project/mod.rs",
+     "crates/uv/src/commands/project/sync.rs",
+     "crates/uv/src/commands/project/tree.rs",
+     "crates/uv/src/lib.rs",
+     "crates/uv/src/settings.rs",
+     "crates/uv/tests/it/show_settings.rs",
+     "crates/uv/tests/it/venv.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv/src/commands/pip/freeze.rs",
+   "companion": "crates/uv/src/commands/pip/list.rs",
+   "support": 15,
+   "exposed": 19,
+   "gate": [
+    "Respect dependency metadata overrides in `uv pip check` (#18742)",
+    [
+     "crates/uv-installer/src/site_packages.rs",
+     "crates/uv/src/commands/pip/check.rs",
+     "crates/uv/src/commands/pip/freeze.rs",
+     "crates/uv/src/commands/pip/install.rs",
+     "crates/uv/src/commands/pip/operations.rs",
+     "crates/uv/src/commands/pip/show.rs",
+     "crates/uv/src/commands/pip/sync.rs",
+     "crates/uv/src/commands/pip/tree.rs",
+     "crates/uv/src/lib.rs",
+     "crates/uv/tests/it/pip_check.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv/src/commands/pip/loggers.rs",
+   "companion": "crates/uv/src/commands/pip/operations.rs",
+   "support": 7,
+   "exposed": 9,
+   "gate": [
+    "Fix remaining nightly clippy lints (#19881)",
+    [
+     "crates/uv-resolver/src/error.rs",
+     "crates/uv-resolver/src/pubgrub/report.rs",
+     "crates/uv/src/commands/pip/loggers.rs",
+     "crates/uv/tests/pip_install/pip_install.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv/src/commands/pip/freeze.rs",
+   "companion": "crates/uv/src/commands/pip/show.rs",
+   "support": 14,
+   "exposed": 19,
+   "gate": [
+    "Respect dependency metadata overrides in `uv pip check` (#18742)",
+    [
+     "crates/uv-installer/src/site_packages.rs",
+     "crates/uv/src/commands/pip/check.rs",
+     "crates/uv/src/commands/pip/freeze.rs",
+     "crates/uv/src/commands/pip/install.rs",
+     "crates/uv/src/commands/pip/list.rs",
+     "crates/uv/src/commands/pip/operations.rs",
+     "crates/uv/src/commands/pip/sync.rs",
+     "crates/uv/src/commands/pip/tree.rs",
+     "crates/uv/src/lib.rs",
+     "crates/uv/tests/it/pip_check.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv/src/commands/pip/install.rs",
+   "companion": "crates/uv/src/commands/pip/sync.rs",
+   "support": 125,
+   "exposed": 149,
+   "gate": [
+    "Move `UV_CUDA_DRIVER_VERSION` and `UV_AMD_GPU_ARCHITECTURE` parsing to `EnvironmentOptions` (#18846)",
+    [
+     "crates/uv-settings/src/lib.rs",
+     "crates/uv-torch/src/accelerator.rs",
+     "crates/uv-torch/src/backend.rs",
+     "crates/uv/src/commands/build_frontend.rs",
+     "crates/uv/src/commands/pip/compile.rs",
+     "crates/uv/src/commands/pip/install.rs",
+     "crates/uv/src/commands/project/lock.rs",
+     "crates/uv/src/commands/project/mod.rs",
+     "crates/uv/src/commands/project/sync.rs",
+     "crates/uv/src/commands/project/tree.rs",
+     "crates/uv/src/lib.rs",
+     "crates/uv/src/settings.rs",
+     "crates/uv/tests/it/show_settings.rs",
+     "crates/uv/tests/it/venv.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv/tests/pip_tree.rs",
+   "companion": "crates/uv/src/commands/pip/tree.rs",
+   "support": 12,
+   "exposed": 17,
+   "gate": [
+    "Implement `--show-version-specifiers` for `tree` (#5240)",
+    [
+     "crates/pep508-rs/src/lib.rs",
+     "crates/pypi-types/src/requirement.rs",
+     "crates/uv-cli/src/lib.rs",
+     "crates/uv/src/commands/project/tree.rs",
+     "crates/uv/src/lib.rs",
+     "crates/uv/src/settings.rs",
+     "crates/uv/tests/pip_tree.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv/src/commands/pip/check.rs",
+   "companion": "crates/uv/src/commands/pip/uninstall.rs",
+   "support": 10,
+   "exposed": 15,
+   "gate": [
+    "Prefer system Python installations over managed ones when `--system` is used (#15061)",
+    [
+     "crates/uv-dev/src/compile.rs",
+     "crates/uv-python/src/discovery.rs",
+     "crates/uv-python/src/environment.rs",
+     "crates/uv/src/commands/pip/check.rs",
+     "crates/uv/src/commands/pip/compile.rs",
+     "crates/uv/src/commands/pip/freeze.rs",
+     "crates/uv/src/commands/pip/install.rs",
+     "crates/uv/src/commands/pip/list.rs",
+     "crates/uv/src/commands/pip/show.rs",
+     "crates/uv/src/commands/pip/sync.rs",
+     "crates/uv/src/commands/pip/tree.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv/src/commands/project/remove.rs",
+   "companion": "crates/uv/src/commands/project/add.rs",
+   "support": 103,
+   "exposed": 110,
+   "gate": [
+    "Reject locked malware installations (#18936)",
+    [
+     "Cargo.lock",
+     "crates/uv-audit/Cargo.toml",
+     "crates/uv-audit/src/service/osv.rs",
+     "crates/uv-cache/src/lib.rs",
+     "crates/uv-configuration/src/extras.rs",
+     "crates/uv-distribution-types/src/index_url.rs",
+     "crates/uv-preview/src/lib.rs",
+     "crates/uv-resolver/src/lock/mod.rs",
+     "crates/uv-settings/src/lib.rs",
+     "crates/uv-settings/src/settings.rs",
+     "crates/uv-static/src/env_vars.rs",
+     "crates/uv/src/commands/project/audit.rs",
+     "crates/uv/src/commands/project/mod.rs",
+     "crates/uv/src/commands/project/remove.rs",
+     "crates/uv/src/commands/project/run.rs",
+     "crates/uv/src/commands/project/sync.rs",
+     "crates/uv/src/commands/project/version.rs",
+     "crates/uv/src/lib.rs",
+     "crates/uv/src/settings.rs",
+     "crates/uv/tests/it/edit.rs",
+     "crates/uv/tests/it/run.rs",
+     "crates/uv/tests/it/show_settings.rs",
+     "crates/uv/tests/it/sync.rs",
+     "docs/concepts/preview.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-audit/src/",
+   "companion": "crates/uv/src/commands/project/audit.rs",
+   "support": 12,
+   "exposed": 13,
+   "gate": [
+    "Reject locked malware installations (#18936)",
+    [
+     "Cargo.lock",
+     "crates/uv-audit/Cargo.toml",
+     "crates/uv-audit/src/service/osv.rs",
+     "crates/uv-cache/src/lib.rs",
+     "crates/uv-configuration/src/extras.rs",
+     "crates/uv-distribution-types/src/index_url.rs",
+     "crates/uv-preview/src/lib.rs",
+     "crates/uv-resolver/src/lock/mod.rs",
+     "crates/uv-settings/src/lib.rs",
+     "crates/uv-settings/src/settings.rs",
+     "crates/uv-static/src/env_vars.rs",
+     "crates/uv/src/commands/project/add.rs",
+     "crates/uv/src/commands/project/mod.rs",
+     "crates/uv/src/commands/project/remove.rs",
+     "crates/uv/src/commands/project/run.rs",
+     "crates/uv/src/commands/project/sync.rs",
+     "crates/uv/src/commands/project/version.rs",
+     "crates/uv/src/lib.rs",
+     "crates/uv/src/settings.rs",
+     "crates/uv/tests/it/edit.rs",
+     "crates/uv/tests/it/run.rs",
+     "crates/uv/tests/it/show_settings.rs",
+     "crates/uv/tests/it/sync.rs",
+     "docs/concepts/preview.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv/tests/project/check.rs",
+   "companion": "crates/uv/src/commands/project/check.rs",
+   "support": 7,
+   "exposed": 9,
+   "gate": [
+    "Use locked dependency selection for `uv check --script` (#19989)",
+    [
+     "crates/uv-resolver/src/lock/mod.rs",
+     "crates/uv/tests/project/check.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv/tests/it/format.rs",
+   "companion": "crates/uv/src/commands/project/format.rs",
+   "support": 7,
+   "exposed": 10,
+   "gate": [
+    "Use version constraints for default ruff version in `uv format` (#17977)",
+    [
+     "crates/uv-bin-install/src/lib.rs",
+     "crates/uv-cli/src/lib.rs",
+     "crates/uv-test/src/lib.rs",
+     "crates/uv/tests/it/format.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv/tests/init.rs",
+   "companion": "crates/uv/src/commands/project/init.rs",
+   "support": 33,
+   "exposed": 41,
+   "gate": [
+    "Fill in `authors` filed during `uv init` (#7756)",
+    [
+     "crates/uv-cli/src/lib.rs",
+     "crates/uv/src/lib.rs",
+     "crates/uv/src/settings.rs",
+     "crates/uv/tests/init.rs",
+     "docs/reference/cli.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv/src/commands/project/sync.rs",
+   "companion": "crates/uv/src/commands/project/lock.rs",
+   "support": 132,
+   "exposed": 219,
+   "gate": [
+    "Reject invalid UTF-8 URL credentials (#19814)",
+    [
+     "crates/uv-auth/src/cache.rs",
+     "crates/uv-auth/src/credentials.rs",
+     "crates/uv-auth/src/lib.rs",
+     "crates/uv-auth/src/middleware.rs",
+     "crates/uv-client/src/base_client.rs",
+     "crates/uv-client/src/registry_client.rs",
+     "crates/uv-distribution-types/src/index.rs",
+     "crates/uv-distribution/src/metadata/lowering.rs",
+     "crates/uv-git/src/credentials.rs",
+     "crates/uv-publish/src/lib.rs",
+     "crates/uv/src/commands/auth/helper.rs",
+     "crates/uv/src/commands/auth/login.rs",
+     "crates/uv/src/commands/auth/logout.rs",
+     "crates/uv/src/commands/auth/token.rs",
+     "crates/uv/src/commands/project/add.rs",
+     "crates/uv/src/commands/project/mod.rs",
+     "crates/uv/src/commands/project/sync.rs",
+     "crates/uv/tests/pip_install/pip_install.rs"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "crates/uv/src/commands/pip/sync.rs",
+   "companion": "crates/uv/src/commands/project/mod.rs",
+   "support": 77,
+   "exposed": 128,
+   "gate": [
+    "Move `UV_CUDA_DRIVER_VERSION` and `UV_AMD_GPU_ARCHITECTURE` parsing to `EnvironmentOptions` (#18846)",
+    [
+     "crates/uv-settings/src/lib.rs",
+     "crates/uv-torch/src/accelerator.rs",
+     "crates/uv-torch/src/backend.rs",
+     "crates/uv/src/commands/build_frontend.rs",
+     "crates/uv/src/commands/pip/compile.rs",
+     "crates/uv/src/commands/pip/install.rs",
+     "crates/uv/src/commands/pip/sync.rs",
+     "crates/uv/src/commands/project/lock.rs",
+     "crates/uv/src/commands/project/sync.rs",
+     "crates/uv/src/commands/project/tree.rs",
+     "crates/uv/src/lib.rs",
+     "crates/uv/src/settings.rs",
+     "crates/uv/tests/it/show_settings.rs",
+     "crates/uv/tests/it/venv.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv/src/commands/project/remove.rs",
+   "companion": "crates/uv/src/commands/project/run.rs",
+   "support": 84,
+   "exposed": 110,
+   "gate": [
+    "Reject locked malware installations (#18936)",
+    [
+     "Cargo.lock",
+     "crates/uv-audit/Cargo.toml",
+     "crates/uv-audit/src/service/osv.rs",
+     "crates/uv-cache/src/lib.rs",
+     "crates/uv-configuration/src/extras.rs",
+     "crates/uv-distribution-types/src/index_url.rs",
+     "crates/uv-preview/src/lib.rs",
+     "crates/uv-resolver/src/lock/mod.rs",
+     "crates/uv-settings/src/lib.rs",
+     "crates/uv-settings/src/settings.rs",
+     "crates/uv-static/src/env_vars.rs",
+     "crates/uv/src/commands/project/add.rs",
+     "crates/uv/src/commands/project/audit.rs",
+     "crates/uv/src/commands/project/mod.rs",
+     "crates/uv/src/commands/project/remove.rs",
+     "crates/uv/src/commands/project/sync.rs",
+     "crates/uv/src/commands/project/version.rs",
+     "crates/uv/src/lib.rs",
+     "crates/uv/src/settings.rs",
+     "crates/uv/tests/it/edit.rs",
+     "crates/uv/tests/it/run.rs",
+     "crates/uv/tests/it/show_settings.rs",
+     "crates/uv/tests/it/sync.rs",
+     "docs/concepts/preview.md"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "crates/uv/src/commands/project/remove.rs",
+   "companion": "crates/uv/src/commands/project/sync.rs",
+   "support": 82,
+   "exposed": 110,
+   "gate": [
+    "Reject locked malware installations (#18936)",
+    [
+     "Cargo.lock",
+     "crates/uv-audit/Cargo.toml",
+     "crates/uv-audit/src/service/osv.rs",
+     "crates/uv-cache/src/lib.rs",
+     "crates/uv-configuration/src/extras.rs",
+     "crates/uv-distribution-types/src/index_url.rs",
+     "crates/uv-preview/src/lib.rs",
+     "crates/uv-resolver/src/lock/mod.rs",
+     "crates/uv-settings/src/lib.rs",
+     "crates/uv-settings/src/settings.rs",
+     "crates/uv-static/src/env_vars.rs",
+     "crates/uv/src/commands/project/add.rs",
+     "crates/uv/src/commands/project/audit.rs",
+     "crates/uv/src/commands/project/mod.rs",
+     "crates/uv/src/commands/project/remove.rs",
+     "crates/uv/src/commands/project/run.rs",
+     "crates/uv/src/commands/project/version.rs",
+     "crates/uv/src/lib.rs",
+     "crates/uv/src/settings.rs",
+     "crates/uv/tests/it/edit.rs",
+     "crates/uv/tests/it/run.rs",
+     "crates/uv/tests/it/show_settings.rs",
+     "crates/uv/tests/it/sync.rs",
+     "docs/concepts/preview.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv/tests/tree.rs",
+   "companion": "crates/uv/src/commands/project/tree.rs",
+   "support": 6,
+   "exposed": 10,
+   "gate": [
+    "Support `--python-platform` in `uv tree` (#5764)",
+    [
+     "crates/uv-cli/src/lib.rs",
+     "crates/uv/src/commands/pip/mod.rs",
+     "crates/uv/src/lib.rs",
+     "crates/uv/src/settings.rs",
+     "crates/uv/tests/tree.rs",
+     "docs/reference/cli.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-publish/Cargo.toml",
+   "companion": "crates/uv/src/commands/publish.rs",
+   "support": 11,
+   "exposed": 17,
+   "gate": [
+    "Improve the error printing API (#19581)",
+    [
+     "Cargo.lock",
+     "crates/uv-dev/Cargo.toml",
+     "crates/uv-dev/src/main.rs",
+     "crates/uv-errors/Cargo.toml",
+     "crates/uv-errors/src/lib.rs",
+     "crates/uv-publish/Cargo.toml",
+     "crates/uv-publish/src/lib.rs",
+     "crates/uv-python/src/discovery.rs",
+     "crates/uv-warnings/Cargo.toml",
+     "crates/uv-warnings/src/lib.rs",
+     "crates/uv/src/commands/python/install.rs",
+     "crates/uv/src/commands/tool/upgrade.rs",
+     "crates/uv/src/lib.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv/src/commands/python/uninstall.rs",
+   "companion": "crates/uv/src/commands/python/install.rs",
+   "support": 21,
+   "exposed": 32,
+   "gate": [
+    "Stabilize addition of Python versions to the Windows registry (#14625)",
+    [
+     "crates/uv/src/commands/python/uninstall.rs",
+     "docs/concepts/python-versions.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv/tests/python_pin.rs",
+   "companion": "crates/uv/src/commands/python/pin.rs",
+   "support": 7,
+   "exposed": 10,
+   "gate": [
+    "Fix `uv python pin 3.13t` failure when parsing version for project requires check (#8056)",
+    [
+     "crates/uv-python/src/discovery.rs",
+     "crates/uv/tests/python_pin.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-resolver/src/resolver/reporter.rs",
+   "companion": "crates/uv/src/commands/reporters.rs",
+   "support": 6,
+   "exposed": 6,
+   "gate": [
+    "Use dynamic dispatch to simplify reporters (#10086)",
+    [
+     "crates/uv-distribution/src/distribution_database.rs",
+     "crates/uv-distribution/src/reporter.rs",
+     "crates/uv-distribution/src/source/mod.rs",
+     "crates/uv-git/src/resolver.rs",
+     "crates/uv-git/src/source.rs",
+     "crates/uv-installer/src/installer.rs",
+     "crates/uv-installer/src/preparer.rs",
+     "crates/uv-requirements/src/extras.rs",
+     "crates/uv-requirements/src/lookahead.rs",
+     "crates/uv-requirements/src/source_tree.rs",
+     "crates/uv-requirements/src/unnamed.rs",
+     "crates/uv-resolver/src/resolver/mod.rs",
+     "crates/uv-resolver/src/resolver/provider.rs",
+     "crates/uv-resolver/src/resolver/reporter.rs",
+     "crates/uv/src/commands/pip/operations.rs",
+     "crates/uv/src/commands/project/add.rs",
+     "crates/uv/src/commands/project/lock.rs",
+     "crates/uv/src/commands/project/mod.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv/tests/it/self_update.rs",
+   "companion": "crates/uv/src/commands/self_update.rs",
+   "support": 5,
+   "exposed": 5,
+   "gate": [
+    "Modernize predicate checks with `is_some_and` and `is_none_or` (#19889)",
+    [
+     "crates/uv-auth/src/keyring.rs",
+     "crates/uv-build-backend/src/metadata.rs",
+     "crates/uv-build-frontend/src/lib.rs",
+     "crates/uv-distribution/src/metadata/lowering.rs",
+     "crates/uv-fs/src/which.rs",
+     "crates/uv-platform-tags/src/tags.rs",
+     "crates/uv-python/src/managed.rs",
+     "crates/uv-python/src/version_files.rs",
+     "crates/uv-redacted/src/lib.rs",
+     "crates/uv-resolver/src/lock/mod.rs",
+     "crates/uv-resolver/src/pubgrub/dependencies.rs",
+     "crates/uv-resolver/src/resolver/mod.rs",
+     "crates/uv-workspace/src/workspace.rs",
+     "crates/uv/src/commands/auth/helper.rs",
+     "crates/uv/src/commands/project/mod.rs",
+     "crates/uv/src/lib.rs",
+     "crates/uv/tests/it/self_update.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv/tests/tool_install.rs",
+   "companion": "crates/uv/src/commands/tool/install.rs",
+   "support": 32,
+   "exposed": 40,
+   "gate": [
+    "Remove the newly created tool environment if sync failed (#8038)",
+    [
+     "crates/uv/tests/tool_install.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv/tests/it/tool_list.rs",
+   "companion": "crates/uv/src/commands/tool/list.rs",
+   "support": 10,
+   "exposed": 13,
+   "gate": [
+    "Store relative timestamps in tool receipts (#18901)",
+    [
+     "crates/uv-resolver/src/exclude_newer.rs",
+     "crates/uv-resolver/src/lib.rs",
+     "crates/uv-settings/src/settings.rs",
+     "crates/uv-tool/src/tool.rs",
+     "crates/uv/src/commands/tool/upgrade.rs",
+     "crates/uv/tests/it/tool_install.rs",
+     "crates/uv/tests/it/tool_list.rs",
+     "crates/uv/tests/it/tool_upgrade.rs",
+     "uv.schema.json"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv/tests/tool_run.rs",
+   "companion": "crates/uv/src/commands/tool/run.rs",
+   "support": 22,
+   "exposed": 27,
+   "gate": [
+    "Tweaks to the `uvx` help menu when no command is provided (#7740)",
+    [
+     "crates/uv/tests/tool_run.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv/tests/tool_uninstall.rs",
+   "companion": "crates/uv/src/commands/tool/uninstall.rs",
+   "support": 6,
+   "exposed": 8,
+   "gate": [
+    "Allow multiple packages for `uv tool upgrade/uninstall` (#7037)",
+    [
+     "crates/uv-cli/src/lib.rs",
+     "crates/uv/src/commands/tool/upgrade.rs",
+     "crates/uv/src/settings.rs",
+     "crates/uv/tests/tool_uninstall.rs",
+     "crates/uv/tests/tool_upgrade.rs",
+     "docs/reference/cli.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv/tests/tool_upgrade.rs",
+   "companion": "crates/uv/src/commands/tool/upgrade.rs",
+   "support": 8,
+   "exposed": 8,
+   "gate": [
+    "Add support for upgrading Python in tool environments (#7605)",
+    [
+     "Cargo.lock",
+     "crates/uv-cli/src/lib.rs",
+     "crates/uv-python/src/environment.rs",
+     "crates/uv/Cargo.toml",
+     "crates/uv/src/commands/tool/install.rs",
+     "crates/uv/src/lib.rs",
+     "crates/uv/src/settings.rs",
+     "crates/uv/tests/tool_upgrade.rs",
+     "docs/reference/cli.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-dev/src/resolve_many.rs",
+   "companion": "crates/uv/src/commands/venv.rs",
+   "support": 6,
+   "exposed": 9,
+   "gate": [
+    "Use link mode for builds, in `uv pip compile` and for `uv venv` seed packages (#3016)",
+    [
+     "Cargo.lock",
+     "crates/uv-dev/Cargo.toml",
+     "crates/uv-dev/src/build.rs",
+     "crates/uv-dev/src/resolve_cli.rs",
+     "crates/uv-dev/src/resolve_many.rs",
+     "crates/uv-dispatch/Cargo.toml",
+     "crates/uv-dispatch/src/lib.rs",
+     "crates/uv/src/cli.rs",
+     "crates/uv/src/commands/pip_compile.rs",
+     "crates/uv/src/commands/pip_install.rs",
+     "crates/uv/src/commands/pip_sync.rs",
+     "crates/uv/src/main.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv/tests/it/workspace_metadata.rs",
+   "companion": "crates/uv/src/commands/workspace/metadata.rs",
+   "support": 5,
+   "exposed": 6,
+   "gate": [
+    "Add `environment.root` to `uv workspace metadata --sync` (#19760)",
+    [
+     "crates/uv-resolver/src/lock/export/metadata.rs",
+     "crates/uv/tests/it/workspace_metadata.rs",
+     "docs/reference/internals/metadata.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-preview/src/lib.rs",
+   "companion": "crates/uv/src/lib.rs",
+   "support": 21,
+   "exposed": 33,
+   "gate": [
+    "Allow configuring preview features in `uv.toml` and `pyproject.toml` (#18437)",
+    [
+     "Cargo.lock",
+     "crates/uv-preview/Cargo.toml",
+     "crates/uv-preview/src/lib.rs",
+     "crates/uv-settings/Cargo.toml",
+     "crates/uv-settings/src/combine.rs",
+     "crates/uv-settings/src/lib.rs",
+     "crates/uv-settings/src/settings.rs",
+     "crates/uv/src/settings.rs",
+     "crates/uv/tests/pip_install/pip_install.rs",
+     "crates/uv/tests/sync/show_settings.rs",
+     "docs/concepts/preview.md",
+     "uv.schema.json"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "crates/uv/src/lib.rs",
+   "companion": "crates/uv/src/settings.rs",
+   "support": 231,
+   "exposed": 383,
+   "gate": [
+    "Add `--script` to `uv check` and `uv metadata` (#19860)",
+    [
+     "crates/uv-cli/src/lib.rs",
+     "crates/uv-resolver/src/lock/export/metadata.rs",
+     "crates/uv-resolver/src/lock/export/mod.rs",
+     "crates/uv-resolver/src/lock/mod.rs",
+     "crates/uv/src/commands/project/check.rs",
+     "crates/uv/src/commands/project/check/ty.rs",
+     "crates/uv/src/commands/project/mod.rs",
+     "crates/uv/src/commands/workspace/metadata.rs",
+     "crates/uv/src/commands/workspace/module_owners.rs",
+     "crates/uv/src/lib.rs",
+     "crates/uv/tests/project/check.rs",
+     "crates/uv/tests/workspace/workspace_metadata.rs",
+     "docs/reference/internals/metadata.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv/src/commands/auth/logout.rs",
+   "companion": "crates/uv/tests/it/auth.rs",
+   "support": 10,
+   "exposed": 16,
+   "gate": [
+    "Allow using `pyx.dev` as a target in `uv auth` commands despite `PYX_API_URL` differing (#17856)",
+    [
+     "crates/uv-auth/src/lib.rs",
+     "crates/uv-auth/src/pyx.rs",
+     "crates/uv/src/commands/auth/dir.rs",
+     "crates/uv/src/commands/auth/helper.rs",
+     "crates/uv/src/commands/auth/login.rs",
+     "crates/uv/src/commands/auth/logout.rs",
+     "crates/uv/src/commands/auth/token.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv/tests/it/snapshots/it__ecosystem__transformers-uv-lock-output.snap",
+   "companion": "crates/uv/tests/it/snapshots/it__ecosystem__transformers-lock-file.snap",
+   "support": 6,
+   "exposed": 6,
+   "gate": [
+    "Fix torch ecosystem check (#17637)",
+    [
+     "crates/uv/tests/it/snapshots/it__ecosystem__transformers-uv-lock-output.snap",
+     "test/ecosystem/transformers/pyproject.toml"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "crates/uv/tests/it/snapshots/it__ecosystem__github-wikidata-bot-lock-file.snap",
+   "companion": "crates/uv/tests/it/snapshots/it__ecosystem__warehouse-lock-file.snap",
+   "support": 5,
+   "exposed": 6,
+   "gate": [
+    "Use `upload-time` rather than `upload_time` in `uv.lock` (#13176)",
+    [
+     "crates/uv-resolver/src/lock/mod.rs",
+     "crates/uv/tests/it/branching_urls.rs",
+     "crates/uv/tests/it/edit.rs",
+     "crates/uv/tests/it/export.rs",
+     "crates/uv/tests/it/lock.rs",
+     "crates/uv/tests/it/lock_conflict.rs",
+     "crates/uv/tests/it/run.rs",
+     "crates/uv/tests/it/snapshots/it__ecosystem__black-lock-file.snap",
+     "crates/uv/tests/it/snapshots/it__ecosystem__github-wikidata-bot-lock-file.snap",
+     "crates/uv/tests/it/snapshots/it__ecosystem__home-assistant-core-lock-file.snap",
+     "crates/uv/tests/it/snapshots/it__ecosystem__packse-lock-file.snap",
+     "crates/uv/tests/it/snapshots/it__ecosystem__saleor-lock-file.snap",
+     "crates/uv/tests/it/snapshots/it__ecosystem__transformers-lock-file.snap",
+     "crates/uv/tests/it/snapshots/it__workflow__jax_instability-2.snap",
+     "crates/uv/tests/it/snapshots/it__workflow__packse_add_remove_existing_package_noop-2.snap",
+     "crates/uv/tests/it/snapshots/it__workflow__packse_add_remove_one_package-2.snap",
+     "crates/uv/tests/it/snapshots/it__workflow__packse_promote_transitive_to_direct_then_remove-2.snap",
+     "crates/uv/tests/it/sync.rs",
+     "crates/uv/tests/it/tree.rs",
+     "crates/uv/tests/it/workflow.rs"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv/src/commands/project/check.rs",
+   "companion": "crates/uv/tests/project/check.rs",
+   "support": 7,
+   "exposed": 10,
+   "gate": [
+    "Use locked dependency selection for `uv check --script` (#19989)",
+    [
+     "crates/uv-resolver/src/lock/mod.rs",
+     "crates/uv/src/commands/project/check.rs"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "crates/uv-build/pyproject.toml",
+   "companion": "docs/concepts/build-backend.md",
+   "support": 49,
+   "exposed": 76,
+   "gate": [
+    "Bump version to 0.9.19 (#17254)",
+    [
+     "CHANGELOG.md",
+     "Cargo.lock",
+     "crates/uv-build/Cargo.toml",
+     "crates/uv-build/pyproject.toml",
+     "crates/uv-version/Cargo.toml",
+     "crates/uv/Cargo.toml",
+     "docs/concepts/projects/init.md",
+     "docs/concepts/projects/workspaces.md",
+     "docs/getting-started/installation.md",
+     "docs/guides/integration/aws-lambda.md",
+     "docs/guides/integration/docker.md",
+     "docs/guides/integration/github.md",
+     "docs/guides/integration/gitlab.md",
+     "docs/guides/integration/pre-commit.md",
+     "pyproject.toml"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "docs/concepts/projects/workspaces.md",
+   "companion": "docs/concepts/projects/init.md",
+   "support": 35,
+   "exposed": 36,
+   "gate": [
+    "Bump version to 0.9.19 (#17254)",
+    [
+     "CHANGELOG.md",
+     "Cargo.lock",
+     "crates/uv-build/Cargo.toml",
+     "crates/uv-build/pyproject.toml",
+     "crates/uv-version/Cargo.toml",
+     "crates/uv/Cargo.toml",
+     "docs/concepts/build-backend.md",
+     "docs/concepts/projects/workspaces.md",
+     "docs/getting-started/installation.md",
+     "docs/guides/integration/aws-lambda.md",
+     "docs/guides/integration/docker.md",
+     "docs/guides/integration/github.md",
+     "docs/guides/integration/gitlab.md",
+     "docs/guides/integration/pre-commit.md",
+     "pyproject.toml"
+    ]
+   ]
+  },
+  {
+   "trigger": "docs/concepts/projects/init.md",
+   "companion": "docs/concepts/projects/workspaces.md",
+   "support": 35,
+   "exposed": 43,
+   "gate": [
+    "Bump version to 0.9.19 (#17254)",
+    [
+     "CHANGELOG.md",
+     "Cargo.lock",
+     "crates/uv-build/Cargo.toml",
+     "crates/uv-build/pyproject.toml",
+     "crates/uv-version/Cargo.toml",
+     "crates/uv/Cargo.toml",
+     "docs/concepts/build-backend.md",
+     "docs/concepts/projects/init.md",
+     "docs/getting-started/installation.md",
+     "docs/guides/integration/aws-lambda.md",
+     "docs/guides/integration/docker.md",
+     "docs/guides/integration/github.md",
+     "docs/guides/integration/gitlab.md",
+     "docs/guides/integration/pre-commit.md",
+     "pyproject.toml"
+    ]
+   ]
+  },
+  {
+   "trigger": "docs/guides/integration/github.md",
+   "companion": "docs/getting-started/installation.md",
+   "support": 126,
+   "exposed": 161,
+   "gate": [
+    "Bump version to 0.9.19 (#17254)",
+    [
+     "CHANGELOG.md",
+     "Cargo.lock",
+     "crates/uv-build/Cargo.toml",
+     "crates/uv-build/pyproject.toml",
+     "crates/uv-version/Cargo.toml",
+     "crates/uv/Cargo.toml",
+     "docs/concepts/build-backend.md",
+     "docs/concepts/projects/init.md",
+     "docs/concepts/projects/workspaces.md",
+     "docs/guides/integration/aws-lambda.md",
+     "docs/guides/integration/docker.md",
+     "docs/guides/integration/github.md",
+     "docs/guides/integration/gitlab.md",
+     "docs/guides/integration/pre-commit.md",
+     "pyproject.toml"
+    ]
+   ]
+  },
+  {
+   "trigger": "docs/first-steps.md",
+   "companion": "docs/guides/install-python.md",
+   "support": 5,
+   "exposed": 8,
+   "gate": [
+    "Make some minor tweaks to the docs (#5786)",
+    [
+     "docs/concepts/dependencies.md",
+     "docs/first-steps.md",
+     "docs/guides/integration/github.md",
+     "docs/guides/projects.md",
+     "docs/guides/tools.md",
+     "docs/index.md",
+     "docs/installation.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-build/pyproject.toml",
+   "companion": "docs/guides/integration/aws-lambda.md",
+   "support": 73,
+   "exposed": 76,
+   "gate": [
+    "Bump version to 0.9.19 (#17254)",
+    [
+     "CHANGELOG.md",
+     "Cargo.lock",
+     "crates/uv-build/Cargo.toml",
+     "crates/uv-build/pyproject.toml",
+     "crates/uv-version/Cargo.toml",
+     "crates/uv/Cargo.toml",
+     "docs/concepts/build-backend.md",
+     "docs/concepts/projects/init.md",
+     "docs/concepts/projects/workspaces.md",
+     "docs/getting-started/installation.md",
+     "docs/guides/integration/docker.md",
+     "docs/guides/integration/github.md",
+     "docs/guides/integration/gitlab.md",
+     "docs/guides/integration/pre-commit.md",
+     "pyproject.toml"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "docs/guides/integration/github.md",
+   "companion": "docs/guides/integration/docker.md",
+   "support": 152,
+   "exposed": 161,
+   "gate": [
+    "Bump version to 0.9.19 (#17254)",
+    [
+     "CHANGELOG.md",
+     "Cargo.lock",
+     "crates/uv-build/Cargo.toml",
+     "crates/uv-build/pyproject.toml",
+     "crates/uv-version/Cargo.toml",
+     "crates/uv/Cargo.toml",
+     "docs/concepts/build-backend.md",
+     "docs/concepts/projects/init.md",
+     "docs/concepts/projects/workspaces.md",
+     "docs/getting-started/installation.md",
+     "docs/guides/integration/aws-lambda.md",
+     "docs/guides/integration/github.md",
+     "docs/guides/integration/gitlab.md",
+     "docs/guides/integration/pre-commit.md",
+     "pyproject.toml"
+    ]
+   ]
+  },
+  {
+   "trigger": "docs/guides/integration/pre-commit.md",
+   "companion": "docs/guides/integration/github.md",
+   "support": 150,
+   "exposed": 162,
+   "gate": [
+    "Bump version to 0.9.19 (#17254)",
+    [
+     "CHANGELOG.md",
+     "Cargo.lock",
+     "crates/uv-build/Cargo.toml",
+     "crates/uv-build/pyproject.toml",
+     "crates/uv-version/Cargo.toml",
+     "crates/uv/Cargo.toml",
+     "docs/concepts/build-backend.md",
+     "docs/concepts/projects/init.md",
+     "docs/concepts/projects/workspaces.md",
+     "docs/getting-started/installation.md",
+     "docs/guides/integration/aws-lambda.md",
+     "docs/guides/integration/docker.md",
+     "docs/guides/integration/gitlab.md",
+     "docs/guides/integration/pre-commit.md",
+     "pyproject.toml"
+    ]
+   ]
+  },
+  {
+   "trigger": "docs/guides/integration/github.md",
+   "companion": "docs/guides/integration/pre-commit.md",
+   "support": 150,
+   "exposed": 161,
+   "gate": [
+    "Bump version to 0.9.19 (#17254)",
+    [
+     "CHANGELOG.md",
+     "Cargo.lock",
+     "crates/uv-build/Cargo.toml",
+     "crates/uv-build/pyproject.toml",
+     "crates/uv-version/Cargo.toml",
+     "crates/uv/Cargo.toml",
+     "docs/concepts/build-backend.md",
+     "docs/concepts/projects/init.md",
+     "docs/concepts/projects/workspaces.md",
+     "docs/getting-started/installation.md",
+     "docs/guides/integration/aws-lambda.md",
+     "docs/guides/integration/docker.md",
+     "docs/guides/integration/github.md",
+     "docs/guides/integration/gitlab.md",
+     "pyproject.toml"
+    ]
+   ]
+  },
+  {
+   "trigger": "docs/first-steps.md",
+   "companion": "docs/guides/projects.md",
+   "support": 5,
+   "exposed": 8,
+   "gate": [
+    "Make some minor tweaks to the docs (#5786)",
+    [
+     "docs/concepts/dependencies.md",
+     "docs/first-steps.md",
+     "docs/guides/install-python.md",
+     "docs/guides/integration/github.md",
+     "docs/guides/tools.md",
+     "docs/index.md",
+     "docs/installation.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "docs/first-steps.md",
+   "companion": "docs/guides/tools.md",
+   "support": 5,
+   "exposed": 8,
+   "gate": [
+    "Make some minor tweaks to the docs (#5786)",
+    [
+     "docs/concepts/dependencies.md",
+     "docs/first-steps.md",
+     "docs/guides/install-python.md",
+     "docs/guides/integration/github.md",
+     "docs/guides/projects.md",
+     "docs/index.md",
+     "docs/installation.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "docs/first-steps.md",
+   "companion": "docs/index.md",
+   "support": 6,
+   "exposed": 8,
+   "gate": [
+    "Move some documents to relevant sections (#5968)",
+    [
+     "docs/features.md",
+     "docs/first-steps.md",
+     "docs/getting-started/features.md",
+     "docs/getting-started/first-steps.md",
+     "docs/getting-started/installation.md",
+     "docs/installation.md",
+     "docs/platforms.md",
+     "docs/reference/platforms.md",
+     "docs/reference/versioning.md",
+     "docs/versioning.md",
+     "mkdocs.template.yml"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-version/Cargo.toml",
+   "companion": "pyproject.toml",
+   "support": 218,
+   "exposed": 220,
+   "gate": [
+    "Bump version to 0.9.19 (#17254)",
+    [
+     "CHANGELOG.md",
+     "Cargo.lock",
+     "crates/uv-build/Cargo.toml",
+     "crates/uv-build/pyproject.toml",
+     "crates/uv-version/Cargo.toml",
+     "crates/uv/Cargo.toml",
+     "docs/concepts/build-backend.md",
+     "docs/concepts/projects/init.md",
+     "docs/concepts/projects/workspaces.md",
+     "docs/getting-started/installation.md",
+     "docs/guides/integration/aws-lambda.md",
+     "docs/guides/integration/docker.md",
+     "docs/guides/integration/github.md",
+     "docs/guides/integration/gitlab.md",
+     "docs/guides/integration/pre-commit.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "crates/uv-settings/src/settings.rs",
+   "companion": "uv.schema.json",
+   "support": 85,
+   "exposed": 125,
+   "gate": [
+    "Allow disabling `exclude-newer` (#19934)",
+    [
+     "crates/uv-cli/src/lib.rs",
+     "crates/uv-cli/src/options.rs",
+     "crates/uv-distribution-types/src/exclude_newer.rs",
+     "crates/uv-resolver/src/exclude_newer.rs",
+     "crates/uv-settings/src/combine.rs",
+     "crates/uv-settings/src/settings.rs",
+     "crates/uv-static/src/env_vars.rs",
+     "crates/uv/src/settings.rs",
+     "crates/uv/tests/lock/lock.rs",
+     "docs/concepts/resolution.md"
+    ]
+   ],
+   "gap": false
+  }
+ ]
+}
