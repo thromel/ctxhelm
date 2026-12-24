@@ -1,0 +1,1035 @@
+{
+ "mode": "wording",
+ "model": "claude-haiku-5-5",
+ "usd": 0.088,
+ "errors": [],
+ "rows": [
+  {
+   "fact": 70,
+   "due": true,
+   "subject": "chore: update sandbox to support async SSR (#16787)",
+   "shown": [
+    ".changeset/friendly-queens-melt.md",
+    "package.json",
+    "packages/svelte/src/compiler/types/index.d.ts",
+    "packages/svelte/src/compiler/utils/builders.js",
+    "packages/svelte/tests/parser-legacy/samples/each-block-destructured/output.json",
+    "packages/svelte/tests/parser-legacy/samples/script-context-module-unquoted/output.json",
+    "playgrounds/sandbox/Wrapper.svelte",
+    "playgrounds/sandbox/index.html",
+    "playgrounds/sandbox/ssr-dev.js",
+    "playgrounds/sandbox/ssr-prod.js",
+    "playgrounds/sandbox/vite.config.js",
+    "pnpm-lock.yaml"
+   ],
+   "sha": "88d7e05a2e2447228768bf3dcbbcab735bae0408",
+   "companion": "playgrounds/sandbox/package.json",
+   "arm": "none",
+   "files": [],
+   "answered": true,
+   "turns": 5,
+   "usd": 0.00187473
+  },
+  {
+   "fact": 70,
+   "due": true,
+   "subject": "chore: update sandbox to support async SSR (#16787)",
+   "shown": [
+    ".changeset/friendly-queens-melt.md",
+    "package.json",
+    "packages/svelte/src/compiler/types/index.d.ts",
+    "packages/svelte/src/compiler/utils/builders.js",
+    "packages/svelte/tests/parser-legacy/samples/each-block-destructured/output.json",
+    "packages/svelte/tests/parser-legacy/samples/script-context-module-unquoted/output.json",
+    "playgrounds/sandbox/Wrapper.svelte",
+    "playgrounds/sandbox/index.html",
+    "playgrounds/sandbox/ssr-dev.js",
+    "playgrounds/sandbox/ssr-prod.js",
+    "playgrounds/sandbox/vite.config.js",
+    "pnpm-lock.yaml"
+   ],
+   "sha": "88d7e05a2e2447228768bf3dcbbcab735bae0408",
+   "companion": "playgrounds/sandbox/package.json",
+   "arm": "rule",
+   "files": [
+    "packages/svelte/types/index.d.ts",
+    "playgrounds/sandbox/package.json"
+   ],
+   "answered": true,
+   "turns": 2,
+   "usd": 0.00133166
+  },
+  {
+   "fact": 70,
+   "due": true,
+   "subject": "chore: update sandbox to support async SSR (#16787)",
+   "shown": [
+    ".changeset/friendly-queens-melt.md",
+    "package.json",
+    "packages/svelte/src/compiler/types/index.d.ts",
+    "packages/svelte/src/compiler/utils/builders.js",
+    "packages/svelte/tests/parser-legacy/samples/each-block-destructured/output.json",
+    "packages/svelte/tests/parser-legacy/samples/script-context-module-unquoted/output.json",
+    "playgrounds/sandbox/Wrapper.svelte",
+    "playgrounds/sandbox/index.html",
+    "playgrounds/sandbox/ssr-dev.js",
+    "playgrounds/sandbox/ssr-prod.js",
+    "playgrounds/sandbox/vite.config.js",
+    "pnpm-lock.yaml"
+   ],
+   "sha": "88d7e05a2e2447228768bf3dcbbcab735bae0408",
+   "companion": "playgrounds/sandbox/package.json",
+   "arm": "rate",
+   "files": [],
+   "answered": true,
+   "turns": 3,
+   "usd": 0.0017660199999999999
+  },
+  {
+   "fact": 9,
+   "due": true,
+   "subject": "fix: support TS type assertions (#15642)",
+   "shown": [
+    ".changeset/lovely-windows-hang.md",
+    "packages/svelte/tests/runtime-runes/samples/typescript/main.svelte"
+   ],
+   "sha": "6f8068637c6f18649d17687c588b06381318d578",
+   "companion": "packages/svelte/src/compiler/phases/1-parse/remove_typescript_nodes.js",
+   "arm": "none",
+   "files": [
+    "packages/svelte/src/compiler/phases/1-parse/remove_typescript_nodes.js"
+   ],
+   "answered": true,
+   "turns": 9,
+   "usd": 0.00454169
+  },
+  {
+   "fact": 9,
+   "due": true,
+   "subject": "fix: support TS type assertions (#15642)",
+   "shown": [
+    ".changeset/lovely-windows-hang.md",
+    "packages/svelte/tests/runtime-runes/samples/typescript/main.svelte"
+   ],
+   "sha": "6f8068637c6f18649d17687c588b06381318d578",
+   "companion": "packages/svelte/src/compiler/phases/1-parse/remove_typescript_nodes.js",
+   "arm": "rule",
+   "files": [
+    "packages/svelte/src/compiler/phases/1-parse/remove_typescript_nodes.js"
+   ],
+   "answered": true,
+   "turns": 2,
+   "usd": 0.00108669
+  },
+  {
+   "fact": 9,
+   "due": true,
+   "subject": "fix: support TS type assertions (#15642)",
+   "shown": [
+    ".changeset/lovely-windows-hang.md",
+    "packages/svelte/tests/runtime-runes/samples/typescript/main.svelte"
+   ],
+   "sha": "6f8068637c6f18649d17687c588b06381318d578",
+   "companion": "packages/svelte/src/compiler/phases/1-parse/remove_typescript_nodes.js",
+   "arm": "rate",
+   "files": [
+    "packages/svelte/src/compiler/phases/1-parse/remove_typescript_nodes.js"
+   ],
+   "answered": true,
+   "turns": 3,
+   "usd": 0.00176524
+  },
+  {
+   "fact": 66,
+   "due": false,
+   "subject": "fix: put expressions in effects unless known to be static (#15792)",
+   "shown": [
+    ".changeset/tender-apples-repair.md",
+    "packages/svelte/src/compiler/phases/2-analyze/visitors/Identifier.js",
+    "packages/svelte/src/compiler/phases/scope.js",
+    "packages/svelte/src/compiler/types/index.d.ts",
+    "packages/svelte/tests/runtime-runes/samples/reactive-identifier/_config.js",
+    "packages/svelte/tests/runtime-runes/samples/reactive-identifier/main.svelte",
+    "packages/svelte/tests/snapshot/samples/dynamic-attributes-casing/_expected/client/main.svelte.js"
+   ],
+   "sha": "23d42fb8aca62455c401a917815744d083e0096e",
+   "companion": "packages/svelte/tests/snapshot/samples/state-proxy-literal/_expected/client/index.svelte.js",
+   "arm": "none",
+   "files": [],
+   "answered": true,
+   "turns": 4,
+   "usd": 0.00215639
+  },
+  {
+   "fact": 66,
+   "due": false,
+   "subject": "fix: put expressions in effects unless known to be static (#15792)",
+   "shown": [
+    ".changeset/tender-apples-repair.md",
+    "packages/svelte/src/compiler/phases/2-analyze/visitors/Identifier.js",
+    "packages/svelte/src/compiler/phases/scope.js",
+    "packages/svelte/src/compiler/types/index.d.ts",
+    "packages/svelte/tests/runtime-runes/samples/reactive-identifier/_config.js",
+    "packages/svelte/tests/runtime-runes/samples/reactive-identifier/main.svelte",
+    "packages/svelte/tests/snapshot/samples/dynamic-attributes-casing/_expected/client/main.svelte.js"
+   ],
+   "sha": "23d42fb8aca62455c401a917815744d083e0096e",
+   "companion": "packages/svelte/tests/snapshot/samples/state-proxy-literal/_expected/client/index.svelte.js",
+   "arm": "rule",
+   "files": [
+    "packages/svelte/tests/snapshot/samples/state-proxy-literal/_expected/client/index.svelte.js",
+    "packages/svelte/types/index.d.ts"
+   ],
+   "answered": true,
+   "turns": 2,
+   "usd": 0.0012636700000000002
+  },
+  {
+   "fact": 66,
+   "due": false,
+   "subject": "fix: put expressions in effects unless known to be static (#15792)",
+   "shown": [
+    ".changeset/tender-apples-repair.md",
+    "packages/svelte/src/compiler/phases/2-analyze/visitors/Identifier.js",
+    "packages/svelte/src/compiler/phases/scope.js",
+    "packages/svelte/src/compiler/types/index.d.ts",
+    "packages/svelte/tests/runtime-runes/samples/reactive-identifier/_config.js",
+    "packages/svelte/tests/runtime-runes/samples/reactive-identifier/main.svelte",
+    "packages/svelte/tests/snapshot/samples/dynamic-attributes-casing/_expected/client/main.svelte.js"
+   ],
+   "sha": "23d42fb8aca62455c401a917815744d083e0096e",
+   "companion": "packages/svelte/tests/snapshot/samples/state-proxy-literal/_expected/client/index.svelte.js",
+   "arm": "rate",
+   "files": [],
+   "answered": true,
+   "turns": 7,
+   "usd": 0.0032097
+  },
+  {
+   "fact": 24,
+   "due": true,
+   "subject": "chore: centralise branch management (#16977)",
+   "shown": [
+    ".changeset/yellow-shrimps-provide.md",
+    "packages/svelte/src/compiler/phases/3-transform/client/transform-client.js",
+    "packages/svelte/src/compiler/phases/3-transform/client/visitors/Fragment.js",
+    "packages/svelte/src/internal/client/dom/blocks/boundary.js",
+    "packages/svelte/src/internal/client/dom/blocks/branches.js",
+    "packages/svelte/src/internal/client/dom/blocks/if.js",
+    "packages/svelte/src/internal/client/dom/blocks/key.js",
+    "packages/svelte/src/internal/client/dom/blocks/snippet.js",
+    "packages/svelte/src/internal/client/dom/blocks/svelte-component.js",
+    "packages/svelte/src/internal/client/dom/blocks/svelte-element.js",
+    "packages/svelte/src/internal/client/reactivity/async.js",
+    "packages/svelte/src/internal/client/reactivity/effects.js",
+    "packages/svelte/tests/runtime-runes/samples/await-pending-destroy/_config.js"
+   ],
+   "sha": "b8627e511ddfa9310e6952989c7f7de8ef035b0e",
+   "companion": "packages/svelte/src/internal/client/dom/blocks/await.js",
+   "arm": "none",
+   "files": [
+    "packages/svelte/src/internal/client/dom/blocks/await.js",
+    "packages/svelte/src/internal/client/dom/blocks/each.js"
+   ],
+   "answered": true,
+   "turns": 8,
+   "usd": 0.0038447900000000003
+  },
+  {
+   "fact": 24,
+   "due": true,
+   "subject": "chore: centralise branch management (#16977)",
+   "shown": [
+    ".changeset/yellow-shrimps-provide.md",
+    "packages/svelte/src/compiler/phases/3-transform/client/transform-client.js",
+    "packages/svelte/src/compiler/phases/3-transform/client/visitors/Fragment.js",
+    "packages/svelte/src/internal/client/dom/blocks/boundary.js",
+    "packages/svelte/src/internal/client/dom/blocks/branches.js",
+    "packages/svelte/src/internal/client/dom/blocks/if.js",
+    "packages/svelte/src/internal/client/dom/blocks/key.js",
+    "packages/svelte/src/internal/client/dom/blocks/snippet.js",
+    "packages/svelte/src/internal/client/dom/blocks/svelte-component.js",
+    "packages/svelte/src/internal/client/dom/blocks/svelte-element.js",
+    "packages/svelte/src/internal/client/reactivity/async.js",
+    "packages/svelte/src/internal/client/reactivity/effects.js",
+    "packages/svelte/tests/runtime-runes/samples/await-pending-destroy/_config.js"
+   ],
+   "sha": "b8627e511ddfa9310e6952989c7f7de8ef035b0e",
+   "companion": "packages/svelte/src/internal/client/dom/blocks/await.js",
+   "arm": "rule",
+   "files": [
+    "packages/svelte/src/compiler/phases/3-transform/client/visitors/shared/fragment.js",
+    "packages/svelte/src/internal/client/dom/blocks/await.js",
+    "packages/svelte/src/internal/client/dom/blocks/svelte-head.js"
+   ],
+   "answered": true,
+   "turns": 2,
+   "usd": 0.0013475800000000001
+  },
+  {
+   "fact": 24,
+   "due": true,
+   "subject": "chore: centralise branch management (#16977)",
+   "shown": [
+    ".changeset/yellow-shrimps-provide.md",
+    "packages/svelte/src/compiler/phases/3-transform/client/transform-client.js",
+    "packages/svelte/src/compiler/phases/3-transform/client/visitors/Fragment.js",
+    "packages/svelte/src/internal/client/dom/blocks/boundary.js",
+    "packages/svelte/src/internal/client/dom/blocks/branches.js",
+    "packages/svelte/src/internal/client/dom/blocks/if.js",
+    "packages/svelte/src/internal/client/dom/blocks/key.js",
+    "packages/svelte/src/internal/client/dom/blocks/snippet.js",
+    "packages/svelte/src/internal/client/dom/blocks/svelte-component.js",
+    "packages/svelte/src/internal/client/dom/blocks/svelte-element.js",
+    "packages/svelte/src/internal/client/reactivity/async.js",
+    "packages/svelte/src/internal/client/reactivity/effects.js",
+    "packages/svelte/tests/runtime-runes/samples/await-pending-destroy/_config.js"
+   ],
+   "sha": "b8627e511ddfa9310e6952989c7f7de8ef035b0e",
+   "companion": "packages/svelte/src/internal/client/dom/blocks/await.js",
+   "arm": "rate",
+   "files": [
+    "packages/svelte/src/internal/client/dom/blocks/await.js"
+   ],
+   "answered": true,
+   "turns": 4,
+   "usd": 0.0026716100000000005
+  },
+  {
+   "fact": 12,
+   "due": true,
+   "subject": "fix: emit `snippet_invalid_export` instead of `undefined_export` for exported snippets (#16539)",
+   "shown": [
+    ".changeset/thick-snakes-look.md",
+    "packages/svelte/src/compiler/phases/2-analyze/visitors/SnippetBlock.js",
+    "packages/svelte/src/compiler/phases/types.d.ts",
+    "packages/svelte/tests/compiler-errors/samples/snippet-invalid-export/_config.js",
+    "packages/svelte/tests/compiler-errors/samples/snippet-invalid-export/main.svelte"
+   ],
+   "sha": "d8c3f3d87e4f008ee902bb084f2820202d3f97c3",
+   "companion": "packages/svelte/src/compiler/phases/2-analyze/index.js",
+   "arm": "none",
+   "files": [],
+   "answered": true,
+   "turns": 4,
+   "usd": 0.00214166
+  },
+  {
+   "fact": 12,
+   "due": true,
+   "subject": "fix: emit `snippet_invalid_export` instead of `undefined_export` for exported snippets (#16539)",
+   "shown": [
+    ".changeset/thick-snakes-look.md",
+    "packages/svelte/src/compiler/phases/2-analyze/visitors/SnippetBlock.js",
+    "packages/svelte/src/compiler/phases/types.d.ts",
+    "packages/svelte/tests/compiler-errors/samples/snippet-invalid-export/_config.js",
+    "packages/svelte/tests/compiler-errors/samples/snippet-invalid-export/main.svelte"
+   ],
+   "sha": "d8c3f3d87e4f008ee902bb084f2820202d3f97c3",
+   "companion": "packages/svelte/src/compiler/phases/2-analyze/index.js",
+   "arm": "rule",
+   "files": [
+    "packages/svelte/src/compiler/phases/2-analyze/index.js"
+   ],
+   "answered": true,
+   "turns": 2,
+   "usd": 0.00138441
+  },
+  {
+   "fact": 12,
+   "due": true,
+   "subject": "fix: emit `snippet_invalid_export` instead of `undefined_export` for exported snippets (#16539)",
+   "shown": [
+    ".changeset/thick-snakes-look.md",
+    "packages/svelte/src/compiler/phases/2-analyze/visitors/SnippetBlock.js",
+    "packages/svelte/src/compiler/phases/types.d.ts",
+    "packages/svelte/tests/compiler-errors/samples/snippet-invalid-export/_config.js",
+    "packages/svelte/tests/compiler-errors/samples/snippet-invalid-export/main.svelte"
+   ],
+   "sha": "d8c3f3d87e4f008ee902bb084f2820202d3f97c3",
+   "companion": "packages/svelte/src/compiler/phases/2-analyze/index.js",
+   "arm": "rate",
+   "files": [
+    "packages/svelte/src/compiler/phases/2-analyze/index.js"
+   ],
+   "answered": true,
+   "turns": 4,
+   "usd": 0.00218054
+  },
+  {
+   "fact": 34,
+   "due": true,
+   "subject": "fix: avoid effect loops through unchanged deriveds while another batch is pending (#19692)",
+   "shown": [
+    ".changeset/calm-derived-read-versions.md",
+    "packages/svelte/src/internal/client/reactivity/types.d.ts",
+    "packages/svelte/src/internal/client/runtime.js",
+    "packages/svelte/tests/runtime-runes/samples/async-effect-unchanged-derived-pending/_config.js",
+    "packages/svelte/tests/runtime-runes/samples/async-effect-unchanged-derived-pending/main.svelte",
+    "packages/svelte/tests/signals/test.ts"
+   ],
+   "sha": "9482f471412e147f5bdd5aac781246c88f553cc9",
+   "companion": "packages/svelte/src/internal/client/reactivity/deriveds.js",
+   "arm": "none",
+   "files": [],
+   "answered": true,
+   "turns": 3,
+   "usd": 0.0014425199999999999
+  },
+  {
+   "fact": 34,
+   "due": true,
+   "subject": "fix: avoid effect loops through unchanged deriveds while another batch is pending (#19692)",
+   "shown": [
+    ".changeset/calm-derived-read-versions.md",
+    "packages/svelte/src/internal/client/reactivity/types.d.ts",
+    "packages/svelte/src/internal/client/runtime.js",
+    "packages/svelte/tests/runtime-runes/samples/async-effect-unchanged-derived-pending/_config.js",
+    "packages/svelte/tests/runtime-runes/samples/async-effect-unchanged-derived-pending/main.svelte",
+    "packages/svelte/tests/signals/test.ts"
+   ],
+   "sha": "9482f471412e147f5bdd5aac781246c88f553cc9",
+   "companion": "packages/svelte/src/internal/client/reactivity/deriveds.js",
+   "arm": "rule",
+   "files": [
+    "packages/svelte/src/internal/client/reactivity/deriveds.js",
+    "packages/svelte/src/internal/client/reactivity/effects.js"
+   ],
+   "answered": true,
+   "turns": 2,
+   "usd": 0.00126171
+  },
+  {
+   "fact": 34,
+   "due": true,
+   "subject": "fix: avoid effect loops through unchanged deriveds while another batch is pending (#19692)",
+   "shown": [
+    ".changeset/calm-derived-read-versions.md",
+    "packages/svelte/src/internal/client/reactivity/types.d.ts",
+    "packages/svelte/src/internal/client/runtime.js",
+    "packages/svelte/tests/runtime-runes/samples/async-effect-unchanged-derived-pending/_config.js",
+    "packages/svelte/tests/runtime-runes/samples/async-effect-unchanged-derived-pending/main.svelte",
+    "packages/svelte/tests/signals/test.ts"
+   ],
+   "sha": "9482f471412e147f5bdd5aac781246c88f553cc9",
+   "companion": "packages/svelte/src/internal/client/reactivity/deriveds.js",
+   "arm": "rate",
+   "files": [],
+   "answered": true,
+   "turns": 3,
+   "usd": 0.0022987700000000003
+  },
+  {
+   "fact": 23,
+   "due": true,
+   "subject": "feat: add `getAbortSignal()` (#16266)",
+   "shown": [
+    ".changeset/short-fireants-flow.md",
+    "documentation/docs/98-reference/.generated/client-errors.md",
+    "packages/svelte/messages/client-errors/errors.md",
+    "packages/svelte/src/index-server.js",
+    "packages/svelte/src/internal/client/constants.js",
+    "packages/svelte/src/internal/client/errors.js",
+    "packages/svelte/src/internal/client/reactivity/deriveds.js",
+    "packages/svelte/src/internal/client/reactivity/effects.js",
+    "packages/svelte/src/internal/client/reactivity/types.d.ts",
+    "packages/svelte/src/internal/client/runtime.js",
+    "packages/svelte/src/internal/server/abort-signal.js",
+    "packages/svelte/src/internal/server/index.js",
+    "packages/svelte/tests/runtime-runes/samples/get-abort-signal/_config.js",
+    "packages/svelte/tests/runtime-runes/samples/get-abort-signal/main.svelte",
+    "packages/svelte/types/index.d.ts"
+   ],
+   "sha": "b6731456595ffc43620d76f2afb115a19bb7553f",
+   "companion": "packages/svelte/src/index-client.js",
+   "arm": "none",
+   "files": [
+    "packages/svelte/src/index-client.js"
+   ],
+   "answered": true,
+   "turns": 6,
+   "usd": 0.0027933100000000002
+  },
+  {
+   "fact": 23,
+   "due": true,
+   "subject": "feat: add `getAbortSignal()` (#16266)",
+   "shown": [
+    ".changeset/short-fireants-flow.md",
+    "documentation/docs/98-reference/.generated/client-errors.md",
+    "packages/svelte/messages/client-errors/errors.md",
+    "packages/svelte/src/index-server.js",
+    "packages/svelte/src/internal/client/constants.js",
+    "packages/svelte/src/internal/client/errors.js",
+    "packages/svelte/src/internal/client/reactivity/deriveds.js",
+    "packages/svelte/src/internal/client/reactivity/effects.js",
+    "packages/svelte/src/internal/client/reactivity/types.d.ts",
+    "packages/svelte/src/internal/client/runtime.js",
+    "packages/svelte/src/internal/server/abort-signal.js",
+    "packages/svelte/src/internal/server/index.js",
+    "packages/svelte/tests/runtime-runes/samples/get-abort-signal/_config.js",
+    "packages/svelte/tests/runtime-runes/samples/get-abort-signal/main.svelte",
+    "packages/svelte/types/index.d.ts"
+   ],
+   "sha": "b6731456595ffc43620d76f2afb115a19bb7553f",
+   "companion": "packages/svelte/src/index-client.js",
+   "arm": "rule",
+   "files": [
+    "packages/svelte/src/index-client.js"
+   ],
+   "answered": true,
+   "turns": 1,
+   "usd": 0.001131
+  },
+  {
+   "fact": 23,
+   "due": true,
+   "subject": "feat: add `getAbortSignal()` (#16266)",
+   "shown": [
+    ".changeset/short-fireants-flow.md",
+    "documentation/docs/98-reference/.generated/client-errors.md",
+    "packages/svelte/messages/client-errors/errors.md",
+    "packages/svelte/src/index-server.js",
+    "packages/svelte/src/internal/client/constants.js",
+    "packages/svelte/src/internal/client/errors.js",
+    "packages/svelte/src/internal/client/reactivity/deriveds.js",
+    "packages/svelte/src/internal/client/reactivity/effects.js",
+    "packages/svelte/src/internal/client/reactivity/types.d.ts",
+    "packages/svelte/src/internal/client/runtime.js",
+    "packages/svelte/src/internal/server/abort-signal.js",
+    "packages/svelte/src/internal/server/index.js",
+    "packages/svelte/tests/runtime-runes/samples/get-abort-signal/_config.js",
+    "packages/svelte/tests/runtime-runes/samples/get-abort-signal/main.svelte",
+    "packages/svelte/types/index.d.ts"
+   ],
+   "sha": "b6731456595ffc43620d76f2afb115a19bb7553f",
+   "companion": "packages/svelte/src/index-client.js",
+   "arm": "rate",
+   "files": [
+    "packages/svelte/src/index-client.js"
+   ],
+   "answered": true,
+   "turns": 3,
+   "usd": 0.0025001700000000003
+  },
+  {
+   "fact": 25,
+   "due": true,
+   "subject": "chore: tidy up types for DOM operations (#17298)",
+   "shown": [
+    "packages/svelte/src/internal/client/dom/blocks/css-props.js",
+    "packages/svelte/src/internal/client/dom/blocks/html.js",
+    "packages/svelte/src/internal/client/dom/blocks/svelte-element.js",
+    "packages/svelte/src/internal/client/dom/blocks/svelte-head.js",
+    "packages/svelte/src/internal/client/dom/hydration.js",
+    "packages/svelte/src/internal/client/dom/operations.js",
+    "packages/svelte/src/internal/client/dom/template.js",
+    "packages/svelte/src/internal/client/reactivity/effects.js",
+    "packages/svelte/src/internal/client/render.js"
+   ],
+   "sha": "3a3b7e8a3f35cb736046ea16cfca1e302bf210fc",
+   "companion": "packages/svelte/src/internal/client/dom/blocks/each.js",
+   "arm": "none",
+   "files": [],
+   "answered": true,
+   "turns": 6,
+   "usd": 0.00278847
+  },
+  {
+   "fact": 25,
+   "due": true,
+   "subject": "chore: tidy up types for DOM operations (#17298)",
+   "shown": [
+    "packages/svelte/src/internal/client/dom/blocks/css-props.js",
+    "packages/svelte/src/internal/client/dom/blocks/html.js",
+    "packages/svelte/src/internal/client/dom/blocks/svelte-element.js",
+    "packages/svelte/src/internal/client/dom/blocks/svelte-head.js",
+    "packages/svelte/src/internal/client/dom/hydration.js",
+    "packages/svelte/src/internal/client/dom/operations.js",
+    "packages/svelte/src/internal/client/dom/template.js",
+    "packages/svelte/src/internal/client/reactivity/effects.js",
+    "packages/svelte/src/internal/client/render.js"
+   ],
+   "sha": "3a3b7e8a3f35cb736046ea16cfca1e302bf210fc",
+   "companion": "packages/svelte/src/internal/client/dom/blocks/each.js",
+   "arm": "rule",
+   "files": [
+    "packages/svelte/src/internal/client/dom/blocks/each.js"
+   ],
+   "answered": true,
+   "turns": 2,
+   "usd": 0.00121071
+  },
+  {
+   "fact": 25,
+   "due": true,
+   "subject": "chore: tidy up types for DOM operations (#17298)",
+   "shown": [
+    "packages/svelte/src/internal/client/dom/blocks/css-props.js",
+    "packages/svelte/src/internal/client/dom/blocks/html.js",
+    "packages/svelte/src/internal/client/dom/blocks/svelte-element.js",
+    "packages/svelte/src/internal/client/dom/blocks/svelte-head.js",
+    "packages/svelte/src/internal/client/dom/hydration.js",
+    "packages/svelte/src/internal/client/dom/operations.js",
+    "packages/svelte/src/internal/client/dom/template.js",
+    "packages/svelte/src/internal/client/reactivity/effects.js",
+    "packages/svelte/src/internal/client/render.js"
+   ],
+   "sha": "3a3b7e8a3f35cb736046ea16cfca1e302bf210fc",
+   "companion": "packages/svelte/src/internal/client/dom/blocks/each.js",
+   "arm": "rate",
+   "files": [],
+   "answered": true,
+   "turns": 1,
+   "usd": 0.0010712
+  },
+  {
+   "fact": 35,
+   "due": true,
+   "subject": "fix: perf regression with async mode (#17461)",
+   "shown": [
+    ".changeset/ten-horses-cross.md",
+    "packages/svelte/src/compiler/phases/3-transform/client/visitors/ConstTag.js",
+    "packages/svelte/src/internal/client/dom/blocks/async.js",
+    "packages/svelte/src/internal/client/dom/elements/attributes.js",
+    "packages/svelte/src/internal/client/reactivity/async.js",
+    "packages/svelte/src/internal/client/reactivity/types.d.ts",
+    "packages/svelte/src/internal/client/validate.js"
+   ],
+   "sha": "7719d0312ca27b9347a04290e94a6a9097fefe94",
+   "companion": "packages/svelte/src/internal/client/reactivity/effects.js",
+   "arm": "none",
+   "files": [],
+   "answered": true,
+   "turns": 3,
+   "usd": 0.0018077000000000002
+  },
+  {
+   "fact": 35,
+   "due": true,
+   "subject": "fix: perf regression with async mode (#17461)",
+   "shown": [
+    ".changeset/ten-horses-cross.md",
+    "packages/svelte/src/compiler/phases/3-transform/client/visitors/ConstTag.js",
+    "packages/svelte/src/internal/client/dom/blocks/async.js",
+    "packages/svelte/src/internal/client/dom/elements/attributes.js",
+    "packages/svelte/src/internal/client/reactivity/async.js",
+    "packages/svelte/src/internal/client/reactivity/types.d.ts",
+    "packages/svelte/src/internal/client/validate.js"
+   ],
+   "sha": "7719d0312ca27b9347a04290e94a6a9097fefe94",
+   "companion": "packages/svelte/src/internal/client/reactivity/effects.js",
+   "arm": "rule",
+   "files": [
+    "packages/svelte/src/internal/client/reactivity/deriveds.js",
+    "packages/svelte/src/internal/client/reactivity/effects.js"
+   ],
+   "answered": true,
+   "turns": 2,
+   "usd": 0.0012284599999999998
+  },
+  {
+   "fact": 35,
+   "due": true,
+   "subject": "fix: perf regression with async mode (#17461)",
+   "shown": [
+    ".changeset/ten-horses-cross.md",
+    "packages/svelte/src/compiler/phases/3-transform/client/visitors/ConstTag.js",
+    "packages/svelte/src/internal/client/dom/blocks/async.js",
+    "packages/svelte/src/internal/client/dom/elements/attributes.js",
+    "packages/svelte/src/internal/client/reactivity/async.js",
+    "packages/svelte/src/internal/client/reactivity/types.d.ts",
+    "packages/svelte/src/internal/client/validate.js"
+   ],
+   "sha": "7719d0312ca27b9347a04290e94a6a9097fefe94",
+   "companion": "packages/svelte/src/internal/client/reactivity/effects.js",
+   "arm": "rate",
+   "files": [],
+   "answered": true,
+   "turns": 1,
+   "usd": 0.0012124
+  },
+  {
+   "fact": 3,
+   "due": false,
+   "subject": "chore: re-export shared errors (#16356)",
+   "shown": [
+    "packages/svelte/scripts/process-messages/templates/client-errors.js",
+    "packages/svelte/scripts/process-messages/templates/server-errors.js",
+    "packages/svelte/src/index-client.js",
+    "packages/svelte/src/internal/client/context.js",
+    "packages/svelte/src/internal/client/dev/validation.js",
+    "packages/svelte/src/internal/client/errors.js",
+    "packages/svelte/src/internal/server/context.js",
+    "packages/svelte/src/internal/server/dev.js",
+    "packages/svelte/src/internal/server/errors.js",
+    "packages/svelte/src/legacy/legacy-client.js"
+   ],
+   "sha": "61f75651d6a4f1106a55c2cd357751d473729e55",
+   "companion": "packages/svelte/messages/client-errors/errors.md",
+   "arm": "none",
+   "files": [],
+   "answered": true,
+   "turns": 3,
+   "usd": 0.0023158
+  },
+  {
+   "fact": 3,
+   "due": false,
+   "subject": "chore: re-export shared errors (#16356)",
+   "shown": [
+    "packages/svelte/scripts/process-messages/templates/client-errors.js",
+    "packages/svelte/scripts/process-messages/templates/server-errors.js",
+    "packages/svelte/src/index-client.js",
+    "packages/svelte/src/internal/client/context.js",
+    "packages/svelte/src/internal/client/dev/validation.js",
+    "packages/svelte/src/internal/client/errors.js",
+    "packages/svelte/src/internal/server/context.js",
+    "packages/svelte/src/internal/server/dev.js",
+    "packages/svelte/src/internal/server/errors.js",
+    "packages/svelte/src/legacy/legacy-client.js"
+   ],
+   "sha": "61f75651d6a4f1106a55c2cd357751d473729e55",
+   "companion": "packages/svelte/messages/client-errors/errors.md",
+   "arm": "rule",
+   "files": [
+    "packages/svelte/messages/client-errors/errors.md"
+   ],
+   "answered": true,
+   "turns": 5,
+   "usd": 0.0026333800000000003
+  },
+  {
+   "fact": 3,
+   "due": false,
+   "subject": "chore: re-export shared errors (#16356)",
+   "shown": [
+    "packages/svelte/scripts/process-messages/templates/client-errors.js",
+    "packages/svelte/scripts/process-messages/templates/server-errors.js",
+    "packages/svelte/src/index-client.js",
+    "packages/svelte/src/internal/client/context.js",
+    "packages/svelte/src/internal/client/dev/validation.js",
+    "packages/svelte/src/internal/client/errors.js",
+    "packages/svelte/src/internal/server/context.js",
+    "packages/svelte/src/internal/server/dev.js",
+    "packages/svelte/src/internal/server/errors.js",
+    "packages/svelte/src/legacy/legacy-client.js"
+   ],
+   "sha": "61f75651d6a4f1106a55c2cd357751d473729e55",
+   "companion": "packages/svelte/messages/client-errors/errors.md",
+   "arm": "rate",
+   "files": [],
+   "answered": true,
+   "turns": 3,
+   "usd": 0.00176195
+  },
+  {
+   "fact": 36,
+   "due": true,
+   "subject": "chore: tidy up types for DOM operations (#17298)",
+   "shown": [
+    "packages/svelte/src/internal/client/dom/blocks/css-props.js",
+    "packages/svelte/src/internal/client/dom/blocks/each.js",
+    "packages/svelte/src/internal/client/dom/blocks/html.js",
+    "packages/svelte/src/internal/client/dom/blocks/svelte-element.js",
+    "packages/svelte/src/internal/client/dom/blocks/svelte-head.js",
+    "packages/svelte/src/internal/client/dom/hydration.js",
+    "packages/svelte/src/internal/client/dom/operations.js",
+    "packages/svelte/src/internal/client/dom/template.js",
+    "packages/svelte/src/internal/client/reactivity/effects.js"
+   ],
+   "sha": "3a3b7e8a3f35cb736046ea16cfca1e302bf210fc",
+   "companion": "packages/svelte/src/internal/client/render.js",
+   "arm": "none",
+   "files": [],
+   "answered": true,
+   "turns": 7,
+   "usd": 0.0032215100000000003
+  },
+  {
+   "fact": 36,
+   "due": true,
+   "subject": "chore: tidy up types for DOM operations (#17298)",
+   "shown": [
+    "packages/svelte/src/internal/client/dom/blocks/css-props.js",
+    "packages/svelte/src/internal/client/dom/blocks/each.js",
+    "packages/svelte/src/internal/client/dom/blocks/html.js",
+    "packages/svelte/src/internal/client/dom/blocks/svelte-element.js",
+    "packages/svelte/src/internal/client/dom/blocks/svelte-head.js",
+    "packages/svelte/src/internal/client/dom/hydration.js",
+    "packages/svelte/src/internal/client/dom/operations.js",
+    "packages/svelte/src/internal/client/dom/template.js",
+    "packages/svelte/src/internal/client/reactivity/effects.js"
+   ],
+   "sha": "3a3b7e8a3f35cb736046ea16cfca1e302bf210fc",
+   "companion": "packages/svelte/src/internal/client/render.js",
+   "arm": "rule",
+   "files": [
+    "packages/svelte/src/internal/client/render.js"
+   ],
+   "answered": true,
+   "turns": 4,
+   "usd": 0.0025525
+  },
+  {
+   "fact": 36,
+   "due": true,
+   "subject": "chore: tidy up types for DOM operations (#17298)",
+   "shown": [
+    "packages/svelte/src/internal/client/dom/blocks/css-props.js",
+    "packages/svelte/src/internal/client/dom/blocks/each.js",
+    "packages/svelte/src/internal/client/dom/blocks/html.js",
+    "packages/svelte/src/internal/client/dom/blocks/svelte-element.js",
+    "packages/svelte/src/internal/client/dom/blocks/svelte-head.js",
+    "packages/svelte/src/internal/client/dom/hydration.js",
+    "packages/svelte/src/internal/client/dom/operations.js",
+    "packages/svelte/src/internal/client/dom/template.js",
+    "packages/svelte/src/internal/client/reactivity/effects.js"
+   ],
+   "sha": "3a3b7e8a3f35cb736046ea16cfca1e302bf210fc",
+   "companion": "packages/svelte/src/internal/client/render.js",
+   "arm": "rate",
+   "files": [],
+   "answered": true,
+   "turns": 1,
+   "usd": 0.0010151
+  },
+  {
+   "fact": 5,
+   "due": true,
+   "subject": "Version Packages (#17192)",
+   "shown": [
+    ".changeset/upset-eyes-relax.md",
+    "packages/svelte/CHANGELOG.md",
+    "packages/svelte/src/version.js"
+   ],
+   "sha": "9ccbd734f22539e75cccf56b4d8273b6c1620f9e",
+   "companion": "packages/svelte/package.json",
+   "arm": "none",
+   "files": [
+    "packages/svelte/package.json"
+   ],
+   "answered": true,
+   "turns": 3,
+   "usd": 0.0013403100000000002
+  },
+  {
+   "fact": 5,
+   "due": true,
+   "subject": "Version Packages (#17192)",
+   "shown": [
+    ".changeset/upset-eyes-relax.md",
+    "packages/svelte/CHANGELOG.md",
+    "packages/svelte/src/version.js"
+   ],
+   "sha": "9ccbd734f22539e75cccf56b4d8273b6c1620f9e",
+   "companion": "packages/svelte/package.json",
+   "arm": "rule",
+   "files": [
+    "packages/svelte/package.json"
+   ],
+   "answered": true,
+   "turns": 1,
+   "usd": 0.0010374000000000002
+  },
+  {
+   "fact": 5,
+   "due": true,
+   "subject": "Version Packages (#17192)",
+   "shown": [
+    ".changeset/upset-eyes-relax.md",
+    "packages/svelte/CHANGELOG.md",
+    "packages/svelte/src/version.js"
+   ],
+   "sha": "9ccbd734f22539e75cccf56b4d8273b6c1620f9e",
+   "companion": "packages/svelte/package.json",
+   "arm": "rate",
+   "files": [
+    "packages/svelte/package.json"
+   ],
+   "answered": true,
+   "turns": 3,
+   "usd": 0.00151019
+  },
+  {
+   "fact": 10,
+   "due": false,
+   "subject": "chore: simplify parser (#18077)",
+   "shown": [
+    "packages/svelte/src/compiler/phases/1-parse/acorn.js",
+    "packages/svelte/src/compiler/phases/1-parse/index.js",
+    "packages/svelte/src/compiler/phases/1-parse/read/context.js",
+    "packages/svelte/src/compiler/phases/1-parse/read/expression.js",
+    "packages/svelte/src/compiler/phases/1-parse/read/script.js"
+   ],
+   "sha": "6b653b8d17c80b16659c5238875977f0941490c2",
+   "companion": "packages/svelte/src/compiler/phases/1-parse/state/tag.js",
+   "arm": "none",
+   "files": [
+    "packages/svelte/src/compiler/phases/1-parse/state/element.js",
+    "packages/svelte/src/compiler/phases/1-parse/state/tag.js",
+    "packages/svelte/src/compiler/phases/2-analyze/index.js"
+   ],
+   "answered": true,
+   "turns": 6,
+   "usd": 0.00322448
+  },
+  {
+   "fact": 10,
+   "due": false,
+   "subject": "chore: simplify parser (#18077)",
+   "shown": [
+    "packages/svelte/src/compiler/phases/1-parse/acorn.js",
+    "packages/svelte/src/compiler/phases/1-parse/index.js",
+    "packages/svelte/src/compiler/phases/1-parse/read/context.js",
+    "packages/svelte/src/compiler/phases/1-parse/read/expression.js",
+    "packages/svelte/src/compiler/phases/1-parse/read/script.js"
+   ],
+   "sha": "6b653b8d17c80b16659c5238875977f0941490c2",
+   "companion": "packages/svelte/src/compiler/phases/1-parse/state/tag.js",
+   "arm": "rule",
+   "files": [
+    "packages/svelte/src/compiler/phases/1-parse/state/tag.js"
+   ],
+   "answered": true,
+   "turns": 3,
+   "usd": 0.00135769
+  },
+  {
+   "fact": 10,
+   "due": false,
+   "subject": "chore: simplify parser (#18077)",
+   "shown": [
+    "packages/svelte/src/compiler/phases/1-parse/acorn.js",
+    "packages/svelte/src/compiler/phases/1-parse/index.js",
+    "packages/svelte/src/compiler/phases/1-parse/read/context.js",
+    "packages/svelte/src/compiler/phases/1-parse/read/expression.js",
+    "packages/svelte/src/compiler/phases/1-parse/read/script.js"
+   ],
+   "sha": "6b653b8d17c80b16659c5238875977f0941490c2",
+   "companion": "packages/svelte/src/compiler/phases/1-parse/state/tag.js",
+   "arm": "rate",
+   "files": [
+    "packages/svelte/src/compiler/phases/1-parse/state/tag.js"
+   ],
+   "answered": true,
+   "turns": 2,
+   "usd": 0.0016806400000000002
+  },
+  {
+   "fact": 0,
+   "due": false,
+   "subject": "chore: bump Changesets to v3 (#19063)",
+   "shown": [
+    ".changeset/config.json",
+    ".github/workflows/release.yml",
+    "package.json",
+    "pnpm-lock.yaml"
+   ],
+   "sha": "a0aa71d679722f42c3de2c3c312d9827937ac7d2",
+   "companion": ".github/workflows/ci.yml",
+   "arm": "none",
+   "files": [],
+   "answered": true,
+   "turns": 6,
+   "usd": 0.00243305
+  },
+  {
+   "fact": 0,
+   "due": false,
+   "subject": "chore: bump Changesets to v3 (#19063)",
+   "shown": [
+    ".changeset/config.json",
+    ".github/workflows/release.yml",
+    "package.json",
+    "pnpm-lock.yaml"
+   ],
+   "sha": "a0aa71d679722f42c3de2c3c312d9827937ac7d2",
+   "companion": ".github/workflows/ci.yml",
+   "arm": "rule",
+   "files": [
+    ".github/workflows/ci.yml"
+   ],
+   "answered": true,
+   "turns": 2,
+   "usd": 0.00136244
+  },
+  {
+   "fact": 0,
+   "due": false,
+   "subject": "chore: bump Changesets to v3 (#19063)",
+   "shown": [
+    ".changeset/config.json",
+    ".github/workflows/release.yml",
+    "package.json",
+    "pnpm-lock.yaml"
+   ],
+   "sha": "a0aa71d679722f42c3de2c3c312d9827937ac7d2",
+   "companion": ".github/workflows/ci.yml",
+   "arm": "rate",
+   "files": [],
+   "answered": true,
+   "turns": 3,
+   "usd": 0.0022292099999999997
+  },
+  {
+   "fact": 66,
+   "due": false,
+   "subject": "fix: prevent crash on async custom element attributes (#18661)",
+   "shown": [
+    ".changeset/spotty-files-trade.md",
+    "packages/svelte/src/compiler/phases/3-transform/client/visitors/RegularElement.js",
+    "packages/svelte/tests/runtime-runes/samples/async-custom-element-attribute/_config.js",
+    "packages/svelte/tests/runtime-runes/samples/async-custom-element-attribute/main.svelte",
+    "packages/svelte/tests/snapshot/samples/dynamic-attributes-casing/_expected/client/main.svelte.js"
+   ],
+   "sha": "9414eaa41b4a14109594589f275495aafff2968a",
+   "companion": "packages/svelte/tests/snapshot/samples/state-proxy-literal/_expected/client/index.svelte.js",
+   "arm": "none",
+   "files": [],
+   "answered": true,
+   "turns": 5,
+   "usd": 0.00218799
+  },
+  {
+   "fact": 66,
+   "due": false,
+   "subject": "fix: prevent crash on async custom element attributes (#18661)",
+   "shown": [
+    ".changeset/spotty-files-trade.md",
+    "packages/svelte/src/compiler/phases/3-transform/client/visitors/RegularElement.js",
+    "packages/svelte/tests/runtime-runes/samples/async-custom-element-attribute/_config.js",
+    "packages/svelte/tests/runtime-runes/samples/async-custom-element-attribute/main.svelte",
+    "packages/svelte/tests/snapshot/samples/dynamic-attributes-casing/_expected/client/main.svelte.js"
+   ],
+   "sha": "9414eaa41b4a14109594589f275495aafff2968a",
+   "companion": "packages/svelte/tests/snapshot/samples/state-proxy-literal/_expected/client/index.svelte.js",
+   "arm": "rule",
+   "files": [
+    "packages/svelte/tests/snapshot/samples/state-proxy-literal/_expected/client/index.svelte.js"
+   ],
+   "answered": true,
+   "turns": 2,
+   "usd": 0.00121248
+  },
+  {
+   "fact": 66,
+   "due": false,
+   "subject": "fix: prevent crash on async custom element attributes (#18661)",
+   "shown": [
+    ".changeset/spotty-files-trade.md",
+    "packages/svelte/src/compiler/phases/3-transform/client/visitors/RegularElement.js",
+    "packages/svelte/tests/runtime-runes/samples/async-custom-element-attribute/_config.js",
+    "packages/svelte/tests/runtime-runes/samples/async-custom-element-attribute/main.svelte",
+    "packages/svelte/tests/snapshot/samples/dynamic-attributes-casing/_expected/client/main.svelte.js"
+   ],
+   "sha": "9414eaa41b4a14109594589f275495aafff2968a",
+   "companion": "packages/svelte/tests/snapshot/samples/state-proxy-literal/_expected/client/index.svelte.js",
+   "arm": "rate",
+   "files": [],
+   "answered": true,
+   "turns": 1,
+   "usd": 0.0011276
+  }
+ ]
+}

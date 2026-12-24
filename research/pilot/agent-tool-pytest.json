@@ -1,0 +1,564 @@
+{
+ "mode": "tool",
+ "model": "claude-haiku-5-5",
+ "usd": 0.222,
+ "errors": [],
+ "rows": [
+  {
+   "sha": "bdce2262c9e2c24aecbc7c09554a0f04115053ae",
+   "subject": "Fix concurrent logger registration during capture",
+   "target": [
+    "AUTHORS",
+    "src/_pytest/logging.py",
+    "testing/logging/test_fixture.py"
+   ],
+   "arm": "alone",
+   "files": [
+    "src/_pytest/logging.py"
+   ],
+   "answered": true,
+   "turns": 8,
+   "usd": 0.00403333
+  },
+  {
+   "sha": "bdce2262c9e2c24aecbc7c09554a0f04115053ae",
+   "subject": "Fix concurrent logger registration during capture",
+   "target": [
+    "AUTHORS",
+    "src/_pytest/logging.py",
+    "testing/logging/test_fixture.py"
+   ],
+   "arm": "ctxhelm",
+   "files": [
+    "src/_pytest/logging.py"
+   ],
+   "answered": true,
+   "turns": 7,
+   "usd": 0.00493009
+  },
+  {
+   "sha": "88ae27da085da7d59d34736234b57a280dcc9dfc",
+   "subject": "Add syntactic highlights to the error explanations (#11661)",
+   "target": [
+    "changelog/11520.improvement.rst",
+    "src/_pytest/_io/terminalwriter.py",
+    "src/_pytest/assertion/util.py",
+    "testing/io/test_terminalwriter.py",
+    "testing/test_assertion.py",
+    "testing/test_terminal.py"
+   ],
+   "arm": "alone",
+   "files": [
+    "changelog/11661.improvement.rst",
+    "src/_pytest/assertion/util.py"
+   ],
+   "answered": true,
+   "turns": 14,
+   "usd": 0.01009597
+  },
+  {
+   "sha": "88ae27da085da7d59d34736234b57a280dcc9dfc",
+   "subject": "Add syntactic highlights to the error explanations (#11661)",
+   "target": [
+    "changelog/11520.improvement.rst",
+    "src/_pytest/_io/terminalwriter.py",
+    "src/_pytest/assertion/util.py",
+    "testing/io/test_terminalwriter.py",
+    "testing/test_assertion.py",
+    "testing/test_terminal.py"
+   ],
+   "arm": "ctxhelm",
+   "files": [
+    "src/_pytest/_code/code.py",
+    "testing/test_terminal.py"
+   ],
+   "answered": true,
+   "turns": 15,
+   "usd": 0.0129899
+  },
+  {
+   "sha": "3c2263613165828421aa482b9d7939bbe3cfa0b9",
+   "subject": "python: use nodeid in error messages instead of function name",
+   "target": [
+    "src/_pytest/python.py",
+    "testing/python/metafunc.py"
+   ],
+   "arm": "alone",
+   "files": [
+    "src/_pytest/python.py",
+    "testing/python/metafunc.py"
+   ],
+   "answered": true,
+   "turns": 16,
+   "usd": 0.010674610000000003
+  },
+  {
+   "sha": "3c2263613165828421aa482b9d7939bbe3cfa0b9",
+   "subject": "python: use nodeid in error messages instead of function name",
+   "target": [
+    "src/_pytest/python.py",
+    "testing/python/metafunc.py"
+   ],
+   "arm": "ctxhelm",
+   "files": [
+    "src/_pytest/python.py",
+    "testing/python/metafunc.py"
+   ],
+   "answered": true,
+   "turns": 12,
+   "usd": 0.00711292
+  },
+  {
+   "sha": "adcdeb9236d40a0b3a7f25e03ae94e683501cf56",
+   "subject": "fixtures: fix incorrect \"duplicate parametrization\" when using `indirect=[...]`",
+   "target": [
+    "src/_pytest/fixtures.py",
+    "testing/python/collect.py"
+   ],
+   "arm": "alone",
+   "files": [
+    "src/_pytest/fixtures.py",
+    "testing/python/fixtures.py"
+   ],
+   "answered": true,
+   "turns": 22,
+   "usd": 0.015139360000000001
+  },
+  {
+   "sha": "adcdeb9236d40a0b3a7f25e03ae94e683501cf56",
+   "subject": "fixtures: fix incorrect \"duplicate parametrization\" when using `indirect=[...]`",
+   "target": [
+    "src/_pytest/fixtures.py",
+    "testing/python/collect.py"
+   ],
+   "arm": "ctxhelm",
+   "files": [
+    "src/_pytest/fixtures.py",
+    "testing/python/fixtures.py"
+   ],
+   "answered": true,
+   "turns": 19,
+   "usd": 0.01490679
+  },
+  {
+   "sha": "97a2761d72d881f6b0d313428835cf161b608d69",
+   "subject": "Fix test_cmdline_python_namespace_package (#10788)",
+   "target": [
+    "testing/acceptance_test.py",
+    "testing/test_monkeypatch.py"
+   ],
+   "arm": "alone",
+   "files": [
+    "testing/acceptance_test.py"
+   ],
+   "answered": true,
+   "turns": 10,
+   "usd": 0.00439497
+  },
+  {
+   "sha": "97a2761d72d881f6b0d313428835cf161b608d69",
+   "subject": "Fix test_cmdline_python_namespace_package (#10788)",
+   "target": [
+    "testing/acceptance_test.py",
+    "testing/test_monkeypatch.py"
+   ],
+   "arm": "ctxhelm",
+   "files": [
+    "testing/acceptance_test.py"
+   ],
+   "answered": true,
+   "turns": 16,
+   "usd": 0.00801139
+  },
+  {
+   "sha": "1b7896f83d5c7ed822f5efc1d62fb33325ce2471",
+   "subject": "Add PytestRemovedIn9Warning",
+   "target": [
+    "doc/en/reference/reference.rst",
+    "src/_pytest/warning_types.py",
+    "src/pytest/__init__.py"
+   ],
+   "arm": "alone",
+   "files": [
+    "doc/en/reference/reference.rst",
+    "src/_pytest/warning_types.py",
+    "src/pytest/__init__.py"
+   ],
+   "answered": true,
+   "turns": 8,
+   "usd": 0.0039201
+  },
+  {
+   "sha": "1b7896f83d5c7ed822f5efc1d62fb33325ce2471",
+   "subject": "Add PytestRemovedIn9Warning",
+   "target": [
+    "doc/en/reference/reference.rst",
+    "src/_pytest/warning_types.py",
+    "src/pytest/__init__.py"
+   ],
+   "arm": "ctxhelm",
+   "files": [
+    "src/_pytest/warning_types.py",
+    "src/pytest/__init__.py"
+   ],
+   "answered": true,
+   "turns": 10,
+   "usd": 0.0051351800000000005
+  },
+  {
+   "sha": "69fb79e741f00714d3ac14ee853c5506f154e94f",
+   "subject": "Add colors to summary (#9875)",
+   "target": [
+    "src/_pytest/terminal.py",
+    "testing/test_skipping.py",
+    "testing/test_terminal.py"
+   ],
+   "arm": "alone",
+   "files": [
+    "src/_pytest/terminal.py",
+    "testing/test_terminal.py"
+   ],
+   "answered": true,
+   "turns": 9,
+   "usd": 0.0065336100000000005
+  },
+  {
+   "sha": "69fb79e741f00714d3ac14ee853c5506f154e94f",
+   "subject": "Add colors to summary (#9875)",
+   "target": [
+    "src/_pytest/terminal.py",
+    "testing/test_skipping.py",
+    "testing/test_terminal.py"
+   ],
+   "arm": "ctxhelm",
+   "files": [
+    "changelog/9875.improvement.rst",
+    "src/_pytest/terminal.py",
+    "testing/test_terminal.py"
+   ],
+   "answered": true,
+   "turns": 11,
+   "usd": 0.005794830000000001
+  },
+  {
+   "sha": "d149ab353adcfa67693f692e3ee235888971e744",
+   "subject": "assorted code updates and f string migrations (#12017)",
+   "target": [
+    "src/_pytest/setuponly.py",
+    "src/_pytest/timing.py",
+    "testing/conftest.py",
+    "testing/python/fixtures.py",
+    "testing/test_junitxml.py",
+    "testing/test_skipping.py"
+   ],
+   "arm": "alone",
+   "files": [
+    "src/_pytest/_code/code.py",
+    "src/_pytest/_io/pprint.py",
+    "src/_pytest/assertion/rewrite.py",
+    "src/_pytest/capture.py",
+    "src/_pytest/config/__init__.py",
+    "src/_pytest/config/argparsing.py",
+    "src/_pytest/fixtures.py",
+    "src/_pytest/helpconfig.py",
+    "src/_pytest/mark/expression.py",
+    "src/_pytest/nodes.py",
+    "src/_pytest/pytester.py",
+    "src/_pytest/reports.py",
+    "src/_pytest/runner.py",
+    "src/_pytest/scope.py",
+    "src/_pytest/setuponly.py",
+    "src/_pytest/terminal.py"
+   ],
+   "answered": true,
+   "turns": 9,
+   "usd": 0.0072088000000000005
+  },
+  {
+   "sha": "d149ab353adcfa67693f692e3ee235888971e744",
+   "subject": "assorted code updates and f string migrations (#12017)",
+   "target": [
+    "src/_pytest/setuponly.py",
+    "src/_pytest/timing.py",
+    "testing/conftest.py",
+    "testing/python/fixtures.py",
+    "testing/test_junitxml.py",
+    "testing/test_skipping.py"
+   ],
+   "arm": "ctxhelm",
+   "files": [
+    "src/_pytest/_code/code.py",
+    "src/_pytest/assertion/rewrite.py",
+    "src/_pytest/capture.py",
+    "src/_pytest/config/__init__.py",
+    "src/_pytest/config/argparsing.py",
+    "src/_pytest/fixtures.py",
+    "src/_pytest/helpconfig.py",
+    "src/_pytest/mark/expression.py",
+    "src/_pytest/nodes.py",
+    "src/_pytest/python.py",
+    "src/_pytest/reports.py",
+    "src/_pytest/runner.py",
+    "src/_pytest/scope.py",
+    "src/_pytest/terminal.py"
+   ],
+   "answered": true,
+   "turns": 4,
+   "usd": 0.00324233
+  },
+  {
+   "sha": "54911acf8dd5af091e91f215b6fca78e06ef5a9d",
+   "subject": "capture: improve `captureclass` typing",
+   "target": [
+    "src/_pytest/capture.py",
+    "testing/test_capture.py"
+   ],
+   "arm": "alone",
+   "files": [
+    "src/_pytest/capture.py"
+   ],
+   "answered": true,
+   "turns": 7,
+   "usd": 0.004549790000000001
+  },
+  {
+   "sha": "54911acf8dd5af091e91f215b6fca78e06ef5a9d",
+   "subject": "capture: improve `captureclass` typing",
+   "target": [
+    "src/_pytest/capture.py",
+    "testing/test_capture.py"
+   ],
+   "arm": "ctxhelm",
+   "files": [
+    "src/_pytest/capture.py"
+   ],
+   "answered": true,
+   "turns": 11,
+   "usd": 0.00597769
+  },
+  {
+   "sha": "9254e97776c4bb96623f23a92bceb6544501fd56",
+   "subject": "[ruff] Enable C417 (unnecessary 'map()' usage)",
+   "target": [
+    "pyproject.toml",
+    "src/_pytest/config/__init__.py",
+    "src/_pytest/fixtures.py"
+   ],
+   "arm": "alone",
+   "files": [
+    "pyproject.toml",
+    "src/_pytest/config/__init__.py",
+    "src/_pytest/fixtures.py"
+   ],
+   "answered": true,
+   "turns": 7,
+   "usd": 0.0046641700000000005
+  },
+  {
+   "sha": "9254e97776c4bb96623f23a92bceb6544501fd56",
+   "subject": "[ruff] Enable C417 (unnecessary 'map()' usage)",
+   "target": [
+    "pyproject.toml",
+    "src/_pytest/config/__init__.py",
+    "src/_pytest/fixtures.py"
+   ],
+   "arm": "ctxhelm",
+   "files": [
+    "pyproject.toml",
+    "src/_pytest/config/__init__.py",
+    "src/_pytest/fixtures.py"
+   ],
+   "answered": true,
+   "turns": 8,
+   "usd": 0.00358669
+  },
+  {
+   "sha": "930043eddc603ab5a20c6e3a50f360d0220e2b3b",
+   "subject": "Exclude patch.multiple keyword arguments from fixture requests",
+   "target": [
+    "AUTHORS",
+    "src/_pytest/compat.py",
+    "testing/python/integration.py"
+   ],
+   "arm": "alone",
+   "files": [
+    "src/_pytest/compat.py",
+    "testing/python/integration.py"
+   ],
+   "answered": true,
+   "turns": 7,
+   "usd": 0.0051100600000000005
+  },
+  {
+   "sha": "930043eddc603ab5a20c6e3a50f360d0220e2b3b",
+   "subject": "Exclude patch.multiple keyword arguments from fixture requests",
+   "target": [
+    "AUTHORS",
+    "src/_pytest/compat.py",
+    "testing/python/integration.py"
+   ],
+   "arm": "ctxhelm",
+   "files": [
+    "src/_pytest/compat.py",
+    "testing/python/integration.py"
+   ],
+   "answered": true,
+   "turns": 10,
+   "usd": 0.00600583
+  },
+  {
+   "sha": "4737c8cf95eb6b65d936d51479d29dbbfa009575",
+   "subject": "add AbstractMatcher support to xfail",
+   "target": [
+    "src/_pytest/mark/structures.py",
+    "src/_pytest/skipping.py",
+    "testing/python/raises_group.py"
+   ],
+   "arm": "alone",
+   "files": [
+    "src/_pytest/mark/structures.py",
+    "src/_pytest/skipping.py"
+   ],
+   "answered": true,
+   "turns": 9,
+   "usd": 0.00420096
+  },
+  {
+   "sha": "4737c8cf95eb6b65d936d51479d29dbbfa009575",
+   "subject": "add AbstractMatcher support to xfail",
+   "target": [
+    "src/_pytest/mark/structures.py",
+    "src/_pytest/skipping.py",
+    "testing/python/raises_group.py"
+   ],
+   "arm": "ctxhelm",
+   "files": [
+    "src/_pytest/skipping.py",
+    "testing/test_skipping.py"
+   ],
+   "answered": true,
+   "turns": 10,
+   "usd": 0.00535313
+  },
+  {
+   "sha": "d5ef28ce51cf883669401766cbdaf504f3de7df2",
+   "subject": "fix: validate -c/--config-file and read [pytest] from custom TOML files",
+   "target": [
+    "src/_pytest/config/findpaths.py",
+    "testing/test_config.py",
+    "testing/test_doctest.py",
+    "testing/test_findpaths.py"
+   ],
+   "arm": "alone",
+   "files": [
+    "src/_pytest/config/findpaths.py",
+    "testing/test_findpaths.py"
+   ],
+   "answered": true,
+   "turns": 13,
+   "usd": 0.00870348
+  },
+  {
+   "sha": "d5ef28ce51cf883669401766cbdaf504f3de7df2",
+   "subject": "fix: validate -c/--config-file and read [pytest] from custom TOML files",
+   "target": [
+    "src/_pytest/config/findpaths.py",
+    "testing/test_config.py",
+    "testing/test_doctest.py",
+    "testing/test_findpaths.py"
+   ],
+   "arm": "ctxhelm",
+   "files": [
+    "src/_pytest/config/findpaths.py",
+    "testing/test_findpaths.py"
+   ],
+   "answered": true,
+   "turns": 11,
+   "usd": 0.008860920000000001
+  },
+  {
+   "sha": "7c24a0ba1919c43e0f4ac8c48bd2126c8a4d64b2",
+   "subject": "[pre-commit.ci] auto fixes from pre-commit.com hooks",
+   "target": [
+    "doc/en/deprecations.rst",
+    "testing/test_collection.py"
+   ],
+   "arm": "alone",
+   "files": [
+    "doc/en/deprecations.rst",
+    "testing/test_collection.py"
+   ],
+   "answered": true,
+   "turns": 13,
+   "usd": 0.00919193
+  },
+  {
+   "sha": "7c24a0ba1919c43e0f4ac8c48bd2126c8a4d64b2",
+   "subject": "[pre-commit.ci] auto fixes from pre-commit.com hooks",
+   "target": [
+    "doc/en/deprecations.rst",
+    "testing/test_collection.py"
+   ],
+   "arm": "ctxhelm",
+   "files": [
+    "doc/en/deprecations.rst",
+    "testing/test_collection.py"
+   ],
+   "answered": true,
+   "turns": 7,
+   "usd": 0.0041622099999999995
+  },
+  {
+   "sha": "a98f02d4238793300f1be01f75bf0fff5609a241",
+   "subject": "Remove deprecated py.path hook arguments",
+   "target": [
+    "doc/en/deprecations.rst",
+    "src/_pytest/config/__init__.py",
+    "src/_pytest/config/compat.py",
+    "src/_pytest/deprecated.py",
+    "src/_pytest/hookspec.py",
+    "src/_pytest/main.py",
+    "testing/deprecated_test.py"
+   ],
+   "arm": "alone",
+   "files": [
+    "doc/en/deprecations.rst",
+    "src/_pytest/config/__init__.py",
+    "src/_pytest/config/compat.py",
+    "src/_pytest/deprecated.py",
+    "src/_pytest/hookspec.py",
+    "src/_pytest/main.py",
+    "testing/deprecated_test.py"
+   ],
+   "answered": true,
+   "turns": 20,
+   "usd": 0.01411764
+  },
+  {
+   "sha": "a98f02d4238793300f1be01f75bf0fff5609a241",
+   "subject": "Remove deprecated py.path hook arguments",
+   "target": [
+    "doc/en/deprecations.rst",
+    "src/_pytest/config/__init__.py",
+    "src/_pytest/config/compat.py",
+    "src/_pytest/deprecated.py",
+    "src/_pytest/hookspec.py",
+    "src/_pytest/main.py",
+    "testing/deprecated_test.py"
+   ],
+   "arm": "ctxhelm",
+   "files": [
+    "doc/en/deprecations.rst",
+    "src/_pytest/config/__init__.py",
+    "src/_pytest/config/compat.py",
+    "src/_pytest/deprecated.py",
+    "src/_pytest/hookspec.py",
+    "src/_pytest/main.py",
+    "testing/deprecated_test.py"
+   ],
+   "answered": true,
+   "turns": 19,
+   "usd": 0.01348852
+  }
+ ]
+}

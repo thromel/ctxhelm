@@ -192,3 +192,43 @@ commits are not reachable from any ref. 15 cases per repository, one run per arm
 D and E passing would support the claim above for one model. If D fails, drop it. If C
 fails, the README must say that no agent benefit was found. Stage 1b missed its criterion;
 this test does not change that result. Finding files is not solving the task.
+
+### Stage 2 results, 2026-12-24
+
+300 scored runs, 60 paired cases per test, $1.28 at API prices. C failed, D passed, E failed.
+
+| Tool test | F1 | Turns |
+| --- | --- | --- |
+| agent alone | 0.665 | 12.3 |
+| agent with ctxhelm | 0.635 | 12.1 |
+
+C: ctxhelm minus alone is -0.030 (95% -0.079 to +0.017). No repository showed a gain. No
+agent benefit was found.
+
+| Wording test | companion named, due (34) | companion named, not due (26) |
+| --- | --- | --- |
+| no fact | 50% | 8% |
+| rule | 100% | 96% |
+| base rate | 62% | 12% |
+
+- D: base rate minus rule, net, is +0.464 (+0.224 to +0.684).
+- E: base rate minus no fact, net, is +0.079 (-0.083 to +0.229).
+- Rule against no fact, not a criterion: -0.385 (-0.608 to -0.154).
+
+Reading: a usually-true fact written as a rule was applied almost everywhere, even with the
+repository open to check. Stating its track record removed most of that harm, but did not
+show a gain over saying nothing. So the finding is about avoiding harm, for one model. It
+does not justify adding co-change facts to agent guidance.
+
+Limits:
+
+- One model, one run per arm, 49 facts, four repositories.
+- Tool calls were not recorded, so C cannot tell "the tool was not called" from "the tool
+  was called and did not help".
+- In the tool test, 21 ctxhelm runs (7 svelte, 14 caddy) first failed before the agent
+  started: `ctxhelm setup repo` rejected any AGENTS.md above 1,400 bytes, counting the
+  user's own text. That was fixed and only those runs were repeated, with the fixed build.
+  The harness was also changed then to find the guidance by its exact marker and to resume.
+- The runs that did not fail were seen, unscored, before the repeat. The criteria did not
+  change.
+- "Not due" means the commit did not change the companion file. Naming it is not always wrong.

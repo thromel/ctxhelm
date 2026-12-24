@@ -63,7 +63,7 @@ class Agent:
             server = {"mcpServers": {"ctxhelm": {"command": self.a.ctxhelm, "args": ["serve-mcp"],
                                                  "env": {"CTXHELM_HOME": home}}}}
             guidance = open(os.path.join(cwd, "AGENTS.md")).read()
-            start = guidance.index("<!-- ")  # only the section ctxhelm manages
+            start = guidance.index("<!-- ctxhelm:start -->")  # only the section ctxhelm manages
             cmd += ["--mcp-config", json.dumps(server), "--append-system-prompt", guidance[start:]]
             allowed += ",mcp__ctxhelm"
         cmd += ["--allowedTools", allowed]
@@ -112,6 +112,10 @@ def jobs_for(a, repo):
 
 def run(a):
     repo, agent, rows, errors = os.path.abspath(a.repo), Agent(a), [], []
+    if os.path.exists(a.out):  # resume: keep finished runs, try only the failed ones again
+        old = json.load(open(a.out))
+        rows, agent.spent = old["rows"], old["usd"]
+    done = {(r["sha"], r.get("fact"), r["arm"]) for r in rows}
 
     def one(job):
         case, arm, ask, with_ctxhelm = job
@@ -120,7 +124,8 @@ def run(a):
             snapshot(repo, case["sha"], where)
             return {**case, "arm": arm, **agent(where, ask, with_ctxhelm)}
 
-    jobs = [(case, *arm) for case, arms in jobs_for(a, repo) for arm in arms]
+    jobs = [(case, *arm) for case, arms in jobs_for(a, repo) for arm in arms
+            if (case["sha"], case.get("fact"), arm[0]) not in done]
     with concurrent.futures.ThreadPoolExecutor(4) as pool:
         for job, future in [(j, pool.submit(one, j)) for j in jobs]:
             try:
@@ -210,7 +215,7 @@ def self_check():
             git(repo, "add", "-A"); git(repo, "commit", "-qm", f"change {i}")
         open(repo + "/later.txt", "w").write("x"); git(repo, "add", "-A"); git(repo, "commit", "-qm", "later")
         open(fake, "w").write(FAKE)
-        open(helm, "w").write('#!/bin/sh\nprintf "<!-- ctxhelm -->use it" >> "$4/AGENTS.md"\n')
+        open(helm, "w").write('#!/bin/sh\nprintf "<!-- ctxhelm:start -->use it" >> "$4/AGENTS.md"\n')
         for f in (fake, helm):
             os.chmod(f, os.stat(f).st_mode | stat.S_IXUSR)
         for mode in ("tool", "wording"):

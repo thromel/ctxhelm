@@ -38,12 +38,14 @@ Current proof snapshot:
   Recall@10 averages 0.50 and plain lexical search 0.48, which is within noise. See
   [the measurements](research/2026-12-24-contribution.md).
 - Codex CLI `0.137.0` produces real explicit-repo `prepare_task` and `get_pack`
-  MCP calls. No agent outcome lift is established. Earlier versions of this page
+  MCP calls. No agent outcome lift is established. In a paired test on 60 commits
+  from pytest, svelte, clap, and caddy, Claude Haiku 5.5 found the changed files no
+  better with ctxhelm (F1 0.64) than without it (0.67). Earlier versions of this page
   reported `1.00` target-read coverage for ctxhelm lanes. That figure is
   withdrawn: the harness retried ctxhelm lanes, and not the baseline, with the
   expected target files listed in the prompt. The planner then also boosted hard-coded
   file lists that contain 9 of the suite's 13 expected files. The retry is gone,
-  but no fair run exists yet. The suite is only four read-only tasks on this
+  but that suite has not been rerun fairly. It is only four read-only tasks on this
   repository, so task success was never measured. See
   [the direction review](research/2026-12-24-direction-review.md).
 - Claude Code `2.1.163` is currently rate-limited in source-free availability

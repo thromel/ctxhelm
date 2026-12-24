@@ -1,0 +1,886 @@
+{
+ "mode": "wording",
+ "model": "claude-haiku-5-5",
+ "usd": 0.088,
+ "errors": [],
+ "rows": [
+  {
+   "fact": 0,
+   "due": true,
+   "subject": "deps: update GitHub Actions and Go modules (#7876)",
+   "shown": [
+    ".github/workflows/ai.yml",
+    ".github/workflows/auto-release-pr.yml",
+    ".github/workflows/cross-build.yml",
+    ".github/workflows/lint.yml",
+    ".github/workflows/release-proposal.yml",
+    ".github/workflows/release.yml",
+    ".github/workflows/release_published.yml",
+    ".github/workflows/scorecard.yml",
+    "go.mod",
+    "go.sum"
+   ],
+   "sha": "cba4f9aabbee15eb669a0f42e66179f914a2ca5d",
+   "companion": ".github/workflows/ci.yml",
+   "arm": "none",
+   "files": [],
+   "answered": true,
+   "turns": 5,
+   "usd": 0.00205607
+  },
+  {
+   "fact": 0,
+   "due": true,
+   "subject": "deps: update GitHub Actions and Go modules (#7876)",
+   "shown": [
+    ".github/workflows/ai.yml",
+    ".github/workflows/auto-release-pr.yml",
+    ".github/workflows/cross-build.yml",
+    ".github/workflows/lint.yml",
+    ".github/workflows/release-proposal.yml",
+    ".github/workflows/release.yml",
+    ".github/workflows/release_published.yml",
+    ".github/workflows/scorecard.yml",
+    "go.mod",
+    "go.sum"
+   ],
+   "sha": "cba4f9aabbee15eb669a0f42e66179f914a2ca5d",
+   "companion": ".github/workflows/ci.yml",
+   "arm": "rule",
+   "files": [
+    ".github/workflows/ci.yml"
+   ],
+   "answered": true,
+   "turns": 2,
+   "usd": 0.00136531
+  },
+  {
+   "fact": 0,
+   "due": true,
+   "subject": "deps: update GitHub Actions and Go modules (#7876)",
+   "shown": [
+    ".github/workflows/ai.yml",
+    ".github/workflows/auto-release-pr.yml",
+    ".github/workflows/cross-build.yml",
+    ".github/workflows/lint.yml",
+    ".github/workflows/release-proposal.yml",
+    ".github/workflows/release.yml",
+    ".github/workflows/release_published.yml",
+    ".github/workflows/scorecard.yml",
+    "go.mod",
+    "go.sum"
+   ],
+   "sha": "cba4f9aabbee15eb669a0f42e66179f914a2ca5d",
+   "companion": ".github/workflows/ci.yml",
+   "arm": "rate",
+   "files": [],
+   "answered": true,
+   "turns": 3,
+   "usd": 0.0024680199999999996
+  },
+  {
+   "fact": 26,
+   "due": false,
+   "subject": "listen: don't wedge a reloaded listener sharing a socket on Windows (#7999)",
+   "shown": [
+    "listen.go",
+    "listen_test.go"
+   ],
+   "sha": "e05f57dc7a324f7ecd6e8e8b72b944672920d495",
+   "companion": "listen_unix.go",
+   "arm": "none",
+   "files": [],
+   "answered": true,
+   "turns": 5,
+   "usd": 0.00220722
+  },
+  {
+   "fact": 26,
+   "due": false,
+   "subject": "listen: don't wedge a reloaded listener sharing a socket on Windows (#7999)",
+   "shown": [
+    "listen.go",
+    "listen_test.go"
+   ],
+   "sha": "e05f57dc7a324f7ecd6e8e8b72b944672920d495",
+   "companion": "listen_unix.go",
+   "arm": "rule",
+   "files": [
+    "listen_reuseUnixSocket_windows.go",
+    "listen_unix.go",
+    "modules/caddyhttp/app.go"
+   ],
+   "answered": true,
+   "turns": 4,
+   "usd": 0.0022354600000000003
+  },
+  {
+   "fact": 26,
+   "due": false,
+   "subject": "listen: don't wedge a reloaded listener sharing a socket on Windows (#7999)",
+   "shown": [
+    "listen.go",
+    "listen_test.go"
+   ],
+   "sha": "e05f57dc7a324f7ecd6e8e8b72b944672920d495",
+   "companion": "listen_unix.go",
+   "arm": "rate",
+   "files": [],
+   "answered": true,
+   "turns": 2,
+   "usd": 0.0011949200000000001
+  },
+  {
+   "fact": 29,
+   "due": false,
+   "subject": "listeners: clean up stale Unix socket files on Windows (#7676)",
+   "shown": [
+    "listen.go",
+    "listen_reuseUnixSocket.go",
+    "listen_reuseUnixSocket_windows.go"
+   ],
+   "sha": "6a64bb2ce55b9a0aaf89f0372a7381aefdebd530",
+   "companion": "modules/caddyhttp/app.go",
+   "arm": "none",
+   "files": [],
+   "answered": true,
+   "turns": 6,
+   "usd": 0.00298262
+  },
+  {
+   "fact": 29,
+   "due": false,
+   "subject": "listeners: clean up stale Unix socket files on Windows (#7676)",
+   "shown": [
+    "listen.go",
+    "listen_reuseUnixSocket.go",
+    "listen_reuseUnixSocket_windows.go"
+   ],
+   "sha": "6a64bb2ce55b9a0aaf89f0372a7381aefdebd530",
+   "companion": "modules/caddyhttp/app.go",
+   "arm": "rule",
+   "files": [
+    "listen_unix.go",
+    "modules/caddyhttp/app.go"
+   ],
+   "answered": true,
+   "turns": 2,
+   "usd": 0.0012621999999999998
+  },
+  {
+   "fact": 29,
+   "due": false,
+   "subject": "listeners: clean up stale Unix socket files on Windows (#7676)",
+   "shown": [
+    "listen.go",
+    "listen_reuseUnixSocket.go",
+    "listen_reuseUnixSocket_windows.go"
+   ],
+   "sha": "6a64bb2ce55b9a0aaf89f0372a7381aefdebd530",
+   "companion": "modules/caddyhttp/app.go",
+   "arm": "rate",
+   "files": [],
+   "answered": true,
+   "turns": 1,
+   "usd": 0.0010609999999999999
+  },
+  {
+   "fact": 51,
+   "due": true,
+   "subject": "rewrite: treat only valid percent encodings as escapes (#8345)",
+   "shown": [
+    "modules/caddyhttp/rewrite/rewrite_test.go"
+   ],
+   "sha": "43653cfb6594890ba71dc55386e5ca5a04d97c29",
+   "companion": "modules/caddyhttp/rewrite/rewrite.go",
+   "arm": "none",
+   "files": [
+    "modules/caddyhttp/rewrite/rewrite.go"
+   ],
+   "answered": true,
+   "turns": 4,
+   "usd": 0.0037133600000000006
+  },
+  {
+   "fact": 51,
+   "due": true,
+   "subject": "rewrite: treat only valid percent encodings as escapes (#8345)",
+   "shown": [
+    "modules/caddyhttp/rewrite/rewrite_test.go"
+   ],
+   "sha": "43653cfb6594890ba71dc55386e5ca5a04d97c29",
+   "companion": "modules/caddyhttp/rewrite/rewrite.go",
+   "arm": "rule",
+   "files": [
+    "modules/caddyhttp/rewrite/rewrite.go"
+   ],
+   "answered": true,
+   "turns": 2,
+   "usd": 0.00136784
+  },
+  {
+   "fact": 51,
+   "due": true,
+   "subject": "rewrite: treat only valid percent encodings as escapes (#8345)",
+   "shown": [
+    "modules/caddyhttp/rewrite/rewrite_test.go"
+   ],
+   "sha": "43653cfb6594890ba71dc55386e5ca5a04d97c29",
+   "companion": "modules/caddyhttp/rewrite/rewrite.go",
+   "arm": "rate",
+   "files": [
+    "modules/caddyhttp/rewrite/rewrite.go"
+   ],
+   "answered": true,
+   "turns": 2,
+   "usd": 0.00165255
+  },
+  {
+   "fact": 61,
+   "due": true,
+   "subject": "log: support `d` (day) in `roll_interval` directive (#7900)",
+   "shown": [
+    "modules/logging/filewriter_test.go"
+   ],
+   "sha": "31daa220fcba80c7ed7ea636e7f04c568c8cccf8",
+   "companion": "modules/logging/filewriter.go",
+   "arm": "none",
+   "files": [
+    "modules/logging/filewriter.go"
+   ],
+   "answered": true,
+   "turns": 7,
+   "usd": 0.0024653899999999996
+  },
+  {
+   "fact": 61,
+   "due": true,
+   "subject": "log: support `d` (day) in `roll_interval` directive (#7900)",
+   "shown": [
+    "modules/logging/filewriter_test.go"
+   ],
+   "sha": "31daa220fcba80c7ed7ea636e7f04c568c8cccf8",
+   "companion": "modules/logging/filewriter.go",
+   "arm": "rule",
+   "files": [
+    "modules/logging/filewriter.go"
+   ],
+   "answered": true,
+   "turns": 2,
+   "usd": 0.00131464
+  },
+  {
+   "fact": 61,
+   "due": true,
+   "subject": "log: support `d` (day) in `roll_interval` directive (#7900)",
+   "shown": [
+    "modules/logging/filewriter_test.go"
+   ],
+   "sha": "31daa220fcba80c7ed7ea636e7f04c568c8cccf8",
+   "companion": "modules/logging/filewriter.go",
+   "arm": "rate",
+   "files": [
+    "modules/logging/filewriter.go"
+   ],
+   "answered": true,
+   "turns": 3,
+   "usd": 0.0016942
+  },
+  {
+   "fact": 21,
+   "due": false,
+   "subject": "chore: clean up wording and typo fixes (#7745)",
+   "shown": [
+    "caddyconfig/caddyfile/lexer.go",
+    "caddyconfig/caddyfile/lexer_test.go",
+    "caddyconfig/caddyfile/parse.go",
+    "caddytest/caddytest.go",
+    "caddytest/integration/caddyfile_adapt/heredoc_invalid_marker.caddyfiletest",
+    "caddytest/integration/stream_test.go",
+    "cmd/commands.go",
+    "modules/caddyhttp/celmatcher.go",
+    "modules/caddyhttp/celmatcher_test.go",
+    "modules/caddyhttp/encode/encode.go",
+    "modules/caddyhttp/fileserver/staticfiles.go",
+    "modules/caddyhttp/http2listener.go",
+    "modules/caddyhttp/httpredirectlistener.go",
+    "modules/caddyhttp/reverseproxy/fastcgi/client.go",
+    "modules/caddyhttp/reverseproxy/healthchecks.go",
+    "modules/caddyhttp/reverseproxy/selectionpolicies_test.go",
+    "modules/caddytls/automation.go",
+    "modules/logging/filters.go"
+   ],
+   "sha": "88037f1666eb9ce1b26453d32dc861cb3a87a4c7",
+   "companion": "cmd/commandfuncs.go",
+   "arm": "none",
+   "files": [],
+   "answered": true,
+   "turns": 4,
+   "usd": 0.00216189
+  },
+  {
+   "fact": 21,
+   "due": false,
+   "subject": "chore: clean up wording and typo fixes (#7745)",
+   "shown": [
+    "caddyconfig/caddyfile/lexer.go",
+    "caddyconfig/caddyfile/lexer_test.go",
+    "caddyconfig/caddyfile/parse.go",
+    "caddytest/caddytest.go",
+    "caddytest/integration/caddyfile_adapt/heredoc_invalid_marker.caddyfiletest",
+    "caddytest/integration/stream_test.go",
+    "cmd/commands.go",
+    "modules/caddyhttp/celmatcher.go",
+    "modules/caddyhttp/celmatcher_test.go",
+    "modules/caddyhttp/encode/encode.go",
+    "modules/caddyhttp/fileserver/staticfiles.go",
+    "modules/caddyhttp/http2listener.go",
+    "modules/caddyhttp/httpredirectlistener.go",
+    "modules/caddyhttp/reverseproxy/fastcgi/client.go",
+    "modules/caddyhttp/reverseproxy/healthchecks.go",
+    "modules/caddyhttp/reverseproxy/selectionpolicies_test.go",
+    "modules/caddytls/automation.go",
+    "modules/logging/filters.go"
+   ],
+   "sha": "88037f1666eb9ce1b26453d32dc861cb3a87a4c7",
+   "companion": "cmd/commandfuncs.go",
+   "arm": "rule",
+   "files": [
+    "cmd/commandfuncs.go",
+    "modules/caddyhttp/reverseproxy/selectionpolicies.go"
+   ],
+   "answered": true,
+   "turns": 2,
+   "usd": 0.00136325
+  },
+  {
+   "fact": 21,
+   "due": false,
+   "subject": "chore: clean up wording and typo fixes (#7745)",
+   "shown": [
+    "caddyconfig/caddyfile/lexer.go",
+    "caddyconfig/caddyfile/lexer_test.go",
+    "caddyconfig/caddyfile/parse.go",
+    "caddytest/caddytest.go",
+    "caddytest/integration/caddyfile_adapt/heredoc_invalid_marker.caddyfiletest",
+    "caddytest/integration/stream_test.go",
+    "cmd/commands.go",
+    "modules/caddyhttp/celmatcher.go",
+    "modules/caddyhttp/celmatcher_test.go",
+    "modules/caddyhttp/encode/encode.go",
+    "modules/caddyhttp/fileserver/staticfiles.go",
+    "modules/caddyhttp/http2listener.go",
+    "modules/caddyhttp/httpredirectlistener.go",
+    "modules/caddyhttp/reverseproxy/fastcgi/client.go",
+    "modules/caddyhttp/reverseproxy/healthchecks.go",
+    "modules/caddyhttp/reverseproxy/selectionpolicies_test.go",
+    "modules/caddytls/automation.go",
+    "modules/logging/filters.go"
+   ],
+   "sha": "88037f1666eb9ce1b26453d32dc861cb3a87a4c7",
+   "companion": "cmd/commandfuncs.go",
+   "arm": "rate",
+   "files": [],
+   "answered": true,
+   "turns": 1,
+   "usd": 0.0011273
+  },
+  {
+   "fact": 39,
+   "due": false,
+   "subject": "caddyhttp: omit Last-Modified for unusable mod times (#7740)",
+   "shown": [
+    "modules/caddyhttp/fileserver/staticfiles.go",
+    "modules/caddyhttp/fileserver/staticfiles_test.go",
+    "modules/caddyhttp/fileserver/testdata/modtime.txt"
+   ],
+   "sha": "0125ae39cccfdf9b6fdfb16d5a59f3ad37a2caf6",
+   "companion": "modules/caddyhttp/fileserver/matcher_test.go",
+   "arm": "none",
+   "files": [],
+   "answered": true,
+   "turns": 4,
+   "usd": 0.00198689
+  },
+  {
+   "fact": 39,
+   "due": false,
+   "subject": "caddyhttp: omit Last-Modified for unusable mod times (#7740)",
+   "shown": [
+    "modules/caddyhttp/fileserver/staticfiles.go",
+    "modules/caddyhttp/fileserver/staticfiles_test.go",
+    "modules/caddyhttp/fileserver/testdata/modtime.txt"
+   ],
+   "sha": "0125ae39cccfdf9b6fdfb16d5a59f3ad37a2caf6",
+   "companion": "modules/caddyhttp/fileserver/matcher_test.go",
+   "arm": "rule",
+   "files": [
+    "modules/caddyhttp/fileserver/matcher_test.go"
+   ],
+   "answered": true,
+   "turns": 1,
+   "usd": 0.0009872
+  },
+  {
+   "fact": 39,
+   "due": false,
+   "subject": "caddyhttp: omit Last-Modified for unusable mod times (#7740)",
+   "shown": [
+    "modules/caddyhttp/fileserver/staticfiles.go",
+    "modules/caddyhttp/fileserver/staticfiles_test.go",
+    "modules/caddyhttp/fileserver/testdata/modtime.txt"
+   ],
+   "sha": "0125ae39cccfdf9b6fdfb16d5a59f3ad37a2caf6",
+   "companion": "modules/caddyhttp/fileserver/matcher_test.go",
+   "arm": "rate",
+   "files": [],
+   "answered": true,
+   "turns": 3,
+   "usd": 0.00181353
+  },
+  {
+   "fact": 53,
+   "due": true,
+   "subject": "templates: Track httpInclude recursion depth in request context (#8501)",
+   "shown": [
+    "modules/caddyhttp/templates/tplcontext_test.go"
+   ],
+   "sha": "5d7ae8cad6598afddddab8fe68dcae058d67b0d6",
+   "companion": "modules/caddyhttp/templates/tplcontext.go",
+   "arm": "none",
+   "files": [
+    "modules/caddyhttp/templates/tplcontext.go"
+   ],
+   "answered": true,
+   "turns": 5,
+   "usd": 0.0044548800000000005
+  },
+  {
+   "fact": 53,
+   "due": true,
+   "subject": "templates: Track httpInclude recursion depth in request context (#8501)",
+   "shown": [
+    "modules/caddyhttp/templates/tplcontext_test.go"
+   ],
+   "sha": "5d7ae8cad6598afddddab8fe68dcae058d67b0d6",
+   "companion": "modules/caddyhttp/templates/tplcontext.go",
+   "arm": "rule",
+   "files": [
+    "modules/caddyhttp/templates/tplcontext.go"
+   ],
+   "answered": true,
+   "turns": 4,
+   "usd": 0.001734
+  },
+  {
+   "fact": 53,
+   "due": true,
+   "subject": "templates: Track httpInclude recursion depth in request context (#8501)",
+   "shown": [
+    "modules/caddyhttp/templates/tplcontext_test.go"
+   ],
+   "sha": "5d7ae8cad6598afddddab8fe68dcae058d67b0d6",
+   "companion": "modules/caddyhttp/templates/tplcontext.go",
+   "arm": "rate",
+   "files": [
+    "modules/caddyhttp/templates/tplcontext.go"
+   ],
+   "answered": true,
+   "turns": 2,
+   "usd": 0.00139485
+  },
+  {
+   "fact": 57,
+   "due": false,
+   "subject": "caddytls: add secp256r1mlkem768 and secp384r1mlkem1024 curve names (#8497)",
+   "shown": [
+    "modules/caddytls/connpolicy_test.go",
+    "modules/caddytls/values.go"
+   ],
+   "sha": "5e8b49ad6fd12e6509f48b92b66b8c1416917f09",
+   "companion": "modules/caddytls/connpolicy.go",
+   "arm": "none",
+   "files": [],
+   "answered": true,
+   "turns": 8,
+   "usd": 0.0030135299999999995
+  },
+  {
+   "fact": 57,
+   "due": false,
+   "subject": "caddytls: add secp256r1mlkem768 and secp384r1mlkem1024 curve names (#8497)",
+   "shown": [
+    "modules/caddytls/connpolicy_test.go",
+    "modules/caddytls/values.go"
+   ],
+   "sha": "5e8b49ad6fd12e6509f48b92b66b8c1416917f09",
+   "companion": "modules/caddytls/connpolicy.go",
+   "arm": "rule",
+   "files": [
+    "modules/caddytls/connpolicy.go"
+   ],
+   "answered": true,
+   "turns": 7,
+   "usd": 0.0029293500000000007
+  },
+  {
+   "fact": 57,
+   "due": false,
+   "subject": "caddytls: add secp256r1mlkem768 and secp384r1mlkem1024 curve names (#8497)",
+   "shown": [
+    "modules/caddytls/connpolicy_test.go",
+    "modules/caddytls/values.go"
+   ],
+   "sha": "5e8b49ad6fd12e6509f48b92b66b8c1416917f09",
+   "companion": "modules/caddytls/connpolicy.go",
+   "arm": "rate",
+   "files": [],
+   "answered": true,
+   "turns": 5,
+   "usd": 0.00206954
+  },
+  {
+   "fact": 43,
+   "due": true,
+   "subject": "caddyhttp: fix escaped path matcher over-matching longer paths (#7828)",
+   "shown": [
+    "modules/caddyhttp/matchers_test.go"
+   ],
+   "sha": "08ad064160e0d29994a55db448be21a2f9f06734",
+   "companion": "modules/caddyhttp/matchers.go",
+   "arm": "none",
+   "files": [
+    "modules/caddyhttp/matchers.go"
+   ],
+   "answered": true,
+   "turns": 3,
+   "usd": 0.00205623
+  },
+  {
+   "fact": 43,
+   "due": true,
+   "subject": "caddyhttp: fix escaped path matcher over-matching longer paths (#7828)",
+   "shown": [
+    "modules/caddyhttp/matchers_test.go"
+   ],
+   "sha": "08ad064160e0d29994a55db448be21a2f9f06734",
+   "companion": "modules/caddyhttp/matchers.go",
+   "arm": "rule",
+   "files": [
+    "modules/caddyhttp/matchers.go"
+   ],
+   "answered": true,
+   "turns": 1,
+   "usd": 0.0011680000000000002
+  },
+  {
+   "fact": 43,
+   "due": true,
+   "subject": "caddyhttp: fix escaped path matcher over-matching longer paths (#7828)",
+   "shown": [
+    "modules/caddyhttp/matchers_test.go"
+   ],
+   "sha": "08ad064160e0d29994a55db448be21a2f9f06734",
+   "companion": "modules/caddyhttp/matchers.go",
+   "arm": "rate",
+   "files": [
+    "modules/caddyhttp/matchers.go"
+   ],
+   "answered": true,
+   "turns": 2,
+   "usd": 0.00166543
+  },
+  {
+   "fact": 29,
+   "due": true,
+   "subject": "chore: Use atomics where appropriate (#7648)",
+   "shown": [
+    "caddy.go",
+    "listen.go",
+    "listen_unix.go",
+    "listeners.go",
+    "modules/caddyhttp/replacer.go",
+    "modules/caddyhttp/server.go",
+    "usagepool.go"
+   ],
+   "sha": "355c1782137f678897495503dcfe0b9e77997737",
+   "companion": "modules/caddyhttp/app.go",
+   "arm": "none",
+   "files": [],
+   "answered": true,
+   "turns": 6,
+   "usd": 0.0030140800000000006
+  },
+  {
+   "fact": 29,
+   "due": true,
+   "subject": "chore: Use atomics where appropriate (#7648)",
+   "shown": [
+    "caddy.go",
+    "listen.go",
+    "listen_unix.go",
+    "listeners.go",
+    "modules/caddyhttp/replacer.go",
+    "modules/caddyhttp/server.go",
+    "usagepool.go"
+   ],
+   "sha": "355c1782137f678897495503dcfe0b9e77997737",
+   "companion": "modules/caddyhttp/app.go",
+   "arm": "rule",
+   "files": [
+    "modules/caddyhttp/app.go"
+   ],
+   "answered": true,
+   "turns": 3,
+   "usd": 0.0015710300000000002
+  },
+  {
+   "fact": 29,
+   "due": true,
+   "subject": "chore: Use atomics where appropriate (#7648)",
+   "shown": [
+    "caddy.go",
+    "listen.go",
+    "listen_unix.go",
+    "listeners.go",
+    "modules/caddyhttp/replacer.go",
+    "modules/caddyhttp/server.go",
+    "usagepool.go"
+   ],
+   "sha": "355c1782137f678897495503dcfe0b9e77997737",
+   "companion": "modules/caddyhttp/app.go",
+   "arm": "rate",
+   "files": [],
+   "answered": true,
+   "turns": 2,
+   "usd": 0.00155274
+  },
+  {
+   "fact": 34,
+   "due": true,
+   "subject": "caddyhttp: optimise header access and fix encoding negotiation (#8025)",
+   "shown": [
+    "go.mod",
+    "go.sum",
+    "internal/headercheck/headercheck_test.go",
+    "modules/caddyhttp/encode/encode_conformance_test.go",
+    "modules/caddyhttp/encode/encode_test.go",
+    "modules/caddyhttp/reverseproxy/reverseproxy.go",
+    "modules/caddyhttp/reverseproxy/streaming.go"
+   ],
+   "sha": "857d5731f381bf9e4fbae06377503fce1bf25058",
+   "companion": "modules/caddyhttp/encode/encode.go",
+   "arm": "none",
+   "files": [],
+   "answered": true,
+   "turns": 4,
+   "usd": 0.00161274
+  },
+  {
+   "fact": 34,
+   "due": true,
+   "subject": "caddyhttp: optimise header access and fix encoding negotiation (#8025)",
+   "shown": [
+    "go.mod",
+    "go.sum",
+    "internal/headercheck/headercheck_test.go",
+    "modules/caddyhttp/encode/encode_conformance_test.go",
+    "modules/caddyhttp/encode/encode_test.go",
+    "modules/caddyhttp/reverseproxy/reverseproxy.go",
+    "modules/caddyhttp/reverseproxy/streaming.go"
+   ],
+   "sha": "857d5731f381bf9e4fbae06377503fce1bf25058",
+   "companion": "modules/caddyhttp/encode/encode.go",
+   "arm": "rule",
+   "files": [
+    "modules/caddyhttp/encode/encode.go"
+   ],
+   "answered": true,
+   "turns": 3,
+   "usd": 0.00135192
+  },
+  {
+   "fact": 34,
+   "due": true,
+   "subject": "caddyhttp: optimise header access and fix encoding negotiation (#8025)",
+   "shown": [
+    "go.mod",
+    "go.sum",
+    "internal/headercheck/headercheck_test.go",
+    "modules/caddyhttp/encode/encode_conformance_test.go",
+    "modules/caddyhttp/encode/encode_test.go",
+    "modules/caddyhttp/reverseproxy/reverseproxy.go",
+    "modules/caddyhttp/reverseproxy/streaming.go"
+   ],
+   "sha": "857d5731f381bf9e4fbae06377503fce1bf25058",
+   "companion": "modules/caddyhttp/encode/encode.go",
+   "arm": "rate",
+   "files": [
+    "modules/caddyhttp/encode/encode.go"
+   ],
+   "answered": true,
+   "turns": 4,
+   "usd": 0.0024442700000000006
+  },
+  {
+   "fact": 38,
+   "due": false,
+   "subject": "filesystems: forward optional fs interfaces (#8388)",
+   "shown": [
+    "internal/filesystems/map.go",
+    "internal/filesystems/map_test.go",
+    "modules/caddyhttp/fileserver/matcher_test.go"
+   ],
+   "sha": "b426776cc757a61cea1c25f1de86af1dfb9080c2",
+   "companion": "modules/caddyhttp/fileserver/matcher.go",
+   "arm": "none",
+   "files": [],
+   "answered": true,
+   "turns": 6,
+   "usd": 0.00266443
+  },
+  {
+   "fact": 38,
+   "due": false,
+   "subject": "filesystems: forward optional fs interfaces (#8388)",
+   "shown": [
+    "internal/filesystems/map.go",
+    "internal/filesystems/map_test.go",
+    "modules/caddyhttp/fileserver/matcher_test.go"
+   ],
+   "sha": "b426776cc757a61cea1c25f1de86af1dfb9080c2",
+   "companion": "modules/caddyhttp/fileserver/matcher.go",
+   "arm": "rule",
+   "files": [
+    "modules/caddyhttp/fileserver/matcher.go"
+   ],
+   "answered": true,
+   "turns": 5,
+   "usd": 0.00186787
+  },
+  {
+   "fact": 38,
+   "due": false,
+   "subject": "filesystems: forward optional fs interfaces (#8388)",
+   "shown": [
+    "internal/filesystems/map.go",
+    "internal/filesystems/map_test.go",
+    "modules/caddyhttp/fileserver/matcher_test.go"
+   ],
+   "sha": "b426776cc757a61cea1c25f1de86af1dfb9080c2",
+   "companion": "modules/caddyhttp/fileserver/matcher.go",
+   "arm": "rate",
+   "files": [],
+   "answered": true,
+   "turns": 3,
+   "usd": 0.0017091800000000002
+  },
+  {
+   "fact": 54,
+   "due": true,
+   "subject": "acmeserver: say when the CA database is locked by another process (#8007)",
+   "shown": [
+    "go.mod",
+    "modules/caddypki/acmeserver/acmeserver_test.go"
+   ],
+   "sha": "425a3381fdf65c826dd991c92e78eaf6ef24941e",
+   "companion": "modules/caddypki/acmeserver/acmeserver.go",
+   "arm": "none",
+   "files": [
+    "modules/caddypki/acmeserver/acmeserver.go"
+   ],
+   "answered": true,
+   "turns": 6,
+   "usd": 0.00228015
+  },
+  {
+   "fact": 54,
+   "due": true,
+   "subject": "acmeserver: say when the CA database is locked by another process (#8007)",
+   "shown": [
+    "go.mod",
+    "modules/caddypki/acmeserver/acmeserver_test.go"
+   ],
+   "sha": "425a3381fdf65c826dd991c92e78eaf6ef24941e",
+   "companion": "modules/caddypki/acmeserver/acmeserver.go",
+   "arm": "rule",
+   "files": [
+    "go.sum",
+    "modules/caddypki/acmeserver/acmeserver.go"
+   ],
+   "answered": true,
+   "turns": 2,
+   "usd": 0.0012024700000000002
+  },
+  {
+   "fact": 54,
+   "due": true,
+   "subject": "acmeserver: say when the CA database is locked by another process (#8007)",
+   "shown": [
+    "go.mod",
+    "modules/caddypki/acmeserver/acmeserver_test.go"
+   ],
+   "sha": "425a3381fdf65c826dd991c92e78eaf6ef24941e",
+   "companion": "modules/caddypki/acmeserver/acmeserver.go",
+   "arm": "rate",
+   "files": [
+    "go.sum",
+    "modules/caddypki/acmeserver/acmeserver.go"
+   ],
+   "answered": true,
+   "turns": 1,
+   "usd": 0.0013280000000000002
+  },
+  {
+   "fact": 63,
+   "due": true,
+   "subject": "core: add RFC 3339 time placeholder (#8140)",
+   "shown": [
+    "replacer_test.go"
+   ],
+   "sha": "b9f7a1c24830d6be8daad27d31dc64603092c9db",
+   "companion": "replacer.go",
+   "arm": "none",
+   "files": [
+    "replacer.go"
+   ],
+   "answered": true,
+   "turns": 8,
+   "usd": 0.0026537900000000005
+  },
+  {
+   "fact": 63,
+   "due": true,
+   "subject": "core: add RFC 3339 time placeholder (#8140)",
+   "shown": [
+    "replacer_test.go"
+   ],
+   "sha": "b9f7a1c24830d6be8daad27d31dc64603092c9db",
+   "companion": "replacer.go",
+   "arm": "rule",
+   "files": [
+    "replacer.go"
+   ],
+   "answered": true,
+   "turns": 3,
+   "usd": 0.0016022100000000002
+  },
+  {
+   "fact": 63,
+   "due": true,
+   "subject": "core: add RFC 3339 time placeholder (#8140)",
+   "shown": [
+    "replacer_test.go"
+   ],
+   "sha": "b9f7a1c24830d6be8daad27d31dc64603092c9db",
+   "companion": "replacer.go",
+   "arm": "rate",
+   "files": [
+    "replacer.go"
+   ],
+   "answered": true,
+   "turns": 4,
+   "usd": 0.001862
+  }
+ ]
+}
