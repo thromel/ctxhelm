@@ -704,15 +704,20 @@ fn validate_thin_guidance(
     content: &str,
     byte_limit: usize,
 ) -> Result<(), String> {
-    validate_generated_size_and_forbidden_phrases(content, byte_limit)?;
-
-    if relative_path == "AGENTS.md" {
+    // AGENTS.md also holds the user's own text. Only the managed section is ours to check.
+    let content = if relative_path == "AGENTS.md" {
         for marker in [AGENTS_SECTION_START, AGENTS_SECTION_END] {
             if !content.contains(marker) {
                 return Err(format!("AGENTS.md is missing ctxhelm marker `{marker}`"));
             }
         }
-    }
+        let (start, end) = find_agents_section_bounds(content)
+            .ok_or_else(|| "AGENTS.md ctxhelm markers are out of order".to_string())?;
+        &content[start..end]
+    } else {
+        content
+    };
+    validate_generated_size_and_forbidden_phrases(content, byte_limit)?;
 
     for required in ["prepare_task", "repo", "native", "get_pack"] {
         if !content.contains(required) {
@@ -993,6 +998,16 @@ mod tests {
             ("OpenCode snippet", OPENCODE_SNIPPET, 900),
             ("Codex setup", CODEX_MCP_SETUP, 900),
         ]
+    }
+
+    #[test]
+    fn setup_check_ignores_the_users_own_agents_text() {
+        let content = format!("{}\n{AGENTS_SECTION}", "Our own rules.\n".repeat(400));
+        assert_eq!(validate_thin_guidance("AGENTS.md", &content, 1_400), Ok(()));
+
+        let bloated = AGENTS_SECTION.replace(AGENTS_SECTION_END, &"x".repeat(1_400));
+        let bloated = format!("{bloated}{AGENTS_SECTION_END}");
+        assert!(validate_thin_guidance("AGENTS.md", &bloated, 1_400).is_err());
     }
 
     #[test]
