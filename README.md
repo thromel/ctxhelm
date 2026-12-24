@@ -29,7 +29,7 @@ that is not enough:
 
 Current proof snapshot:
 
-- Public `v2.4.7` archive install is current and verified through checksum,
+- The public `v2.4.7` archive install was verified through checksum,
   archive, temporary install, version/help, doctor, and first-pack checks.
 - Better retrieval than plain lexical search is not established. The earlier
   Recall@10 gain of `+0.19` came from 16 commits in four repositories, one of them
@@ -63,7 +63,7 @@ ctxhelm exposes compact task context through:
 ctxhelm writes repo-local guidance, optional adapter snippets, and local ctxhelm
 state only.
 
-## Install v2.4.7
+## Install v2.5.0
 
 On Apple Silicon macOS, install from the public Homebrew tap:
 
@@ -75,8 +75,8 @@ ctxhelm --help
 ```
 
 The archive install path remains available for manual verification and
-non-Homebrew workflows. The v2.4.7 archive is named like
-`ctxhelm-v2.4.7-aarch64-apple-darwin.tar.gz`.
+non-Homebrew workflows. The v2.5.0 archive is named like
+`ctxhelm-v2.5.0-aarch64-apple-darwin.tar.gz`.
 
 Download the archive and checksum file for your platform, then verify the SHA-256 checksums:
 
@@ -88,14 +88,14 @@ sha256sum -c sha256sums.txt
 Extract the archive and put the binary on your `PATH`:
 
 ```bash
-tar -xzf ctxhelm-v2.4.7-aarch64-apple-darwin.tar.gz
-install -m 0755 ctxhelm-v2.4.7-aarch64-apple-darwin/ctxhelm ~/.local/bin/ctxhelm
+tar -xzf ctxhelm-v2.5.0-aarch64-apple-darwin.tar.gz
+install -m 0755 ctxhelm-v2.5.0-aarch64-apple-darwin/ctxhelm ~/.local/bin/ctxhelm
 ctxhelm --version
 ctxhelm --help
-ctxhelm doctor --binary "$(command -v ctxhelm)" --release-manifest ctxhelm-v2.4.7-aarch64-apple-darwin.manifest.json
+ctxhelm doctor --binary "$(command -v ctxhelm)" --release-manifest ctxhelm-v2.5.0-aarch64-apple-darwin.manifest.json
 ```
 
-The expected version diagnostic is `ctxhelm 2.4.7`. See [docs/release.md](docs/release.md) for release details, source-build fallbacks, and maintainer packaging checks.
+The expected version diagnostic is `ctxhelm 2.5.0`. See [docs/release.md](docs/release.md) for release details, source-build fallbacks, and maintainer packaging checks.
 
 ## Install To First Pack
 

@@ -39,7 +39,7 @@ fn workspace_packages_have_release_identity() {
             .iter()
             .find(|package| package["name"] == name)
             .unwrap_or_else(|| panic!("missing package metadata for {name}"));
-        assert_eq!(package["version"], "2.4.7", "{name} version");
+        assert_eq!(package["version"], "2.5.0", "{name} version");
         assert_eq!(package["license"], "MIT", "{name} license");
         assert!(
             package["repository"]
@@ -95,7 +95,7 @@ fn version_reports_release_identity() {
         .arg("--version")
         .assert()
         .success()
-        .stdout(contains("ctxhelm 2.4.7"));
+        .stdout(contains("ctxhelm 2.5.0"));
 }
 
 #[test]
@@ -106,16 +106,16 @@ fn doctor_verifies_binary_manifest_and_local_state_source_free() {
     fs::write(
         &manifest_path,
         json!({
-            "version": "2.4.7",
+            "version": "2.5.0",
             "archive": {
-                "name": "ctxhelm-v2.4.7-test.tar.gz",
+                "name": "ctxhelm-v2.5.0-test.tar.gz",
                 "sha256": "archive-sha"
             },
             "binary": {
                 "name": "ctxhelm",
                 "sha256": "binary-sha"
             },
-            "auditReport": "ctxhelm-v2.4.7-test.audit.json",
+            "auditReport": "ctxhelm-v2.5.0-test.audit.json",
             "privacyStatus": {
                 "localOnly": true,
                 "sourceTextLogged": false
@@ -140,8 +140,8 @@ fn doctor_verifies_binary_manifest_and_local_state_source_free() {
     );
 
     assert_eq!(value["passed"], true);
-    assert_eq!(value["binary"]["version"], "ctxhelm 2.4.7");
-    assert_eq!(value["releaseManifest"]["version"], "2.4.7");
+    assert_eq!(value["binary"]["version"], "ctxhelm 2.5.0");
+    assert_eq!(value["releaseManifest"]["version"], "2.5.0");
     assert_eq!(value["privacyStatus"]["localOnly"], true);
     assert_eq!(value["mutatesGlobalAgentConfig"], false);
     assert!(value["checks"]
@@ -2043,7 +2043,7 @@ fn eval_agent_run_renders_source_free_report() {
                 "name": "claude",
                 "version": "Claude Code test"
             },
-            "ctxhelmVersion": "ctxhelm 2.4.7",
+            "ctxhelmVersion": "ctxhelm 2.5.0",
             "repo": {
                 "label": "fixture",
                 "pathSha256": "repo-hash"
@@ -2510,7 +2510,7 @@ fn eval_agent_run_renders_source_free_suite_report() {
                 "name": "claude",
                 "version": "Claude Code test"
             },
-            "ctxhelmVersion": "ctxhelm 2.4.7",
+            "ctxhelmVersion": "ctxhelm 2.5.0",
             "repo": {
                 "label": "fixture",
                 "pathSha256": "repo-hash"
@@ -3039,7 +3039,7 @@ fn inspector_proof_summarizes_client_availability_report_source_free() {
             "schemaVersion": "ctxhelm-agent-client-availability-v1",
             "status": "passed",
             "workflowKind": "agent-client-availability",
-            "ctxhelmVersion": "ctxhelm 2.4.7",
+            "ctxhelmVersion": "ctxhelm 2.5.0",
             "repo": {
                 "label": "fixture",
                 "pathSha256": "repo-hash"
@@ -3061,7 +3061,7 @@ fn inspector_proof_summarizes_client_availability_report_source_free() {
                 {
                     "client": "codex",
                     "clientVersion": "Codex test",
-                    "ctxhelmVersion": "ctxhelm 2.4.7",
+                    "ctxhelmVersion": "ctxhelm 2.5.0",
                     "status": "available",
                     "realClientReady": true,
                     "clientExitStatus": 0,
@@ -3079,7 +3079,7 @@ fn inspector_proof_summarizes_client_availability_report_source_free() {
                 {
                     "client": "claude",
                     "clientVersion": "Claude Code test",
-                    "ctxhelmVersion": "ctxhelm 2.4.7",
+                    "ctxhelmVersion": "ctxhelm 2.5.0",
                     "status": "unavailable",
                     "realClientReady": false,
                     "clientExitStatus": 1,
@@ -3184,7 +3184,7 @@ fn inspector_proof_summarizes_client_availability_report_source_free() {
             "schemaVersion": "ctxhelm-agent-client-availability-v1",
             "status": "degraded",
             "workflowKind": "agent-client-availability",
-            "ctxhelmVersion": "ctxhelm 2.4.7",
+            "ctxhelmVersion": "ctxhelm 2.5.0",
             "summary": {
                 "clientCount": 2,
                 "readyClientCount": 0,
