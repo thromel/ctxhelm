@@ -8,6 +8,8 @@ import pathlib
 import sys
 from typing import Any
 
+from agent_run_scoring import PRIMARY_LANE, compare_lanes, outcome_claim, primary, summarize_lanes
+
 
 STRICT_FALSE_PRIVACY_FIELDS = (
     "sourceTextLogged",
@@ -47,24 +49,6 @@ LANE_SUMMARY_COUNT_FIELDS = (
     "ctxhelmEvidenceOnlyTargetCount",
     "missedTargetCount",
     "targetDiscoveredOnlyCount",
-)
-
-RETRY_COST_COUNT_FIELDS = (
-    "retryTriggeredLanes",
-    "retrySelectedLanes",
-    "evidenceOnlyTargetsBeforeRetry",
-    "evidenceOnlyTargetsAfterRetry",
-    "discoveredOnlyTargetsBeforeRetry",
-    "discoveredOnlyTargetsAfterRetry",
-)
-
-RETRY_COST_AVERAGE_FIELDS = (
-    "avgReadFilesBeforeRetry",
-    "avgReadFilesAfterRetry",
-    "avgIrrelevantReadsBeforeRetry",
-    "avgIrrelevantReadsAfterRetry",
-    "targetReadCoverageBeforeRetry",
-    "targetReadCoverageAfterRetry",
 )
 
 AGGREGATE_COMPARISON_SUM_FIELDS = {
@@ -172,8 +156,8 @@ def validate_runner(report: dict, args: argparse.Namespace, label: str) -> None:
     runner = require_dict(runner, f"{label}.runner")
     if runner.get("name") != "e2e-agent-run-codex":
         fail(f"{label}.runner.name was not e2e-agent-run-codex")
-    if runner.get("contractVersion") != "ctxhelm-agent-run-codex-runner-v1":
-        fail(f"{label}.runner.contractVersion was not ctxhelm-agent-run-codex-runner-v1")
+    if runner.get("contractVersion") != "ctxhelm-agent-run-codex-runner-v2":
+        fail(f"{label}.runner.contractVersion was not ctxhelm-agent-run-codex-runner-v2")
     if runner.get("checkpointValidation") != "runner_fingerprint_v1":
         fail(f"{label}.runner.checkpointValidation was not runner_fingerprint_v1")
     script_sha256 = runner.get("scriptSha256")
@@ -314,6 +298,23 @@ def validate_empty_or_missing_list(value: Any, label: str) -> None:
         fail(f"{label} was not empty")
 
 
+def validate_lane_comparisons(comparison: dict, lanes: list, label: str) -> None:
+    """Rescore the lanes, so a hand-picked or stale headline cannot pass."""
+    baseline = next((lane for lane in lanes if lane.get("lane") == "baseline"), {})
+    rows = compare_lanes(baseline, [lane for lane in lanes if lane is not baseline])
+    if comparison.get("primaryLane") != PRIMARY_LANE:
+        fail(f"{label}.primaryLane was not {PRIMARY_LANE}")
+    if comparison.get("laneComparisons") != rows:
+        fail(f"{label}.laneComparisons did not match the recorded lanes")
+    headline = primary(rows)
+    if comparison.get("comparisonEligible") is not headline["comparable"]:
+        fail(f"{label}.comparisonEligible did not match {PRIMARY_LANE}")
+    for field, value in headline.items():
+        if field.endswith("Delta") or field == "outcomeClaim":
+            if comparison.get(field) != value:
+                fail(f"{label}.{field} did not match {PRIMARY_LANE}: {comparison.get(field)} != {value}")
+
+
 def validate_task_comparison(comparison: dict, args: argparse.Namespace, label: str) -> None:
     if comparison.get("comparisonEligible") is not True:
         fail(f"{label}.comparisonEligible was not true")
@@ -321,8 +322,6 @@ def validate_task_comparison(comparison: dict, args: argparse.Namespace, label: 
         for field in STRICT_FALSE_OUTCOME_FIELDS:
             if field in comparison and comparison.get(field) is not False:
                 fail(f"{label}.{field} was not false")
-    if args.require_retry_cost:
-        validate_retry_cost(require_dict(comparison.get("retryCost"), f"{label}.retryCost"), label)
 
 
 def validate_task_lane(lane: dict, args: argparse.Namespace, label: str) -> None:
@@ -398,29 +397,16 @@ def validate_task_lanes(task: dict, args: argparse.Namespace, label: str) -> Non
         fail(f"{label}.lanes had no ctxhelm lanes")
 
 
-def validate_retry_cost(retry_cost: dict, label: str) -> None:
-    for field in (
-        "retryTriggeredLanes",
-        "retrySelectedLanes",
-        "avgReadFilesBeforeRetry",
-        "avgReadFilesAfterRetry",
-        "avgIrrelevantReadsBeforeRetry",
-        "avgIrrelevantReadsAfterRetry",
-        "targetReadCoverageBeforeRetry",
-        "targetReadCoverageAfterRetry",
-        "evidenceOnlyTargetsBeforeRetry",
-        "evidenceOnlyTargetsAfterRetry",
-        "discoveredOnlyTargetsBeforeRetry",
-        "discoveredOnlyTargetsAfterRetry",
-    ):
-        if field not in retry_cost:
-            fail(f"{label}.retryCost.{field} was missing")
-    if int(retry_cost["retryTriggeredLanes"]) < int(retry_cost["retrySelectedLanes"]):
-        fail(f"{label}.retryCost selected more lanes than it triggered")
-    if int(retry_cost["evidenceOnlyTargetsAfterRetry"]) != 0:
-        fail(f"{label}.retryCost evidence-only targets after retry was not zero")
-    if int(retry_cost["discoveredOnlyTargetsAfterRetry"]) != 0:
-        fail(f"{label}.retryCost discovered-only targets after retry was not zero")
+def reject_retried_lanes(value: Any, label: str) -> None:
+    """Retried lanes saw the expected targets, so their reports are not evidence."""
+    if isinstance(value, dict):
+        if value.get("retryAttempted") or value.get("retryTriggeredLanes"):
+            fail(f"{label} contains a retried lane; the retry prompt listed the expected targets")
+        for key, item in value.items():
+            reject_retried_lanes(item, f"{label}.{key}")
+    elif isinstance(value, list):
+        for index, item in enumerate(value):
+            reject_retried_lanes(item, f"{label}[{index}]")
 
 
 def validate_common_report(report: dict, args: argparse.Namespace, label: str) -> None:
@@ -431,6 +417,7 @@ def validate_common_report(report: dict, args: argparse.Namespace, label: str) -
     validate_report_identity(report, args, label)
     validate_privacy(report, label)
     validate_runner(report, args, label)
+    reject_retried_lanes(report, label)
 
 
 def validate_common_outcome_fields(outcome: dict, args: argparse.Namespace, label: str) -> None:
@@ -478,9 +465,6 @@ def validate_common_outcome_fields(outcome: dict, args: argparse.Namespace, labe
                 f"{label}.irrelevantReadDelta {irrelevant_delta} "
                 f"< {args.min_irrelevant_read_delta}"
             )
-    retry_cost = outcome.get("retryCost")
-    if args.require_retry_cost:
-        validate_retry_cost(require_dict(retry_cost, f"{label}.retryCost"), label)
 
 
 def proof_thresholds(args: argparse.Namespace) -> dict:
@@ -496,7 +480,6 @@ def proof_thresholds(args: argparse.Namespace) -> dict:
         "minCtxhelmTargetReadCoverage": args.min_ctxhelm_target_read_coverage,
         "maxExtraReadDelta": args.max_extra_read_delta,
         "minIrrelevantReadDelta": args.min_irrelevant_read_delta,
-        "requireRetryCost": args.require_retry_cost,
         "requireRunnerFingerprint": args.require_runner_fingerprint,
         "currentRunnerScriptName": (
             args.current_runner_script.name if args.current_runner_script is not None else None
@@ -914,73 +897,6 @@ def validate_lane_summary_consistency(summaries: list, tasks: list) -> dict:
     }
 
 
-def derived_retry_cost(tasks: list) -> dict:
-    count_sums = {field: 0 for field in RETRY_COST_COUNT_FIELDS}
-    weighted_sums = {field: 0.0 for field in RETRY_COST_AVERAGE_FIELDS}
-    triggered_lanes = 0
-
-    for task_index, task in enumerate(tasks):
-        comparison = require_dict(
-            require_dict(task, f"tasks[{task_index}]").get("comparison"),
-            f"tasks[{task_index}].comparison",
-        )
-        retry_cost = require_dict(
-            comparison.get("retryCost"),
-            f"tasks[{task_index}].comparison.retryCost",
-        )
-        task_triggered = require_int(
-            retry_cost.get("retryTriggeredLanes", 0),
-            f"tasks[{task_index}].comparison.retryCost.retryTriggeredLanes",
-        )
-        triggered_lanes += task_triggered
-        for field in RETRY_COST_COUNT_FIELDS:
-            count_sums[field] += require_int(
-                retry_cost.get(field, 0),
-                f"tasks[{task_index}].comparison.retryCost.{field}",
-            )
-        for field in RETRY_COST_AVERAGE_FIELDS:
-            weighted_sums[field] += (
-                require_number(
-                    retry_cost.get(field, 0.0),
-                    f"tasks[{task_index}].comparison.retryCost.{field}",
-                )
-                * task_triggered
-            )
-
-    return {
-        **count_sums,
-        **{
-            field: safe_ratio(weighted_sums[field], triggered_lanes)
-            for field in RETRY_COST_AVERAGE_FIELDS
-        },
-    }
-
-
-def validate_retry_cost_consistency(aggregate: dict, tasks: list) -> dict:
-    retry_cost = require_dict(aggregate.get("retryCost"), "aggregate.retryCost")
-    derived = derived_retry_cost(tasks)
-    checked_metric_count = 0
-    for field in RETRY_COST_COUNT_FIELDS:
-        actual = require_int(retry_cost.get(field), f"aggregate.retryCost.{field}")
-        if actual != derived[field]:
-            fail(
-                f"aggregate.retryCost.{field} did not match derived task retry costs: "
-                f"{actual} != {derived[field]}"
-            )
-        checked_metric_count += 1
-    for field in RETRY_COST_AVERAGE_FIELDS:
-        if not numbers_match(retry_cost.get(field), derived[field]):
-            fail(
-                f"aggregate.retryCost.{field} did not match derived task retry costs: "
-                f"{retry_cost.get(field)} != {derived[field]}"
-            )
-        checked_metric_count += 1
-    return {
-        "strictRetryCostConsistencyChecks": True,
-        "checkedRetryCostMetricCount": checked_metric_count,
-    }
-
-
 def lane_summaries_by_name(summaries: list) -> dict:
     by_name = {}
     for index, summary in enumerate(summaries):
@@ -1253,33 +1169,6 @@ def validate_comparison_aggregate_consistency(aggregate: dict, tasks: list) -> d
     }
 
 
-def derived_outcome_claim(
-    task_count: int,
-    comparison_eligible_count: int,
-    comparison_aggregates: dict,
-) -> str:
-    target_read_delta_avg = comparison_aggregates["targetReadCoverageDeltaAverage"]
-    target_delta_avg = comparison_aggregates["targetCoverageDeltaAverage"]
-    irrelevant_delta_sum = comparison_aggregates["irrelevantReadDeltaSum"]
-    ctxhelm_tool_calls_observed = comparison_aggregates["ctxhelmToolCallsObserved"]
-    if task_count and comparison_eligible_count == 0:
-        return "insufficient_comparable_lanes"
-    if ctxhelm_tool_calls_observed and (
-        target_delta_avg > 0
-        or target_read_delta_avg > 0
-        or irrelevant_delta_sum > 0
-    ):
-        return "ctxhelm_improved"
-    if (
-        ctxhelm_tool_calls_observed
-        and target_delta_avg == 0
-        and target_read_delta_avg == 0
-        and irrelevant_delta_sum == 0
-    ):
-        return "ctxhelm_matched"
-    return "no_measured_lift"
-
-
 def derived_research_actions(
     comparison_eligible_count: int,
     outcome_claim: str,
@@ -1337,11 +1226,11 @@ def derived_research_actions(
             2,
             "A ctxhelm-assisted lane under-read targets relative to the native baseline.",
         )
-    if comparison_eligible_count and outcome_claim == "no_measured_lift":
+    if comparison_eligible_count and outcome_claim == "ctxhelm_regressed":
         add(
             "analyze_native_baseline_gap",
             2,
-            "Comparable lanes produced no measured ctxhelm lift.",
+            "The primary ctxhelm lane read fewer targets than the native baseline.",
         )
     if (
         comparison_eligible_count
@@ -1375,10 +1264,9 @@ def validate_outcome_and_action_consistency(
     derived: dict,
     comparison_aggregates: dict,
 ) -> dict:
-    expected_outcome = derived_outcome_claim(
-        derived["taskCount"],
+    expected_outcome = outcome_claim(
         derived["comparisonEligibleCount"],
-        comparison_aggregates,
+        comparison_aggregates["targetReadCoverageDeltaAverage"],
     )
     if aggregate.get("outcomeClaim") != expected_outcome:
         fail(
@@ -1435,7 +1323,6 @@ def validate_aggregate_consistency(aggregate: dict, summaries: list, tasks: list
         )
 
     lane_summary_metrics = validate_lane_summary_consistency(summaries, tasks)
-    retry_cost_metrics = validate_retry_cost_consistency(aggregate, tasks)
     read_efficiency_metrics = validate_read_efficiency_consistency(aggregate, summaries)
     comparison_aggregates = derived_comparison_aggregates(tasks)
     comparison_aggregate_metrics = validate_comparison_aggregate_consistency(aggregate, tasks)
@@ -1452,7 +1339,6 @@ def validate_aggregate_consistency(aggregate: dict, summaries: list, tasks: list
         "derivedLaneNameCount": len(derived["taskLaneNames"]),
         "laneSummaryCount": len(derived["summaryLaneNames"]),
         **lane_summary_metrics,
-        **retry_cost_metrics,
         **read_efficiency_metrics,
         **comparison_aggregate_metrics,
         **outcome_routing_metrics,
@@ -1501,6 +1387,9 @@ def validate_suite(report: dict, args: argparse.Namespace) -> dict:
             f"tasks[{index}].comparison",
         )
         validate_task_lanes(task, args, f"tasks[{index}]")
+        validate_lane_comparisons(task["comparison"], task["lanes"], f"tasks[{index}].comparison")
+    if aggregate.get("laneComparisons") != summarize_lanes(task["comparison"] for task in tasks):
+        fail("aggregate.laneComparisons did not match the task comparisons")
     aggregate_consistency = validate_aggregate_consistency(aggregate, summaries, tasks)
     suite_consistency = validate_suite_consistency(report, suite, tasks)
     return {
@@ -1525,13 +1414,14 @@ def validate_suite(report: dict, args: argparse.Namespace) -> dict:
             "comparisonEligibleCount": comparison_eligible,
             "comparableCtxhelmLaneCount": aggregate.get("comparableCtxhelmLaneCount"),
             "outcomeClaim": aggregate.get("outcomeClaim"),
+            "primaryLane": PRIMARY_LANE,
+            "laneComparisons": aggregate.get("laneComparisons"),
             "targetReadCoverageDeltaAverage": aggregate.get("targetReadCoverageDeltaAverage"),
             "targetCoverageDeltaAverage": aggregate.get("targetCoverageDeltaAverage"),
             "readFileDeltaSum": aggregate.get("readFileDeltaSum"),
             "irrelevantReadDeltaSum": aggregate.get("irrelevantReadDeltaSum"),
             "commandExecutionDeltaSum": aggregate.get("commandExecutionDeltaSum"),
             "ctxhelmToolCallsObserved": aggregate.get("ctxhelmToolCallsObserved"),
-            "retryCost": aggregate.get("retryCost"),
             "readEfficiency": aggregate.get("readEfficiency"),
             "efficiencyStatus": efficiency_status(aggregate.get("readEfficiency")),
         },
@@ -1552,6 +1442,7 @@ def validate_run(report: dict, args: argparse.Namespace) -> dict:
     if args.min_comparison_eligible > 1:
         fail("single-run report cannot satisfy min comparison eligible > 1")
     lanes = require_list(report.get("lanes"), "lanes")
+    validate_lane_comparisons(comparison, lanes, "comparison")
     ctxhelm_lane_count = len(
         [
             lane
@@ -1594,13 +1485,14 @@ def validate_run(report: dict, args: argparse.Namespace) -> dict:
             "comparisonEligibleCount": 1,
             "comparableCtxhelmLaneCount": comparison.get("comparableCtxhelmLaneCount"),
             "outcomeClaim": comparison.get("outcomeClaim"),
+            "primaryLane": PRIMARY_LANE,
+            "laneComparisons": comparison.get("laneComparisons"),
             "targetReadCoverageDelta": comparison.get("targetReadCoverageDelta"),
             "targetCoverageDelta": comparison.get("targetCoverageDelta"),
             "readFileDelta": comparison.get("readFileDelta"),
             "irrelevantReadDelta": comparison.get("irrelevantReadDelta"),
             "commandExecutionDelta": comparison.get("commandExecutionDelta"),
             "ctxhelmToolCallsObserved": comparison.get("ctxhelmToolCallsObserved"),
-            "retryCost": comparison.get("retryCost"),
             "readEfficiency": comparison.get("readEfficiency"),
             "efficiencyStatus": efficiency_status(comparison.get("readEfficiency")),
         },
@@ -1643,7 +1535,6 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--min-ctxhelm-target-read-coverage", type=float)
     parser.add_argument("--max-extra-read-delta", type=int)
     parser.add_argument("--min-irrelevant-read-delta", type=int)
-    parser.add_argument("--require-retry-cost", action="store_true")
     parser.add_argument("--require-runner-fingerprint", action="store_true")
     parser.add_argument(
         "--current-runner-script",

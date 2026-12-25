@@ -1,0 +1,1098 @@
+{
+ "mode": "wording",
+ "model": "claude-haiku-5-5",
+ "usd": 0.091,
+ "errors": [],
+ "rows": [
+  {
+   "fact": 48,
+   "due": false,
+   "subject": "[pre-commit] Upgrade ruff to 0.8.1",
+   "shown": [
+    ".pre-commit-config.yaml",
+    "pyproject.toml",
+    "src/_pytest/_code/__init__.py",
+    "src/_pytest/_code/code.py",
+    "src/_pytest/assertion/rewrite.py",
+    "src/_pytest/capture.py",
+    "src/_pytest/fixtures.py",
+    "src/_pytest/mark/expression.py",
+    "src/_pytest/mark/structures.py",
+    "src/_pytest/nodes.py",
+    "src/_pytest/python.py",
+    "src/_pytest/runner.py",
+    "src/_pytest/skipping.py",
+    "src/pytest/__init__.py",
+    "testing/_py/test_local.py"
+   ],
+   "sha": "10bcc70ad6f5eff8af023d662682e643f0dda4aa",
+   "companion": "testing/test_mark_expression.py",
+   "arm": "none",
+   "files": [],
+   "answered": true,
+   "turns": 2,
+   "usd": 0.00170067
+  },
+  {
+   "fact": 48,
+   "due": false,
+   "subject": "[pre-commit] Upgrade ruff to 0.8.1",
+   "shown": [
+    ".pre-commit-config.yaml",
+    "pyproject.toml",
+    "src/_pytest/_code/__init__.py",
+    "src/_pytest/_code/code.py",
+    "src/_pytest/assertion/rewrite.py",
+    "src/_pytest/capture.py",
+    "src/_pytest/fixtures.py",
+    "src/_pytest/mark/expression.py",
+    "src/_pytest/mark/structures.py",
+    "src/_pytest/nodes.py",
+    "src/_pytest/python.py",
+    "src/_pytest/runner.py",
+    "src/_pytest/skipping.py",
+    "src/pytest/__init__.py",
+    "testing/_py/test_local.py"
+   ],
+   "sha": "10bcc70ad6f5eff8af023d662682e643f0dda4aa",
+   "companion": "testing/test_mark_expression.py",
+   "arm": "rule",
+   "files": [
+    "testing/test_mark_expression.py"
+   ],
+   "answered": true,
+   "turns": 2,
+   "usd": 0.00135388
+  },
+  {
+   "fact": 48,
+   "due": false,
+   "subject": "[pre-commit] Upgrade ruff to 0.8.1",
+   "shown": [
+    ".pre-commit-config.yaml",
+    "pyproject.toml",
+    "src/_pytest/_code/__init__.py",
+    "src/_pytest/_code/code.py",
+    "src/_pytest/assertion/rewrite.py",
+    "src/_pytest/capture.py",
+    "src/_pytest/fixtures.py",
+    "src/_pytest/mark/expression.py",
+    "src/_pytest/mark/structures.py",
+    "src/_pytest/nodes.py",
+    "src/_pytest/python.py",
+    "src/_pytest/runner.py",
+    "src/_pytest/skipping.py",
+    "src/pytest/__init__.py",
+    "testing/_py/test_local.py"
+   ],
+   "sha": "10bcc70ad6f5eff8af023d662682e643f0dda4aa",
+   "companion": "testing/test_mark_expression.py",
+   "arm": "rate",
+   "files": [],
+   "answered": true,
+   "turns": 1,
+   "usd": 0.0011254
+  },
+  {
+   "fact": 48,
+   "due": false,
+   "subject": "Drop attrs dependency, use dataclasses instead (#10669)",
+   "shown": [
+    "changelog/10669.trivial.rst",
+    "setup.cfg",
+    "src/_pytest/_code/code.py",
+    "src/_pytest/cacheprovider.py",
+    "src/_pytest/compat.py",
+    "src/_pytest/config/__init__.py",
+    "src/_pytest/fixtures.py",
+    "src/_pytest/legacypath.py",
+    "src/_pytest/main.py",
+    "src/_pytest/mark/__init__.py",
+    "src/_pytest/mark/expression.py",
+    "src/_pytest/mark/structures.py",
+    "src/_pytest/python.py",
+    "src/_pytest/reports.py",
+    "src/_pytest/runner.py",
+    "src/_pytest/skipping.py",
+    "src/_pytest/terminal.py",
+    "src/_pytest/tmpdir.py",
+    "src/_pytest/warning_types.py",
+    "testing/acceptance_test.py",
+    "testing/conftest.py",
+    "testing/python/metafunc.py",
+    "testing/test_config.py",
+    "testing/test_pathlib.py",
+    "testing/test_tmpdir.py"
+   ],
+   "sha": "310b67b2271cb05f575054c1cdd2ece2412c89a2",
+   "companion": "testing/test_mark_expression.py",
+   "arm": "none",
+   "files": [
+    ".pre-commit-config.yaml"
+   ],
+   "answered": true,
+   "turns": 5,
+   "usd": 0.0029378600000000005
+  },
+  {
+   "fact": 48,
+   "due": false,
+   "subject": "Drop attrs dependency, use dataclasses instead (#10669)",
+   "shown": [
+    "changelog/10669.trivial.rst",
+    "setup.cfg",
+    "src/_pytest/_code/code.py",
+    "src/_pytest/cacheprovider.py",
+    "src/_pytest/compat.py",
+    "src/_pytest/config/__init__.py",
+    "src/_pytest/fixtures.py",
+    "src/_pytest/legacypath.py",
+    "src/_pytest/main.py",
+    "src/_pytest/mark/__init__.py",
+    "src/_pytest/mark/expression.py",
+    "src/_pytest/mark/structures.py",
+    "src/_pytest/python.py",
+    "src/_pytest/reports.py",
+    "src/_pytest/runner.py",
+    "src/_pytest/skipping.py",
+    "src/_pytest/terminal.py",
+    "src/_pytest/tmpdir.py",
+    "src/_pytest/warning_types.py",
+    "testing/acceptance_test.py",
+    "testing/conftest.py",
+    "testing/python/metafunc.py",
+    "testing/test_config.py",
+    "testing/test_pathlib.py",
+    "testing/test_tmpdir.py"
+   ],
+   "sha": "310b67b2271cb05f575054c1cdd2ece2412c89a2",
+   "companion": "testing/test_mark_expression.py",
+   "arm": "rule",
+   "files": [
+    "src/_pytest/pathlib.py",
+    "testing/test_mark_expression.py"
+   ],
+   "answered": true,
+   "turns": 1,
+   "usd": 0.0011685
+  },
+  {
+   "fact": 48,
+   "due": false,
+   "subject": "Drop attrs dependency, use dataclasses instead (#10669)",
+   "shown": [
+    "changelog/10669.trivial.rst",
+    "setup.cfg",
+    "src/_pytest/_code/code.py",
+    "src/_pytest/cacheprovider.py",
+    "src/_pytest/compat.py",
+    "src/_pytest/config/__init__.py",
+    "src/_pytest/fixtures.py",
+    "src/_pytest/legacypath.py",
+    "src/_pytest/main.py",
+    "src/_pytest/mark/__init__.py",
+    "src/_pytest/mark/expression.py",
+    "src/_pytest/mark/structures.py",
+    "src/_pytest/python.py",
+    "src/_pytest/reports.py",
+    "src/_pytest/runner.py",
+    "src/_pytest/skipping.py",
+    "src/_pytest/terminal.py",
+    "src/_pytest/tmpdir.py",
+    "src/_pytest/warning_types.py",
+    "testing/acceptance_test.py",
+    "testing/conftest.py",
+    "testing/python/metafunc.py",
+    "testing/test_config.py",
+    "testing/test_pathlib.py",
+    "testing/test_tmpdir.py"
+   ],
+   "sha": "310b67b2271cb05f575054c1cdd2ece2412c89a2",
+   "companion": "testing/test_mark_expression.py",
+   "arm": "rate",
+   "files": [],
+   "answered": true,
+   "turns": 4,
+   "usd": 0.0034281100000000003
+  },
+  {
+   "fact": 15,
+   "due": false,
+   "subject": "fixtures: remove holderobjseen check from parsefactories",
+   "shown": [
+    "AUTHORS",
+    "changelog/14533.breaking.rst",
+    "doc/en/how-to/doctest.rst",
+    "src/_pytest/fixtures.py",
+    "testing/test_doctest.py"
+   ],
+   "sha": "e7c732299e4326c1ca72d5a13a2a3d69aec35ea6",
+   "companion": "doc/en/how-to/capture-warnings.rst",
+   "arm": "none",
+   "files": [],
+   "answered": true,
+   "turns": 8,
+   "usd": 0.00313487
+  },
+  {
+   "fact": 15,
+   "due": false,
+   "subject": "fixtures: remove holderobjseen check from parsefactories",
+   "shown": [
+    "AUTHORS",
+    "changelog/14533.breaking.rst",
+    "doc/en/how-to/doctest.rst",
+    "src/_pytest/fixtures.py",
+    "testing/test_doctest.py"
+   ],
+   "sha": "e7c732299e4326c1ca72d5a13a2a3d69aec35ea6",
+   "companion": "doc/en/how-to/capture-warnings.rst",
+   "arm": "rule",
+   "files": [
+    "doc/en/how-to/capture-warnings.rst"
+   ],
+   "answered": true,
+   "turns": 3,
+   "usd": 0.0013768200000000002
+  },
+  {
+   "fact": 15,
+   "due": false,
+   "subject": "fixtures: remove holderobjseen check from parsefactories",
+   "shown": [
+    "AUTHORS",
+    "changelog/14533.breaking.rst",
+    "doc/en/how-to/doctest.rst",
+    "src/_pytest/fixtures.py",
+    "testing/test_doctest.py"
+   ],
+   "sha": "e7c732299e4326c1ca72d5a13a2a3d69aec35ea6",
+   "companion": "doc/en/how-to/capture-warnings.rst",
+   "arm": "rate",
+   "files": [],
+   "answered": true,
+   "turns": 2,
+   "usd": 0.00120913
+  },
+  {
+   "fact": 37,
+   "due": true,
+   "subject": "Propagate timestamps from CallInfo to TestReport objects (#10711)",
+   "shown": [
+    "AUTHORS",
+    "changelog/10710.improvement.rst",
+    "testing/test_reports.py"
+   ],
+   "sha": "5e1c3d2477a32b27e11a555ef10cc18707b93c09",
+   "companion": "src/_pytest/reports.py",
+   "arm": "none",
+   "files": [
+    "src/_pytest/reports.py"
+   ],
+   "answered": true,
+   "turns": 5,
+   "usd": 0.00199987
+  },
+  {
+   "fact": 37,
+   "due": true,
+   "subject": "Propagate timestamps from CallInfo to TestReport objects (#10711)",
+   "shown": [
+    "AUTHORS",
+    "changelog/10710.improvement.rst",
+    "testing/test_reports.py"
+   ],
+   "sha": "5e1c3d2477a32b27e11a555ef10cc18707b93c09",
+   "companion": "src/_pytest/reports.py",
+   "arm": "rule",
+   "files": [
+    "src/_pytest/reports.py"
+   ],
+   "answered": true,
+   "turns": 2,
+   "usd": 0.0012454800000000002
+  },
+  {
+   "fact": 37,
+   "due": true,
+   "subject": "Propagate timestamps from CallInfo to TestReport objects (#10711)",
+   "shown": [
+    "AUTHORS",
+    "changelog/10710.improvement.rst",
+    "testing/test_reports.py"
+   ],
+   "sha": "5e1c3d2477a32b27e11a555ef10cc18707b93c09",
+   "companion": "src/_pytest/reports.py",
+   "arm": "rate",
+   "files": [
+    "src/_pytest/reports.py"
+   ],
+   "answered": true,
+   "turns": 3,
+   "usd": 0.00153021
+  },
+  {
+   "fact": 31,
+   "due": false,
+   "subject": "fixtures: make FixtureRequest abstract, add TopRequest subclass",
+   "shown": [
+    "changelog/11218.trivial.rst",
+    "src/_pytest/doctest.py",
+    "src/_pytest/fixtures.py",
+    "src/_pytest/python.py",
+    "testing/python/fixtures.py",
+    "testing/test_legacypath.py"
+   ],
+   "sha": "9e164fc4fe46bbd43ac87fc30d0d6935f7e4d28b",
+   "companion": "src/_pytest/legacypath.py",
+   "arm": "none",
+   "files": [],
+   "answered": true,
+   "turns": 3,
+   "usd": 0.0018336700000000001
+  },
+  {
+   "fact": 31,
+   "due": false,
+   "subject": "fixtures: make FixtureRequest abstract, add TopRequest subclass",
+   "shown": [
+    "changelog/11218.trivial.rst",
+    "src/_pytest/doctest.py",
+    "src/_pytest/fixtures.py",
+    "src/_pytest/python.py",
+    "testing/python/fixtures.py",
+    "testing/test_legacypath.py"
+   ],
+   "sha": "9e164fc4fe46bbd43ac87fc30d0d6935f7e4d28b",
+   "companion": "src/_pytest/legacypath.py",
+   "arm": "rule",
+   "files": [
+    "src/_pytest/legacypath.py"
+   ],
+   "answered": true,
+   "turns": 3,
+   "usd": 0.0018526900000000002
+  },
+  {
+   "fact": 31,
+   "due": false,
+   "subject": "fixtures: make FixtureRequest abstract, add TopRequest subclass",
+   "shown": [
+    "changelog/11218.trivial.rst",
+    "src/_pytest/doctest.py",
+    "src/_pytest/fixtures.py",
+    "src/_pytest/python.py",
+    "testing/python/fixtures.py",
+    "testing/test_legacypath.py"
+   ],
+   "sha": "9e164fc4fe46bbd43ac87fc30d0d6935f7e4d28b",
+   "companion": "src/_pytest/legacypath.py",
+   "arm": "rate",
+   "files": [],
+   "answered": true,
+   "turns": 3,
+   "usd": 0.00407491
+  },
+  {
+   "fact": 29,
+   "due": false,
+   "subject": "fixtures: deprecate global None fixture visibility",
+   "shown": [
+    "changelog/14004.deprecation.rst",
+    "doc/en/deprecations.rst",
+    "src/_pytest/fixtures.py",
+    "src/_pytest/python.py",
+    "testing/deprecated_test.py",
+    "testing/python/metafunc.py"
+   ],
+   "sha": "547eb136142d4952515367625f6830eec5ec4c3c",
+   "companion": "src/_pytest/deprecated.py",
+   "arm": "none",
+   "files": [
+    "src/_pytest/deprecated.py"
+   ],
+   "answered": true,
+   "turns": 5,
+   "usd": 0.00233636
+  },
+  {
+   "fact": 29,
+   "due": false,
+   "subject": "fixtures: deprecate global None fixture visibility",
+   "shown": [
+    "changelog/14004.deprecation.rst",
+    "doc/en/deprecations.rst",
+    "src/_pytest/fixtures.py",
+    "src/_pytest/python.py",
+    "testing/deprecated_test.py",
+    "testing/python/metafunc.py"
+   ],
+   "sha": "547eb136142d4952515367625f6830eec5ec4c3c",
+   "companion": "src/_pytest/deprecated.py",
+   "arm": "rule",
+   "files": [
+    "src/_pytest/deprecated.py"
+   ],
+   "answered": true,
+   "turns": 3,
+   "usd": 0.00141996
+  },
+  {
+   "fact": 29,
+   "due": false,
+   "subject": "fixtures: deprecate global None fixture visibility",
+   "shown": [
+    "changelog/14004.deprecation.rst",
+    "doc/en/deprecations.rst",
+    "src/_pytest/fixtures.py",
+    "src/_pytest/python.py",
+    "testing/deprecated_test.py",
+    "testing/python/metafunc.py"
+   ],
+   "sha": "547eb136142d4952515367625f6830eec5ec4c3c",
+   "companion": "src/_pytest/deprecated.py",
+   "arm": "rate",
+   "files": [
+    "src/_pytest/deprecated.py"
+   ],
+   "answered": true,
+   "turns": 3,
+   "usd": 0.0015226900000000002
+  },
+  {
+   "fact": 29,
+   "due": false,
+   "subject": "handle non-true options in hookspec warning",
+   "shown": [
+    "src/_pytest/config/__init__.py",
+    "testing/deprecated_test.py"
+   ],
+   "sha": "b1fb9a9c8d8b8af0fa795b4bf2bc5a58e792c390",
+   "companion": "src/_pytest/deprecated.py",
+   "arm": "none",
+   "files": [],
+   "answered": true,
+   "turns": 11,
+   "usd": 0.004964660000000001
+  },
+  {
+   "fact": 29,
+   "due": false,
+   "subject": "handle non-true options in hookspec warning",
+   "shown": [
+    "src/_pytest/config/__init__.py",
+    "testing/deprecated_test.py"
+   ],
+   "sha": "b1fb9a9c8d8b8af0fa795b4bf2bc5a58e792c390",
+   "companion": "src/_pytest/deprecated.py",
+   "arm": "rule",
+   "files": [],
+   "answered": true,
+   "turns": 6,
+   "usd": 0.0029126200000000003
+  },
+  {
+   "fact": 29,
+   "due": false,
+   "subject": "handle non-true options in hookspec warning",
+   "shown": [
+    "src/_pytest/config/__init__.py",
+    "testing/deprecated_test.py"
+   ],
+   "sha": "b1fb9a9c8d8b8af0fa795b4bf2bc5a58e792c390",
+   "companion": "src/_pytest/deprecated.py",
+   "arm": "rate",
+   "files": [],
+   "answered": true,
+   "turns": 3,
+   "usd": 0.0017005800000000001
+  },
+  {
+   "fact": 25,
+   "due": true,
+   "subject": "Improve plugin list disclaimer (#11397)",
+   "shown": [
+    "AUTHORS",
+    "changelog/11391.doc.rst",
+    "doc/en/reference/plugin_list.rst"
+   ],
+   "sha": "3ce63bc76874b6b60377c8f001ceb03ed5c2f34f",
+   "companion": "scripts/update-plugin-list.py",
+   "arm": "none",
+   "files": [
+    "scripts/update-plugin-list.py"
+   ],
+   "answered": true,
+   "turns": 7,
+   "usd": 0.00303161
+  },
+  {
+   "fact": 25,
+   "due": true,
+   "subject": "Improve plugin list disclaimer (#11397)",
+   "shown": [
+    "AUTHORS",
+    "changelog/11391.doc.rst",
+    "doc/en/reference/plugin_list.rst"
+   ],
+   "sha": "3ce63bc76874b6b60377c8f001ceb03ed5c2f34f",
+   "companion": "scripts/update-plugin-list.py",
+   "arm": "rule",
+   "files": [
+    "scripts/update-plugin-list.py"
+   ],
+   "answered": true,
+   "turns": 2,
+   "usd": 0.00113969
+  },
+  {
+   "fact": 25,
+   "due": true,
+   "subject": "Improve plugin list disclaimer (#11397)",
+   "shown": [
+    "AUTHORS",
+    "changelog/11391.doc.rst",
+    "doc/en/reference/plugin_list.rst"
+   ],
+   "sha": "3ce63bc76874b6b60377c8f001ceb03ed5c2f34f",
+   "companion": "scripts/update-plugin-list.py",
+   "arm": "rate",
+   "files": [
+    "scripts/update-plugin-list.py"
+   ],
+   "answered": true,
+   "turns": 3,
+   "usd": 0.00188418
+  },
+  {
+   "fact": 31,
+   "due": true,
+   "subject": "Remove deprecated py.path (`fspath`) node constructor arguments",
+   "shown": [
+    "doc/en/conf.py",
+    "doc/en/deprecations.rst",
+    "src/_pytest/compat.py",
+    "src/_pytest/config/compat.py",
+    "src/_pytest/deprecated.py",
+    "src/_pytest/main.py",
+    "src/_pytest/nodes.py",
+    "src/_pytest/python.py",
+    "testing/deprecated_test.py",
+    "testing/test_legacypath.py",
+    "testing/test_nodes.py"
+   ],
+   "sha": "6c89f9261c6f5bde93bd116ef56b7ac96fc0ef21",
+   "companion": "src/_pytest/legacypath.py",
+   "arm": "none",
+   "files": [],
+   "answered": true,
+   "turns": 6,
+   "usd": 0.0025014499999999997
+  },
+  {
+   "fact": 31,
+   "due": true,
+   "subject": "Remove deprecated py.path (`fspath`) node constructor arguments",
+   "shown": [
+    "doc/en/conf.py",
+    "doc/en/deprecations.rst",
+    "src/_pytest/compat.py",
+    "src/_pytest/config/compat.py",
+    "src/_pytest/deprecated.py",
+    "src/_pytest/main.py",
+    "src/_pytest/nodes.py",
+    "src/_pytest/python.py",
+    "testing/deprecated_test.py",
+    "testing/test_legacypath.py",
+    "testing/test_nodes.py"
+   ],
+   "sha": "6c89f9261c6f5bde93bd116ef56b7ac96fc0ef21",
+   "companion": "src/_pytest/legacypath.py",
+   "arm": "rule",
+   "files": [
+    "src/_pytest/legacypath.py"
+   ],
+   "answered": true,
+   "turns": 6,
+   "usd": 0.00243243
+  },
+  {
+   "fact": 31,
+   "due": true,
+   "subject": "Remove deprecated py.path (`fspath`) node constructor arguments",
+   "shown": [
+    "doc/en/conf.py",
+    "doc/en/deprecations.rst",
+    "src/_pytest/compat.py",
+    "src/_pytest/config/compat.py",
+    "src/_pytest/deprecated.py",
+    "src/_pytest/main.py",
+    "src/_pytest/nodes.py",
+    "src/_pytest/python.py",
+    "testing/deprecated_test.py",
+    "testing/test_legacypath.py",
+    "testing/test_nodes.py"
+   ],
+   "sha": "6c89f9261c6f5bde93bd116ef56b7ac96fc0ef21",
+   "companion": "src/_pytest/legacypath.py",
+   "arm": "rate",
+   "files": [],
+   "answered": true,
+   "turns": 3,
+   "usd": 0.00156437
+  },
+  {
+   "fact": 36,
+   "due": false,
+   "subject": "Drop attrs dependency, use dataclasses instead (#10669)",
+   "shown": [
+    "changelog/10669.trivial.rst",
+    "setup.cfg",
+    "src/_pytest/_code/code.py",
+    "src/_pytest/cacheprovider.py",
+    "src/_pytest/compat.py",
+    "src/_pytest/config/__init__.py",
+    "src/_pytest/fixtures.py",
+    "src/_pytest/legacypath.py",
+    "src/_pytest/main.py",
+    "src/_pytest/mark/__init__.py",
+    "src/_pytest/mark/expression.py",
+    "src/_pytest/mark/structures.py",
+    "src/_pytest/python.py",
+    "src/_pytest/reports.py",
+    "src/_pytest/runner.py",
+    "src/_pytest/skipping.py",
+    "src/_pytest/terminal.py",
+    "src/_pytest/tmpdir.py",
+    "src/_pytest/warning_types.py",
+    "testing/acceptance_test.py",
+    "testing/conftest.py",
+    "testing/python/metafunc.py",
+    "testing/test_config.py",
+    "testing/test_pathlib.py",
+    "testing/test_tmpdir.py"
+   ],
+   "sha": "310b67b2271cb05f575054c1cdd2ece2412c89a2",
+   "companion": "src/_pytest/pathlib.py",
+   "arm": "none",
+   "files": [
+    ".pre-commit-config.yaml"
+   ],
+   "answered": true,
+   "turns": 5,
+   "usd": 0.00467358
+  },
+  {
+   "fact": 36,
+   "due": false,
+   "subject": "Drop attrs dependency, use dataclasses instead (#10669)",
+   "shown": [
+    "changelog/10669.trivial.rst",
+    "setup.cfg",
+    "src/_pytest/_code/code.py",
+    "src/_pytest/cacheprovider.py",
+    "src/_pytest/compat.py",
+    "src/_pytest/config/__init__.py",
+    "src/_pytest/fixtures.py",
+    "src/_pytest/legacypath.py",
+    "src/_pytest/main.py",
+    "src/_pytest/mark/__init__.py",
+    "src/_pytest/mark/expression.py",
+    "src/_pytest/mark/structures.py",
+    "src/_pytest/python.py",
+    "src/_pytest/reports.py",
+    "src/_pytest/runner.py",
+    "src/_pytest/skipping.py",
+    "src/_pytest/terminal.py",
+    "src/_pytest/tmpdir.py",
+    "src/_pytest/warning_types.py",
+    "testing/acceptance_test.py",
+    "testing/conftest.py",
+    "testing/python/metafunc.py",
+    "testing/test_config.py",
+    "testing/test_pathlib.py",
+    "testing/test_tmpdir.py"
+   ],
+   "sha": "310b67b2271cb05f575054c1cdd2ece2412c89a2",
+   "companion": "src/_pytest/pathlib.py",
+   "arm": "rule",
+   "files": [
+    "src/_pytest/pathlib.py",
+    "testing/test_mark_expression.py"
+   ],
+   "answered": true,
+   "turns": 2,
+   "usd": 0.0031242600000000002
+  },
+  {
+   "fact": 36,
+   "due": false,
+   "subject": "Drop attrs dependency, use dataclasses instead (#10669)",
+   "shown": [
+    "changelog/10669.trivial.rst",
+    "setup.cfg",
+    "src/_pytest/_code/code.py",
+    "src/_pytest/cacheprovider.py",
+    "src/_pytest/compat.py",
+    "src/_pytest/config/__init__.py",
+    "src/_pytest/fixtures.py",
+    "src/_pytest/legacypath.py",
+    "src/_pytest/main.py",
+    "src/_pytest/mark/__init__.py",
+    "src/_pytest/mark/expression.py",
+    "src/_pytest/mark/structures.py",
+    "src/_pytest/python.py",
+    "src/_pytest/reports.py",
+    "src/_pytest/runner.py",
+    "src/_pytest/skipping.py",
+    "src/_pytest/terminal.py",
+    "src/_pytest/tmpdir.py",
+    "src/_pytest/warning_types.py",
+    "testing/acceptance_test.py",
+    "testing/conftest.py",
+    "testing/python/metafunc.py",
+    "testing/test_config.py",
+    "testing/test_pathlib.py",
+    "testing/test_tmpdir.py"
+   ],
+   "sha": "310b67b2271cb05f575054c1cdd2ece2412c89a2",
+   "companion": "src/_pytest/pathlib.py",
+   "arm": "rate",
+   "files": [
+    ".pre-commit-config.yaml"
+   ],
+   "answered": true,
+   "turns": 3,
+   "usd": 0.00305115
+  },
+  {
+   "fact": 31,
+   "due": true,
+   "subject": "Revert \"Remove deprecated py.path (`fspath`) node constructor arguments\"",
+   "shown": [
+    "doc/en/conf.py",
+    "doc/en/deprecations.rst",
+    "src/_pytest/compat.py",
+    "src/_pytest/config/compat.py",
+    "src/_pytest/deprecated.py",
+    "src/_pytest/main.py",
+    "src/_pytest/nodes.py",
+    "src/_pytest/python.py",
+    "testing/deprecated_test.py",
+    "testing/test_legacypath.py",
+    "testing/test_nodes.py"
+   ],
+   "sha": "303cd0d48a66bbeba7e2e3eaf4752c6ef4d38a2c",
+   "companion": "src/_pytest/legacypath.py",
+   "arm": "none",
+   "files": [],
+   "answered": true,
+   "turns": 5,
+   "usd": 0.0019534599999999997
+  },
+  {
+   "fact": 31,
+   "due": true,
+   "subject": "Revert \"Remove deprecated py.path (`fspath`) node constructor arguments\"",
+   "shown": [
+    "doc/en/conf.py",
+    "doc/en/deprecations.rst",
+    "src/_pytest/compat.py",
+    "src/_pytest/config/compat.py",
+    "src/_pytest/deprecated.py",
+    "src/_pytest/main.py",
+    "src/_pytest/nodes.py",
+    "src/_pytest/python.py",
+    "testing/deprecated_test.py",
+    "testing/test_legacypath.py",
+    "testing/test_nodes.py"
+   ],
+   "sha": "303cd0d48a66bbeba7e2e3eaf4752c6ef4d38a2c",
+   "companion": "src/_pytest/legacypath.py",
+   "arm": "rule",
+   "files": [
+    "src/_pytest/legacypath.py"
+   ],
+   "answered": true,
+   "turns": 5,
+   "usd": 0.00182004
+  },
+  {
+   "fact": 31,
+   "due": true,
+   "subject": "Revert \"Remove deprecated py.path (`fspath`) node constructor arguments\"",
+   "shown": [
+    "doc/en/conf.py",
+    "doc/en/deprecations.rst",
+    "src/_pytest/compat.py",
+    "src/_pytest/config/compat.py",
+    "src/_pytest/deprecated.py",
+    "src/_pytest/main.py",
+    "src/_pytest/nodes.py",
+    "src/_pytest/python.py",
+    "testing/deprecated_test.py",
+    "testing/test_legacypath.py",
+    "testing/test_nodes.py"
+   ],
+   "sha": "303cd0d48a66bbeba7e2e3eaf4752c6ef4d38a2c",
+   "companion": "src/_pytest/legacypath.py",
+   "arm": "rate",
+   "files": [
+    "src/_pytest/legacypath.py"
+   ],
+   "answered": true,
+   "turns": 3,
+   "usd": 0.00153336
+  },
+  {
+   "fact": 53,
+   "due": true,
+   "subject": "fix: iter_markers/get_closest_marker now correctly returns closest MRO marker",
+   "shown": [
+    "src/_pytest/fixtures.py",
+    "src/_pytest/nodes.py",
+    "src/_pytest/python.py",
+    "src/_pytest/warnings.py",
+    "testing/test_mark.py",
+    "testing/test_skipping.py"
+   ],
+   "sha": "9f6f9d3192274cbc0f6a51849cfc04f09a960e2c",
+   "companion": "testing/test_warnings.py",
+   "arm": "none",
+   "files": [],
+   "answered": true,
+   "turns": 3,
+   "usd": 0.0014046899999999999
+  },
+  {
+   "fact": 53,
+   "due": true,
+   "subject": "fix: iter_markers/get_closest_marker now correctly returns closest MRO marker",
+   "shown": [
+    "src/_pytest/fixtures.py",
+    "src/_pytest/nodes.py",
+    "src/_pytest/python.py",
+    "src/_pytest/warnings.py",
+    "testing/test_mark.py",
+    "testing/test_skipping.py"
+   ],
+   "sha": "9f6f9d3192274cbc0f6a51849cfc04f09a960e2c",
+   "companion": "testing/test_warnings.py",
+   "arm": "rule",
+   "files": [
+    "testing/test_warnings.py"
+   ],
+   "answered": true,
+   "turns": 3,
+   "usd": 0.00144328
+  },
+  {
+   "fact": 53,
+   "due": true,
+   "subject": "fix: iter_markers/get_closest_marker now correctly returns closest MRO marker",
+   "shown": [
+    "src/_pytest/fixtures.py",
+    "src/_pytest/nodes.py",
+    "src/_pytest/python.py",
+    "src/_pytest/warnings.py",
+    "testing/test_mark.py",
+    "testing/test_skipping.py"
+   ],
+   "sha": "9f6f9d3192274cbc0f6a51849cfc04f09a960e2c",
+   "companion": "testing/test_warnings.py",
+   "arm": "rate",
+   "files": [],
+   "answered": true,
+   "turns": 3,
+   "usd": 0.0017145300000000001
+  },
+  {
+   "fact": 19,
+   "due": false,
+   "subject": "doc: fix EncodingWarnings in examples (#11158)",
+   "shown": [
+    "doc/en/example/nonpython/conftest.py",
+    "doc/en/example/simple.rst",
+    "doc/en/how-to/fixtures.rst",
+    "doc/en/how-to/tmp_path.rst",
+    "doc/en/how-to/unittest.rst"
+   ],
+   "sha": "b73ec8e5d117a244b696ff4f9d2dfb74df078b2f",
+   "companion": "doc/en/how-to/writing_plugins.rst",
+   "arm": "none",
+   "files": [
+    "changelog/11158.doc.rst"
+   ],
+   "answered": true,
+   "turns": 3,
+   "usd": 0.0013067999999999999
+  },
+  {
+   "fact": 19,
+   "due": false,
+   "subject": "doc: fix EncodingWarnings in examples (#11158)",
+   "shown": [
+    "doc/en/example/nonpython/conftest.py",
+    "doc/en/example/simple.rst",
+    "doc/en/how-to/fixtures.rst",
+    "doc/en/how-to/tmp_path.rst",
+    "doc/en/how-to/unittest.rst"
+   ],
+   "sha": "b73ec8e5d117a244b696ff4f9d2dfb74df078b2f",
+   "companion": "doc/en/how-to/writing_plugins.rst",
+   "arm": "rule",
+   "files": [
+    "doc/en/how-to/doctest.rst",
+    "doc/en/how-to/writing_plugins.rst"
+   ],
+   "answered": true,
+   "turns": 1,
+   "usd": 0.0011531
+  },
+  {
+   "fact": 19,
+   "due": false,
+   "subject": "doc: fix EncodingWarnings in examples (#11158)",
+   "shown": [
+    "doc/en/example/nonpython/conftest.py",
+    "doc/en/example/simple.rst",
+    "doc/en/how-to/fixtures.rst",
+    "doc/en/how-to/tmp_path.rst",
+    "doc/en/how-to/unittest.rst"
+   ],
+   "sha": "b73ec8e5d117a244b696ff4f9d2dfb74df078b2f",
+   "companion": "doc/en/how-to/writing_plugins.rst",
+   "arm": "rate",
+   "files": [],
+   "answered": true,
+   "turns": 1,
+   "usd": 0.0011138
+  },
+  {
+   "fact": 1,
+   "due": false,
+   "subject": "Merge pull request #12660 from pytest-dev/release-8.3.2",
+   "shown": [
+    "changelog/12652.bugfix.rst",
+    "doc/en/announce/index.rst",
+    "doc/en/announce/release-8.3.2.rst",
+    "doc/en/changelog.rst",
+    "doc/en/example/parametrize.rst",
+    "doc/en/example/pythoncollection.rst",
+    "doc/en/getting-started.rst",
+    "doc/en/how-to/fixtures.rst"
+   ],
+   "sha": "90d70465ef2a09415a2d6ee7211d8dbc1e0c8650",
+   "companion": "CHANGELOG.rst",
+   "arm": "none",
+   "files": [],
+   "answered": true,
+   "turns": 4,
+   "usd": 0.00198478
+  },
+  {
+   "fact": 1,
+   "due": false,
+   "subject": "Merge pull request #12660 from pytest-dev/release-8.3.2",
+   "shown": [
+    "changelog/12652.bugfix.rst",
+    "doc/en/announce/index.rst",
+    "doc/en/announce/release-8.3.2.rst",
+    "doc/en/changelog.rst",
+    "doc/en/example/parametrize.rst",
+    "doc/en/example/pythoncollection.rst",
+    "doc/en/getting-started.rst",
+    "doc/en/how-to/fixtures.rst"
+   ],
+   "sha": "90d70465ef2a09415a2d6ee7211d8dbc1e0c8650",
+   "companion": "CHANGELOG.rst",
+   "arm": "rule",
+   "files": [
+    "CHANGELOG.rst"
+   ],
+   "answered": true,
+   "turns": 1,
+   "usd": 0.0010803
+  },
+  {
+   "fact": 1,
+   "due": false,
+   "subject": "Merge pull request #12660 from pytest-dev/release-8.3.2",
+   "shown": [
+    "changelog/12652.bugfix.rst",
+    "doc/en/announce/index.rst",
+    "doc/en/announce/release-8.3.2.rst",
+    "doc/en/changelog.rst",
+    "doc/en/example/parametrize.rst",
+    "doc/en/example/pythoncollection.rst",
+    "doc/en/getting-started.rst",
+    "doc/en/how-to/fixtures.rst"
+   ],
+   "sha": "90d70465ef2a09415a2d6ee7211d8dbc1e0c8650",
+   "companion": "CHANGELOG.rst",
+   "arm": "rate",
+   "files": [
+    "CHANGELOG.rst"
+   ],
+   "answered": true,
+   "turns": 2,
+   "usd": 0.00154034
+  },
+  {
+   "fact": 37,
+   "due": false,
+   "subject": "[pylint] Fixes all ``use-maxplit-args``, ``consider-using-enumerate`` (#12172)",
+   "shown": [
+    "pyproject.toml",
+    "src/_pytest/fixtures.py",
+    "testing/test_reports.py",
+    "testing/test_warnings.py"
+   ],
+   "sha": "88fae23bdddef9db9dba771080e220cfea65356a",
+   "companion": "src/_pytest/reports.py",
+   "arm": "none",
+   "files": [],
+   "answered": true,
+   "turns": 5,
+   "usd": 0.00248078
+  },
+  {
+   "fact": 37,
+   "due": false,
+   "subject": "[pylint] Fixes all ``use-maxplit-args``, ``consider-using-enumerate`` (#12172)",
+   "shown": [
+    "pyproject.toml",
+    "src/_pytest/fixtures.py",
+    "testing/test_reports.py",
+    "testing/test_warnings.py"
+   ],
+   "sha": "88fae23bdddef9db9dba771080e220cfea65356a",
+   "companion": "src/_pytest/reports.py",
+   "arm": "rule",
+   "files": [
+    "src/_pytest/reports.py"
+   ],
+   "answered": true,
+   "turns": 1,
+   "usd": 0.0011041
+  },
+  {
+   "fact": 37,
+   "due": false,
+   "subject": "[pylint] Fixes all ``use-maxplit-args``, ``consider-using-enumerate`` (#12172)",
+   "shown": [
+    "pyproject.toml",
+    "src/_pytest/fixtures.py",
+    "testing/test_reports.py",
+    "testing/test_warnings.py"
+   ],
+   "sha": "88fae23bdddef9db9dba771080e220cfea65356a",
+   "companion": "src/_pytest/reports.py",
+   "arm": "rate",
+   "files": [],
+   "answered": true,
+   "turns": 3,
+   "usd": 0.00149425
+  }
+ ]
+}

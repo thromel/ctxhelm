@@ -1,0 +1,485 @@
+{
+ "mode": "tool",
+ "model": "claude-haiku-5-5",
+ "usd": 0.241,
+ "errors": [],
+ "rows": [
+  {
+   "sha": "30d3bd2a8959d4d00ca72446f23a59a09f02a83b",
+   "subject": "caddyhttp: only bound HTTP/2 body reads in flight with the idle timeout (#8125)",
+   "target": [
+    "modules/caddyhttp/idletimeout.go",
+    "modules/caddyhttp/idletimeout_test.go",
+    "modules/caddyhttp/server.go",
+    "modules/caddyhttp/timeouts/timeouts.go"
+   ],
+   "arm": "alone",
+   "files": [
+    "modules/caddyhttp/idletimeout.go",
+    "modules/caddyhttp/idletimeout_test.go",
+    "modules/caddyhttp/server.go",
+    "modules/caddyhttp/timeouts/timeouts.go"
+   ],
+   "answered": true,
+   "turns": 8,
+   "usd": 0.007706560000000001
+  },
+  {
+   "sha": "31f9f0cb99491fdd1a27f82793b78d216c5b2a76",
+   "subject": "build(deps): update vulnerable deps (#8368)",
+   "target": [
+    "go.mod",
+    "go.sum"
+   ],
+   "arm": "alone",
+   "files": [
+    "go.mod",
+    "go.sum"
+   ],
+   "answered": true,
+   "turns": 9,
+   "usd": 0.00468384
+  },
+  {
+   "sha": "093fd4b7ec3d299c7c9bcfbdad30827de783d36c",
+   "subject": "encode: Don't write an empty encoded stream for HEAD responses (#8150)",
+   "target": [
+    "modules/caddyhttp/encode/encode.go",
+    "modules/caddyhttp/encode/encode_conformance_test.go"
+   ],
+   "arm": "alone",
+   "files": [
+    "modules/caddyhttp/encode/encode.go",
+    "modules/caddyhttp/encode/encode_conformance_test.go"
+   ],
+   "answered": true,
+   "turns": 13,
+   "usd": 0.008511270000000001
+  },
+  {
+   "sha": "d1655b2fb103f39aee8ec1d2deb7bfd12d1b7bd7",
+   "subject": "caddyconfig: fix panic on Set after WithoutFile (#8448)",
+   "target": [
+    "replacer.go",
+    "replacer_test.go"
+   ],
+   "arm": "alone",
+   "files": [
+    "replacer.go",
+    "replacer_test.go"
+   ],
+   "answered": true,
+   "turns": 5,
+   "usd": 0.00362956
+  },
+  {
+   "sha": "7591cff1fb03202ce022982af020197f3f387220",
+   "subject": "rewrite: escape regexp captures in rewritten paths",
+   "target": [
+    "modules/caddyhttp/rewrite/rewrite.go",
+    "modules/caddyhttp/rewrite/rewrite_test.go"
+   ],
+   "arm": "alone",
+   "files": [
+    "modules/caddyhttp/rewrite/rewrite.go"
+   ],
+   "answered": true,
+   "turns": 7,
+   "usd": 0.00437151
+  },
+  {
+   "sha": "cffa6a0e8ad0a3c63ff15be224107563b0a51659",
+   "subject": "logging: filter typed string and certificate SAN arrays",
+   "target": [
+    "modules/logging/filterencoder.go",
+    "modules/logging/filters.go"
+   ],
+   "arm": "alone",
+   "files": [
+    "modules/logging/filters.go",
+    "modules/logging/filters_test.go"
+   ],
+   "answered": true,
+   "turns": 11,
+   "usd": 0.012617880000000001
+  },
+  {
+   "sha": "4d6945769d205f2a60acf13eefb5af0a2eb428fc",
+   "subject": "reverseproxy: Add ability to clear dynamic upstreams cache during retries (#7662)",
+   "target": [
+    "modules/caddyhttp/reverseproxy/reverseproxy.go",
+    "modules/caddyhttp/reverseproxy/upstreams.go"
+   ],
+   "arm": "alone",
+   "files": [
+    "modules/caddyhttp/reverseproxy/reverseproxy.go",
+    "modules/caddyhttp/reverseproxy/upstreams.go"
+   ],
+   "answered": true,
+   "turns": 11,
+   "usd": 0.010260499999999999
+  },
+  {
+   "sha": "25c6901e05214573b87c48e07e3913e319032ec6",
+   "subject": "httpcaddyfile: isolate TLS policies across listeners (#8192)",
+   "target": [
+    "caddyconfig/httpcaddyfile/httptype.go",
+    "caddyconfig/httpcaddyfile/httptype_test.go"
+   ],
+   "arm": "alone",
+   "files": [
+    "caddyconfig/httpcaddyfile/tlsapp.go"
+   ],
+   "answered": true,
+   "turns": 13,
+   "usd": 0.010525409999999999
+  },
+  {
+   "sha": "ef1877210ed3fe106edf80b11d9b580d95f0b026",
+   "subject": "Merge commit from fork",
+   "target": [
+    "modules/caddyhttp/rewrite/rewrite.go",
+    "modules/caddyhttp/rewrite/rewrite_test.go"
+   ],
+   "arm": "alone",
+   "files": [],
+   "answered": true,
+   "turns": 9,
+   "usd": 0.00282155
+  },
+  {
+   "sha": "e98ed6232d65790d27bacd13fb49fa5474b9ec93",
+   "subject": "chore: Resolve recent CI failures (#7593)",
+   "target": [
+    "go.mod",
+    "go.sum",
+    "modules/caddyhttp/reverseproxy/hosts.go",
+    "modules/caddyhttp/reverseproxy/selectionpolicies.go"
+   ],
+   "arm": "alone",
+   "files": [],
+   "answered": true,
+   "turns": 28,
+   "usd": 0.01592822
+  },
+  {
+   "sha": "e98ed6232d65790d27bacd13fb49fa5474b9ec93",
+   "subject": "chore: Resolve recent CI failures (#7593)",
+   "target": [
+    "go.mod",
+    "go.sum",
+    "modules/caddyhttp/reverseproxy/hosts.go",
+    "modules/caddyhttp/reverseproxy/selectionpolicies.go"
+   ],
+   "arm": "ctxhelm",
+   "files": [],
+   "answered": true,
+   "turns": 22,
+   "usd": 0.011420510000000002
+  },
+  {
+   "sha": "fc6c202ea60dd34aacfcb201403c8561f56da905",
+   "subject": "rewrite: canonicalize paths after substring and regexp replacement",
+   "target": [
+    "modules/caddyhttp/rewrite/rewrite.go",
+    "modules/caddyhttp/rewrite/rewrite_test.go"
+   ],
+   "arm": "alone",
+   "files": [
+    "modules/caddyhttp/rewrite/rewrite.go",
+    "modules/caddyhttp/rewrite/rewrite_test.go"
+   ],
+   "answered": true,
+   "turns": 7,
+   "usd": 0.00549764
+  },
+  {
+   "sha": "176b043b0104cee3f894023cd5a598ac29e404bb",
+   "subject": "rewrite: prevent placeholder re-expansion in injected query (#7761)",
+   "target": [
+    "modules/caddyhttp/rewrite/rewrite.go",
+    "modules/caddyhttp/rewrite/rewrite_test.go"
+   ],
+   "arm": "alone",
+   "files": [
+    "modules/caddyhttp/rewrite/rewrite.go"
+   ],
+   "answered": true,
+   "turns": 5,
+   "usd": 0.0046410900000000005
+  },
+  {
+   "sha": "0e392c89baa50f558bc24440482c5d57fff4499f",
+   "subject": "core: Retry privileged binds on EACCES instead of checking port < 1024 (#8253)",
+   "target": [
+    "internal/bindcap_linux.go",
+    "internal/bindcap_linux_test.go"
+   ],
+   "arm": "alone",
+   "files": [
+    "internal/bindcap_linux.go",
+    "internal/bindcap_linux_test.go"
+   ],
+   "answered": true,
+   "turns": 12,
+   "usd": 0.00612775
+  },
+  {
+   "sha": "7c7456353e52d1f6056f22538b1eb05b02708e57",
+   "subject": "reverseproxy: Only retry responses for expressions that use response data (#8168)",
+   "target": [
+    "modules/caddyhttp/celmatcher.go",
+    "modules/caddyhttp/reverseproxy/retries_test.go",
+    "modules/caddyhttp/reverseproxy/reverseproxy.go"
+   ],
+   "arm": "alone",
+   "files": [
+    "modules/caddyhttp/reverseproxy/retries_test.go",
+    "modules/caddyhttp/reverseproxy/reverseproxy.go"
+   ],
+   "answered": true,
+   "turns": 15,
+   "usd": 0.00937784
+  },
+  {
+   "sha": "ff112bb2309f12838558d24615649ca07bfd4606",
+   "subject": "caddyhttp: wait for servers from previous configs on exit (#8009)",
+   "target": [
+    "modules/caddyhttp/app.go",
+    "modules/caddyhttp/app_test.go"
+   ],
+   "arm": "alone",
+   "files": [
+    "modules/caddyhttp/app.go"
+   ],
+   "answered": true,
+   "turns": 10,
+   "usd": 0.006286
+  },
+  {
+   "sha": "30d3bd2a8959d4d00ca72446f23a59a09f02a83b",
+   "subject": "caddyhttp: only bound HTTP/2 body reads in flight with the idle timeout (#8125)",
+   "target": [
+    "modules/caddyhttp/idletimeout.go",
+    "modules/caddyhttp/idletimeout_test.go",
+    "modules/caddyhttp/server.go",
+    "modules/caddyhttp/timeouts/timeouts.go"
+   ],
+   "arm": "ctxhelm",
+   "files": [
+    "modules/caddyhttp/idletimeout.go",
+    "modules/caddyhttp/idletimeout_test.go",
+    "modules/caddyhttp/server.go",
+    "modules/caddyhttp/timeouts/timeouts.go",
+    "modules/caddyhttp/timeouts/timeouts_test.go"
+   ],
+   "answered": true,
+   "turns": 12,
+   "usd": 0.011019480000000002
+  },
+  {
+   "sha": "31f9f0cb99491fdd1a27f82793b78d216c5b2a76",
+   "subject": "build(deps): update vulnerable deps (#8368)",
+   "target": [
+    "go.mod",
+    "go.sum"
+   ],
+   "arm": "ctxhelm",
+   "files": [
+    "go.mod",
+    "go.sum"
+   ],
+   "answered": true,
+   "turns": 9,
+   "usd": 0.0052527699999999995
+  },
+  {
+   "sha": "093fd4b7ec3d299c7c9bcfbdad30827de783d36c",
+   "subject": "encode: Don't write an empty encoded stream for HEAD responses (#8150)",
+   "target": [
+    "modules/caddyhttp/encode/encode.go",
+    "modules/caddyhttp/encode/encode_conformance_test.go"
+   ],
+   "arm": "ctxhelm",
+   "files": [
+    "modules/caddyhttp/encode/encode.go",
+    "modules/caddyhttp/encode/encode_conformance_test.go"
+   ],
+   "answered": true,
+   "turns": 8,
+   "usd": 0.01006062
+  },
+  {
+   "sha": "d1655b2fb103f39aee8ec1d2deb7bfd12d1b7bd7",
+   "subject": "caddyconfig: fix panic on Set after WithoutFile (#8448)",
+   "target": [
+    "replacer.go",
+    "replacer_test.go"
+   ],
+   "arm": "ctxhelm",
+   "files": [
+    "replacer.go"
+   ],
+   "answered": true,
+   "turns": 5,
+   "usd": 0.00252638
+  },
+  {
+   "sha": "7591cff1fb03202ce022982af020197f3f387220",
+   "subject": "rewrite: escape regexp captures in rewritten paths",
+   "target": [
+    "modules/caddyhttp/rewrite/rewrite.go",
+    "modules/caddyhttp/rewrite/rewrite_test.go"
+   ],
+   "arm": "ctxhelm",
+   "files": [
+    "modules/caddyhttp/rewrite/rewrite.go",
+    "modules/caddyhttp/rewrite/rewrite_regexp_clean_test.go"
+   ],
+   "answered": true,
+   "turns": 10,
+   "usd": 0.00648184
+  },
+  {
+   "sha": "cffa6a0e8ad0a3c63ff15be224107563b0a51659",
+   "subject": "logging: filter typed string and certificate SAN arrays",
+   "target": [
+    "modules/logging/filterencoder.go",
+    "modules/logging/filters.go"
+   ],
+   "arm": "ctxhelm",
+   "files": [
+    "modules/logging/filterencoder.go",
+    "modules/logging/filters_test.go"
+   ],
+   "answered": true,
+   "turns": 14,
+   "usd": 0.01420229
+  },
+  {
+   "sha": "4d6945769d205f2a60acf13eefb5af0a2eb428fc",
+   "subject": "reverseproxy: Add ability to clear dynamic upstreams cache during retries (#7662)",
+   "target": [
+    "modules/caddyhttp/reverseproxy/reverseproxy.go",
+    "modules/caddyhttp/reverseproxy/upstreams.go"
+   ],
+   "arm": "ctxhelm",
+   "files": [
+    "modules/caddyhttp/reverseproxy/caddyfile.go",
+    "modules/caddyhttp/reverseproxy/reverseproxy.go",
+    "modules/caddyhttp/reverseproxy/upstreams.go"
+   ],
+   "answered": true,
+   "turns": 16,
+   "usd": 0.01097317
+  },
+  {
+   "sha": "25c6901e05214573b87c48e07e3913e319032ec6",
+   "subject": "httpcaddyfile: isolate TLS policies across listeners (#8192)",
+   "target": [
+    "caddyconfig/httpcaddyfile/httptype.go",
+    "caddyconfig/httpcaddyfile/httptype_test.go"
+   ],
+   "arm": "ctxhelm",
+   "files": [
+    "caddyconfig/httpcaddyfile/tlsapp.go",
+    "caddyconfig/httpcaddyfile/tlsapp_test.go"
+   ],
+   "answered": true,
+   "turns": 14,
+   "usd": 0.01272672
+  },
+  {
+   "sha": "ef1877210ed3fe106edf80b11d9b580d95f0b026",
+   "subject": "Merge commit from fork",
+   "target": [
+    "modules/caddyhttp/rewrite/rewrite.go",
+    "modules/caddyhttp/rewrite/rewrite_test.go"
+   ],
+   "arm": "ctxhelm",
+   "files": [],
+   "answered": true,
+   "turns": 6,
+   "usd": 0.00347436
+  },
+  {
+   "sha": "fc6c202ea60dd34aacfcb201403c8561f56da905",
+   "subject": "rewrite: canonicalize paths after substring and regexp replacement",
+   "target": [
+    "modules/caddyhttp/rewrite/rewrite.go",
+    "modules/caddyhttp/rewrite/rewrite_test.go"
+   ],
+   "arm": "ctxhelm",
+   "files": [
+    "modules/caddyhttp/rewrite/rewrite.go"
+   ],
+   "answered": true,
+   "turns": 6,
+   "usd": 0.00479825
+  },
+  {
+   "sha": "176b043b0104cee3f894023cd5a598ac29e404bb",
+   "subject": "rewrite: prevent placeholder re-expansion in injected query (#7761)",
+   "target": [
+    "modules/caddyhttp/rewrite/rewrite.go",
+    "modules/caddyhttp/rewrite/rewrite_test.go"
+   ],
+   "arm": "ctxhelm",
+   "files": [
+    "modules/caddyhttp/rewrite/rewrite.go",
+    "modules/caddyhttp/rewrite/rewrite_test.go"
+   ],
+   "answered": true,
+   "turns": 7,
+   "usd": 0.006518930000000001
+  },
+  {
+   "sha": "0e392c89baa50f558bc24440482c5d57fff4499f",
+   "subject": "core: Retry privileged binds on EACCES instead of checking port < 1024 (#8253)",
+   "target": [
+    "internal/bindcap_linux.go",
+    "internal/bindcap_linux_test.go"
+   ],
+   "arm": "ctxhelm",
+   "files": [
+    "internal/bindcap_linux.go",
+    "internal/bindcap_linux_test.go"
+   ],
+   "answered": true,
+   "turns": 9,
+   "usd": 0.006372040000000001
+  },
+  {
+   "sha": "7c7456353e52d1f6056f22538b1eb05b02708e57",
+   "subject": "reverseproxy: Only retry responses for expressions that use response data (#8168)",
+   "target": [
+    "modules/caddyhttp/celmatcher.go",
+    "modules/caddyhttp/reverseproxy/retries_test.go",
+    "modules/caddyhttp/reverseproxy/reverseproxy.go"
+   ],
+   "arm": "ctxhelm",
+   "files": [
+    "modules/caddyhttp/reverseproxy/retries_test.go",
+    "modules/caddyhttp/reverseproxy/reverseproxy.go"
+   ],
+   "answered": true,
+   "turns": 15,
+   "usd": 0.01411771
+  },
+  {
+   "sha": "ff112bb2309f12838558d24615649ca07bfd4606",
+   "subject": "caddyhttp: wait for servers from previous configs on exit (#8009)",
+   "target": [
+    "modules/caddyhttp/app.go",
+    "modules/caddyhttp/app_test.go"
+   ],
+   "arm": "ctxhelm",
+   "files": [
+    "modules/caddyhttp/app.go"
+   ],
+   "answered": true,
+   "turns": 11,
+   "usd": 0.008550420000000001
+  }
+ ]
+}

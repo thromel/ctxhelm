@@ -282,12 +282,12 @@ pub(crate) fn build_proof_inspector_report(report: &serde_json::Value) -> ProofI
             read_efficiency.as_ref(),
             &["efficientTargetReadCoverage"],
         )
-        .or_else(|| best_lane_metric(report, "targetReadCoverage")),
+        .or_else(|| headline_lane_metric(report, "targetReadCoverage")),
         target_read_precision: proof_f64_from_value(
             read_efficiency.as_ref(),
             &["efficientTargetReadPrecision"],
         )
-        .or_else(|| best_lane_metric(report, "targetReadPrecision")),
+        .or_else(|| headline_lane_metric(report, "targetReadPrecision")),
         irrelevant_read_delta: proof_i64(
             source,
             &["irrelevantReadDeltaSum", "irrelevantReadDelta"],
@@ -1046,17 +1046,18 @@ fn sum_lane_metric(report: &serde_json::Value, metric: &str) -> Option<u64> {
     )
 }
 
-fn best_lane_metric(report: &serde_json::Value, metric: &str) -> Option<f64> {
+fn headline_lane_metric(report: &serde_json::Value, metric: &str) -> Option<f64> {
     let source = proof_summary_source(report);
     let efficient_lane = source
         .get("readEfficiency")
         .and_then(|value| value.get("efficientCtxhelmLane"))
         .and_then(serde_json::Value::as_str);
-    let best_lane = source
-        .get("bestLane")
+    let headline_lane = source
+        .get("primaryLane")
+        .or_else(|| source.get("bestLane"))
         .and_then(serde_json::Value::as_str)
         .or(efficient_lane);
-    if let Some(lane_name) = best_lane {
+    if let Some(lane_name) = headline_lane {
         if let Some(lanes) = report
             .get("aggregate")
             .and_then(|value| value.get("laneSummaries"))

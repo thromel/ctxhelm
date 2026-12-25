@@ -1,14 +1,32 @@
-# ctxhelm `ctxhelm` v2.4.7 Release Guide
+# ctxhelm `ctxhelm` v2.5.0 Release Guide
 
 This document describes the local binary release path for ctxhelm's
-`ctxhelm` CLI v2.4.7. The primary user path is a prebuilt archive plus SHA-256
+`ctxhelm` CLI v2.5.0. The primary user path is a prebuilt archive plus SHA-256
 checksums; source builds are fallback paths.
 
-Current public archive release:
+Release page, live once the v2.5.0 tag is published:
 
 ```text
-https://github.com/thromel/ctxhelm/releases/tag/v2.4.7
+https://github.com/thromel/ctxhelm/releases/tag/v2.5.0
 ```
+
+## Changes in v2.5.0
+
+- Ranking is simpler: active files first, then lexical order, then other signals.
+  File lists written for the ctxhelm repository are gone. Expect different target
+  files from v2.4.7.
+- The clean cold fixture proof, a required release check, currently fails for this
+  version: ctxhelm only ties with lexical search on three of the four repositories.
+- A test file that lexical search finds for the task is now listed as a target file, as
+  well as in the related tests.
+- `ctxhelm setup repo` no longer fails when a repository's own `AGENTS.md` is long.
+- The agent benchmark no longer gives ctxhelm runs the expected file names, and it
+  can report a loss.
+- Historical eval no longer keeps generated files only because the target commit
+  changed them. Eval caches from earlier versions are rebuilt.
+- Earlier claims of agent lift and of a gain over lexical search are withdrawn. A
+  paired test found no agent benefit. See
+  [the measurements](../research/2026-12-24-contribution.md).
 
 ## User Install
 
@@ -24,7 +42,7 @@ ctxhelm --help
 Download the archive for your platform from the release artifacts. Archive names follow this shape:
 
 ```text
-ctxhelm-v2.4.7-{target}.tar.gz
+ctxhelm-v2.5.0-{target}.tar.gz
 sha256sums.txt
 ```
 
@@ -38,17 +56,17 @@ sha256sum -c sha256sums.txt
 Extract and install the binary on `PATH`:
 
 ```bash
-tar -xzf ctxhelm-v2.4.7-aarch64-apple-darwin.tar.gz
-install -m 0755 ctxhelm-v2.4.7-aarch64-apple-darwin/ctxhelm ~/.local/bin/ctxhelm
+tar -xzf ctxhelm-v2.5.0-aarch64-apple-darwin.tar.gz
+install -m 0755 ctxhelm-v2.5.0-aarch64-apple-darwin/ctxhelm ~/.local/bin/ctxhelm
 ctxhelm --version
 ctxhelm --help
-ctxhelm doctor --binary "$(command -v ctxhelm)" --release-manifest ctxhelm-v2.4.7-aarch64-apple-darwin.manifest.json
+ctxhelm doctor --binary "$(command -v ctxhelm)" --release-manifest ctxhelm-v2.5.0-aarch64-apple-darwin.manifest.json
 ```
 
 The expected diagnostic is:
 
 ```text
-ctxhelm 2.4.7
+ctxhelm 2.5.0
 ```
 
 ## Source Build Fallbacks
@@ -56,7 +74,7 @@ ctxhelm 2.4.7
 Build from the tagged repository with locked dependencies:
 
 ```bash
-cargo install --git https://github.com/thromel/ctxhelm --tag v2.4.7 ctxhelm --locked
+cargo install --git https://github.com/thromel/ctxhelm --tag v2.5.0 ctxhelm --locked
 ctxhelm --version
 ctxhelm --help
 ```
@@ -72,7 +90,7 @@ target/release/ctxhelm --help
 
 ## Maintainer Packaging
 
-From a clean checkout at the v2.4.7 tag, run:
+From a clean checkout at the v2.5.0 tag, run:
 
 ```bash
 bash scripts/release-package.sh
@@ -87,10 +105,10 @@ cargo build -p ctxhelm --release --locked --target "$(rustc -vV | awk '/^host:/ 
 It writes release artifacts under `dist/` by default, or under `CTXHELM_DIST_DIR` when that environment variable is set:
 
 ```text
-dist/ctxhelm-v2.4.7-{target}.tar.gz
-dist/ctxhelm-v2.4.7-{target}.manifest.json
-dist/ctxhelm-v2.4.7-{target}.audit.json
-dist/ctxhelm-v2.4.7-{target}.tar.gz.sha256
+dist/ctxhelm-v2.5.0-{target}.tar.gz
+dist/ctxhelm-v2.5.0-{target}.manifest.json
+dist/ctxhelm-v2.5.0-{target}.audit.json
+dist/ctxhelm-v2.5.0-{target}.tar.gz.sha256
 dist/sha256sums.txt
 ```
 
@@ -117,8 +135,8 @@ Maintainers can verify a built archive from a clean extraction directory:
 
 ```bash
 bash scripts/verify-release-archive.sh \
-  --archive dist/ctxhelm-v2.4.7-aarch64-apple-darwin.tar.gz \
-  --manifest dist/ctxhelm-v2.4.7-aarch64-apple-darwin.manifest.json \
+  --archive dist/ctxhelm-v2.5.0-aarch64-apple-darwin.tar.gz \
+  --manifest dist/ctxhelm-v2.5.0-aarch64-apple-darwin.manifest.json \
   --checksums dist/sha256sums.txt
 ```
 
@@ -147,9 +165,9 @@ installing globally:
 ```bash
 bash scripts/verify-public-archive-install.sh \
   --repo thromel/ctxhelm \
-  --tag v2.4.7 \
+  --tag v2.5.0 \
   --target-label aarch64-apple-darwin \
-  --expected-version "ctxhelm 2.4.7"
+  --expected-version "ctxhelm 2.5.0"
 ```
 
 The public install verifier downloads the release archive, manifest, audit
@@ -164,9 +182,9 @@ archive binary:
 ```bash
 bash scripts/smoke-public-real-clients.sh \
   --repo thromel/ctxhelm \
-  --tag v2.4.7 \
+  --tag v2.5.0 \
   --target-label aarch64-apple-darwin \
-  --expected-version "ctxhelm 2.4.7" \
+  --expected-version "ctxhelm 2.5.0" \
   --output .ctxhelm/e2e/phase130-public-real-client-smoke.json
 ```
 
@@ -184,8 +202,8 @@ Maintainers can verify the published Homebrew tap path on Apple Silicon macOS:
 bash scripts/verify-homebrew-tap.sh \
   --tap thromel/tap \
   --formula ctxhelm \
-  --expected-version "ctxhelm 2.4.7" \
-  --expected-url https://github.com/thromel/ctxhelm/releases/download/v2.4.7/ctxhelm-v2.4.7-aarch64-apple-darwin.tar.gz \
+  --expected-version "ctxhelm 2.5.0" \
+  --expected-url https://github.com/thromel/ctxhelm/releases/download/v2.5.0/ctxhelm-v2.5.0-aarch64-apple-darwin.tar.gz \
   --expected-sha256 <sha256-from-release-asset>
 ```
 
@@ -221,7 +239,7 @@ The Actions cache is intentionally limited to Cargo registry/git metadata and
 does not restore `target/`; prior target-output caches grew large enough to
 exhaust hosted-runner disk before validation could start.
 
-This is the pre-publication blocker for v2.4.7. When `CTXHELM_BIN` is not set, the gate runs `scripts/release-package.sh`, audits the archive, extracts the generated artifact, and uses the extracted `ctxhelm` binary for installed-binary proof.
+This is the pre-publication blocker for v2.5.0. When `CTXHELM_BIN` is not set, the gate runs `scripts/release-package.sh`, audits the archive, extracts the generated artifact, and uses the extracted `ctxhelm` binary for installed-binary proof.
 
 To prove a selected installed or previously extracted binary, pass an absolute path:
 
@@ -319,11 +337,12 @@ diagnostics.
 
 Agent-run outcome proof is optional because it validates a saved real-client
 report instead of running Codex, Claude, Cursor, or OpenCode during the release
-gate. To enforce the current Codex breadth-suite claim, pass a persisted
-source-free suite report:
+gate. No saved report currently passes it: Phase 322 and earlier used the
+withdrawn v1 runner. To enforce a Codex breadth-suite claim, pass a report from
+the current runner:
 
 ```bash
-CTXHELM_AGENT_RUN_PROOF_REPORT="$(pwd)/.ctxhelm/e2e/phase322-agent-run-codex-target-first-breadth-suite.json" \
+CTXHELM_AGENT_RUN_PROOF_REPORT="/path/to/new-suite-report.json" \
   CTXHELM_REQUIRE_AGENT_RUN_PROOF=1 \
   bash scripts/release-gate.sh
 ```
@@ -362,10 +381,9 @@ including read counts, target-read coverage, read precision, irrelevant-read
 rate, read-role counts, missed-target role counts, required-call counts, and
 failure/rate-limit counters. That prevents stale `aggregate.laneSummaries`
 metrics from supporting release claims after nested task records change.
-Finally, it derives aggregate retry-cost metrics from per-task retry costs and
-read-efficiency metrics from lane summaries, so stale `aggregate.retryCost` or
-`aggregate.readEfficiency` values cannot support claims about retry overhead,
-recovered target reads, or read precision.
+Finally, it derives read-efficiency metrics from lane summaries, so stale
+`aggregate.readEfficiency` values cannot support claims about recovered target
+reads or read precision. It rejects any report that contains a retried lane.
 It also derives top-level comparison aggregates such as
 `targetReadCoverageDeltaAverage`, `targetCoverageDeltaAverage`,
 `readFileDeltaSum`, `irrelevantReadDeltaSum`, `commandExecutionDeltaSum`, and
@@ -422,12 +440,14 @@ four-task R&D suite. The default thresholds require a suite report with
 `ctxhelm_improved`, the selected ctxhelm version, Codex `codex-cli 0.137.0`, at
 least four tasks, four comparison-eligible tasks, sixteen comparable ctxhelm
 lanes, `1.0` minimum average target-read coverage in each ctxhelm lane,
-retry-cost fields, no runner-fingerprint gap, no more than two extra reads
-across best lanes, and no client failures, rate limits, forbidden commands,
+no retried lanes, no runner-fingerprint gap, no more than two extra reads
+in the headline `ctxhelm-plan` lane, and no client failures, rate limits, forbidden commands,
 evidence misses, evidence-only targets, or under-read targets.
-The Codex runner also retries ctxhelm lanes when a target is discovered but not
-read, and the retry-cost summary records discovered-only target counts before
-and after retry so path discovery is not mistaken for file consumption.
+The Codex runner runs every lane once with the same rules, so the `1.0` floor
+applies to first attempts. Do not lower it, or add a retry, to make a report pass.
+The four-task suite is also not independent evidence of ctxhelm: it was written
+alongside planner file lists, since removed, that held 9 of its 13 expected files.
+Measure lift on other repositories.
 Proof-check summaries derive `efficiencyStatus` from read-efficiency counters
 so reliability wins with extra reads stay separate from efficiency wins.
 Maintainers can adjust the thresholds with
@@ -1071,7 +1091,8 @@ evidence artifact is
 `.planning/e2e/2026-05-31-phase105-history-unavailable-report.md`; the CLI proof
 fixture is `.ctxhelm/e2e/phase105-history-unavailable-proof.json`.
 
-Latest local real-client outcome proof: Codex CLI `0.137.0` passed the
+Withdrawn outcome proof, kept for the record: lanes had different prompts, so the
+coverage and read deltas below are not evidence of lift. Codex CLI `0.137.0` passed the
 source-free five-lane agent-run matrix with server-side `prepare_task` and
 `get_pack` evidence against an explicit repo path, no forbidden commands, no
 client failures, no ctxhelm evidence misses, and outcome claim
@@ -1118,18 +1139,18 @@ Code `2.1.159` Phase 204 run observed no forbidden calls but recorded
 
 ## Artifact Audit
 
-`scripts/release-package.sh` runs `scripts/audit-release-artifact.sh` immediately after archive creation and before checksum success output. It writes a machine-readable `ctxhelm-v2.4.7-{target}.audit.json` report next to the archive.
+`scripts/release-package.sh` runs `scripts/audit-release-artifact.sh` immediately after archive creation and before checksum success output. It writes a machine-readable `ctxhelm-v2.5.0-{target}.audit.json` report next to the archive.
 
 The audit lists archive members and extracts the artifact to a temporary directory. It fails on local state, traces, request logs, cache or target debris, git internals, secret-looking filenames, absolute local paths, and text payloads with machine-specific or secret-looking values. It does not upload artifacts or call cloud scanning services.
 
 You can audit an existing archive directly:
 
 ```bash
-bash scripts/audit-release-artifact.sh dist/ctxhelm-v2.4.7-aarch64-apple-darwin.tar.gz
+bash scripts/audit-release-artifact.sh dist/ctxhelm-v2.5.0-aarch64-apple-darwin.tar.gz
 ```
 
 ## Out of Scope for v1.1
 
-The v2.4.7 release includes a public Apple Silicon Homebrew tap. It does not require crates.io publishing, self-update support, signed installers, cloud telemetry, cloud indexing, cloud embeddings, hosted release services, or global agent config mutation.
+The v2.5.0 release includes a public Apple Silicon Homebrew tap. It does not require crates.io publishing, self-update support, signed installers, cloud telemetry, cloud indexing, cloud embeddings, hosted release services, or global agent config mutation.
 
 ctxhelm remains local-first and read-only. Release scripts build and audit ctxhelm artifacts only; they do not mutate user repositories, global Codex or Claude configuration, MCP client config, or package-manager registries.

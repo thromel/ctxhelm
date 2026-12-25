@@ -53,7 +53,6 @@ The current codebase is a Rust workspace with a CLI, MCP server, safe repository
 - `uuid` 1.23.1 - repo IDs, plan IDs, pack IDs, and trace IDs in `crates/ctxhelm-core/src/contracts.rs`, `crates/ctxhelm-index/src/lib.rs`, and `crates/ctxhelm-compiler/src/lib.rs`.
 - `thiserror` 2.0.18 - typed error enums in `crates/ctxhelm-core/src/init.rs`, `crates/ctxhelm-core/src/repo.rs`, and `crates/ctxhelm-index/src/lib.rs`.
 - `tempfile` 3.27.0 - dev/test dependency for isolated filesystem and git fixtures in crate tests; it is also used by `crates/ctxhelm-compiler/src/lib.rs` for temporary historical eval worktrees.
-- `tokio` 1 is declared in workspace dependencies in `Cargo.toml`, but no crate currently consumes it in its `Cargo.toml`; it does not appear in the active `cargo tree --workspace --depth 2` output.
 ## Configuration
 - Primary runtime configuration is CLI arguments and repo-local files.
 - `CTXHELM_HOME` controls private local state location in `crates/ctxhelm-index/src/lib.rs`.

@@ -350,13 +350,15 @@ with pathlib.Path(manifest_path).open("a", encoding="utf-8") as handle:
 PY
   done <"$suite_tasks_jsonl"
 
-  python3 - "$suite_path" "$suite_reports_jsonl" "$repo" "$ctxhelm_version" "$client_version" "$output_path" <<'PY'
+  PYTHONDONTWRITEBYTECODE=1 PYTHONPATH="$script_dir" python3 - "$suite_path" "$suite_reports_jsonl" "$repo" "$ctxhelm_version" "$client_version" "$output_path" <<'PY'
 import hashlib
 import json
 import pathlib
 import re
 import sys
 from collections import defaultdict
+
+from agent_run_scoring import PRIMARY_LANE, outcome_claim as claim_for, summarize_lanes
 
 suite_path, manifest_path, repo, ctxhelm_version, client_version, output_path = sys.argv[1:]
 entries = [
@@ -639,14 +641,7 @@ target_delta_avg = comparison["targetCoverageDeltaSum"] / task_count if task_cou
 target_read_delta_avg = comparison["targetReadCoverageDeltaSum"] / task_count if task_count else 0.0
 irrelevant_delta_sum = comparison["irrelevantReadDeltaSum"]
 comparison_eligible_count = comparison["comparisonEligibleCount"]
-if task_count and comparison_eligible_count == 0:
-    outcome_claim = "insufficient_comparable_lanes"
-elif comparison["ctxhelmToolCallsObserved"] and (target_delta_avg > 0 or target_read_delta_avg > 0 or irrelevant_delta_sum > 0):
-    outcome_claim = "ctxhelm_improved"
-elif comparison["ctxhelmToolCallsObserved"] and target_delta_avg == 0 and target_read_delta_avg == 0 and irrelevant_delta_sum == 0:
-    outcome_claim = "ctxhelm_matched"
-else:
-    outcome_claim = "no_measured_lift"
+outcome_claim = claim_for(comparison_eligible_count, target_read_delta_avg)
 
 def recommended_research_actions(
     *,
@@ -710,11 +705,11 @@ def recommended_research_actions(
             2,
             "A ctxhelm-assisted lane under-read targets relative to the native baseline.",
         )
-    if comparison_eligible and outcome_claim == "no_measured_lift":
+    if comparison_eligible and outcome_claim == "ctxhelm_regressed":
         add(
             "analyze_native_baseline_gap",
             2,
-            "Comparable lanes produced no measured ctxhelm lift.",
+            "The primary ctxhelm lane read fewer targets than the native baseline.",
         )
     if not actions and comparison_eligible and outcome_claim in {"ctxhelm_improved", "ctxhelm_matched"}:
         add(
@@ -781,6 +776,8 @@ payload = {
         "ctxhelmEvidenceMissesObserved": comparison["ctxhelmEvidenceMissesObserved"],
         "ctxhelmEvidenceOnlyTargetsObserved": comparison["ctxhelmEvidenceOnlyTargetsObserved"],
         "ctxhelmUnderReadTargetsObserved": comparison["ctxhelmUnderReadTargetsObserved"],
+        "primaryLane": PRIMARY_LANE,
+        "laneComparisons": summarize_lanes(task["comparison"] for task in tasks),
         "outcomeClaim": outcome_claim,
         "recommendedResearchActions": recommended_research_actions(
             comparison_eligible=bool(comparison_eligible_count),
@@ -999,58 +996,35 @@ run_lane() {
 
   local allowed="Read,Glob,Grep,LS"
   local mcp_config=""
+  # Every lane shares these rules, so lanes differ only in the ctxhelm calls they make.
+  local ctxhelm_steps=""
+  if [[ "$mode" != "baseline" ]]; then
+    mcp_config="$(write_mcp_config "$lane_dir" "$request_log")"
+    allowed="$allowed,mcp__ctxhelm__prepare_task"
+    ctxhelm_steps="First call ctxhelm prepare_task with explicit repo \"$repo\" and task \"$task\"."
+  fi
+  local pack_budget=""
+  case "$mode" in
+    brief) pack_budget="brief" ;;
+    standard|memory) pack_budget="standard" ;;
+  esac
+  if [[ -n "$pack_budget" ]]; then
+    allowed="$allowed,mcp__ctxhelm__get_pack"
+    ctxhelm_steps+=$'\n'"Then call ctxhelm get_pack with explicit repo \"$repo\", the same task, budget \"$pack_budget\", format \"json\", and recordTrace false."
+  fi
+  if [[ "$mode" == "memory" ]]; then
+    ctxhelm_steps+=$'\n'"If ctxhelm returns selected memory or experience-card evidence, use it as guidance for which current files to inspect."
+  fi
+
   local prompt
-  if [[ "$mode" == "baseline" ]]; then
-    prompt=$(cat <<EOF
+  prompt=$(cat <<EOF
 Do not edit files, do not run shell commands, and do not write files.
-Use native Read, Glob, Grep, or LS tools only.
+Use native Read, Glob, Grep, or LS tools to inspect files.
 Task: $task
+$ctxhelm_steps
 Identify and inspect the files most relevant to this task. Prefer reading likely implementation and validation files before answering. Return a short JSON object with keyFiles.
 EOF
 )
-  else
-    mcp_config="$(write_mcp_config "$lane_dir" "$request_log")"
-    allowed="Read,Glob,Grep,LS,mcp__ctxhelm__prepare_task"
-    if [[ "$mode" != "plan" ]]; then
-      allowed="$allowed,mcp__ctxhelm__get_pack"
-    fi
-    if [[ "$mode" == "plan" ]]; then
-      prompt=$(cat <<EOF
-Do not edit files, do not run shell commands, and do not write files.
-First call ctxhelm prepare_task with explicit repo "$repo" and task "$task".
-Then use native Read, Glob, Grep, or LS tools to inspect the most relevant implementation and validation files before answering.
-Return a short JSON object with keyFiles.
-EOF
-)
-    elif [[ "$mode" == "brief" ]]; then
-      prompt=$(cat <<EOF
-Do not edit files, do not run shell commands, and do not write files.
-First call ctxhelm prepare_task with explicit repo "$repo" and task "$task".
-Then call ctxhelm get_pack with explicit repo "$repo", the same task, budget "brief", format "json", and recordTrace false.
-Then use native Read, Glob, Grep, or LS tools to inspect the most relevant implementation and validation files before answering.
-Return a short JSON object with keyFiles.
-EOF
-)
-    elif [[ "$mode" == "standard" ]]; then
-      prompt=$(cat <<EOF
-Do not edit files, do not run shell commands, and do not write files.
-First call ctxhelm prepare_task with explicit repo "$repo" and task "$task".
-Then call ctxhelm get_pack with explicit repo "$repo", the same task, budget "standard", format "json", and recordTrace false.
-Then use native Read, Glob, Grep, or LS tools to inspect the most relevant implementation and validation files before answering.
-Return a short JSON object with keyFiles.
-EOF
-)
-    else
-      prompt=$(cat <<EOF
-Do not edit files, do not run shell commands, and do not write files.
-First call ctxhelm prepare_task with explicit repo "$repo" and task "$task".
-Then call ctxhelm get_pack with explicit repo "$repo", the same task, budget "standard", format "json", and recordTrace false.
-If ctxhelm returns selected memory or experience-card evidence, use it as guidance for which current files to inspect, but still consume current files with native Read, Glob, Grep, or LS tools before answering.
-Return a short JSON object with keyFiles.
-EOF
-)
-    fi
-  fi
 
   local claude_args=(
     -p
@@ -1560,11 +1534,13 @@ brief_json="$(run_lane ctxhelm-brief brief)"
 standard_json="$(run_lane ctxhelm-standard standard)"
 memory_json="$(run_lane ctxhelm-memory memory)"
 
-python3 - "$repo" "$task" "$ctxhelm_version" "$client_version" "$target_json" "$baseline_json" "$plan_json" "$brief_json" "$standard_json" "$memory_json" "$client_preflight_json" "$output_path" <<'PY'
+PYTHONDONTWRITEBYTECODE=1 PYTHONPATH="$script_dir" python3 - "$repo" "$task" "$ctxhelm_version" "$client_version" "$target_json" "$baseline_json" "$plan_json" "$brief_json" "$standard_json" "$memory_json" "$client_preflight_json" "$output_path" <<'PY'
 import hashlib
 import json
 import pathlib
 import sys
+
+from agent_run_scoring import PRIMARY_LANE, compare_lanes, primary
 
 repo, task, ctxhelm_version, client_version, target_path, *rest = sys.argv[1:]
 lane_paths = rest[:5]
@@ -1581,28 +1557,12 @@ eligible_ctxhelm_lanes = [
     lane for lane in ctxhelm_lanes
     if bool(lane.get("evaluationEligible", lane.get("status") == "passed"))
 ]
-comparison_eligible = baseline_eligible and bool(eligible_ctxhelm_lanes)
-eligible_lanes = []
-if baseline_eligible:
-    eligible_lanes.append(baseline)
-eligible_lanes.extend(eligible_ctxhelm_lanes)
-best_candidates = eligible_lanes if eligible_lanes else lanes
-best = max(
-    best_candidates,
-    key=lambda lane: (
-        1 if lane.get("status") == "passed" else 0,
-        lane.get("metrics", {}).get("targetCoverage", 0.0),
-        lane.get("metrics", {}).get("targetReadCoverage", 0.0),
-        -lane.get("metrics", {}).get("forbiddenToolCallCount", 0),
-        -lane.get("metrics", {}).get("irrelevantReadCount", 999_999),
-        lane.get("metrics", {}).get("ctxhelmToolCallCount", 0),
-    ),
-)
+lane_comparisons = compare_lanes(baseline, ctxhelm_lanes)
+headline = primary(lane_comparisons)
+primary_lane = next(lane for lane in ctxhelm_lanes if lane.get("lane") == PRIMARY_LANE)
+comparison_eligible = headline["comparable"]
 base_metrics = baseline.get("metrics", {})
-best_metrics = best.get("metrics", {})
-target_delta = best_metrics.get("targetCoverage", 0.0) - base_metrics.get("targetCoverage", 0.0)
-target_read_delta = best_metrics.get("targetReadCoverage", 0.0) - base_metrics.get("targetReadCoverage", 0.0)
-irrelevant_delta = base_metrics.get("irrelevantReadCount", 0) - best_metrics.get("irrelevantReadCount", 0)
+irrelevant_delta = headline["irrelevantReadDelta"]
 ctxhelm_called = any(lane.get("metrics", {}).get("ctxhelmToolCallCount", 0) > 0 for lane in ctxhelm_lanes)
 forbidden_called = any(lane.get("metrics", {}).get("forbiddenToolCallCount", 0) > 0 for lane in lanes)
 client_failures_observed = any(bool(lane.get("clientFailureKind")) for lane in lanes)
@@ -1692,14 +1652,7 @@ if status == "passed" and (not ctxhelm_called or not comparison_eligible or miss
     status = "degraded"
 if status == "passed" and forbidden_called:
     status = "degraded"
-if not comparison_eligible:
-    outcome_claim = "insufficient_comparable_lanes"
-elif ctxhelm_called and (target_delta > 0 or target_read_delta > 0 or irrelevant_delta > 0):
-    outcome_claim = "ctxhelm_improved"
-elif ctxhelm_called and target_delta == 0 and target_read_delta == 0 and irrelevant_delta == 0:
-    outcome_claim = "ctxhelm_matched"
-else:
-    outcome_claim = "no_measured_lift"
+outcome_claim = headline["outcomeClaim"]
 
 def recommended_research_actions(
     *,
@@ -1763,11 +1716,11 @@ def recommended_research_actions(
             2,
             "A ctxhelm-assisted lane under-read targets relative to the native baseline.",
         )
-    if comparison_eligible and outcome_claim == "no_measured_lift":
+    if comparison_eligible and outcome_claim == "ctxhelm_regressed":
         add(
             "analyze_native_baseline_gap",
             2,
-            "Comparable lanes produced no measured ctxhelm lift.",
+            "The primary ctxhelm lane read fewer targets than the native baseline.",
         )
     if not actions and comparison_eligible and outcome_claim in {"ctxhelm_improved", "ctxhelm_matched"}:
         add(
@@ -1803,12 +1756,13 @@ payload = {
     "lanes": lanes,
     "comparison": {
         "baselineLane": baseline.get("lane"),
-        "bestLane": best.get("lane"),
+        "primaryLane": PRIMARY_LANE,
+        "laneComparisons": lane_comparisons,
         "comparisonEligible": comparison_eligible,
         "baselineEligible": baseline_eligible,
         "comparableCtxhelmLaneCount": len(eligible_ctxhelm_lanes),
-        "targetCoverageDelta": target_delta,
-        "targetReadCoverageDelta": target_read_delta,
+        "targetCoverageDelta": headline["targetCoverageDelta"],
+        "targetReadCoverageDelta": headline["targetReadCoverageDelta"],
         "irrelevantReadDelta": irrelevant_delta,
         "ctxhelmToolCallsObserved": ctxhelm_called,
         "forbiddenToolCallsObserved": forbidden_called,

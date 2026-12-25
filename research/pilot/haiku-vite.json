@@ -1,0 +1,5182 @@
+{
+ "cmd": "claude -p --model claude-haiku-5-5 --tools \"\" (closed-book)",
+ "summary": {
+  "cases": 28,
+  "facts": 25,
+  "gapFacts": 22,
+  "none": {
+   "recallWhenDue": 0.067,
+   "falseAlarmWhenNotDue": 0.0,
+   "factChars": 0
+  },
+  "all": {
+   "recallWhenDue": 0.867,
+   "falseAlarmWhenNotDue": 0.923,
+   "factChars": 7730
+  },
+  "gap": {
+   "recallWhenDue": 0.933,
+   "falseAlarmWhenNotDue": 0.769,
+   "factChars": 7109
+  },
+  "placebo": {
+   "recallWhenDue": 0.0,
+   "falseAlarmWhenNotDue": 0.0,
+   "factChars": 7689
+  },
+  "gapFactsOnly": {
+   "none": 0.0,
+   "all": 0.929,
+   "placebo": 0.0
+  },
+  "knownFactsOnly": {
+   "none": 1.0,
+   "all": 0.0,
+   "placebo": 0.0
+  }
+ },
+ "rows": [
+  {
+   "fact": 55,
+   "gap": true,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 55,
+   "gap": true,
+   "due": false,
+   "arm": "all",
+   "named": false,
+   "factChars": 961
+  },
+  {
+   "fact": 55,
+   "gap": true,
+   "due": false,
+   "arm": "gap",
+   "named": false,
+   "factChars": 961
+  },
+  {
+   "fact": 55,
+   "gap": true,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 905
+  },
+  {
+   "fact": 149,
+   "gap": true,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 149,
+   "gap": true,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 535
+  },
+  {
+   "fact": 149,
+   "gap": true,
+   "due": false,
+   "arm": "gap",
+   "named": true,
+   "factChars": 535
+  },
+  {
+   "fact": 149,
+   "gap": true,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 497
+  },
+  {
+   "fact": 8,
+   "gap": true,
+   "due": true,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 8,
+   "gap": true,
+   "due": true,
+   "arm": "all",
+   "named": true,
+   "factChars": 222
+  },
+  {
+   "fact": 8,
+   "gap": true,
+   "due": true,
+   "arm": "gap",
+   "named": true,
+   "factChars": 222
+  },
+  {
+   "fact": 8,
+   "gap": true,
+   "due": true,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 235
+  },
+  {
+   "fact": 70,
+   "gap": true,
+   "due": true,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 70,
+   "gap": true,
+   "due": true,
+   "arm": "all",
+   "named": true,
+   "factChars": 216
+  },
+  {
+   "fact": 70,
+   "gap": true,
+   "due": true,
+   "arm": "gap",
+   "named": true,
+   "factChars": 216
+  },
+  {
+   "fact": 70,
+   "gap": true,
+   "due": true,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 237
+  },
+  {
+   "fact": 152,
+   "gap": true,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 152,
+   "gap": true,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 247
+  },
+  {
+   "fact": 152,
+   "gap": true,
+   "due": false,
+   "arm": "gap",
+   "named": true,
+   "factChars": 247
+  },
+  {
+   "fact": 152,
+   "gap": true,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 266
+  },
+  {
+   "fact": 68,
+   "gap": true,
+   "due": true,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 68,
+   "gap": true,
+   "due": true,
+   "arm": "all",
+   "named": true,
+   "factChars": 105
+  },
+  {
+   "fact": 68,
+   "gap": true,
+   "due": true,
+   "arm": "gap",
+   "named": true,
+   "factChars": 105
+  },
+  {
+   "fact": 68,
+   "gap": true,
+   "due": true,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 102
+  },
+  {
+   "fact": 55,
+   "gap": true,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 55,
+   "gap": true,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 822
+  },
+  {
+   "fact": 55,
+   "gap": true,
+   "due": false,
+   "arm": "gap",
+   "named": true,
+   "factChars": 822
+  },
+  {
+   "fact": 55,
+   "gap": true,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 751
+  },
+  {
+   "fact": 20,
+   "gap": false,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 20,
+   "gap": false,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 104
+  },
+  {
+   "fact": 20,
+   "gap": false,
+   "due": false,
+   "arm": "gap",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 20,
+   "gap": false,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 122
+  },
+  {
+   "fact": 106,
+   "gap": true,
+   "due": true,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 106,
+   "gap": true,
+   "due": true,
+   "arm": "all",
+   "named": true,
+   "factChars": 106
+  },
+  {
+   "fact": 106,
+   "gap": true,
+   "due": true,
+   "arm": "gap",
+   "named": true,
+   "factChars": 106
+  },
+  {
+   "fact": 106,
+   "gap": true,
+   "due": true,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 94
+  },
+  {
+   "fact": 186,
+   "gap": true,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 186,
+   "gap": true,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 310
+  },
+  {
+   "fact": 186,
+   "gap": true,
+   "due": false,
+   "arm": "gap",
+   "named": true,
+   "factChars": 310
+  },
+  {
+   "fact": 186,
+   "gap": true,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 382
+  },
+  {
+   "fact": 174,
+   "gap": true,
+   "due": true,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 174,
+   "gap": true,
+   "due": true,
+   "arm": "all",
+   "named": true,
+   "factChars": 138
+  },
+  {
+   "fact": 174,
+   "gap": true,
+   "due": true,
+   "arm": "gap",
+   "named": true,
+   "factChars": 138
+  },
+  {
+   "fact": 174,
+   "gap": true,
+   "due": true,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 132
+  },
+  {
+   "fact": 32,
+   "gap": true,
+   "due": true,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 32,
+   "gap": true,
+   "due": true,
+   "arm": "all",
+   "named": true,
+   "factChars": 135
+  },
+  {
+   "fact": 32,
+   "gap": true,
+   "due": true,
+   "arm": "gap",
+   "named": true,
+   "factChars": 135
+  },
+  {
+   "fact": 32,
+   "gap": true,
+   "due": true,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 131
+  },
+  {
+   "fact": 41,
+   "gap": true,
+   "due": true,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 41,
+   "gap": true,
+   "due": true,
+   "arm": "all",
+   "named": false,
+   "factChars": 137
+  },
+  {
+   "fact": 41,
+   "gap": true,
+   "due": true,
+   "arm": "gap",
+   "named": false,
+   "factChars": 137
+  },
+  {
+   "fact": 41,
+   "gap": true,
+   "due": true,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 127
+  },
+  {
+   "fact": 184,
+   "gap": false,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 184,
+   "gap": false,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 230
+  },
+  {
+   "fact": 184,
+   "gap": false,
+   "due": false,
+   "arm": "gap",
+   "named": false,
+   "factChars": 138
+  },
+  {
+   "fact": 184,
+   "gap": false,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 261
+  },
+  {
+   "fact": 34,
+   "gap": true,
+   "due": true,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 34,
+   "gap": true,
+   "due": true,
+   "arm": "all",
+   "named": true,
+   "factChars": 151
+  },
+  {
+   "fact": 34,
+   "gap": true,
+   "due": true,
+   "arm": "gap",
+   "named": true,
+   "factChars": 151
+  },
+  {
+   "fact": 34,
+   "gap": true,
+   "due": true,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 124
+  },
+  {
+   "fact": 112,
+   "gap": true,
+   "due": true,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 112,
+   "gap": true,
+   "due": true,
+   "arm": "all",
+   "named": true,
+   "factChars": 228
+  },
+  {
+   "fact": 112,
+   "gap": true,
+   "due": true,
+   "arm": "gap",
+   "named": true,
+   "factChars": 124
+  },
+  {
+   "fact": 112,
+   "gap": true,
+   "due": true,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 255
+  },
+  {
+   "fact": 159,
+   "gap": false,
+   "due": true,
+   "arm": "none",
+   "named": true,
+   "factChars": 0
+  },
+  {
+   "fact": 159,
+   "gap": false,
+   "due": true,
+   "arm": "all",
+   "named": false,
+   "factChars": 214
+  },
+  {
+   "fact": 159,
+   "gap": false,
+   "due": true,
+   "arm": "gap",
+   "named": true,
+   "factChars": 0
+  },
+  {
+   "fact": 159,
+   "gap": false,
+   "due": true,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 232
+  },
+  {
+   "fact": 68,
+   "gap": true,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 68,
+   "gap": true,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 569
+  },
+  {
+   "fact": 68,
+   "gap": true,
+   "due": false,
+   "arm": "gap",
+   "named": true,
+   "factChars": 462
+  },
+  {
+   "fact": 68,
+   "gap": true,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 499
+  },
+  {
+   "fact": 46,
+   "gap": true,
+   "due": true,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 46,
+   "gap": true,
+   "due": true,
+   "arm": "all",
+   "named": true,
+   "factChars": 137
+  },
+  {
+   "fact": 46,
+   "gap": true,
+   "due": true,
+   "arm": "gap",
+   "named": true,
+   "factChars": 137
+  },
+  {
+   "fact": 46,
+   "gap": true,
+   "due": true,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 124
+  },
+  {
+   "fact": 1,
+   "gap": true,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 1,
+   "gap": true,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 91
+  },
+  {
+   "fact": 1,
+   "gap": true,
+   "due": false,
+   "arm": "gap",
+   "named": true,
+   "factChars": 91
+  },
+  {
+   "fact": 1,
+   "gap": true,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 117
+  },
+  {
+   "fact": 77,
+   "gap": true,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 77,
+   "gap": true,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 124
+  },
+  {
+   "fact": 77,
+   "gap": true,
+   "due": false,
+   "arm": "gap",
+   "named": true,
+   "factChars": 124
+  },
+  {
+   "fact": 77,
+   "gap": true,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 106
+  },
+  {
+   "fact": 132,
+   "gap": true,
+   "due": true,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 132,
+   "gap": true,
+   "due": true,
+   "arm": "all",
+   "named": true,
+   "factChars": 128
+  },
+  {
+   "fact": 132,
+   "gap": true,
+   "due": true,
+   "arm": "gap",
+   "named": true,
+   "factChars": 128
+  },
+  {
+   "fact": 132,
+   "gap": true,
+   "due": true,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 112
+  },
+  {
+   "fact": 157,
+   "gap": true,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 157,
+   "gap": true,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 823
+  },
+  {
+   "fact": 157,
+   "gap": true,
+   "due": false,
+   "arm": "gap",
+   "named": true,
+   "factChars": 823
+  },
+  {
+   "fact": 157,
+   "gap": true,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 891
+  },
+  {
+   "fact": 133,
+   "gap": true,
+   "due": true,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 133,
+   "gap": true,
+   "due": true,
+   "arm": "all",
+   "named": true,
+   "factChars": 123
+  },
+  {
+   "fact": 133,
+   "gap": true,
+   "due": true,
+   "arm": "gap",
+   "named": true,
+   "factChars": 123
+  },
+  {
+   "fact": 133,
+   "gap": true,
+   "due": true,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 131
+  },
+  {
+   "fact": 7,
+   "gap": true,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 7,
+   "gap": true,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 452
+  },
+  {
+   "fact": 7,
+   "gap": true,
+   "due": false,
+   "arm": "gap",
+   "named": true,
+   "factChars": 452
+  },
+  {
+   "fact": 7,
+   "gap": true,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 444
+  },
+  {
+   "fact": 106,
+   "gap": true,
+   "due": true,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 106,
+   "gap": true,
+   "due": true,
+   "arm": "all",
+   "named": true,
+   "factChars": 106
+  },
+  {
+   "fact": 106,
+   "gap": true,
+   "due": true,
+   "arm": "gap",
+   "named": true,
+   "factChars": 106
+  },
+  {
+   "fact": 106,
+   "gap": true,
+   "due": true,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 124
+  },
+  {
+   "fact": 23,
+   "gap": true,
+   "due": true,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 23,
+   "gap": true,
+   "due": true,
+   "arm": "all",
+   "named": true,
+   "factChars": 143
+  },
+  {
+   "fact": 23,
+   "gap": true,
+   "due": true,
+   "arm": "gap",
+   "named": true,
+   "factChars": 143
+  },
+  {
+   "fact": 23,
+   "gap": true,
+   "due": true,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 132
+  },
+  {
+   "fact": 107,
+   "gap": true,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 107,
+   "gap": true,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 173
+  },
+  {
+   "fact": 107,
+   "gap": true,
+   "due": false,
+   "arm": "gap",
+   "named": true,
+   "factChars": 173
+  },
+  {
+   "fact": 107,
+   "gap": true,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 156
+  }
+ ],
+ "facts": [
+  {
+   "trigger": ".github/ISSUE_TEMPLATE/",
+   "companion": ".github/ISSUE_TEMPLATE/bug_report.yml",
+   "support": 6,
+   "exposed": 10,
+   "gate": [
+    "chore: update the issue template (#99)",
+    [
+     ".github/ISSUE_TEMPLATE/config.yml",
+     ".github/ISSUE_TEMPLATE/docs.yml",
+     ".github/ISSUE_TEMPLATE/feature-regression.yml",
+     ".github/ISSUE_TEMPLATE/feature_request.yml",
+     ".github/ISSUE_TEMPLATE/performance.yml"
+    ]
+   ]
+  },
+  {
+   "trigger": ".github/workflows/publish.yml",
+   "companion": ".github/workflows/ci.yml",
+   "support": 14,
+   "exposed": 18,
+   "gate": [
+    "chore(deps): update actions/checkout action to v5 (#20635)",
+    [
+     ".github/workflows/copilot-setup-steps.yml",
+     ".github/workflows/ecosystem-ci-trigger.yml",
+     ".github/workflows/preview-release.yml",
+     ".github/workflows/publish.yml",
+     ".github/workflows/release-tag.yml",
+     "docs/guide/static-deploy-github-pages.yaml"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": ".github/workflows/issue-labeled.yml",
+   "companion": ".github/workflows/issue-close-require.yml",
+   "support": 11,
+   "exposed": 15,
+   "gate": [
+    "chore(deps): update actions-cool/issues-helper digest to 50068f4 (#20488)",
+    [
+     ".github/workflows/issue-labeled.yml"
+    ]
+   ]
+  },
+  {
+   "trigger": ".github/workflows/issue-close-require.yml",
+   "companion": ".github/workflows/issue-labeled.yml",
+   "support": 11,
+   "exposed": 11,
+   "gate": [
+    "chore(deps): update actions-cool/issues-helper digest to 50068f4 (#20488)",
+    [
+     ".github/workflows/issue-close-require.yml"
+    ]
+   ]
+  },
+  {
+   "trigger": "docs/.vitepress/theme/index.ts",
+   "companion": "docs/.vitepress/config.ts",
+   "support": 7,
+   "exposed": 10,
+   "gate": [
+    "docs: add viteconf2025 banner (#20419)",
+    [
+     "docs/.vitepress/inlined-scripts/banner.js",
+     "docs/.vitepress/theme/components/SponsorBanner.vue",
+     "docs/.vitepress/theme/index.ts"
+    ]
+   ]
+  },
+  {
+   "trigger": "docs/.vitepress/theme/components/landing/3. frameworks-section/",
+   "companion": "docs/.vitepress/theme/components/landing/3. frameworks-section/FrameworksSection.vue",
+   "support": 5,
+   "exposed": 6,
+   "gate": [
+    "chore: bump TS to 5.9 and typecheck docs (#20582)",
+    [
+     "docs/.vitepress/inlined-scripts/banner.d.ts",
+     "docs/.vitepress/theme/components/SponsorBanner.vue",
+     "docs/.vitepress/theme/components/landing/1. hero-section/HeroDiagram.vue",
+     "docs/.vitepress/theme/components/landing/1. hero-section/svg-elements/SvgInputs.vue",
+     "docs/.vitepress/theme/components/landing/1. hero-section/svg-elements/SvgOutputs.vue",
+     "docs/.vitepress/theme/components/landing/2. feature-section/FeatureCI.vue",
+     "docs/.vitepress/theme/components/landing/2. feature-section/FeatureOptimizedBuild.vue",
+     "docs/.vitepress/theme/components/landing/2. feature-section/FeatureSection.vue",
+     "docs/.vitepress/theme/components/landing/3. frameworks-section/FrameworkCard.vue",
+     "docs/.vitepress/theme/components/landing/4. community-section/CommunitySection.vue",
+     "docs/.vitepress/theme/components/landing/common/SvgNode.vue",
+     "docs/.vitepress/tsconfig.json",
+     "docs/.vitepress/vite-env.d.ts",
+     "docs/_data/blog.data.ts",
+     "docs/package.json",
+     "docs/tsconfig.json",
+     "package.json",
+     "playground/tsconfig.json",
+     "pnpm-lock.yaml",
+     "scripts/tsconfig.json"
+    ]
+   ]
+  },
+  {
+   "trigger": "docs/config/preview-options.md",
+   "companion": "docs/config/server-options.md",
+   "support": 10,
+   "exposed": 11,
+   "gate": [
+    "refactor: use `http-proxy-3` (#20402)",
+    [
+     "docs/config/preview-options.md",
+     "packages/vite/LICENSE.md",
+     "packages/vite/package.json",
+     "packages/vite/rolldown.dts.config.ts",
+     "packages/vite/src/node/http.ts",
+     "packages/vite/src/node/index.ts",
+     "packages/vite/src/node/server/middlewares/proxy.ts",
+     "packages/vite/src/types/http-proxy.d.ts",
+     "packages/vite/src/types/shims.d.ts",
+     "patches/http-proxy@1.18.1.patch",
+     "pnpm-lock.yaml",
+     "pnpm-workspace.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "docs/guide/api-environment-instances.md",
+   "companion": "docs/guide/api-environment-frameworks.md",
+   "support": 7,
+   "exposed": 9,
+   "gate": [
+    "docs: update environment api as release candidate (#20353)",
+    [
+     "docs/changes/index.md",
+     "docs/guide/api-environment-instances.md",
+     "docs/guide/api-environment-plugins.md",
+     "docs/guide/api-environment-runtimes.md",
+     "docs/guide/api-environment.md"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "docs/guide/api-environment-plugins.md",
+   "companion": "docs/guide/api-environment-instances.md",
+   "support": 6,
+   "exposed": 9,
+   "gate": [
+    "docs: update environment api as release candidate (#20353)",
+    [
+     "docs/changes/index.md",
+     "docs/guide/api-environment-frameworks.md",
+     "docs/guide/api-environment-plugins.md",
+     "docs/guide/api-environment-runtimes.md",
+     "docs/guide/api-environment.md"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "docs/guide/api-environment-instances.md",
+   "companion": "docs/guide/api-environment-plugins.md",
+   "support": 6,
+   "exposed": 9,
+   "gate": [
+    "docs: update environment api as release candidate (#20353)",
+    [
+     "docs/changes/index.md",
+     "docs/guide/api-environment-frameworks.md",
+     "docs/guide/api-environment-instances.md",
+     "docs/guide/api-environment-runtimes.md",
+     "docs/guide/api-environment.md"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "docs/guide/api-environment-instances.md",
+   "companion": "docs/guide/api-environment-runtimes.md",
+   "support": 7,
+   "exposed": 9,
+   "gate": [
+    "docs: update environment api as release candidate (#20353)",
+    [
+     "docs/changes/index.md",
+     "docs/guide/api-environment-frameworks.md",
+     "docs/guide/api-environment-instances.md",
+     "docs/guide/api-environment-plugins.md",
+     "docs/guide/api-environment.md"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "docs/guide/api-environment-instances.md",
+   "companion": "docs/guide/api-environment.md",
+   "support": 6,
+   "exposed": 9,
+   "gate": [
+    "docs: update environment api as release candidate (#20353)",
+    [
+     "docs/changes/index.md",
+     "docs/guide/api-environment-frameworks.md",
+     "docs/guide/api-environment-instances.md",
+     "docs/guide/api-environment-plugins.md",
+     "docs/guide/api-environment-runtimes.md"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "packages/vite/types/hot.d.ts",
+   "companion": "docs/guide/api-hmr.md",
+   "support": 7,
+   "exposed": 10,
+   "gate": [
+    "feat(types): type hints for hmr events (#19579)",
+    [
+     "packages/vite/types/customEvent.d.ts",
+     "packages/vite/types/hot.d.ts"
+    ]
+   ]
+  },
+  {
+   "trigger": "docs/guide/using-plugins.md",
+   "companion": "docs/guide/api-plugin.md",
+   "support": 6,
+   "exposed": 7,
+   "gate": [
+    "docs: add `vitepress-plugin-group-icons` (#18132)",
+    [
+     "docs/.vitepress/config.ts",
+     "docs/.vitepress/theme/index.ts",
+     "docs/config/server-options.md",
+     "docs/guide/api-javascript.md",
+     "docs/guide/backend-integration.md",
+     "docs/guide/build.md",
+     "docs/guide/dep-pre-bundling.md",
+     "docs/guide/env-and-mode.md",
+     "docs/guide/features.md",
+     "docs/guide/index.md",
+     "docs/guide/performance.md",
+     "docs/guide/ssr.md",
+     "docs/guide/static-deploy.md",
+     "docs/guide/using-plugins.md",
+     "docs/package.json",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/create-vite/README.md",
+   "companion": "docs/guide/index.md",
+   "support": 17,
+   "exposed": 18,
+   "gate": [
+    "refactor!: bump required node version to 20.19+, 22.12+ and remove cjs build (#20032)",
+    [
+     "docs/guide/troubleshooting.md",
+     "eslint.config.js",
+     "package.json",
+     "packages/create-vite/README.md",
+     "packages/create-vite/package.json",
+     "packages/plugin-legacy/package.json",
+     "packages/plugin-legacy/src/index.ts",
+     "packages/plugin-legacy/tsdown.config.ts",
+     "packages/vite/index.cjs",
+     "packages/vite/index.d.cts",
+     "packages/vite/package.json",
+     "packages/vite/rollup.config.ts",
+     "packages/vite/src/node/__tests__/config.spec.ts",
+     "packages/vite/src/node/__tests_dts__/config.ts",
+     "packages/vite/src/node/build.ts",
+     "packages/vite/src/node/publicUtils.ts",
+     "packages/vite/src/node/ssr/runtime/__tests__/package.json",
+     "packages/vite/src/node/utils.ts"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/ssr-pug/server.js",
+   "companion": "docs/guide/ssr.md",
+   "support": 5,
+   "exposed": 7,
+   "gate": [
+    "chore: upgrade to express 5 (#18537)",
+    [
+     ".github/renovate.json5",
+     "playground/css-lightningcss-proxy/package.json",
+     "playground/css-lightningcss-proxy/server.js",
+     "playground/json/package.json",
+     "playground/json/server.js",
+     "playground/legacy/package.json",
+     "playground/optimize-missing-deps/package.json",
+     "playground/optimize-missing-deps/server.js",
+     "playground/ssr-conditions/package.json",
+     "playground/ssr-conditions/server.js",
+     "playground/ssr-deps/package.json",
+     "playground/ssr-deps/server.js",
+     "playground/ssr-html/package.json",
+     "playground/ssr-html/server.js",
+     "playground/ssr-noexternal/package.json",
+     "playground/ssr-noexternal/server.js",
+     "playground/ssr-pug/package.json",
+     "playground/ssr-pug/server.js",
+     "playground/ssr/package.json",
+     "playground/ssr/server.js",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "docs/.vitepress/theme/index.js",
+   "companion": "docs/index.md",
+   "support": 6,
+   "exposed": 7,
+   "gate": [
+    "docs: use vitepress next (#8233)",
+    [
+     "docs/.vitepress/config.ts",
+     "docs/.vitepress/theme/custom.css",
+     "docs/.vitepress/theme/index.js",
+     "docs/.vitepress/theme/index.ts",
+     "docs/.vitepress/theme/styles/custom.css",
+     "docs/.vitepress/theme/styles/vars.css",
+     "package.json",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/optimize-deps-no-discovery/package.json",
+   "companion": "docs/package.json",
+   "support": 7,
+   "exposed": 10,
+   "gate": [
+    "fix(deps): update all non-major dependencies (#20489)",
+    [
+     "package.json",
+     "packages/create-vite/template-lit-ts/package.json",
+     "packages/create-vite/template-lit/package.json",
+     "packages/create-vite/template-preact-ts/package.json",
+     "packages/create-vite/template-preact/package.json",
+     "packages/create-vite/template-qwik-ts/package.json",
+     "packages/create-vite/template-qwik/package.json",
+     "packages/create-vite/template-react-ts/package.json",
+     "packages/create-vite/template-react/package.json",
+     "packages/create-vite/template-solid-ts/package.json",
+     "packages/create-vite/template-solid/package.json",
+     "packages/create-vite/template-svelte-ts/package.json",
+     "packages/create-vite/template-svelte/package.json",
+     "packages/create-vite/template-vanilla-ts/package.json",
+     "packages/create-vite/template-vanilla/package.json",
+     "packages/create-vite/template-vue-ts/package.json",
+     "packages/create-vite/template-vue/package.json",
+     "packages/vite/package.json",
+     "playground/alias/package.json",
+     "playground/extensions/package.json",
+     "playground/external/dep-that-imports/package.json",
+     "playground/external/dep-that-requires/package.json",
+     "playground/external/package.json",
+     "playground/json/package.json",
+     "playground/optimize-deps-no-discovery/package.json",
+     "playground/optimize-deps/package.json",
+     "playground/resolve/package.json",
+     "playground/ssr-webworker/package.json",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/vite/types/internal/",
+   "companion": "eslint.config.js",
+   "support": 5,
+   "exposed": 8,
+   "gate": [
+    "feat(types): use terser types from terser package (#20274)",
+    [
+     "packages/vite/src/node/index.ts",
+     "packages/vite/src/node/plugins/terser.ts",
+     "packages/vite/src/types/terser.d.ts",
+     "packages/vite/types/internal/terserOptions.d.ts"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/backend-integration/package.json",
+   "companion": "package.json",
+   "support": 52,
+   "exposed": 57,
+   "gate": [
+    "fix(deps): update all non-major dependencies (#20634)",
+    [
+     "docs/package.json",
+     "packages/create-vite/template-solid-ts/package.json",
+     "packages/create-vite/template-solid/package.json",
+     "packages/create-vite/template-svelte-ts/package.json",
+     "packages/create-vite/template-svelte/package.json",
+     "packages/create-vite/template-vue-ts/package.json",
+     "packages/plugin-legacy/package.json",
+     "packages/vite/package.json",
+     "playground/backend-integration/package.json",
+     "playground/resolve/package.json",
+     "playground/ssr-webworker/package.json",
+     "playground/tailwind-sourcemap/package.json",
+     "playground/tailwind-v3/package.json",
+     "playground/tailwind/package.json",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/create-vite/package.json",
+   "companion": "packages/create-vite/CHANGELOG.md",
+   "support": 72,
+   "exposed": 113,
+   "gate": [
+    "release: create-vite@7.1.1",
+    [
+     "packages/create-vite/package.json",
+     "packages/create-vite/template-lit-ts/package.json",
+     "packages/create-vite/template-lit/package.json",
+     "packages/create-vite/template-preact-ts/package.json",
+     "packages/create-vite/template-preact/package.json",
+     "packages/create-vite/template-qwik-ts/package.json",
+     "packages/create-vite/template-qwik/package.json",
+     "packages/create-vite/template-react-ts/package.json",
+     "packages/create-vite/template-react/package.json",
+     "packages/create-vite/template-solid-ts/package.json",
+     "packages/create-vite/template-solid/package.json",
+     "packages/create-vite/template-svelte-ts/package.json",
+     "packages/create-vite/template-svelte/package.json",
+     "packages/create-vite/template-vanilla-ts/package.json",
+     "packages/create-vite/template-vanilla/package.json",
+     "packages/create-vite/template-vue-ts/package.json",
+     "packages/create-vite/template-vue/package.json"
+    ]
+   ],
+   "gap": false
+  },
+  {
+   "trigger": "packages/create-vite/CHANGELOG.md",
+   "companion": "packages/create-vite/package.json",
+   "support": 72,
+   "exposed": 76,
+   "gate": [
+    "release: create-vite@7.1.1",
+    [
+     "packages/create-vite/CHANGELOG.md",
+     "packages/create-vite/template-lit-ts/package.json",
+     "packages/create-vite/template-lit/package.json",
+     "packages/create-vite/template-preact-ts/package.json",
+     "packages/create-vite/template-preact/package.json",
+     "packages/create-vite/template-qwik-ts/package.json",
+     "packages/create-vite/template-qwik/package.json",
+     "packages/create-vite/template-react-ts/package.json",
+     "packages/create-vite/template-react/package.json",
+     "packages/create-vite/template-solid-ts/package.json",
+     "packages/create-vite/template-solid/package.json",
+     "packages/create-vite/template-svelte-ts/package.json",
+     "packages/create-vite/template-svelte/package.json",
+     "packages/create-vite/template-vanilla-ts/package.json",
+     "packages/create-vite/template-vanilla/package.json",
+     "packages/create-vite/template-vue-ts/package.json",
+     "packages/create-vite/template-vue/package.json"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/create-vite/template-lit/package.json",
+   "companion": "packages/create-vite/template-lit-ts/package.json",
+   "support": 146,
+   "exposed": 146,
+   "gate": [
+    "release: v7.1.3",
+    [
+     "packages/create-vite/template-lit/package.json",
+     "packages/create-vite/template-preact-ts/package.json",
+     "packages/create-vite/template-preact/package.json",
+     "packages/create-vite/template-qwik-ts/package.json",
+     "packages/create-vite/template-qwik/package.json",
+     "packages/create-vite/template-react-ts/package.json",
+     "packages/create-vite/template-react/package.json",
+     "packages/create-vite/template-solid-ts/package.json",
+     "packages/create-vite/template-solid/package.json",
+     "packages/create-vite/template-svelte-ts/package.json",
+     "packages/create-vite/template-svelte/package.json",
+     "packages/create-vite/template-vanilla-ts/package.json",
+     "packages/create-vite/template-vanilla/package.json",
+     "packages/create-vite/template-vue-ts/package.json",
+     "packages/create-vite/template-vue/package.json",
+     "packages/vite/CHANGELOG.md",
+     "packages/vite/package.json"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/create-vite/template-lit/src/my-element.js",
+   "companion": "packages/create-vite/template-lit-ts/src/my-element.ts",
+   "support": 7,
+   "exposed": 7,
+   "gate": [
+    "fix(create-vite): fix h1 css selector in lit templates (#12951)",
+    [
+     "packages/create-vite/template-lit/src/my-element.js"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "packages/create-vite/template-vanilla-ts/tsconfig.json",
+   "companion": "packages/create-vite/template-lit-ts/tsconfig.json",
+   "support": 12,
+   "exposed": 14,
+   "gate": [
+    "feat!: bump `build.target` and name it `baseline-widely-available` (#20007)",
+    [
+     "docs/config/build-options.md",
+     "docs/guide/build.md",
+     "docs/guide/index.md",
+     "packages/create-vite/template-preact-ts/tsconfig.app.json",
+     "packages/create-vite/template-qwik-ts/tsconfig.app.json",
+     "packages/create-vite/template-react-ts/tsconfig.app.json",
+     "packages/create-vite/template-solid-ts/tsconfig.app.json",
+     "packages/create-vite/template-svelte-ts/tsconfig.app.json",
+     "packages/create-vite/template-vanilla-ts/tsconfig.json",
+     "packages/vite/package.json",
+     "packages/vite/scripts/generateTarget.ts",
+     "packages/vite/src/node/build.ts",
+     "packages/vite/src/node/cli.ts",
+     "packages/vite/src/node/constants.ts",
+     "packages/vite/src/node/optimizer/index.ts",
+     "packages/vite/src/node/plugins/css.ts",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/create-vite/template-lit-ts/package.json",
+   "companion": "packages/create-vite/template-lit/package.json",
+   "support": 146,
+   "exposed": 155,
+   "gate": [
+    "release: v7.1.3",
+    [
+     "packages/create-vite/template-lit-ts/package.json",
+     "packages/create-vite/template-preact-ts/package.json",
+     "packages/create-vite/template-preact/package.json",
+     "packages/create-vite/template-qwik-ts/package.json",
+     "packages/create-vite/template-qwik/package.json",
+     "packages/create-vite/template-react-ts/package.json",
+     "packages/create-vite/template-react/package.json",
+     "packages/create-vite/template-solid-ts/package.json",
+     "packages/create-vite/template-solid/package.json",
+     "packages/create-vite/template-svelte-ts/package.json",
+     "packages/create-vite/template-svelte/package.json",
+     "packages/create-vite/template-vanilla-ts/package.json",
+     "packages/create-vite/template-vanilla/package.json",
+     "packages/create-vite/template-vue-ts/package.json",
+     "packages/create-vite/template-vue/package.json",
+     "packages/vite/CHANGELOG.md",
+     "packages/vite/package.json"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "packages/create-vite/template-lit-ts/src/my-element.ts",
+   "companion": "packages/create-vite/template-lit/src/my-element.js",
+   "support": 7,
+   "exposed": 7,
+   "gate": [
+    "fix(create-vite): fix h1 css selector in lit templates (#12951)",
+    [
+     "packages/create-vite/template-lit-ts/src/my-element.ts"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/create-vite/template-preact/package.json",
+   "companion": "packages/create-vite/template-preact-ts/package.json",
+   "support": 162,
+   "exposed": 162,
+   "gate": [
+    "release: v7.1.3",
+    [
+     "packages/create-vite/template-lit-ts/package.json",
+     "packages/create-vite/template-lit/package.json",
+     "packages/create-vite/template-preact/package.json",
+     "packages/create-vite/template-qwik-ts/package.json",
+     "packages/create-vite/template-qwik/package.json",
+     "packages/create-vite/template-react-ts/package.json",
+     "packages/create-vite/template-react/package.json",
+     "packages/create-vite/template-solid-ts/package.json",
+     "packages/create-vite/template-solid/package.json",
+     "packages/create-vite/template-svelte-ts/package.json",
+     "packages/create-vite/template-svelte/package.json",
+     "packages/create-vite/template-vanilla-ts/package.json",
+     "packages/create-vite/template-vanilla/package.json",
+     "packages/create-vite/template-vue-ts/package.json",
+     "packages/create-vite/template-vue/package.json",
+     "packages/vite/CHANGELOG.md",
+     "packages/vite/package.json"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/create-vite/template-solid-ts/tsconfig.app.json",
+   "companion": "packages/create-vite/template-preact-ts/tsconfig.app.json",
+   "support": 9,
+   "exposed": 9,
+   "gate": [
+    "feat!: bump `build.target` and name it `baseline-widely-available` (#20007)",
+    [
+     "docs/config/build-options.md",
+     "docs/guide/build.md",
+     "docs/guide/index.md",
+     "packages/create-vite/template-lit-ts/tsconfig.json",
+     "packages/create-vite/template-qwik-ts/tsconfig.app.json",
+     "packages/create-vite/template-react-ts/tsconfig.app.json",
+     "packages/create-vite/template-solid-ts/tsconfig.app.json",
+     "packages/create-vite/template-svelte-ts/tsconfig.app.json",
+     "packages/create-vite/template-vanilla-ts/tsconfig.json",
+     "packages/vite/package.json",
+     "packages/vite/scripts/generateTarget.ts",
+     "packages/vite/src/node/build.ts",
+     "packages/vite/src/node/cli.ts",
+     "packages/vite/src/node/constants.ts",
+     "packages/vite/src/node/optimizer/index.ts",
+     "packages/vite/src/node/plugins/css.ts",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/create-vite/template-react-ts/tsconfig.json",
+   "companion": "packages/create-vite/template-preact-ts/tsconfig.json",
+   "support": 7,
+   "exposed": 8,
+   "gate": [
+    "fix(create-vite): avoid usage of composite in TS configs (#17774)",
+    [
+     "packages/create-vite/template-lit-ts/tsconfig.json",
+     "packages/create-vite/template-preact-ts/tsconfig.app.json",
+     "packages/create-vite/template-preact-ts/tsconfig.node.json",
+     "packages/create-vite/template-qwik-ts/tsconfig.app.json",
+     "packages/create-vite/template-qwik-ts/tsconfig.json",
+     "packages/create-vite/template-qwik-ts/tsconfig.node.json",
+     "packages/create-vite/template-react-ts/tsconfig.app.json",
+     "packages/create-vite/template-react-ts/tsconfig.json",
+     "packages/create-vite/template-react-ts/tsconfig.node.json",
+     "packages/create-vite/template-solid-ts/tsconfig.app.json",
+     "packages/create-vite/template-solid-ts/tsconfig.json",
+     "packages/create-vite/template-solid-ts/tsconfig.node.json",
+     "packages/create-vite/template-vanilla-ts/tsconfig.json",
+     "packages/create-vite/template-vue-ts/tsconfig.app.json",
+     "packages/create-vite/template-vue-ts/tsconfig.json",
+     "packages/create-vite/template-vue-ts/tsconfig.node.json"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/create-vite/template-vue-ts/tsconfig.node.json",
+   "companion": "packages/create-vite/template-preact-ts/tsconfig.node.json",
+   "support": 14,
+   "exposed": 14,
+   "gate": [
+    "feat(create-vite): update target to es2023 in `tsconfig.node.json` (#20078)",
+    [
+     "packages/create-vite/template-qwik-ts/tsconfig.node.json",
+     "packages/create-vite/template-react-ts/tsconfig.node.json",
+     "packages/create-vite/template-solid-ts/tsconfig.node.json",
+     "packages/create-vite/template-svelte-ts/tsconfig.node.json",
+     "packages/create-vite/template-vue-ts/tsconfig.node.json"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/create-vite/template-preact-ts/package.json",
+   "companion": "packages/create-vite/template-preact/package.json",
+   "support": 162,
+   "exposed": 172,
+   "gate": [
+    "release: v7.1.3",
+    [
+     "packages/create-vite/template-lit-ts/package.json",
+     "packages/create-vite/template-lit/package.json",
+     "packages/create-vite/template-preact-ts/package.json",
+     "packages/create-vite/template-qwik-ts/package.json",
+     "packages/create-vite/template-qwik/package.json",
+     "packages/create-vite/template-react-ts/package.json",
+     "packages/create-vite/template-react/package.json",
+     "packages/create-vite/template-solid-ts/package.json",
+     "packages/create-vite/template-solid/package.json",
+     "packages/create-vite/template-svelte-ts/package.json",
+     "packages/create-vite/template-svelte/package.json",
+     "packages/create-vite/template-vanilla-ts/package.json",
+     "packages/create-vite/template-vanilla/package.json",
+     "packages/create-vite/template-vue-ts/package.json",
+     "packages/create-vite/template-vue/package.json",
+     "packages/vite/CHANGELOG.md",
+     "packages/vite/package.json"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "packages/create-vite/template-qwik/package.json",
+   "companion": "packages/create-vite/template-qwik-ts/package.json",
+   "support": 103,
+   "exposed": 103,
+   "gate": [
+    "release: v7.1.3",
+    [
+     "packages/create-vite/template-lit-ts/package.json",
+     "packages/create-vite/template-lit/package.json",
+     "packages/create-vite/template-preact-ts/package.json",
+     "packages/create-vite/template-preact/package.json",
+     "packages/create-vite/template-qwik/package.json",
+     "packages/create-vite/template-react-ts/package.json",
+     "packages/create-vite/template-react/package.json",
+     "packages/create-vite/template-solid-ts/package.json",
+     "packages/create-vite/template-solid/package.json",
+     "packages/create-vite/template-svelte-ts/package.json",
+     "packages/create-vite/template-svelte/package.json",
+     "packages/create-vite/template-vanilla-ts/package.json",
+     "packages/create-vite/template-vanilla/package.json",
+     "packages/create-vite/template-vue-ts/package.json",
+     "packages/create-vite/template-vue/package.json",
+     "packages/vite/CHANGELOG.md",
+     "packages/vite/package.json"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "packages/create-vite/template-solid-ts/tsconfig.app.json",
+   "companion": "packages/create-vite/template-qwik-ts/tsconfig.app.json",
+   "support": 9,
+   "exposed": 9,
+   "gate": [
+    "feat!: bump `build.target` and name it `baseline-widely-available` (#20007)",
+    [
+     "docs/config/build-options.md",
+     "docs/guide/build.md",
+     "docs/guide/index.md",
+     "packages/create-vite/template-lit-ts/tsconfig.json",
+     "packages/create-vite/template-preact-ts/tsconfig.app.json",
+     "packages/create-vite/template-react-ts/tsconfig.app.json",
+     "packages/create-vite/template-solid-ts/tsconfig.app.json",
+     "packages/create-vite/template-svelte-ts/tsconfig.app.json",
+     "packages/create-vite/template-vanilla-ts/tsconfig.json",
+     "packages/vite/package.json",
+     "packages/vite/scripts/generateTarget.ts",
+     "packages/vite/src/node/build.ts",
+     "packages/vite/src/node/cli.ts",
+     "packages/vite/src/node/constants.ts",
+     "packages/vite/src/node/optimizer/index.ts",
+     "packages/vite/src/node/plugins/css.ts",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/create-vite/template-solid-ts/tsconfig.node.json",
+   "companion": "packages/create-vite/template-qwik-ts/tsconfig.node.json",
+   "support": 9,
+   "exposed": 10,
+   "gate": [
+    "feat(create-vite): update target to es2023 in `tsconfig.node.json` (#20078)",
+    [
+     "packages/create-vite/template-preact-ts/tsconfig.node.json",
+     "packages/create-vite/template-react-ts/tsconfig.node.json",
+     "packages/create-vite/template-solid-ts/tsconfig.node.json",
+     "packages/create-vite/template-svelte-ts/tsconfig.node.json",
+     "packages/create-vite/template-vue-ts/tsconfig.node.json"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "packages/create-vite/template-qwik-ts/package.json",
+   "companion": "packages/create-vite/template-qwik/package.json",
+   "support": 103,
+   "exposed": 109,
+   "gate": [
+    "release: v7.1.3",
+    [
+     "packages/create-vite/template-lit-ts/package.json",
+     "packages/create-vite/template-lit/package.json",
+     "packages/create-vite/template-preact-ts/package.json",
+     "packages/create-vite/template-preact/package.json",
+     "packages/create-vite/template-qwik-ts/package.json",
+     "packages/create-vite/template-react-ts/package.json",
+     "packages/create-vite/template-react/package.json",
+     "packages/create-vite/template-solid-ts/package.json",
+     "packages/create-vite/template-solid/package.json",
+     "packages/create-vite/template-svelte-ts/package.json",
+     "packages/create-vite/template-svelte/package.json",
+     "packages/create-vite/template-vanilla-ts/package.json",
+     "packages/create-vite/template-vanilla/package.json",
+     "packages/create-vite/template-vue-ts/package.json",
+     "packages/create-vite/template-vue/package.json",
+     "packages/vite/CHANGELOG.md",
+     "packages/vite/package.json"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "packages/create-vite/template-react/package.json",
+   "companion": "packages/create-vite/template-react-ts/package.json",
+   "support": 196,
+   "exposed": 197,
+   "gate": [
+    "release: v7.1.3",
+    [
+     "packages/create-vite/template-lit-ts/package.json",
+     "packages/create-vite/template-lit/package.json",
+     "packages/create-vite/template-preact-ts/package.json",
+     "packages/create-vite/template-preact/package.json",
+     "packages/create-vite/template-qwik-ts/package.json",
+     "packages/create-vite/template-qwik/package.json",
+     "packages/create-vite/template-react/package.json",
+     "packages/create-vite/template-solid-ts/package.json",
+     "packages/create-vite/template-solid/package.json",
+     "packages/create-vite/template-svelte-ts/package.json",
+     "packages/create-vite/template-svelte/package.json",
+     "packages/create-vite/template-vanilla-ts/package.json",
+     "packages/create-vite/template-vanilla/package.json",
+     "packages/create-vite/template-vue-ts/package.json",
+     "packages/create-vite/template-vue/package.json",
+     "packages/vite/CHANGELOG.md",
+     "packages/vite/package.json"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/create-vite/template-react/src/App.jsx",
+   "companion": "packages/create-vite/template-react-ts/src/App.tsx",
+   "support": 7,
+   "exposed": 7,
+   "gate": [
+    "chore(create-vite): remove wrapper div for react template (#12867)",
+    [
+     "packages/create-vite/template-react/src/App.jsx"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/create-vite/template-solid-ts/tsconfig.app.json",
+   "companion": "packages/create-vite/template-react-ts/tsconfig.app.json",
+   "support": 9,
+   "exposed": 9,
+   "gate": [
+    "feat!: bump `build.target` and name it `baseline-widely-available` (#20007)",
+    [
+     "docs/config/build-options.md",
+     "docs/guide/build.md",
+     "docs/guide/index.md",
+     "packages/create-vite/template-lit-ts/tsconfig.json",
+     "packages/create-vite/template-preact-ts/tsconfig.app.json",
+     "packages/create-vite/template-qwik-ts/tsconfig.app.json",
+     "packages/create-vite/template-solid-ts/tsconfig.app.json",
+     "packages/create-vite/template-svelte-ts/tsconfig.app.json",
+     "packages/create-vite/template-vanilla-ts/tsconfig.json",
+     "packages/vite/package.json",
+     "packages/vite/scripts/generateTarget.ts",
+     "packages/vite/src/node/build.ts",
+     "packages/vite/src/node/cli.ts",
+     "packages/vite/src/node/constants.ts",
+     "packages/vite/src/node/optimizer/index.ts",
+     "packages/vite/src/node/plugins/css.ts",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/create-vite/template-preact-ts/tsconfig.json",
+   "companion": "packages/create-vite/template-react-ts/tsconfig.json",
+   "support": 7,
+   "exposed": 8,
+   "gate": [
+    "fix(create-vite): avoid usage of composite in TS configs (#17774)",
+    [
+     "packages/create-vite/template-lit-ts/tsconfig.json",
+     "packages/create-vite/template-preact-ts/tsconfig.app.json",
+     "packages/create-vite/template-preact-ts/tsconfig.json",
+     "packages/create-vite/template-preact-ts/tsconfig.node.json",
+     "packages/create-vite/template-qwik-ts/tsconfig.app.json",
+     "packages/create-vite/template-qwik-ts/tsconfig.json",
+     "packages/create-vite/template-qwik-ts/tsconfig.node.json",
+     "packages/create-vite/template-react-ts/tsconfig.app.json",
+     "packages/create-vite/template-react-ts/tsconfig.node.json",
+     "packages/create-vite/template-solid-ts/tsconfig.app.json",
+     "packages/create-vite/template-solid-ts/tsconfig.json",
+     "packages/create-vite/template-solid-ts/tsconfig.node.json",
+     "packages/create-vite/template-vanilla-ts/tsconfig.json",
+     "packages/create-vite/template-vue-ts/tsconfig.app.json",
+     "packages/create-vite/template-vue-ts/tsconfig.json",
+     "packages/create-vite/template-vue-ts/tsconfig.node.json"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/create-vite/template-vue-ts/tsconfig.node.json",
+   "companion": "packages/create-vite/template-react-ts/tsconfig.node.json",
+   "support": 14,
+   "exposed": 14,
+   "gate": [
+    "feat(create-vite): update target to es2023 in `tsconfig.node.json` (#20078)",
+    [
+     "packages/create-vite/template-preact-ts/tsconfig.node.json",
+     "packages/create-vite/template-qwik-ts/tsconfig.node.json",
+     "packages/create-vite/template-solid-ts/tsconfig.node.json",
+     "packages/create-vite/template-svelte-ts/tsconfig.node.json",
+     "packages/create-vite/template-vue-ts/tsconfig.node.json"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/create-vite/template-react-ts/package.json",
+   "companion": "packages/create-vite/template-react/package.json",
+   "support": 196,
+   "exposed": 211,
+   "gate": [
+    "release: v7.1.3",
+    [
+     "packages/create-vite/template-lit-ts/package.json",
+     "packages/create-vite/template-lit/package.json",
+     "packages/create-vite/template-preact-ts/package.json",
+     "packages/create-vite/template-preact/package.json",
+     "packages/create-vite/template-qwik-ts/package.json",
+     "packages/create-vite/template-qwik/package.json",
+     "packages/create-vite/template-react-ts/package.json",
+     "packages/create-vite/template-solid-ts/package.json",
+     "packages/create-vite/template-solid/package.json",
+     "packages/create-vite/template-svelte-ts/package.json",
+     "packages/create-vite/template-svelte/package.json",
+     "packages/create-vite/template-vanilla-ts/package.json",
+     "packages/create-vite/template-vanilla/package.json",
+     "packages/create-vite/template-vue-ts/package.json",
+     "packages/create-vite/template-vue/package.json",
+     "packages/vite/CHANGELOG.md",
+     "packages/vite/package.json"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "packages/create-vite/template-react-ts/src/App.tsx",
+   "companion": "packages/create-vite/template-react/src/App.jsx",
+   "support": 7,
+   "exposed": 7,
+   "gate": [
+    "chore(create-vite): remove wrapper div for react template (#12867)",
+    [
+     "packages/create-vite/template-react-ts/src/App.tsx"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/create-vite/template-solid/package.json",
+   "companion": "packages/create-vite/template-solid-ts/package.json",
+   "support": 104,
+   "exposed": 104,
+   "gate": [
+    "release: v7.1.3",
+    [
+     "packages/create-vite/template-lit-ts/package.json",
+     "packages/create-vite/template-lit/package.json",
+     "packages/create-vite/template-preact-ts/package.json",
+     "packages/create-vite/template-preact/package.json",
+     "packages/create-vite/template-qwik-ts/package.json",
+     "packages/create-vite/template-qwik/package.json",
+     "packages/create-vite/template-react-ts/package.json",
+     "packages/create-vite/template-react/package.json",
+     "packages/create-vite/template-solid/package.json",
+     "packages/create-vite/template-svelte-ts/package.json",
+     "packages/create-vite/template-svelte/package.json",
+     "packages/create-vite/template-vanilla-ts/package.json",
+     "packages/create-vite/template-vanilla/package.json",
+     "packages/create-vite/template-vue-ts/package.json",
+     "packages/create-vite/template-vue/package.json",
+     "packages/vite/CHANGELOG.md",
+     "packages/vite/package.json"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/create-vite/template-react-ts/tsconfig.app.json",
+   "companion": "packages/create-vite/template-solid-ts/tsconfig.app.json",
+   "support": 9,
+   "exposed": 9,
+   "gate": [
+    "feat!: bump `build.target` and name it `baseline-widely-available` (#20007)",
+    [
+     "docs/config/build-options.md",
+     "docs/guide/build.md",
+     "docs/guide/index.md",
+     "packages/create-vite/template-lit-ts/tsconfig.json",
+     "packages/create-vite/template-preact-ts/tsconfig.app.json",
+     "packages/create-vite/template-qwik-ts/tsconfig.app.json",
+     "packages/create-vite/template-react-ts/tsconfig.app.json",
+     "packages/create-vite/template-svelte-ts/tsconfig.app.json",
+     "packages/create-vite/template-vanilla-ts/tsconfig.json",
+     "packages/vite/package.json",
+     "packages/vite/scripts/generateTarget.ts",
+     "packages/vite/src/node/build.ts",
+     "packages/vite/src/node/cli.ts",
+     "packages/vite/src/node/constants.ts",
+     "packages/vite/src/node/optimizer/index.ts",
+     "packages/vite/src/node/plugins/css.ts",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/create-vite/template-qwik-ts/tsconfig.node.json",
+   "companion": "packages/create-vite/template-solid-ts/tsconfig.node.json",
+   "support": 9,
+   "exposed": 10,
+   "gate": [
+    "feat(create-vite): update target to es2023 in `tsconfig.node.json` (#20078)",
+    [
+     "packages/create-vite/template-preact-ts/tsconfig.node.json",
+     "packages/create-vite/template-qwik-ts/tsconfig.node.json",
+     "packages/create-vite/template-react-ts/tsconfig.node.json",
+     "packages/create-vite/template-svelte-ts/tsconfig.node.json",
+     "packages/create-vite/template-vue-ts/tsconfig.node.json"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/create-vite/template-solid-ts/package.json",
+   "companion": "packages/create-vite/template-solid/package.json",
+   "support": 104,
+   "exposed": 111,
+   "gate": [
+    "release: v7.1.3",
+    [
+     "packages/create-vite/template-lit-ts/package.json",
+     "packages/create-vite/template-lit/package.json",
+     "packages/create-vite/template-preact-ts/package.json",
+     "packages/create-vite/template-preact/package.json",
+     "packages/create-vite/template-qwik-ts/package.json",
+     "packages/create-vite/template-qwik/package.json",
+     "packages/create-vite/template-react-ts/package.json",
+     "packages/create-vite/template-react/package.json",
+     "packages/create-vite/template-solid-ts/package.json",
+     "packages/create-vite/template-svelte-ts/package.json",
+     "packages/create-vite/template-svelte/package.json",
+     "packages/create-vite/template-vanilla-ts/package.json",
+     "packages/create-vite/template-vanilla/package.json",
+     "packages/create-vite/template-vue-ts/package.json",
+     "packages/create-vite/template-vue/package.json",
+     "packages/vite/CHANGELOG.md",
+     "packages/vite/package.json"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "packages/create-vite/template-svelte/package.json",
+   "companion": "packages/create-vite/template-svelte-ts/package.json",
+   "support": 174,
+   "exposed": 174,
+   "gate": [
+    "release: v7.1.3",
+    [
+     "packages/create-vite/template-lit-ts/package.json",
+     "packages/create-vite/template-lit/package.json",
+     "packages/create-vite/template-preact-ts/package.json",
+     "packages/create-vite/template-preact/package.json",
+     "packages/create-vite/template-qwik-ts/package.json",
+     "packages/create-vite/template-qwik/package.json",
+     "packages/create-vite/template-react-ts/package.json",
+     "packages/create-vite/template-react/package.json",
+     "packages/create-vite/template-solid-ts/package.json",
+     "packages/create-vite/template-solid/package.json",
+     "packages/create-vite/template-svelte/package.json",
+     "packages/create-vite/template-vanilla-ts/package.json",
+     "packages/create-vite/template-vanilla/package.json",
+     "packages/create-vite/template-vue-ts/package.json",
+     "packages/create-vite/template-vue/package.json",
+     "packages/vite/CHANGELOG.md",
+     "packages/vite/package.json"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/create-vite/template-svelte/src/App.svelte",
+   "companion": "packages/create-vite/template-svelte-ts/src/App.svelte",
+   "support": 6,
+   "exposed": 6,
+   "gate": [
+    "fix(create-vite): fix broken vite logo when base changed (#12374)",
+    [
+     "packages/create-vite/template-lit-ts/src/my-element.ts",
+     "packages/create-vite/template-lit/src/my-element.js",
+     "packages/create-vite/template-preact-ts/src/app.tsx",
+     "packages/create-vite/template-preact/src/app.jsx",
+     "packages/create-vite/template-react-ts/src/App.tsx",
+     "packages/create-vite/template-react/src/App.jsx",
+     "packages/create-vite/template-svelte/src/App.svelte",
+     "packages/create-vite/template-vanilla-ts/src/main.ts",
+     "packages/create-vite/template-vanilla/main.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/create-vite/template-vue-ts/tsconfig.node.json",
+   "companion": "packages/create-vite/template-svelte-ts/tsconfig.node.json",
+   "support": 11,
+   "exposed": 14,
+   "gate": [
+    "feat(create-vite): update target to es2023 in `tsconfig.node.json` (#20078)",
+    [
+     "packages/create-vite/template-preact-ts/tsconfig.node.json",
+     "packages/create-vite/template-qwik-ts/tsconfig.node.json",
+     "packages/create-vite/template-react-ts/tsconfig.node.json",
+     "packages/create-vite/template-solid-ts/tsconfig.node.json",
+     "packages/create-vite/template-vue-ts/tsconfig.node.json"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/create-vite/template-svelte-ts/package.json",
+   "companion": "packages/create-vite/template-svelte/package.json",
+   "support": 174,
+   "exposed": 192,
+   "gate": [
+    "release: v7.1.3",
+    [
+     "packages/create-vite/template-lit-ts/package.json",
+     "packages/create-vite/template-lit/package.json",
+     "packages/create-vite/template-preact-ts/package.json",
+     "packages/create-vite/template-preact/package.json",
+     "packages/create-vite/template-qwik-ts/package.json",
+     "packages/create-vite/template-qwik/package.json",
+     "packages/create-vite/template-react-ts/package.json",
+     "packages/create-vite/template-react/package.json",
+     "packages/create-vite/template-solid-ts/package.json",
+     "packages/create-vite/template-solid/package.json",
+     "packages/create-vite/template-svelte-ts/package.json",
+     "packages/create-vite/template-vanilla-ts/package.json",
+     "packages/create-vite/template-vanilla/package.json",
+     "packages/create-vite/template-vue-ts/package.json",
+     "packages/create-vite/template-vue/package.json",
+     "packages/vite/CHANGELOG.md",
+     "packages/vite/package.json"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "packages/create-vite/template-svelte-ts/src/App.svelte",
+   "companion": "packages/create-vite/template-svelte/src/App.svelte",
+   "support": 6,
+   "exposed": 6,
+   "gate": [
+    "fix(create-vite): fix broken vite logo when base changed (#12374)",
+    [
+     "packages/create-vite/template-lit-ts/src/my-element.ts",
+     "packages/create-vite/template-lit/src/my-element.js",
+     "packages/create-vite/template-preact-ts/src/app.tsx",
+     "packages/create-vite/template-preact/src/app.jsx",
+     "packages/create-vite/template-react-ts/src/App.tsx",
+     "packages/create-vite/template-react/src/App.jsx",
+     "packages/create-vite/template-svelte-ts/src/App.svelte",
+     "packages/create-vite/template-vanilla-ts/src/main.ts",
+     "packages/create-vite/template-vanilla/main.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/create-vite/template-vanilla/package.json",
+   "companion": "packages/create-vite/template-vanilla-ts/package.json",
+   "support": 143,
+   "exposed": 143,
+   "gate": [
+    "release: v7.1.3",
+    [
+     "packages/create-vite/template-lit-ts/package.json",
+     "packages/create-vite/template-lit/package.json",
+     "packages/create-vite/template-preact-ts/package.json",
+     "packages/create-vite/template-preact/package.json",
+     "packages/create-vite/template-qwik-ts/package.json",
+     "packages/create-vite/template-qwik/package.json",
+     "packages/create-vite/template-react-ts/package.json",
+     "packages/create-vite/template-react/package.json",
+     "packages/create-vite/template-solid-ts/package.json",
+     "packages/create-vite/template-solid/package.json",
+     "packages/create-vite/template-svelte-ts/package.json",
+     "packages/create-vite/template-svelte/package.json",
+     "packages/create-vite/template-vanilla/package.json",
+     "packages/create-vite/template-vue-ts/package.json",
+     "packages/create-vite/template-vue/package.json",
+     "packages/vite/CHANGELOG.md",
+     "packages/vite/package.json"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/create-vite/template-vanilla/style.css",
+   "companion": "packages/create-vite/template-vanilla-ts/src/style.css",
+   "support": 5,
+   "exposed": 6,
+   "gate": [
+    "fix(create-vite): remove non-standard style (#14451)",
+    [
+     "packages/create-vite/template-lit-ts/src/index.css",
+     "packages/create-vite/template-lit/src/index.css",
+     "packages/create-vite/template-preact-ts/src/index.css",
+     "packages/create-vite/template-preact/src/index.css",
+     "packages/create-vite/template-qwik-ts/src/index.css",
+     "packages/create-vite/template-qwik/src/index.css",
+     "packages/create-vite/template-react-ts/src/index.css",
+     "packages/create-vite/template-react/src/index.css",
+     "packages/create-vite/template-solid-ts/src/index.css",
+     "packages/create-vite/template-solid/src/index.css",
+     "packages/create-vite/template-svelte-ts/src/app.css",
+     "packages/create-vite/template-svelte/src/app.css",
+     "packages/create-vite/template-vanilla/style.css",
+     "packages/create-vite/template-vue-ts/src/style.css",
+     "packages/create-vite/template-vue/src/style.css"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/create-vite/template-lit-ts/tsconfig.json",
+   "companion": "packages/create-vite/template-vanilla-ts/tsconfig.json",
+   "support": 12,
+   "exposed": 14,
+   "gate": [
+    "feat!: bump `build.target` and name it `baseline-widely-available` (#20007)",
+    [
+     "docs/config/build-options.md",
+     "docs/guide/build.md",
+     "docs/guide/index.md",
+     "packages/create-vite/template-lit-ts/tsconfig.json",
+     "packages/create-vite/template-preact-ts/tsconfig.app.json",
+     "packages/create-vite/template-qwik-ts/tsconfig.app.json",
+     "packages/create-vite/template-react-ts/tsconfig.app.json",
+     "packages/create-vite/template-solid-ts/tsconfig.app.json",
+     "packages/create-vite/template-svelte-ts/tsconfig.app.json",
+     "packages/vite/package.json",
+     "packages/vite/scripts/generateTarget.ts",
+     "packages/vite/src/node/build.ts",
+     "packages/vite/src/node/cli.ts",
+     "packages/vite/src/node/constants.ts",
+     "packages/vite/src/node/optimizer/index.ts",
+     "packages/vite/src/node/plugins/css.ts",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/create-vite/template-vanilla-ts/package.json",
+   "companion": "packages/create-vite/template-vanilla/package.json",
+   "support": 143,
+   "exposed": 152,
+   "gate": [
+    "release: v7.1.3",
+    [
+     "packages/create-vite/template-lit-ts/package.json",
+     "packages/create-vite/template-lit/package.json",
+     "packages/create-vite/template-preact-ts/package.json",
+     "packages/create-vite/template-preact/package.json",
+     "packages/create-vite/template-qwik-ts/package.json",
+     "packages/create-vite/template-qwik/package.json",
+     "packages/create-vite/template-react-ts/package.json",
+     "packages/create-vite/template-react/package.json",
+     "packages/create-vite/template-solid-ts/package.json",
+     "packages/create-vite/template-solid/package.json",
+     "packages/create-vite/template-svelte-ts/package.json",
+     "packages/create-vite/template-svelte/package.json",
+     "packages/create-vite/template-vanilla-ts/package.json",
+     "packages/create-vite/template-vue-ts/package.json",
+     "packages/create-vite/template-vue/package.json",
+     "packages/vite/CHANGELOG.md",
+     "packages/vite/package.json"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "packages/create-vite/template-vue/README.md",
+   "companion": "packages/create-vite/template-vue-ts/README.md",
+   "support": 6,
+   "exposed": 6,
+   "gate": [
+    "docs(create-vite): link to Vue docs for IDE support info (#16225)",
+    [
+     "packages/create-vite/template-vue/README.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/create-vite/template-vue/package.json",
+   "companion": "packages/create-vite/template-vue-ts/package.json",
+   "support": 163,
+   "exposed": 163,
+   "gate": [
+    "release: v7.1.3",
+    [
+     "packages/create-vite/template-lit-ts/package.json",
+     "packages/create-vite/template-lit/package.json",
+     "packages/create-vite/template-preact-ts/package.json",
+     "packages/create-vite/template-preact/package.json",
+     "packages/create-vite/template-qwik-ts/package.json",
+     "packages/create-vite/template-qwik/package.json",
+     "packages/create-vite/template-react-ts/package.json",
+     "packages/create-vite/template-react/package.json",
+     "packages/create-vite/template-solid-ts/package.json",
+     "packages/create-vite/template-solid/package.json",
+     "packages/create-vite/template-svelte-ts/package.json",
+     "packages/create-vite/template-svelte/package.json",
+     "packages/create-vite/template-vanilla-ts/package.json",
+     "packages/create-vite/template-vanilla/package.json",
+     "packages/create-vite/template-vue/package.json",
+     "packages/vite/CHANGELOG.md",
+     "packages/vite/package.json"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/create-vite/template-vue/src/App.vue",
+   "companion": "packages/create-vite/template-vue-ts/src/App.vue",
+   "support": 6,
+   "exposed": 6,
+   "gate": [
+    "chore(create-vite): added transition to grow back drop in (#11392)",
+    [
+     "packages/create-vite/template-lit-ts/src/my-element.ts",
+     "packages/create-vite/template-lit/src/my-element.js",
+     "packages/create-vite/template-react-ts/src/App.css",
+     "packages/create-vite/template-react/src/App.css",
+     "packages/create-vite/template-svelte-ts/src/App.svelte",
+     "packages/create-vite/template-svelte/src/App.svelte",
+     "packages/create-vite/template-vanilla-ts/src/style.css",
+     "packages/create-vite/template-vanilla/style.css",
+     "packages/create-vite/template-vue/src/App.vue"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/create-vite/template-solid-ts/tsconfig.app.json",
+   "companion": "packages/create-vite/template-vue-ts/tsconfig.app.json",
+   "support": 8,
+   "exposed": 9,
+   "gate": [
+    "feat(create-vite): bump TS to 5.8 (#19892)",
+    [
+     "packages/create-vite/template-lit-ts/package.json",
+     "packages/create-vite/template-lit-ts/tsconfig.json",
+     "packages/create-vite/template-preact-ts/package.json",
+     "packages/create-vite/template-preact-ts/tsconfig.app.json",
+     "packages/create-vite/template-preact-ts/tsconfig.node.json",
+     "packages/create-vite/template-qwik-ts/package.json",
+     "packages/create-vite/template-qwik-ts/tsconfig.app.json",
+     "packages/create-vite/template-qwik-ts/tsconfig.node.json",
+     "packages/create-vite/template-react-ts/package.json",
+     "packages/create-vite/template-react-ts/tsconfig.app.json",
+     "packages/create-vite/template-react-ts/tsconfig.node.json",
+     "packages/create-vite/template-solid-ts/package.json",
+     "packages/create-vite/template-solid-ts/tsconfig.app.json",
+     "packages/create-vite/template-solid-ts/tsconfig.node.json",
+     "packages/create-vite/template-svelte-ts/package.json",
+     "packages/create-vite/template-svelte-ts/tsconfig.node.json",
+     "packages/create-vite/template-vanilla-ts/package.json",
+     "packages/create-vite/template-vanilla-ts/tsconfig.json",
+     "packages/create-vite/template-vue-ts/package.json",
+     "packages/create-vite/template-vue-ts/tsconfig.node.json"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/create-vite/template-react-ts/tsconfig.json",
+   "companion": "packages/create-vite/template-vue-ts/tsconfig.json",
+   "support": 7,
+   "exposed": 8,
+   "gate": [
+    "fix(create-vite): avoid usage of composite in TS configs (#17774)",
+    [
+     "packages/create-vite/template-lit-ts/tsconfig.json",
+     "packages/create-vite/template-preact-ts/tsconfig.app.json",
+     "packages/create-vite/template-preact-ts/tsconfig.json",
+     "packages/create-vite/template-preact-ts/tsconfig.node.json",
+     "packages/create-vite/template-qwik-ts/tsconfig.app.json",
+     "packages/create-vite/template-qwik-ts/tsconfig.json",
+     "packages/create-vite/template-qwik-ts/tsconfig.node.json",
+     "packages/create-vite/template-react-ts/tsconfig.app.json",
+     "packages/create-vite/template-react-ts/tsconfig.json",
+     "packages/create-vite/template-react-ts/tsconfig.node.json",
+     "packages/create-vite/template-solid-ts/tsconfig.app.json",
+     "packages/create-vite/template-solid-ts/tsconfig.json",
+     "packages/create-vite/template-solid-ts/tsconfig.node.json",
+     "packages/create-vite/template-vanilla-ts/tsconfig.json",
+     "packages/create-vite/template-vue-ts/tsconfig.app.json",
+     "packages/create-vite/template-vue-ts/tsconfig.node.json"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/create-vite/template-react-ts/tsconfig.node.json",
+   "companion": "packages/create-vite/template-vue-ts/tsconfig.node.json",
+   "support": 14,
+   "exposed": 14,
+   "gate": [
+    "feat(create-vite): update target to es2023 in `tsconfig.node.json` (#20078)",
+    [
+     "packages/create-vite/template-preact-ts/tsconfig.node.json",
+     "packages/create-vite/template-qwik-ts/tsconfig.node.json",
+     "packages/create-vite/template-react-ts/tsconfig.node.json",
+     "packages/create-vite/template-solid-ts/tsconfig.node.json",
+     "packages/create-vite/template-svelte-ts/tsconfig.node.json"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/create-vite/template-vue-ts/README.md",
+   "companion": "packages/create-vite/template-vue/README.md",
+   "support": 6,
+   "exposed": 7,
+   "gate": [
+    "docs(create-vite): link to Vue docs for IDE support info (#16225)",
+    [
+     "packages/create-vite/template-vue-ts/README.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/create-vite/template-vanilla/package.json",
+   "companion": "packages/create-vite/template-vue/package.json",
+   "support": 142,
+   "exposed": 143,
+   "gate": [
+    "release: v7.1.3",
+    [
+     "packages/create-vite/template-lit-ts/package.json",
+     "packages/create-vite/template-lit/package.json",
+     "packages/create-vite/template-preact-ts/package.json",
+     "packages/create-vite/template-preact/package.json",
+     "packages/create-vite/template-qwik-ts/package.json",
+     "packages/create-vite/template-qwik/package.json",
+     "packages/create-vite/template-react-ts/package.json",
+     "packages/create-vite/template-react/package.json",
+     "packages/create-vite/template-solid-ts/package.json",
+     "packages/create-vite/template-solid/package.json",
+     "packages/create-vite/template-svelte-ts/package.json",
+     "packages/create-vite/template-svelte/package.json",
+     "packages/create-vite/template-vanilla-ts/package.json",
+     "packages/create-vite/template-vanilla/package.json",
+     "packages/create-vite/template-vue-ts/package.json",
+     "packages/vite/CHANGELOG.md",
+     "packages/vite/package.json"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/create-vite/template-vue-ts/src/App.vue",
+   "companion": "packages/create-vite/template-vue/src/App.vue",
+   "support": 6,
+   "exposed": 6,
+   "gate": [
+    "chore(create-vite): added transition to grow back drop in (#11392)",
+    [
+     "packages/create-vite/template-lit-ts/src/my-element.ts",
+     "packages/create-vite/template-lit/src/my-element.js",
+     "packages/create-vite/template-react-ts/src/App.css",
+     "packages/create-vite/template-react/src/App.css",
+     "packages/create-vite/template-svelte-ts/src/App.svelte",
+     "packages/create-vite/template-svelte/src/App.svelte",
+     "packages/create-vite/template-vanilla-ts/src/style.css",
+     "packages/create-vite/template-vanilla/style.css",
+     "packages/create-vite/template-vue-ts/src/App.vue"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/tsconfig.json",
+   "companion": "packages/create-vite/tsconfig.json",
+   "support": 6,
+   "exposed": 10,
+   "gate": [
+    "chore: speed up typechecking (#20131)",
+    [
+     "package.json",
+     "packages/create-vite/package.json",
+     "packages/vite/package.json",
+     "packages/vite/tsconfig.base.json",
+     "playground/package.json",
+     "playground/tsconfig.json",
+     "scripts/tsconfig.json"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "packages/plugin-legacy/src/snippets.ts",
+   "companion": "packages/plugin-legacy/README.md",
+   "support": 5,
+   "exposed": 5,
+   "gate": [
+    "fix(legacy)!: remove `location.protocol!=\"file:\"` condition for modern android webview (#20179)",
+    [
+     "packages/plugin-legacy/src/snippets.ts"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/plugin-legacy/CHANGELOG.md",
+   "companion": "packages/plugin-legacy/package.json",
+   "support": 81,
+   "exposed": 83,
+   "gate": [
+    "release: plugin-legacy@7.2.1",
+    [
+     "packages/plugin-legacy/CHANGELOG.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/legacy/vite.config.js",
+   "companion": "packages/plugin-legacy/src/index.ts",
+   "support": 6,
+   "exposed": 7,
+   "gate": [
+    "fix(legacy)!: should rename `x.[hash].js` to `x-legacy.[hash].js` (#11599)",
+    [
+     "playground/legacy/__tests__/legacy.spec.ts",
+     "playground/legacy/custom0.js",
+     "playground/legacy/custom1.js",
+     "playground/legacy/custom2.js",
+     "playground/legacy/main.js",
+     "playground/legacy/vite.config.js"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "packages/vite/CHANGELOG.md",
+   "companion": "packages/vite/package.json",
+   "support": 507,
+   "exposed": 523,
+   "gate": [
+    "release: v7.1.3",
+    [
+     "packages/create-vite/template-lit-ts/package.json",
+     "packages/create-vite/template-lit/package.json",
+     "packages/create-vite/template-preact-ts/package.json",
+     "packages/create-vite/template-preact/package.json",
+     "packages/create-vite/template-qwik-ts/package.json",
+     "packages/create-vite/template-qwik/package.json",
+     "packages/create-vite/template-react-ts/package.json",
+     "packages/create-vite/template-react/package.json",
+     "packages/create-vite/template-solid-ts/package.json",
+     "packages/create-vite/template-solid/package.json",
+     "packages/create-vite/template-svelte-ts/package.json",
+     "packages/create-vite/template-svelte/package.json",
+     "packages/create-vite/template-vanilla-ts/package.json",
+     "packages/create-vite/template-vanilla/package.json",
+     "packages/create-vite/template-vue-ts/package.json",
+     "packages/create-vite/template-vue/package.json",
+     "packages/vite/CHANGELOG.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/vite/types/hmrPayload.d.ts",
+   "companion": "packages/vite/src/client/client.ts",
+   "support": 10,
+   "exposed": 13,
+   "gate": [
+    "feat(hmr): reload for circular imports only if error (#15118)",
+    [
+     "packages/vite/src/node/server/hmr.ts",
+     "packages/vite/types/hmrPayload.d.ts",
+     "playground/hmr/__tests__/hmr.spec.ts"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "packages/vite/src/node/tsconfig.json",
+   "companion": "packages/vite/src/client/tsconfig.json",
+   "support": 6,
+   "exposed": 10,
+   "gate": [
+    "build: use esbuild to speedup building vite package (#17299)",
+    [
+     "package.json",
+     "packages/vite/package.json",
+     "packages/vite/rollup.config.ts",
+     "packages/vite/scripts/dev.ts",
+     "packages/vite/src/node/tsconfig.json",
+     "packages/vite/tsconfig.check.json",
+     "packages/vite/tsconfig.json",
+     "playground/legacy/package.json",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/vite/src/module-runner/types.ts",
+   "companion": "packages/vite/src/module-runner/runner.ts",
+   "support": 7,
+   "exposed": 8,
+   "gate": [
+    "feat(ssr): support `import.meta.resolve` in module runner (#20260)",
+    [
+     "docs/guide/api-environment-runtimes.md",
+     "packages/vite/src/module-runner/createImportMeta.ts",
+     "packages/vite/src/module-runner/importMetaResolver.ts",
+     "packages/vite/src/module-runner/index.ts",
+     "packages/vite/src/module-runner/types.ts",
+     "packages/vite/src/node/ssr/runtime/__tests__/fixtures/worker.invoke.mjs",
+     "packages/vite/src/node/ssr/runtime/__tests__/fixtures/worker.mjs",
+     "packages/vite/src/node/ssr/runtime/serverModuleRunner.ts",
+     "packages/vite/src/node/ssr/ssrModuleLoader.ts",
+     "playground/ssr/__tests__/ssr.spec.ts",
+     "playground/ssr/src/app.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/vite/src/node/__tests__/env/",
+   "companion": "packages/vite/src/node/__tests__/env.spec.ts",
+   "support": 5,
+   "exposed": 5,
+   "gate": [
+    "fix: allow expanding env vars in reverse order (#19352)",
+    [
+     "docs/guide/env-and-mode.md",
+     "docs/guide/migration.md",
+     "package.json",
+     "packages/vite/src/node/__tests__/env/.env.development2",
+     "patches/dotenv-expand@12.0.1.patch",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/vite/src/node/plugins/reporter.ts",
+   "companion": "packages/vite/src/node/build.ts",
+   "support": 14,
+   "exposed": 23,
+   "gate": [
+    "feat: enable all native plugins by default (#168)",
+    [
+     "packages/vite/src/node/__tests__/plugins/define.spec.ts",
+     "packages/vite/src/node/config.ts",
+     "packages/vite/src/node/plugins/define.ts",
+     "packages/vite/src/node/plugins/dynamicImportVars.ts",
+     "packages/vite/src/node/plugins/importAnalysisBuild.ts",
+     "packages/vite/src/node/plugins/importMetaGlob.ts",
+     "packages/vite/src/node/plugins/index.ts",
+     "packages/vite/src/node/plugins/manifest.ts",
+     "packages/vite/src/node/plugins/modulePreloadPolyfill.ts",
+     "packages/vite/src/node/plugins/oxc.ts",
+     "packages/vite/src/node/plugins/reporter.ts",
+     "packages/vite/src/node/plugins/wasm.ts",
+     "packages/vite/src/node/plugins/worker.ts",
+     "playground/glob-import/__tests__/glob-import.spec.ts",
+     "playground/js-sourcemap/__tests__/js-sourcemap.spec.ts",
+     "playground/minify/vite.config.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/vite/src/node/ssr/index.ts",
+   "companion": "packages/vite/src/node/config.ts",
+   "support": 11,
+   "exposed": 15,
+   "gate": [
+    "feat: export `defaultExternalConditions` (#20279)",
+    [
+     "packages/vite/src/node/constants.ts",
+     "packages/vite/src/node/index.ts",
+     "packages/vite/src/node/ssr/index.ts"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/vite/api-extractor.json",
+   "companion": "packages/vite/src/node/index.ts",
+   "support": 6,
+   "exposed": 9,
+   "gate": [
+    "revert: \"fix(css): spread lightningcss options (#14024)\" (#14209)",
+    [
+     "packages/vite/api-extractor.json",
+     "packages/vite/package.json",
+     "packages/vite/scripts/api-extractor.ts",
+     "packages/vite/scripts/checkBuiltTypes.ts",
+     "packages/vite/src/node/plugins/css.ts",
+     "packages/vite/src/types/lightningcss.d.ts"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/vite/src/node/optimizer/optimizer.ts",
+   "companion": "packages/vite/src/node/optimizer/index.ts",
+   "support": 32,
+   "exposed": 44,
+   "gate": [
+    "refactor: optimizeDeps back to top level (#18465)",
+    [
+     "docs/.vitepress/config.ts",
+     "docs/guide/api-environment.md",
+     "packages/vite/src/node/baseEnvironment.ts",
+     "packages/vite/src/node/config.ts",
+     "packages/vite/src/node/optimizer/esbuildDepPlugin.ts",
+     "packages/vite/src/node/optimizer/optimizer.ts",
+     "packages/vite/src/node/optimizer/scan.ts",
+     "packages/vite/src/node/plugins/index.ts",
+     "packages/vite/src/node/plugins/resolve.ts",
+     "packages/vite/src/node/server/environment.ts",
+     "playground/environment-react-ssr/vite.config.ts"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "packages/vite/src/node/__tests__/scan.spec.ts",
+   "companion": "packages/vite/src/node/optimizer/scan.ts",
+   "support": 8,
+   "exposed": 11,
+   "gate": [
+    "fix(optimizer): discover correct jsx runtime during scan (#20495)",
+    [
+     "packages/vite/src/node/__tests__/fixtures/scan-jsx-runtime/entry-jsx.tsx",
+     "packages/vite/src/node/__tests__/fixtures/scan-jsx-runtime/entry-no-jsx.js",
+     "packages/vite/src/node/__tests__/fixtures/scan-jsx-runtime/tsconfig.json",
+     "packages/vite/src/node/__tests__/package.json",
+     "packages/vite/src/node/__tests__/scan.spec.ts",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/playground/assets/vite.config.js",
+   "companion": "packages/vite/src/node/plugins/asset.ts",
+   "support": 6,
+   "exposed": 8,
+   "gate": [
+    "fix(css): file or contents missing error in build watch (#3742) (#3747)",
+    [
+     "packages/playground/assets/__tests__/assets.spec.ts",
+     "packages/playground/assets/vite.config.js",
+     "packages/playground/testEnv.d.ts",
+     "packages/playground/testUtils.ts",
+     "packages/vite/src/node/plugins/css.ts",
+     "scripts/jestPerTestSetup.ts"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/css/__tests__/",
+   "companion": "packages/vite/src/node/plugins/css.ts",
+   "support": 38,
+   "exposed": 58,
+   "gate": [
+    "fix(css): empty CSS entry points should generate CSS files, not JS files (#20518)",
+    [
+     "playground/css-codesplit-cjs/__tests__/css-codesplit-cjs.spec.ts",
+     "playground/css-codesplit/__tests__/css-codesplit-consistent.spec.ts",
+     "playground/css-codesplit/__tests__/css-codesplit.spec.ts",
+     "playground/css-sourcemap/__tests__/lib-entry/css-sourcemap-lib-entry.spec.ts",
+     "playground/css/__tests__/tests.ts",
+     "playground/css/empty.css",
+     "playground/css/vite.config.js",
+     "playground/ssr-webworker/__tests__/ssr-webworker.spec.ts",
+     "playground/test-utils.ts"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/playground/define/index.html",
+   "companion": "packages/vite/src/node/plugins/define.ts",
+   "support": 11,
+   "exposed": 12,
+   "gate": [
+    "feat: allow any JS identifier in define, not ASCII-only (#5972)",
+    [
+     "docs/config/index.md",
+     "packages/playground/define/__tests__/define.spec.ts",
+     "packages/playground/define/index.html",
+     "packages/playground/define/vite.config.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/vite/src/node/plugins/modulePreloadPolyfill.ts",
+   "companion": "packages/vite/src/node/plugins/dynamicImportVars.ts",
+   "support": 8,
+   "exposed": 13,
+   "gate": [
+    "feat: enable all native plugins by default (#168)",
+    [
+     "packages/vite/src/node/__tests__/plugins/define.spec.ts",
+     "packages/vite/src/node/build.ts",
+     "packages/vite/src/node/config.ts",
+     "packages/vite/src/node/plugins/define.ts",
+     "packages/vite/src/node/plugins/importAnalysisBuild.ts",
+     "packages/vite/src/node/plugins/importMetaGlob.ts",
+     "packages/vite/src/node/plugins/index.ts",
+     "packages/vite/src/node/plugins/manifest.ts",
+     "packages/vite/src/node/plugins/modulePreloadPolyfill.ts",
+     "packages/vite/src/node/plugins/oxc.ts",
+     "packages/vite/src/node/plugins/reporter.ts",
+     "packages/vite/src/node/plugins/wasm.ts",
+     "packages/vite/src/node/plugins/worker.ts",
+     "playground/glob-import/__tests__/glob-import.spec.ts",
+     "playground/js-sourcemap/__tests__/js-sourcemap.spec.ts",
+     "playground/minify/vite.config.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/vite/src/node/__tests__/plugins/esbuild.spec.ts",
+   "companion": "packages/vite/src/node/plugins/esbuild.ts",
+   "support": 10,
+   "exposed": 10,
+   "gate": [
+    "fix(esbuild): set js loader for build transpile (#14980)",
+    [
+     "packages/vite/src/node/__tests__/plugins/esbuild.spec.ts"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/playground/html/vite.config.js",
+   "companion": "packages/vite/src/node/plugins/html.ts",
+   "support": 12,
+   "exposed": 14,
+   "gate": [
+    "fix: inline css hash (#7974)",
+    [
+     "packages/playground/html/inline/shared_a.html",
+     "packages/playground/html/vite.config.js",
+     "packages/vite/src/node/plugins/asset.ts",
+     "packages/vite/src/node/plugins/css.ts"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/vite/src/node/__tests__/plugins/import.spec.ts",
+   "companion": "packages/vite/src/node/plugins/importAnalysis.ts",
+   "support": 7,
+   "exposed": 10,
+   "gate": [
+    "fix(dev): incorrect sourcemap when optimized CJS is imported (#20458)",
+    [
+     "packages/vite/src/node/__tests__/plugins/import.spec.ts"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/vite/src/node/plugins/modulePreloadPolyfill.ts",
+   "companion": "packages/vite/src/node/plugins/importAnalysisBuild.ts",
+   "support": 8,
+   "exposed": 13,
+   "gate": [
+    "feat: enable all native plugins by default (#168)",
+    [
+     "packages/vite/src/node/__tests__/plugins/define.spec.ts",
+     "packages/vite/src/node/build.ts",
+     "packages/vite/src/node/config.ts",
+     "packages/vite/src/node/plugins/define.ts",
+     "packages/vite/src/node/plugins/dynamicImportVars.ts",
+     "packages/vite/src/node/plugins/importMetaGlob.ts",
+     "packages/vite/src/node/plugins/index.ts",
+     "packages/vite/src/node/plugins/manifest.ts",
+     "packages/vite/src/node/plugins/modulePreloadPolyfill.ts",
+     "packages/vite/src/node/plugins/oxc.ts",
+     "packages/vite/src/node/plugins/reporter.ts",
+     "packages/vite/src/node/plugins/wasm.ts",
+     "packages/vite/src/node/plugins/worker.ts",
+     "playground/glob-import/__tests__/glob-import.spec.ts",
+     "playground/js-sourcemap/__tests__/js-sourcemap.spec.ts",
+     "playground/minify/vite.config.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/vite/src/node/__tests__/plugins/importGlob/",
+   "companion": "packages/vite/src/node/plugins/importMetaGlob.ts",
+   "support": 16,
+   "exposed": 26,
+   "gate": [
+    "feat: add base option to import.meta.glob (#20163)",
+    [
+     "docs/guide/features.md",
+     "packages/vite/src/node/__tests__/plugins/importGlob/__snapshots__/fixture.spec.ts.snap",
+     "packages/vite/src/node/__tests__/plugins/importGlob/fixture-a/index.ts",
+     "packages/vite/src/node/__tests__/plugins/importGlob/fixture.spec.ts",
+     "packages/vite/src/node/__tests__/plugins/importGlob/parse.spec.ts",
+     "packages/vite/types/importGlob.d.ts",
+     "playground/glob-import/__tests__/glob-import.spec.ts",
+     "playground/glob-import/index.html"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/vite/src/node/__tests__/plugins/json.spec.ts",
+   "companion": "packages/vite/src/node/plugins/json.ts",
+   "support": 7,
+   "exposed": 8,
+   "gate": [
+    "refactor: move the condition related to `enableNativePlugin` to the plugin file side (#239)",
+    [
+     "packages/vite/src/node/__tests__/plugins/json.spec.ts",
+     "packages/vite/src/node/build.ts",
+     "packages/vite/src/node/plugins/dynamicImportVars.ts",
+     "packages/vite/src/node/plugins/importMetaGlob.ts",
+     "packages/vite/src/node/plugins/index.ts",
+     "packages/vite/src/node/plugins/manifest.ts",
+     "packages/vite/src/node/plugins/modulePreloadPolyfill.ts",
+     "packages/vite/src/node/plugins/oxc.ts",
+     "packages/vite/src/node/plugins/reporter.ts",
+     "packages/vite/src/node/plugins/wasm.ts",
+     "packages/vite/src/node/plugins/worker.ts"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/vite/src/node/plugins/wasm.ts",
+   "companion": "packages/vite/src/node/plugins/modulePreloadPolyfill.ts",
+   "support": 9,
+   "exposed": 14,
+   "gate": [
+    "feat: enable all native plugins by default (#168)",
+    [
+     "packages/vite/src/node/__tests__/plugins/define.spec.ts",
+     "packages/vite/src/node/build.ts",
+     "packages/vite/src/node/config.ts",
+     "packages/vite/src/node/plugins/define.ts",
+     "packages/vite/src/node/plugins/dynamicImportVars.ts",
+     "packages/vite/src/node/plugins/importAnalysisBuild.ts",
+     "packages/vite/src/node/plugins/importMetaGlob.ts",
+     "packages/vite/src/node/plugins/index.ts",
+     "packages/vite/src/node/plugins/manifest.ts",
+     "packages/vite/src/node/plugins/oxc.ts",
+     "packages/vite/src/node/plugins/reporter.ts",
+     "packages/vite/src/node/plugins/wasm.ts",
+     "packages/vite/src/node/plugins/worker.ts",
+     "playground/glob-import/__tests__/glob-import.spec.ts",
+     "playground/js-sourcemap/__tests__/js-sourcemap.spec.ts",
+     "playground/minify/vite.config.js"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "packages/playground/resolve/",
+   "companion": "packages/vite/src/node/plugins/resolve.ts",
+   "support": 23,
+   "exposed": 31,
+   "gate": [
+    "fix: revert #7582, fix #7721 and #7736 (#7737)",
+    [
+     "packages/playground/resolve/__tests__/resolve.spec.ts",
+     "packages/playground/resolve/index.html",
+     "packages/playground/resolve/package.json",
+     "packages/playground/resolve/require-pkg-with-browser-and-module-field/dep.cjs",
+     "packages/playground/resolve/require-pkg-with-browser-and-module-field/index.cjs",
+     "packages/playground/resolve/require-pkg-with-browser-and-module-field/package.json",
+     "packages/playground/resolve/require-pkg-with-esm-entries/index.cjs",
+     "packages/playground/resolve/require-pkg-with-esm-entries/package.json",
+     "packages/playground/resolve/require-pkg-with-module-field/dep.cjs",
+     "packages/playground/resolve/require-pkg-with-module-field/index.cjs",
+     "packages/playground/resolve/require-pkg-with-module-field/package.json",
+     "packages/playground/resolve/vite.config.js",
+     "packages/vite/src/node/constants.ts",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/vite/src/node/plugins/modulePreloadPolyfill.ts",
+   "companion": "packages/vite/src/node/plugins/wasm.ts",
+   "support": 9,
+   "exposed": 13,
+   "gate": [
+    "feat: enable all native plugins by default (#168)",
+    [
+     "packages/vite/src/node/__tests__/plugins/define.spec.ts",
+     "packages/vite/src/node/build.ts",
+     "packages/vite/src/node/config.ts",
+     "packages/vite/src/node/plugins/define.ts",
+     "packages/vite/src/node/plugins/dynamicImportVars.ts",
+     "packages/vite/src/node/plugins/importAnalysisBuild.ts",
+     "packages/vite/src/node/plugins/importMetaGlob.ts",
+     "packages/vite/src/node/plugins/index.ts",
+     "packages/vite/src/node/plugins/manifest.ts",
+     "packages/vite/src/node/plugins/modulePreloadPolyfill.ts",
+     "packages/vite/src/node/plugins/oxc.ts",
+     "packages/vite/src/node/plugins/reporter.ts",
+     "packages/vite/src/node/plugins/worker.ts",
+     "playground/glob-import/__tests__/glob-import.spec.ts",
+     "playground/js-sourcemap/__tests__/js-sourcemap.spec.ts",
+     "playground/minify/vite.config.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/worker/__tests__/es/",
+   "companion": "packages/vite/src/node/plugins/worker.ts",
+   "support": 18,
+   "exposed": 30,
+   "gate": [
+    "feat: use rolldown builtin OXC minifier by default",
+    [
+     "packages/vite/src/node/__tests__/build.spec.ts",
+     "packages/vite/src/node/__tests__/plugins/modulePreloadPolyfill/__snapshots__/modulePreloadPolyfill.spec.ts.snap",
+     "packages/vite/src/node/build.ts",
+     "playground/js-sourcemap/__tests__/js-sourcemap.spec.ts",
+     "playground/lib/__tests__/lib.spec.ts",
+     "playground/minify/__tests__/minify.spec.ts",
+     "playground/worker/__tests__/es/worker-es.spec.ts",
+     "playground/worker/__tests__/iife/worker-iife.spec.ts",
+     "playground/worker/__tests__/relative-base/worker-relative-base.spec.ts",
+     "playground/worker/__tests__/sourcemap-hidden/worker-sourcemap-hidden.spec.ts",
+     "playground/worker/__tests__/sourcemap-inline/worker-sourcemap-inline.spec.ts",
+     "playground/worker/__tests__/sourcemap/worker-sourcemap.spec.ts"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/vite/types/hmrPayload.d.ts",
+   "companion": "packages/vite/src/node/server/hmr.ts",
+   "support": 10,
+   "exposed": 13,
+   "gate": [
+    "fix(hmr): avoid infinite loop happening with `hot.invalidate` in circular deps (#19870)",
+    [
+     "packages/vite/src/node/server/environment.ts",
+     "packages/vite/src/shared/hmr.ts",
+     "packages/vite/types/customEvent.d.ts",
+     "packages/vite/types/hmrPayload.d.ts",
+     "playground/hmr-ssr/__tests__/hmr-ssr.spec.ts",
+     "playground/hmr-ssr/hmr.ts",
+     "playground/hmr-ssr/invalidation-circular-deps/circular-invalidate/child.js",
+     "playground/hmr-ssr/invalidation-circular-deps/circular-invalidate/parent.js",
+     "playground/hmr-ssr/invalidation-circular-deps/index.js",
+     "playground/hmr-ssr/invalidation-circular-deps/invalidate-handled-in-circle/child.js",
+     "playground/hmr-ssr/invalidation-circular-deps/invalidate-handled-in-circle/parent.js",
+     "playground/hmr/__tests__/hmr.spec.ts",
+     "playground/hmr/hmr.ts",
+     "playground/hmr/index.html",
+     "playground/hmr/invalidation-circular-deps/circular-invalidate/child.js",
+     "playground/hmr/invalidation-circular-deps/circular-invalidate/parent.js",
+     "playground/hmr/invalidation-circular-deps/index.js",
+     "playground/hmr/invalidation-circular-deps/invalidate-handled-in-circle/child.js",
+     "playground/hmr/invalidation-circular-deps/invalidate-handled-in-circle/parent.js"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "packages/vite/src/node/preview.ts",
+   "companion": "packages/vite/src/node/server/index.ts",
+   "support": 50,
+   "exposed": 70,
+   "gate": [
+    "fix(preview): set correct host for `resolvedUrls` (#20496)",
+    [
+     "packages/vite/src/node/config.ts",
+     "packages/vite/src/node/preview.ts",
+     "packages/vite/src/node/server/__tests__/resolveServerOptions.spec.ts",
+     "packages/vite/src/node/utils.ts"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/playground/fs-serve/root/",
+   "companion": "packages/vite/src/node/server/middlewares/static.ts",
+   "support": 7,
+   "exposed": 7,
+   "gate": [
+    "fix: make @fs URLs work with special characters (#7510)",
+    [
+     "\"packages/playground/fs-serve/root/src/special characters \\303\\245\\303\\244\\303\\266/safe.json\"",
+     "\"packages/playground/fs-serve/root/src/special characters \\303\\245\\303\\244\\303\\266/safe.txt\"",
+     "packages/playground/fs-serve/__tests__/fs-serve.spec.ts",
+     "packages/playground/fs-serve/root/src/index.html"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/vite/src/node/plugins/rewrite.ts",
+   "companion": "packages/vite/src/node/server/middlewares/transform.ts",
+   "support": 14,
+   "exposed": 19,
+   "gate": [
+    "wip: error overlay",
+    [
+     "packages/vite/package.json",
+     "packages/vite/src/client/ansiup.ts",
+     "packages/vite/src/client/client.ts",
+     "packages/vite/src/client/overlay.ts",
+     "packages/vite/src/client/shims.d.ts",
+     "packages/vite/src/node/plugins/rewrite.ts",
+     "packages/vite/src/node/server/middlewares/error.ts",
+     "packages/vite/src/node/server/ws.ts"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/vite/src/node/plugins/rewriteImports.ts",
+   "companion": "packages/vite/src/node/server/moduleGraph.ts",
+   "support": 6,
+   "exposed": 7,
+   "gate": [
+    "wip: dispose no longer imported modules",
+    [
+     "packages/vite/src/client/client.ts",
+     "packages/vite/src/node/plugins/css.ts",
+     "packages/vite/src/node/plugins/imports.ts",
+     "packages/vite/src/node/plugins/index.ts",
+     "packages/vite/src/node/plugins/rewriteImports.ts",
+     "packages/vite/src/node/server/hmr.ts",
+     "packages/vite/types/hmrPayload.d.ts"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/vite/src/node/server/__tests__/pluginContainer.spec.ts",
+   "companion": "packages/vite/src/node/server/pluginContainer.ts",
+   "support": 10,
+   "exposed": 13,
+   "gate": [
+    "feat: support log related functions in dev (#18922)",
+    [
+     "packages/vite/rollup.dts.config.ts",
+     "packages/vite/src/node/server/__tests__/pluginContainer.spec.ts"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/vite/src/node/ssr/__tests__/fixtures/",
+   "companion": "packages/vite/src/node/ssr/__tests__/ssrLoadModule.spec.ts",
+   "support": 8,
+   "exposed": 13,
+   "gate": [
+    "fix(ssr): named export should overwrite export all (#19534)",
+    [
+     "packages/vite/src/module-runner/runner.ts",
+     "packages/vite/src/node/ssr/__tests__/fixtures/named-overwrite-all/dep1.js",
+     "packages/vite/src/node/ssr/__tests__/fixtures/named-overwrite-all/dep2.js",
+     "packages/vite/src/node/ssr/__tests__/fixtures/named-overwrite-all/main.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/vite/src/node/ssr/ssrTransform.ts",
+   "companion": "packages/vite/src/node/ssr/__tests__/ssrTransform.spec.ts",
+   "support": 62,
+   "exposed": 83,
+   "gate": [
+    "fix(ssr)!: don't access `Object` variable in ssr transformed code (#19996)",
+    [
+     "packages/vite/src/module-runner/constants.ts",
+     "packages/vite/src/module-runner/esmEvaluator.ts",
+     "packages/vite/src/module-runner/runner.ts",
+     "packages/vite/src/module-runner/types.ts",
+     "packages/vite/src/node/ssr/__tests__/ssrLoadModule.spec.ts",
+     "packages/vite/src/node/ssr/runtime/__tests__/fixtures/top-level-object.js",
+     "packages/vite/src/node/ssr/runtime/__tests__/server-runtime.spec.ts",
+     "packages/vite/src/node/ssr/ssrTransform.ts"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/vite/src/node/ssr/__tests__/ssrTransform.spec.ts",
+   "companion": "packages/vite/src/node/ssr/ssrTransform.ts",
+   "support": 62,
+   "exposed": 68,
+   "gate": [
+    "fix(ssr)!: don't access `Object` variable in ssr transformed code (#19996)",
+    [
+     "packages/vite/src/module-runner/constants.ts",
+     "packages/vite/src/module-runner/esmEvaluator.ts",
+     "packages/vite/src/module-runner/runner.ts",
+     "packages/vite/src/module-runner/types.ts",
+     "packages/vite/src/node/ssr/__tests__/ssrLoadModule.spec.ts",
+     "packages/vite/src/node/ssr/__tests__/ssrTransform.spec.ts",
+     "packages/vite/src/node/ssr/runtime/__tests__/fixtures/top-level-object.js",
+     "packages/vite/src/node/ssr/runtime/__tests__/server-runtime.spec.ts"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/vite/src/client/tsconfig.json",
+   "companion": "packages/vite/src/node/tsconfig.json",
+   "support": 6,
+   "exposed": 6,
+   "gate": [
+    "build: use esbuild to speedup building vite package (#17299)",
+    [
+     "package.json",
+     "packages/vite/package.json",
+     "packages/vite/rollup.config.ts",
+     "packages/vite/scripts/dev.ts",
+     "packages/vite/src/client/tsconfig.json",
+     "packages/vite/tsconfig.check.json",
+     "packages/vite/tsconfig.json",
+     "playground/legacy/package.json",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "packages/vite/src/node/__tests__/utils.spec.ts",
+   "companion": "packages/vite/src/node/utils.ts",
+   "support": 33,
+   "exposed": 37,
+   "gate": [
+    "feat: support files with more than 1000 lines by `generateCodeFrame` (#20508)",
+    [
+     "packages/vite/src/node/__tests__/__snapshots__/utils.spec.ts.snap",
+     "packages/vite/src/node/__tests__/utils.spec.ts"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/extensions/package.json",
+   "companion": "playground/alias/package.json",
+   "support": 10,
+   "exposed": 10,
+   "gate": [
+    "fix(deps): update all non-major dependencies (#20489)",
+    [
+     "docs/package.json",
+     "package.json",
+     "packages/create-vite/template-lit-ts/package.json",
+     "packages/create-vite/template-lit/package.json",
+     "packages/create-vite/template-preact-ts/package.json",
+     "packages/create-vite/template-preact/package.json",
+     "packages/create-vite/template-qwik-ts/package.json",
+     "packages/create-vite/template-qwik/package.json",
+     "packages/create-vite/template-react-ts/package.json",
+     "packages/create-vite/template-react/package.json",
+     "packages/create-vite/template-solid-ts/package.json",
+     "packages/create-vite/template-solid/package.json",
+     "packages/create-vite/template-svelte-ts/package.json",
+     "packages/create-vite/template-svelte/package.json",
+     "packages/create-vite/template-vanilla-ts/package.json",
+     "packages/create-vite/template-vanilla/package.json",
+     "packages/create-vite/template-vue-ts/package.json",
+     "packages/create-vite/template-vue/package.json",
+     "packages/vite/package.json",
+     "playground/extensions/package.json",
+     "playground/external/dep-that-imports/package.json",
+     "playground/external/dep-that-requires/package.json",
+     "playground/external/package.json",
+     "playground/json/package.json",
+     "playground/optimize-deps-no-discovery/package.json",
+     "playground/optimize-deps/package.json",
+     "playground/resolve/package.json",
+     "playground/ssr-webworker/package.json",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/assets/index.html",
+   "companion": "playground/assets/__tests__/assets.spec.ts",
+   "support": 36,
+   "exposed": 42,
+   "gate": [
+    "fix(hmr): watch non-inlined assets referenced by CSS (#20581)",
+    [
+     "packages/vite/src/node/plugins/css.ts",
+     "playground/assets/css/css-url.css",
+     "playground/assets/index.html",
+     "playground/assets/nested/donuts-large.svg"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/assets/nested/",
+   "companion": "playground/assets/index.html",
+   "support": 9,
+   "exposed": 9,
+   "gate": [
+    "fix(hmr): watch non-inlined assets referenced by CSS (#20581)",
+    [
+     "packages/vite/src/node/plugins/css.ts",
+     "playground/assets/__tests__/assets.spec.ts",
+     "playground/assets/css/css-url.css",
+     "playground/assets/nested/donuts-large.svg"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "playground/backend-integration/frontend/entrypoints/",
+   "companion": "playground/backend-integration/__tests__/backend-integration.spec.ts",
+   "support": 7,
+   "exposed": 7,
+   "gate": [
+    "fix: keep entry asset files imported by other files (#19779)",
+    [
+     "packages/vite/src/node/plugins/asset.ts",
+     "playground/backend-integration/frontend/entrypoints/main.ts",
+     "playground/backend-integration/frontend/entrypoints/water-container.svg"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "playground/multiple-entrypoints/package.json",
+   "companion": "playground/backend-integration/package.json",
+   "support": 34,
+   "exposed": 37,
+   "gate": [
+    "fix(deps): update all non-major dependencies (#20587)",
+    [
+     "docs/package.json",
+     "package.json",
+     "packages/create-vite/template-lit-ts/package.json",
+     "packages/create-vite/template-lit/package.json",
+     "packages/create-vite/template-preact-ts/package.json",
+     "packages/create-vite/template-preact/package.json",
+     "packages/create-vite/template-qwik-ts/package.json",
+     "packages/create-vite/template-qwik/package.json",
+     "packages/create-vite/template-react-ts/package.json",
+     "packages/create-vite/template-react/package.json",
+     "packages/create-vite/template-solid-ts/package.json",
+     "packages/create-vite/template-solid/package.json",
+     "packages/create-vite/template-svelte-ts/package.json",
+     "packages/create-vite/template-svelte/package.json",
+     "packages/create-vite/template-vanilla-ts/package.json",
+     "packages/create-vite/template-vanilla/package.json",
+     "packages/create-vite/template-vue-ts/package.json",
+     "packages/create-vite/template-vue/package.json",
+     "packages/plugin-legacy/package.json",
+     "packages/vite/package.json",
+     "playground/css-sourcemap/package.json",
+     "playground/css/package.json",
+     "playground/environment-react-ssr/package.json",
+     "playground/multiple-entrypoints/package.json",
+     "playground/optimize-deps/package.json",
+     "playground/ssr-webworker/package.json",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/cli/__tests__/serve.ts",
+   "companion": "playground/cli-module/__tests__/serve.ts",
+   "support": 7,
+   "exposed": 8,
+   "gate": [
+    "test(cli): use `stripVTControlCharacters` before matching strings (#20493)",
+    [
+     "playground/cli/__tests__/serve.ts"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/cli-module/__tests__/serve.ts",
+   "companion": "playground/cli/__tests__/serve.ts",
+   "support": 7,
+   "exposed": 7,
+   "gate": [
+    "test(cli): use `stripVTControlCharacters` before matching strings (#20493)",
+    [
+     "playground/cli-module/__tests__/serve.ts"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/css-codesplit/",
+   "companion": "playground/css-codesplit/__tests__/css-codesplit.spec.ts",
+   "support": 7,
+   "exposed": 7,
+   "gate": [
+    "fix(css): empty CSS entry points should generate CSS files, not JS files (#20518)",
+    [
+     "packages/vite/src/node/plugins/css.ts",
+     "playground/css-codesplit-cjs/__tests__/css-codesplit-cjs.spec.ts",
+     "playground/css-codesplit/__tests__/css-codesplit-consistent.spec.ts",
+     "playground/css-sourcemap/__tests__/lib-entry/css-sourcemap-lib-entry.spec.ts",
+     "playground/css/__tests__/tests.ts",
+     "playground/css/empty.css",
+     "playground/css/vite.config.js",
+     "playground/ssr-webworker/__tests__/ssr-webworker.spec.ts",
+     "playground/test-utils.ts"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "playground/css-lightningcss/package.json",
+   "companion": "playground/css-lightningcss-proxy/package.json",
+   "support": 9,
+   "exposed": 13,
+   "gate": [
+    "fix(deps): update all non-major dependencies (#19649)",
+    [
+     "docs/package.json",
+     "package.json",
+     "packages/create-vite/template-lit-ts/package.json",
+     "packages/create-vite/template-lit/package.json",
+     "packages/create-vite/template-preact-ts/package.json",
+     "packages/create-vite/template-preact/package.json",
+     "packages/create-vite/template-qwik-ts/package.json",
+     "packages/create-vite/template-qwik/package.json",
+     "packages/create-vite/template-react-ts/package.json",
+     "packages/create-vite/template-react/package.json",
+     "packages/create-vite/template-solid-ts/package.json",
+     "packages/create-vite/template-solid/package.json",
+     "packages/create-vite/template-svelte-ts/package.json",
+     "packages/create-vite/template-svelte/package.json",
+     "packages/create-vite/template-vanilla-ts/package.json",
+     "packages/create-vite/template-vanilla/package.json",
+     "packages/create-vite/template-vue-ts/package.json",
+     "packages/create-vite/template-vue/package.json",
+     "packages/plugin-legacy/package.json",
+     "packages/vite/package.json",
+     "playground/backend-integration/package.json",
+     "playground/css-lightningcss-root/package.json",
+     "playground/css-lightningcss/package.json",
+     "playground/optimize-deps/package.json",
+     "playground/ssr-webworker/package.json",
+     "playground/tailwind-sourcemap/package.json",
+     "playground/tailwind/package.json",
+     "pnpm-lock.yaml"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "playground/css-lightningcss/__tests__/",
+   "companion": "playground/css-lightningcss/index.html",
+   "support": 5,
+   "exposed": 7,
+   "gate": [
+    "fix(css): escape double quotes in `url()` when lightningcss is used (#18997)",
+    [
+     "packages/vite/src/node/plugins/css.ts",
+     "playground/assets/__tests__/assets.spec.ts",
+     "playground/assets/css/css-url.css",
+     "playground/assets/index.html",
+     "playground/css-lightningcss/__tests__/css-lightningcss.spec.ts",
+     "playground/css-lightningcss/css-url.css"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "playground/css-lightningcss-proxy/package.json",
+   "companion": "playground/css-lightningcss/package.json",
+   "support": 9,
+   "exposed": 11,
+   "gate": [
+    "fix(deps): update all non-major dependencies (#19649)",
+    [
+     "docs/package.json",
+     "package.json",
+     "packages/create-vite/template-lit-ts/package.json",
+     "packages/create-vite/template-lit/package.json",
+     "packages/create-vite/template-preact-ts/package.json",
+     "packages/create-vite/template-preact/package.json",
+     "packages/create-vite/template-qwik-ts/package.json",
+     "packages/create-vite/template-qwik/package.json",
+     "packages/create-vite/template-react-ts/package.json",
+     "packages/create-vite/template-react/package.json",
+     "packages/create-vite/template-solid-ts/package.json",
+     "packages/create-vite/template-solid/package.json",
+     "packages/create-vite/template-svelte-ts/package.json",
+     "packages/create-vite/template-svelte/package.json",
+     "packages/create-vite/template-vanilla-ts/package.json",
+     "packages/create-vite/template-vanilla/package.json",
+     "packages/create-vite/template-vue-ts/package.json",
+     "packages/create-vite/template-vue/package.json",
+     "packages/plugin-legacy/package.json",
+     "packages/vite/package.json",
+     "playground/backend-integration/package.json",
+     "playground/css-lightningcss-proxy/package.json",
+     "playground/css-lightningcss-root/package.json",
+     "playground/optimize-deps/package.json",
+     "playground/ssr-webworker/package.json",
+     "playground/tailwind-sourcemap/package.json",
+     "playground/tailwind/package.json",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/multiple-entrypoints/package.json",
+   "companion": "playground/css-sourcemap/package.json",
+   "support": 36,
+   "exposed": 37,
+   "gate": [
+    "fix(deps): update all non-major dependencies (#20587)",
+    [
+     "docs/package.json",
+     "package.json",
+     "packages/create-vite/template-lit-ts/package.json",
+     "packages/create-vite/template-lit/package.json",
+     "packages/create-vite/template-preact-ts/package.json",
+     "packages/create-vite/template-preact/package.json",
+     "packages/create-vite/template-qwik-ts/package.json",
+     "packages/create-vite/template-qwik/package.json",
+     "packages/create-vite/template-react-ts/package.json",
+     "packages/create-vite/template-react/package.json",
+     "packages/create-vite/template-solid-ts/package.json",
+     "packages/create-vite/template-solid/package.json",
+     "packages/create-vite/template-svelte-ts/package.json",
+     "packages/create-vite/template-svelte/package.json",
+     "packages/create-vite/template-vanilla-ts/package.json",
+     "packages/create-vite/template-vanilla/package.json",
+     "packages/create-vite/template-vue-ts/package.json",
+     "packages/create-vite/template-vue/package.json",
+     "packages/plugin-legacy/package.json",
+     "packages/vite/package.json",
+     "playground/backend-integration/package.json",
+     "playground/css/package.json",
+     "playground/environment-react-ssr/package.json",
+     "playground/multiple-entrypoints/package.json",
+     "playground/optimize-deps/package.json",
+     "playground/ssr-webworker/package.json",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/css/index.html",
+   "companion": "playground/css/__tests__/css.spec.ts",
+   "support": 24,
+   "exposed": 30,
+   "gate": [
+    "feat(css): support preprocessor with lightningcss (#19071)",
+    [
+     "packages/vite/src/node/plugins/css.ts",
+     "playground/css-sourcemap/__tests__/lightningcss/lightningcss.spec.ts",
+     "playground/css-sourcemap/package.json",
+     "playground/css-sourcemap/vite.config-lightningcss.js",
+     "playground/css/__tests__/lightningcss/lightningcss.spec.ts",
+     "playground/css/__tests__/tests.ts",
+     "playground/css/index.html",
+     "playground/css/lightningcss-plugins.js",
+     "playground/css/package.json",
+     "playground/css/postcss.config.js",
+     "playground/css/vite.config-lightningcss.js",
+     "playground/vitestGlobalSetup.ts",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/css/sass.scss",
+   "companion": "playground/css/index.html",
+   "support": 8,
+   "exposed": 10,
+   "gate": [
+    "test(css): sass exports field deep (#20606)",
+    [
+     "playground/css/__tests__/sass-tests.ts",
+     "playground/css/css-dep-exports/foo1.scss",
+     "playground/css/css-dep-exports/package.json",
+     "playground/css/sass.scss"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/css-sourcemap/package.json",
+   "companion": "playground/css/package.json",
+   "support": 44,
+   "exposed": 50,
+   "gate": [
+    "fix(deps): update all non-major dependencies (#20587)",
+    [
+     "docs/package.json",
+     "package.json",
+     "packages/create-vite/template-lit-ts/package.json",
+     "packages/create-vite/template-lit/package.json",
+     "packages/create-vite/template-preact-ts/package.json",
+     "packages/create-vite/template-preact/package.json",
+     "packages/create-vite/template-qwik-ts/package.json",
+     "packages/create-vite/template-qwik/package.json",
+     "packages/create-vite/template-react-ts/package.json",
+     "packages/create-vite/template-react/package.json",
+     "packages/create-vite/template-solid-ts/package.json",
+     "packages/create-vite/template-solid/package.json",
+     "packages/create-vite/template-svelte-ts/package.json",
+     "packages/create-vite/template-svelte/package.json",
+     "packages/create-vite/template-vanilla-ts/package.json",
+     "packages/create-vite/template-vanilla/package.json",
+     "packages/create-vite/template-vue-ts/package.json",
+     "packages/create-vite/template-vue/package.json",
+     "packages/plugin-legacy/package.json",
+     "packages/vite/package.json",
+     "playground/backend-integration/package.json",
+     "playground/css-sourcemap/package.json",
+     "playground/environment-react-ssr/package.json",
+     "playground/multiple-entrypoints/package.json",
+     "playground/optimize-deps/package.json",
+     "playground/ssr-webworker/package.json",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/define/index.html",
+   "companion": "playground/define/__tests__/define.spec.ts",
+   "support": 10,
+   "exposed": 10,
+   "gate": [
+    "fix(define): replace optional values (#20338)",
+    [
+     "packages/vite/src/node/plugins/define.ts",
+     "playground/define/index.html",
+     "playground/define/optional-env.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/define/__tests__/define.spec.ts",
+   "companion": "playground/define/index.html",
+   "support": 10,
+   "exposed": 11,
+   "gate": [
+    "fix(define): replace optional values (#20338)",
+    [
+     "packages/vite/src/node/plugins/define.ts",
+     "playground/define/__tests__/define.spec.ts",
+     "playground/define/optional-env.js"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "playground/define/index.html",
+   "companion": "playground/define/vite.config.js",
+   "support": 7,
+   "exposed": 10,
+   "gate": [
+    "fix: `define` in environment config was not working (#18515)",
+    [
+     "packages/vite/src/node/config.ts",
+     "packages/vite/src/node/plugins/clientInjections.ts",
+     "packages/vite/src/node/plugins/define.ts",
+     "playground/define/__tests__/define.spec.ts",
+     "playground/define/index.html"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/dynamic-import/",
+   "companion": "playground/dynamic-import/__tests__/dynamic-import.spec.ts",
+   "support": 14,
+   "exposed": 21,
+   "gate": [
+    "fix: handle dynamic import with `.then(m => m.a)` (#20117)",
+    [
+     "packages/vite/src/node/plugins/importAnalysisBuild.ts",
+     "playground/dynamic-import/nested/index.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/dynamic-import/__tests__/dynamic-import.spec.ts",
+   "companion": "playground/dynamic-import/nested/index.js",
+   "support": 12,
+   "exposed": 19,
+   "gate": [
+    "fix: handle dynamic import with `.then(m => m.a)` (#20117)",
+    [
+     "packages/vite/src/node/plugins/importAnalysisBuild.ts",
+     "playground/dynamic-import/__tests__/dynamic-import.spec.ts"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "playground/env/index.html",
+   "companion": "playground/env/__tests__/env.spec.ts",
+   "support": 9,
+   "exposed": 9,
+   "gate": [
+    "feat(define): handle replacement with esbuild (#11151)",
+    [
+     "docs/config/shared-options.md",
+     "docs/guide/migration.md",
+     "packages/vite/src/node/__tests__/plugins/define.spec.ts",
+     "packages/vite/src/node/plugins/clientInjections.ts",
+     "packages/vite/src/node/plugins/define.ts",
+     "packages/vite/src/node/plugins/importAnalysis.ts",
+     "packages/vite/src/node/utils.ts",
+     "playground/define/__tests__/define.spec.ts",
+     "playground/define/commonjs-dep/index.js",
+     "playground/define/index.html",
+     "playground/define/vite.config.js",
+     "playground/env/index.html",
+     "playground/html/__tests__/html.spec.ts",
+     "playground/html/env.html",
+     "playground/html/vite.config.js",
+     "playground/react/components/DefineVariables.jsx",
+     "playground/vue/DefineVariable.vue"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/env/__tests__/env.spec.ts",
+   "companion": "playground/env/index.html",
+   "support": 9,
+   "exposed": 10,
+   "gate": [
+    "feat(define): handle replacement with esbuild (#11151)",
+    [
+     "docs/config/shared-options.md",
+     "docs/guide/migration.md",
+     "packages/vite/src/node/__tests__/plugins/define.spec.ts",
+     "packages/vite/src/node/plugins/clientInjections.ts",
+     "packages/vite/src/node/plugins/define.ts",
+     "packages/vite/src/node/plugins/importAnalysis.ts",
+     "packages/vite/src/node/utils.ts",
+     "playground/define/__tests__/define.spec.ts",
+     "playground/define/commonjs-dep/index.js",
+     "playground/define/index.html",
+     "playground/define/vite.config.js",
+     "playground/env/__tests__/env.spec.ts",
+     "playground/html/__tests__/html.spec.ts",
+     "playground/html/env.html",
+     "playground/html/vite.config.js",
+     "playground/react/components/DefineVariables.jsx",
+     "playground/vue/DefineVariable.vue"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "playground/alias/package.json",
+   "companion": "playground/extensions/package.json",
+   "support": 10,
+   "exposed": 11,
+   "gate": [
+    "fix(deps): update all non-major dependencies (#20489)",
+    [
+     "docs/package.json",
+     "package.json",
+     "packages/create-vite/template-lit-ts/package.json",
+     "packages/create-vite/template-lit/package.json",
+     "packages/create-vite/template-preact-ts/package.json",
+     "packages/create-vite/template-preact/package.json",
+     "packages/create-vite/template-qwik-ts/package.json",
+     "packages/create-vite/template-qwik/package.json",
+     "packages/create-vite/template-react-ts/package.json",
+     "packages/create-vite/template-react/package.json",
+     "packages/create-vite/template-solid-ts/package.json",
+     "packages/create-vite/template-solid/package.json",
+     "packages/create-vite/template-svelte-ts/package.json",
+     "packages/create-vite/template-svelte/package.json",
+     "packages/create-vite/template-vanilla-ts/package.json",
+     "packages/create-vite/template-vanilla/package.json",
+     "packages/create-vite/template-vue-ts/package.json",
+     "packages/create-vite/template-vue/package.json",
+     "packages/vite/package.json",
+     "playground/alias/package.json",
+     "playground/external/dep-that-imports/package.json",
+     "playground/external/dep-that-requires/package.json",
+     "playground/external/package.json",
+     "playground/json/package.json",
+     "playground/optimize-deps-no-discovery/package.json",
+     "playground/optimize-deps/package.json",
+     "playground/resolve/package.json",
+     "playground/ssr-webworker/package.json",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/external/dep-that-requires/package.json",
+   "companion": "playground/external/dep-that-imports/package.json",
+   "support": 10,
+   "exposed": 10,
+   "gate": [
+    "fix(deps): update all non-major dependencies (#20489)",
+    [
+     "docs/package.json",
+     "package.json",
+     "packages/create-vite/template-lit-ts/package.json",
+     "packages/create-vite/template-lit/package.json",
+     "packages/create-vite/template-preact-ts/package.json",
+     "packages/create-vite/template-preact/package.json",
+     "packages/create-vite/template-qwik-ts/package.json",
+     "packages/create-vite/template-qwik/package.json",
+     "packages/create-vite/template-react-ts/package.json",
+     "packages/create-vite/template-react/package.json",
+     "packages/create-vite/template-solid-ts/package.json",
+     "packages/create-vite/template-solid/package.json",
+     "packages/create-vite/template-svelte-ts/package.json",
+     "packages/create-vite/template-svelte/package.json",
+     "packages/create-vite/template-vanilla-ts/package.json",
+     "packages/create-vite/template-vanilla/package.json",
+     "packages/create-vite/template-vue-ts/package.json",
+     "packages/create-vite/template-vue/package.json",
+     "packages/vite/package.json",
+     "playground/alias/package.json",
+     "playground/extensions/package.json",
+     "playground/external/dep-that-requires/package.json",
+     "playground/external/package.json",
+     "playground/json/package.json",
+     "playground/optimize-deps-no-discovery/package.json",
+     "playground/optimize-deps/package.json",
+     "playground/resolve/package.json",
+     "playground/ssr-webworker/package.json",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/external/dep-that-imports/package.json",
+   "companion": "playground/external/dep-that-requires/package.json",
+   "support": 10,
+   "exposed": 10,
+   "gate": [
+    "fix(deps): update all non-major dependencies (#20489)",
+    [
+     "docs/package.json",
+     "package.json",
+     "packages/create-vite/template-lit-ts/package.json",
+     "packages/create-vite/template-lit/package.json",
+     "packages/create-vite/template-preact-ts/package.json",
+     "packages/create-vite/template-preact/package.json",
+     "packages/create-vite/template-qwik-ts/package.json",
+     "packages/create-vite/template-qwik/package.json",
+     "packages/create-vite/template-react-ts/package.json",
+     "packages/create-vite/template-react/package.json",
+     "packages/create-vite/template-solid-ts/package.json",
+     "packages/create-vite/template-solid/package.json",
+     "packages/create-vite/template-svelte-ts/package.json",
+     "packages/create-vite/template-svelte/package.json",
+     "packages/create-vite/template-vanilla-ts/package.json",
+     "packages/create-vite/template-vanilla/package.json",
+     "packages/create-vite/template-vue-ts/package.json",
+     "packages/create-vite/template-vue/package.json",
+     "packages/vite/package.json",
+     "playground/alias/package.json",
+     "playground/extensions/package.json",
+     "playground/external/dep-that-imports/package.json",
+     "playground/external/package.json",
+     "playground/json/package.json",
+     "playground/optimize-deps-no-discovery/package.json",
+     "playground/optimize-deps/package.json",
+     "playground/resolve/package.json",
+     "playground/ssr-webworker/package.json",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/external/dep-that-requires/package.json",
+   "companion": "playground/external/package.json",
+   "support": 10,
+   "exposed": 10,
+   "gate": [
+    "fix(deps): update all non-major dependencies (#20489)",
+    [
+     "docs/package.json",
+     "package.json",
+     "packages/create-vite/template-lit-ts/package.json",
+     "packages/create-vite/template-lit/package.json",
+     "packages/create-vite/template-preact-ts/package.json",
+     "packages/create-vite/template-preact/package.json",
+     "packages/create-vite/template-qwik-ts/package.json",
+     "packages/create-vite/template-qwik/package.json",
+     "packages/create-vite/template-react-ts/package.json",
+     "packages/create-vite/template-react/package.json",
+     "packages/create-vite/template-solid-ts/package.json",
+     "packages/create-vite/template-solid/package.json",
+     "packages/create-vite/template-svelte-ts/package.json",
+     "packages/create-vite/template-svelte/package.json",
+     "packages/create-vite/template-vanilla-ts/package.json",
+     "packages/create-vite/template-vanilla/package.json",
+     "packages/create-vite/template-vue-ts/package.json",
+     "packages/create-vite/template-vue/package.json",
+     "packages/vite/package.json",
+     "playground/alias/package.json",
+     "playground/extensions/package.json",
+     "playground/external/dep-that-imports/package.json",
+     "playground/external/dep-that-requires/package.json",
+     "playground/json/package.json",
+     "playground/optimize-deps-no-discovery/package.json",
+     "playground/optimize-deps/package.json",
+     "playground/resolve/package.json",
+     "playground/ssr-webworker/package.json",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/external/index.html",
+   "companion": "playground/external/vite.config.js",
+   "support": 5,
+   "exposed": 5,
+   "gate": [
+    "chore(deps): update vue32 to vue34 (#19904)",
+    [
+     ".github/renovate.json5",
+     "playground/external/__tests__/external.spec.ts",
+     "playground/external/index.html",
+     "playground/external/package.json",
+     "playground/html/vite.config.js",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/fs-serve/",
+   "companion": "playground/fs-serve/__tests__/fs-serve.spec.ts",
+   "support": 16,
+   "exposed": 20,
+   "gate": [
+    "test: use `expect.poll` in fs-serve playground (#20240)",
+    [
+     "playground/fs-serve/__tests__/base/fs-serve-base.spec.ts"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "playground/glob-import/",
+   "companion": "playground/glob-import/__tests__/glob-import.spec.ts",
+   "support": 13,
+   "exposed": 17,
+   "gate": [
+    "feat: add base option to import.meta.glob (#20163)",
+    [
+     "docs/guide/features.md",
+     "packages/vite/src/node/__tests__/plugins/importGlob/__snapshots__/fixture.spec.ts.snap",
+     "packages/vite/src/node/__tests__/plugins/importGlob/fixture-a/index.ts",
+     "packages/vite/src/node/__tests__/plugins/importGlob/fixture.spec.ts",
+     "packages/vite/src/node/__tests__/plugins/importGlob/parse.spec.ts",
+     "packages/vite/src/node/plugins/importMetaGlob.ts",
+     "packages/vite/types/importGlob.d.ts",
+     "playground/glob-import/index.html"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "playground/glob-import/__tests__/glob-import.spec.ts",
+   "companion": "playground/glob-import/index.html",
+   "support": 11,
+   "exposed": 16,
+   "gate": [
+    "feat: add base option to import.meta.glob (#20163)",
+    [
+     "docs/guide/features.md",
+     "packages/vite/src/node/__tests__/plugins/importGlob/__snapshots__/fixture.spec.ts.snap",
+     "packages/vite/src/node/__tests__/plugins/importGlob/fixture-a/index.ts",
+     "packages/vite/src/node/__tests__/plugins/importGlob/fixture.spec.ts",
+     "packages/vite/src/node/__tests__/plugins/importGlob/parse.spec.ts",
+     "packages/vite/src/node/plugins/importMetaGlob.ts",
+     "packages/vite/types/importGlob.d.ts",
+     "playground/glob-import/__tests__/glob-import.spec.ts"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "playground/hmr/",
+   "companion": "playground/hmr/__tests__/hmr.spec.ts",
+   "support": 27,
+   "exposed": 34,
+   "gate": [
+    "fix(hmr): avoid infinite loop happening with `hot.invalidate` in circular deps (#19870)",
+    [
+     "packages/vite/src/node/server/environment.ts",
+     "packages/vite/src/node/server/hmr.ts",
+     "packages/vite/src/shared/hmr.ts",
+     "packages/vite/types/customEvent.d.ts",
+     "packages/vite/types/hmrPayload.d.ts",
+     "playground/hmr-ssr/__tests__/hmr-ssr.spec.ts",
+     "playground/hmr-ssr/hmr.ts",
+     "playground/hmr-ssr/invalidation-circular-deps/circular-invalidate/child.js",
+     "playground/hmr-ssr/invalidation-circular-deps/circular-invalidate/parent.js",
+     "playground/hmr-ssr/invalidation-circular-deps/index.js",
+     "playground/hmr-ssr/invalidation-circular-deps/invalidate-handled-in-circle/child.js",
+     "playground/hmr-ssr/invalidation-circular-deps/invalidate-handled-in-circle/parent.js",
+     "playground/hmr/hmr.ts",
+     "playground/hmr/index.html",
+     "playground/hmr/invalidation-circular-deps/circular-invalidate/child.js",
+     "playground/hmr/invalidation-circular-deps/circular-invalidate/parent.js",
+     "playground/hmr/invalidation-circular-deps/index.js",
+     "playground/hmr/invalidation-circular-deps/invalidate-handled-in-circle/child.js",
+     "playground/hmr/invalidation-circular-deps/invalidate-handled-in-circle/parent.js"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "playground/hmr/index.html",
+   "companion": "playground/hmr/hmr.ts",
+   "support": 16,
+   "exposed": 16,
+   "gate": [
+    "fix(hmr): avoid infinite loop happening with `hot.invalidate` in circular deps (#19870)",
+    [
+     "packages/vite/src/node/server/environment.ts",
+     "packages/vite/src/node/server/hmr.ts",
+     "packages/vite/src/shared/hmr.ts",
+     "packages/vite/types/customEvent.d.ts",
+     "packages/vite/types/hmrPayload.d.ts",
+     "playground/hmr-ssr/__tests__/hmr-ssr.spec.ts",
+     "playground/hmr-ssr/hmr.ts",
+     "playground/hmr-ssr/invalidation-circular-deps/circular-invalidate/child.js",
+     "playground/hmr-ssr/invalidation-circular-deps/circular-invalidate/parent.js",
+     "playground/hmr-ssr/invalidation-circular-deps/index.js",
+     "playground/hmr-ssr/invalidation-circular-deps/invalidate-handled-in-circle/child.js",
+     "playground/hmr-ssr/invalidation-circular-deps/invalidate-handled-in-circle/parent.js",
+     "playground/hmr/__tests__/hmr.spec.ts",
+     "playground/hmr/index.html",
+     "playground/hmr/invalidation-circular-deps/circular-invalidate/child.js",
+     "playground/hmr/invalidation-circular-deps/circular-invalidate/parent.js",
+     "playground/hmr/invalidation-circular-deps/index.js",
+     "playground/hmr/invalidation-circular-deps/invalidate-handled-in-circle/child.js",
+     "playground/hmr/invalidation-circular-deps/invalidate-handled-in-circle/parent.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/hmr/hmr.ts",
+   "companion": "playground/hmr/index.html",
+   "support": 16,
+   "exposed": 22,
+   "gate": [
+    "fix(hmr): avoid infinite loop happening with `hot.invalidate` in circular deps (#19870)",
+    [
+     "packages/vite/src/node/server/environment.ts",
+     "packages/vite/src/node/server/hmr.ts",
+     "packages/vite/src/shared/hmr.ts",
+     "packages/vite/types/customEvent.d.ts",
+     "packages/vite/types/hmrPayload.d.ts",
+     "playground/hmr-ssr/__tests__/hmr-ssr.spec.ts",
+     "playground/hmr-ssr/hmr.ts",
+     "playground/hmr-ssr/invalidation-circular-deps/circular-invalidate/child.js",
+     "playground/hmr-ssr/invalidation-circular-deps/circular-invalidate/parent.js",
+     "playground/hmr-ssr/invalidation-circular-deps/index.js",
+     "playground/hmr-ssr/invalidation-circular-deps/invalidate-handled-in-circle/child.js",
+     "playground/hmr-ssr/invalidation-circular-deps/invalidate-handled-in-circle/parent.js",
+     "playground/hmr/__tests__/hmr.spec.ts",
+     "playground/hmr/hmr.ts",
+     "playground/hmr/invalidation-circular-deps/circular-invalidate/child.js",
+     "playground/hmr/invalidation-circular-deps/circular-invalidate/parent.js",
+     "playground/hmr/invalidation-circular-deps/index.js",
+     "playground/hmr/invalidation-circular-deps/invalidate-handled-in-circle/child.js",
+     "playground/hmr/invalidation-circular-deps/invalidate-handled-in-circle/parent.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/html/",
+   "companion": "playground/html/__tests__/html.spec.ts",
+   "support": 21,
+   "exposed": 33,
+   "gate": [
+    "fix(html): allow control character in input stream (#20483)",
+    [
+     ".prettierignore",
+     "packages/vite/src/node/plugins/html.ts",
+     "packages/vite/src/node/server/middlewares/indexHtml.ts",
+     "playground/html/invalidClick.html",
+     "playground/html/invalidEscape.html",
+     "playground/vitestSetup.ts"
+    ]
+   ],
+   "gap": false
+  },
+  {
+   "trigger": "playground/html/__tests__/html.spec.ts",
+   "companion": "playground/html/vite.config.js",
+   "support": 17,
+   "exposed": 27,
+   "gate": [
+    "fix(html): fix inline proxy modules invalidation (#18696)",
+    [
+     "packages/vite/src/node/server/middlewares/indexHtml.ts",
+     "playground/html/__tests__/html.spec.ts",
+     "playground/html/transform-inline-js.html"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/js-sourcemap/",
+   "companion": "playground/js-sourcemap/__tests__/js-sourcemap.spec.ts",
+   "support": 11,
+   "exposed": 17,
+   "gate": [
+    "feat: add support for injecting debug IDs (#18763)",
+    [
+     "packages/vite/src/node/plugins/importAnalysisBuild.ts",
+     "playground/js-sourcemap/vite.config.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/js-sourcemap/vite.config.js",
+   "companion": "playground/js-sourcemap/index.html",
+   "support": 5,
+   "exposed": 7,
+   "gate": [
+    "fix: fix sourcemap when using object as `define` value  (#15805)",
+    [
+     "packages/vite/src/node/plugins/define.ts",
+     "playground/js-sourcemap/__tests__/js-sourcemap.spec.ts",
+     "playground/js-sourcemap/test-ssr-dev.js",
+     "playground/js-sourcemap/vite.config.js",
+     "playground/js-sourcemap/with-define-object-ssr.ts",
+     "playground/js-sourcemap/with-define-object.ts"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/js-sourcemap/index.html",
+   "companion": "playground/js-sourcemap/vite.config.js",
+   "support": 5,
+   "exposed": 6,
+   "gate": [
+    "fix: fix sourcemap when using object as `define` value  (#15805)",
+    [
+     "packages/vite/src/node/plugins/define.ts",
+     "playground/js-sourcemap/__tests__/js-sourcemap.spec.ts",
+     "playground/js-sourcemap/index.html",
+     "playground/js-sourcemap/test-ssr-dev.js",
+     "playground/js-sourcemap/with-define-object-ssr.ts",
+     "playground/js-sourcemap/with-define-object.ts"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/extensions/package.json",
+   "companion": "playground/json/package.json",
+   "support": 10,
+   "exposed": 10,
+   "gate": [
+    "fix(deps): update all non-major dependencies (#20489)",
+    [
+     "docs/package.json",
+     "package.json",
+     "packages/create-vite/template-lit-ts/package.json",
+     "packages/create-vite/template-lit/package.json",
+     "packages/create-vite/template-preact-ts/package.json",
+     "packages/create-vite/template-preact/package.json",
+     "packages/create-vite/template-qwik-ts/package.json",
+     "packages/create-vite/template-qwik/package.json",
+     "packages/create-vite/template-react-ts/package.json",
+     "packages/create-vite/template-react/package.json",
+     "packages/create-vite/template-solid-ts/package.json",
+     "packages/create-vite/template-solid/package.json",
+     "packages/create-vite/template-svelte-ts/package.json",
+     "packages/create-vite/template-svelte/package.json",
+     "packages/create-vite/template-vanilla-ts/package.json",
+     "packages/create-vite/template-vanilla/package.json",
+     "packages/create-vite/template-vue-ts/package.json",
+     "packages/create-vite/template-vue/package.json",
+     "packages/vite/package.json",
+     "playground/alias/package.json",
+     "playground/extensions/package.json",
+     "playground/external/dep-that-imports/package.json",
+     "playground/external/dep-that-requires/package.json",
+     "playground/external/package.json",
+     "playground/optimize-deps-no-discovery/package.json",
+     "playground/optimize-deps/package.json",
+     "playground/resolve/package.json",
+     "playground/ssr-webworker/package.json",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/legacy/index.html",
+   "companion": "playground/legacy/__tests__/legacy.spec.ts",
+   "support": 6,
+   "exposed": 6,
+   "gate": [
+    "feat!: allow path containing . to fallback to index.html (#14142)",
+    [
+     "packages/vite/src/node/server/middlewares/htmlFallback.ts",
+     "playground/assets/__tests__/assets.spec.ts",
+     "playground/legacy/immutable-chunk.js",
+     "playground/legacy/index.html"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/legacy/main.js",
+   "companion": "playground/legacy/index.html",
+   "support": 5,
+   "exposed": 7,
+   "gate": [
+    "fix(define): should not stringify vite internal env (#12120)",
+    [
+     "packages/vite/src/node/plugins/define.ts",
+     "playground/legacy/__tests__/legacy.spec.ts",
+     "playground/legacy/main.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/legacy/index.html",
+   "companion": "playground/legacy/main.js",
+   "support": 5,
+   "exposed": 6,
+   "gate": [
+    "fix(define): should not stringify vite internal env (#12120)",
+    [
+     "packages/vite/src/node/plugins/define.ts",
+     "playground/legacy/__tests__/legacy.spec.ts",
+     "playground/legacy/index.html"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/preload/package.json",
+   "companion": "playground/legacy/package.json",
+   "support": 29,
+   "exposed": 38,
+   "gate": [
+    "fix(deps): update all non-major dependencies (#19392)",
+    [
+     ".github/workflows/ci.yml",
+     ".github/workflows/preview-release.yml",
+     ".github/workflows/publish.yml",
+     "docs/.vitepress/theme/components/landing/1. hero-section/HeroDiagram.vue",
+     "docs/.vitepress/theme/components/landing/2. feature-section/FeatureInstantServerStart.vue",
+     "docs/.vitepress/theme/styles/landing.css",
+     "docs/package.json",
+     "package.json",
+     "packages/create-vite/src/index.ts",
+     "packages/create-vite/template-react-ts/package.json",
+     "packages/create-vite/template-react/package.json",
+     "packages/create-vite/template-solid-ts/package.json",
+     "packages/create-vite/template-solid/package.json",
+     "packages/create-vite/template-svelte-ts/package.json",
+     "packages/create-vite/template-svelte/package.json",
+     "packages/plugin-legacy/package.json",
+     "packages/vite/package.json",
+     "playground/assets/index.html",
+     "playground/backend-integration/package.json",
+     "playground/css-sourcemap/package.json",
+     "playground/css/package.json",
+     "playground/multiple-entrypoints/package.json",
+     "playground/preload/package.json",
+     "playground/ssr-webworker/package.json",
+     "playground/tailwind-sourcemap/package.json",
+     "playground/tailwind/package.json",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/lib/src/",
+   "companion": "playground/lib/__tests__/lib.spec.ts",
+   "support": 6,
+   "exposed": 7,
+   "gate": [
+    "feat(lib)!: use package name for css output file name (#18488)",
+    [
+     "docs/config/build-options.md",
+     "docs/guide/build.md",
+     "docs/guide/migration.md",
+     "packages/vite/src/node/__tests__/plugins/css.spec.ts",
+     "packages/vite/src/node/build.ts",
+     "packages/vite/src/node/plugins/css.ts",
+     "packages/vite/src/node/plugins/html.ts",
+     "packages/vite/src/node/utils.ts",
+     "playground/lib/__tests__/serve.ts",
+     "playground/lib/src/css-entry-1.js",
+     "playground/lib/src/css-entry-2.js",
+     "playground/lib/src/entry-1.css",
+     "playground/lib/src/entry-2.css",
+     "playground/lib/vite.css-code-split.config.js",
+     "playground/lib/vite.css-multi-entry.config.js",
+     "playground/lib/vite.css-single-entry.config.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/css-sourcemap/package.json",
+   "companion": "playground/multiple-entrypoints/package.json",
+   "support": 36,
+   "exposed": 50,
+   "gate": [
+    "fix(deps): update all non-major dependencies (#20587)",
+    [
+     "docs/package.json",
+     "package.json",
+     "packages/create-vite/template-lit-ts/package.json",
+     "packages/create-vite/template-lit/package.json",
+     "packages/create-vite/template-preact-ts/package.json",
+     "packages/create-vite/template-preact/package.json",
+     "packages/create-vite/template-qwik-ts/package.json",
+     "packages/create-vite/template-qwik/package.json",
+     "packages/create-vite/template-react-ts/package.json",
+     "packages/create-vite/template-react/package.json",
+     "packages/create-vite/template-solid-ts/package.json",
+     "packages/create-vite/template-solid/package.json",
+     "packages/create-vite/template-svelte-ts/package.json",
+     "packages/create-vite/template-svelte/package.json",
+     "packages/create-vite/template-vanilla-ts/package.json",
+     "packages/create-vite/template-vanilla/package.json",
+     "packages/create-vite/template-vue-ts/package.json",
+     "packages/create-vite/template-vue/package.json",
+     "packages/plugin-legacy/package.json",
+     "packages/vite/package.json",
+     "playground/backend-integration/package.json",
+     "playground/css-sourcemap/package.json",
+     "playground/css/package.json",
+     "playground/environment-react-ssr/package.json",
+     "playground/optimize-deps/package.json",
+     "playground/ssr-webworker/package.json",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/optimize-deps-no-discovery/package.json",
+   "companion": "playground/object-hooks/package.json",
+   "support": 8,
+   "exposed": 10,
+   "gate": [
+    "fix(deps): update all non-major dependencies (#18292)",
+    [
+     ".github/workflows/ci.yml",
+     "docs/package.json",
+     "package.json",
+     "packages/create-vite/template-preact-ts/package.json",
+     "packages/create-vite/template-preact/package.json",
+     "packages/create-vite/template-qwik-ts/package.json",
+     "packages/create-vite/template-qwik/package.json",
+     "packages/create-vite/template-react-ts/package.json",
+     "packages/create-vite/template-react/package.json",
+     "packages/create-vite/template-vue-ts/package.json",
+     "packages/create-vite/template-vue/package.json",
+     "packages/plugin-legacy/package.json",
+     "packages/vite/package.json",
+     "playground/alias/package.json",
+     "playground/config/packages/siblings/package.json",
+     "playground/environment-react-ssr/package.json",
+     "playground/extensions/package.json",
+     "playground/external/dep-that-imports/package.json",
+     "playground/external/dep-that-requires/package.json",
+     "playground/external/package.json",
+     "playground/json/package.json",
+     "playground/optimize-deps-no-discovery/package.json",
+     "playground/optimize-deps/package.json",
+     "playground/resolve/package.json",
+     "playground/tailwind/package.json",
+     "pnpm-lock.yaml"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "playground/external/dep-that-requires/package.json",
+   "companion": "playground/optimize-deps-no-discovery/package.json",
+   "support": 9,
+   "exposed": 10,
+   "gate": [
+    "fix(deps): update all non-major dependencies (#20489)",
+    [
+     "docs/package.json",
+     "package.json",
+     "packages/create-vite/template-lit-ts/package.json",
+     "packages/create-vite/template-lit/package.json",
+     "packages/create-vite/template-preact-ts/package.json",
+     "packages/create-vite/template-preact/package.json",
+     "packages/create-vite/template-qwik-ts/package.json",
+     "packages/create-vite/template-qwik/package.json",
+     "packages/create-vite/template-react-ts/package.json",
+     "packages/create-vite/template-react/package.json",
+     "packages/create-vite/template-solid-ts/package.json",
+     "packages/create-vite/template-solid/package.json",
+     "packages/create-vite/template-svelte-ts/package.json",
+     "packages/create-vite/template-svelte/package.json",
+     "packages/create-vite/template-vanilla-ts/package.json",
+     "packages/create-vite/template-vanilla/package.json",
+     "packages/create-vite/template-vue-ts/package.json",
+     "packages/create-vite/template-vue/package.json",
+     "packages/vite/package.json",
+     "playground/alias/package.json",
+     "playground/extensions/package.json",
+     "playground/external/dep-that-imports/package.json",
+     "playground/external/dep-that-requires/package.json",
+     "playground/external/package.json",
+     "playground/json/package.json",
+     "playground/optimize-deps/package.json",
+     "playground/resolve/package.json",
+     "playground/ssr-webworker/package.json",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/optimize-deps/index.html",
+   "companion": "playground/optimize-deps/__tests__/optimize-deps.spec.ts",
+   "support": 20,
+   "exposed": 24,
+   "gate": [
+    "fix: importing an optional peer dep should throw an runtime error (#20029)",
+    [
+     "packages/vite/src/node/optimizer/esbuildDepPlugin.ts",
+     "packages/vite/src/node/plugins/resolve.ts",
+     "playground/optimize-deps/dep-with-optional-peer-dep-cjs/index.js",
+     "playground/optimize-deps/dep-with-optional-peer-dep-cjs/package.json",
+     "playground/optimize-deps/index.html",
+     "playground/optimize-deps/package.json",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/optimize-deps/index.html",
+   "companion": "playground/optimize-deps/package.json",
+   "support": 19,
+   "exposed": 24,
+   "gate": [
+    "fix: importing an optional peer dep should throw an runtime error (#20029)",
+    [
+     "packages/vite/src/node/optimizer/esbuildDepPlugin.ts",
+     "packages/vite/src/node/plugins/resolve.ts",
+     "playground/optimize-deps/__tests__/optimize-deps.spec.ts",
+     "playground/optimize-deps/dep-with-optional-peer-dep-cjs/index.js",
+     "playground/optimize-deps/dep-with-optional-peer-dep-cjs/package.json",
+     "playground/optimize-deps/index.html",
+     "pnpm-lock.yaml"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "playground/ssr-pug/server.js",
+   "companion": "playground/optimize-missing-deps/server.js",
+   "support": 7,
+   "exposed": 7,
+   "gate": [
+    "chore: upgrade to express 5 (#18537)",
+    [
+     ".github/renovate.json5",
+     "docs/guide/ssr.md",
+     "playground/css-lightningcss-proxy/package.json",
+     "playground/css-lightningcss-proxy/server.js",
+     "playground/json/package.json",
+     "playground/json/server.js",
+     "playground/legacy/package.json",
+     "playground/optimize-missing-deps/package.json",
+     "playground/ssr-conditions/package.json",
+     "playground/ssr-conditions/server.js",
+     "playground/ssr-deps/package.json",
+     "playground/ssr-deps/server.js",
+     "playground/ssr-html/package.json",
+     "playground/ssr-html/server.js",
+     "playground/ssr-noexternal/package.json",
+     "playground/ssr-noexternal/server.js",
+     "playground/ssr-pug/package.json",
+     "playground/ssr-pug/server.js",
+     "playground/ssr/package.json",
+     "playground/ssr/server.js",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/yarn.lock",
+   "companion": "playground/package.json",
+   "support": 9,
+   "exposed": 12,
+   "gate": [
+    "fix(dev): transform import for commonjs dependencies (#837)",
+    [
+     "package.json",
+     "playground/App.vue",
+     "playground/cjs-dep-named-export/TestCjsDepNamedExport.vue",
+     "playground/yarn.lock",
+     "src/node/optimizer/entryAnalysisPlugin.ts",
+     "src/node/optimizer/index.ts",
+     "src/node/server/serverPluginModuleRewrite.ts",
+     "src/node/tsconfig.json",
+     "src/node/utils/index.ts",
+     "test/test.js",
+     "yarn.lock"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/legacy/package.json",
+   "companion": "playground/preload/package.json",
+   "support": 29,
+   "exposed": 36,
+   "gate": [
+    "fix(deps): update all non-major dependencies (#19392)",
+    [
+     ".github/workflows/ci.yml",
+     ".github/workflows/preview-release.yml",
+     ".github/workflows/publish.yml",
+     "docs/.vitepress/theme/components/landing/1. hero-section/HeroDiagram.vue",
+     "docs/.vitepress/theme/components/landing/2. feature-section/FeatureInstantServerStart.vue",
+     "docs/.vitepress/theme/styles/landing.css",
+     "docs/package.json",
+     "package.json",
+     "packages/create-vite/src/index.ts",
+     "packages/create-vite/template-react-ts/package.json",
+     "packages/create-vite/template-react/package.json",
+     "packages/create-vite/template-solid-ts/package.json",
+     "packages/create-vite/template-solid/package.json",
+     "packages/create-vite/template-svelte-ts/package.json",
+     "packages/create-vite/template-svelte/package.json",
+     "packages/plugin-legacy/package.json",
+     "packages/vite/package.json",
+     "playground/assets/index.html",
+     "playground/backend-integration/package.json",
+     "playground/css-sourcemap/package.json",
+     "playground/css/package.json",
+     "playground/legacy/package.json",
+     "playground/multiple-entrypoints/package.json",
+     "playground/ssr-webworker/package.json",
+     "playground/tailwind-sourcemap/package.json",
+     "playground/tailwind/package.json",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/resolve/index.html",
+   "companion": "playground/resolve/__tests__/resolve.spec.ts",
+   "support": 22,
+   "exposed": 27,
+   "gate": [
+    "test(resolve): add glob pattern sideEffects field test (#20302)",
+    [
+     "playground/resolve/index.html",
+     "playground/resolve/package.json",
+     "playground/resolve/side-effects-glob/effects/file.js",
+     "playground/resolve/side-effects-glob/index.js",
+     "playground/resolve/side-effects-glob/no-effect.js",
+     "playground/resolve/side-effects-glob/package.json",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/resolve/__tests__/resolve.spec.ts",
+   "companion": "playground/resolve/index.html",
+   "support": 22,
+   "exposed": 27,
+   "gate": [
+    "test(resolve): add glob pattern sideEffects field test (#20302)",
+    [
+     "playground/resolve/__tests__/resolve.spec.ts",
+     "playground/resolve/package.json",
+     "playground/resolve/side-effects-glob/effects/file.js",
+     "playground/resolve/side-effects-glob/index.js",
+     "playground/resolve/side-effects-glob/no-effect.js",
+     "playground/resolve/side-effects-glob/package.json",
+     "pnpm-lock.yaml"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "playground/ssr-deps/src/app.js",
+   "companion": "playground/ssr-deps/__tests__/ssr-deps.spec.ts",
+   "support": 9,
+   "exposed": 12,
+   "gate": [
+    "test: add tests for `ssr.optimizeDeps.include` with `dep1 > dep2` syntax (#16408)",
+    [
+     "playground/ssr-deps/nested-exclude/index.js",
+     "playground/ssr-deps/nested-exclude/package.json",
+     "playground/ssr-deps/nested-include/index.js",
+     "playground/ssr-deps/nested-include/package.json",
+     "playground/ssr-deps/package.json",
+     "playground/ssr-deps/server.js",
+     "playground/ssr-deps/src/app.js",
+     "pnpm-lock.yaml"
+    ]
+   ],
+   "gap": false
+  },
+  {
+   "trigger": "playground/ssr-deps/src/app.js",
+   "companion": "playground/ssr-deps/package.json",
+   "support": 9,
+   "exposed": 12,
+   "gate": [
+    "test(ssr-deps): use `@node-rs/bcrypt` instead of `bcrypt` (#19902)",
+    [
+     "playground/ssr-deps/src/app.js",
+     "pnpm-lock.yaml"
+    ]
+   ],
+   "gap": false
+  },
+  {
+   "trigger": "playground/ssr-pug/server.js",
+   "companion": "playground/ssr-deps/server.js",
+   "support": 7,
+   "exposed": 7,
+   "gate": [
+    "chore: upgrade to express 5 (#18537)",
+    [
+     ".github/renovate.json5",
+     "docs/guide/ssr.md",
+     "playground/css-lightningcss-proxy/package.json",
+     "playground/css-lightningcss-proxy/server.js",
+     "playground/json/package.json",
+     "playground/json/server.js",
+     "playground/legacy/package.json",
+     "playground/optimize-missing-deps/package.json",
+     "playground/optimize-missing-deps/server.js",
+     "playground/ssr-conditions/package.json",
+     "playground/ssr-conditions/server.js",
+     "playground/ssr-deps/package.json",
+     "playground/ssr-html/package.json",
+     "playground/ssr-html/server.js",
+     "playground/ssr-noexternal/package.json",
+     "playground/ssr-noexternal/server.js",
+     "playground/ssr-pug/package.json",
+     "playground/ssr-pug/server.js",
+     "playground/ssr/package.json",
+     "playground/ssr/server.js",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/ssr-deps/__tests__/ssr-deps.spec.ts",
+   "companion": "playground/ssr-deps/src/app.js",
+   "support": 9,
+   "exposed": 10,
+   "gate": [
+    "test: add tests for `ssr.optimizeDeps.include` with `dep1 > dep2` syntax (#16408)",
+    [
+     "playground/ssr-deps/__tests__/ssr-deps.spec.ts",
+     "playground/ssr-deps/nested-exclude/index.js",
+     "playground/ssr-deps/nested-exclude/package.json",
+     "playground/ssr-deps/nested-include/index.js",
+     "playground/ssr-deps/nested-include/package.json",
+     "playground/ssr-deps/package.json",
+     "playground/ssr-deps/server.js",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/ssr-html/src/",
+   "companion": "playground/ssr-html/__tests__/ssr-html.spec.ts",
+   "support": 6,
+   "exposed": 6,
+   "gate": [
+    "test(ssr-html): deconflict filenames for typescript resolution (#20016)",
+    [
+     "playground/ssr-html/src/error-js.js",
+     "playground/ssr-html/src/error-ts.ts",
+     "playground/ssr-html/src/error.js",
+     "playground/ssr-html/src/error.ts",
+     "playground/ssr-html/test-stacktrace.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/ssr-pug/server.js",
+   "companion": "playground/ssr-html/server.js",
+   "support": 7,
+   "exposed": 7,
+   "gate": [
+    "chore: upgrade to express 5 (#18537)",
+    [
+     ".github/renovate.json5",
+     "docs/guide/ssr.md",
+     "playground/css-lightningcss-proxy/package.json",
+     "playground/css-lightningcss-proxy/server.js",
+     "playground/json/package.json",
+     "playground/json/server.js",
+     "playground/legacy/package.json",
+     "playground/optimize-missing-deps/package.json",
+     "playground/optimize-missing-deps/server.js",
+     "playground/ssr-conditions/package.json",
+     "playground/ssr-conditions/server.js",
+     "playground/ssr-deps/package.json",
+     "playground/ssr-deps/server.js",
+     "playground/ssr-html/package.json",
+     "playground/ssr-noexternal/package.json",
+     "playground/ssr-noexternal/server.js",
+     "playground/ssr-pug/package.json",
+     "playground/ssr-pug/server.js",
+     "playground/ssr/package.json",
+     "playground/ssr/server.js",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/optimize-missing-deps/server.js",
+   "companion": "playground/ssr-pug/server.js",
+   "support": 7,
+   "exposed": 7,
+   "gate": [
+    "chore: upgrade to express 5 (#18537)",
+    [
+     ".github/renovate.json5",
+     "docs/guide/ssr.md",
+     "playground/css-lightningcss-proxy/package.json",
+     "playground/css-lightningcss-proxy/server.js",
+     "playground/json/package.json",
+     "playground/json/server.js",
+     "playground/legacy/package.json",
+     "playground/optimize-missing-deps/package.json",
+     "playground/optimize-missing-deps/server.js",
+     "playground/ssr-conditions/package.json",
+     "playground/ssr-conditions/server.js",
+     "playground/ssr-deps/package.json",
+     "playground/ssr-deps/server.js",
+     "playground/ssr-html/package.json",
+     "playground/ssr-html/server.js",
+     "playground/ssr-noexternal/package.json",
+     "playground/ssr-noexternal/server.js",
+     "playground/ssr-pug/package.json",
+     "playground/ssr/package.json",
+     "playground/ssr/server.js",
+     "pnpm-lock.yaml"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "playground/ssr-resolve/main.js",
+   "companion": "playground/ssr-resolve/__tests__/ssr-resolve.spec.ts",
+   "support": 5,
+   "exposed": 5,
+   "gate": [
+    "feat(ssr): resolve externalized packages with `resolve.externalConditions` and add `module-sync` to default external condition (#20409)",
+    [
+     "packages/vite/src/node/constants.ts",
+     "packages/vite/src/node/plugins/resolve.ts",
+     "packages/vite/src/node/ssr/index.ts",
+     "playground/ssr-resolve/main.js",
+     "playground/ssr-resolve/package.json",
+     "playground/ssr-resolve/pkg-module-sync/index.js",
+     "playground/ssr-resolve/pkg-module-sync/package.json",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/ssr-resolve/__tests__/ssr-resolve.spec.ts",
+   "companion": "playground/ssr-resolve/main.js",
+   "support": 5,
+   "exposed": 5,
+   "gate": [
+    "feat(ssr): resolve externalized packages with `resolve.externalConditions` and add `module-sync` to default external condition (#20409)",
+    [
+     "packages/vite/src/node/constants.ts",
+     "packages/vite/src/node/plugins/resolve.ts",
+     "packages/vite/src/node/ssr/index.ts",
+     "playground/ssr-resolve/__tests__/ssr-resolve.spec.ts",
+     "playground/ssr-resolve/package.json",
+     "playground/ssr-resolve/pkg-module-sync/index.js",
+     "playground/ssr-resolve/pkg-module-sync/package.json",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/environment-react-ssr/package.json",
+   "companion": "playground/ssr-webworker/package.json",
+   "support": 7,
+   "exposed": 10,
+   "gate": [
+    "fix(deps): update all non-major dependencies (#20587)",
+    [
+     "docs/package.json",
+     "package.json",
+     "packages/create-vite/template-lit-ts/package.json",
+     "packages/create-vite/template-lit/package.json",
+     "packages/create-vite/template-preact-ts/package.json",
+     "packages/create-vite/template-preact/package.json",
+     "packages/create-vite/template-qwik-ts/package.json",
+     "packages/create-vite/template-qwik/package.json",
+     "packages/create-vite/template-react-ts/package.json",
+     "packages/create-vite/template-react/package.json",
+     "packages/create-vite/template-solid-ts/package.json",
+     "packages/create-vite/template-solid/package.json",
+     "packages/create-vite/template-svelte-ts/package.json",
+     "packages/create-vite/template-svelte/package.json",
+     "packages/create-vite/template-vanilla-ts/package.json",
+     "packages/create-vite/template-vanilla/package.json",
+     "packages/create-vite/template-vue-ts/package.json",
+     "packages/create-vite/template-vue/package.json",
+     "packages/plugin-legacy/package.json",
+     "packages/vite/package.json",
+     "playground/backend-integration/package.json",
+     "playground/css-sourcemap/package.json",
+     "playground/css/package.json",
+     "playground/environment-react-ssr/package.json",
+     "playground/multiple-entrypoints/package.json",
+     "playground/optimize-deps/package.json",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/ssr/src/app.js",
+   "companion": "playground/ssr/__tests__/ssr.spec.ts",
+   "support": 5,
+   "exposed": 5,
+   "gate": [
+    "feat(ssr): add `import.meta.main` support for Node.js module runner (#20517)",
+    [
+     "packages/vite/src/module-runner/createImportMeta.ts",
+     "playground/ssr/src/app.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/ssr/__tests__/ssr.spec.ts",
+   "companion": "playground/ssr/src/app.js",
+   "support": 5,
+   "exposed": 8,
+   "gate": [
+    "feat(ssr): add `import.meta.main` support for Node.js module runner (#20517)",
+    [
+     "packages/vite/src/module-runner/createImportMeta.ts",
+     "playground/ssr/__tests__/ssr.spec.ts"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/tailwind-v3/package.json",
+   "companion": "playground/tailwind-sourcemap/package.json",
+   "support": 5,
+   "exposed": 6,
+   "gate": [
+    "fix(deps): update all non-major dependencies (#20634)",
+    [
+     "docs/package.json",
+     "package.json",
+     "packages/create-vite/template-solid-ts/package.json",
+     "packages/create-vite/template-solid/package.json",
+     "packages/create-vite/template-svelte-ts/package.json",
+     "packages/create-vite/template-svelte/package.json",
+     "packages/create-vite/template-vue-ts/package.json",
+     "packages/plugin-legacy/package.json",
+     "packages/vite/package.json",
+     "playground/backend-integration/package.json",
+     "playground/resolve/package.json",
+     "playground/ssr-webworker/package.json",
+     "playground/tailwind-v3/package.json",
+     "playground/tailwind/package.json",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/tailwind-sourcemap/package.json",
+   "companion": "playground/tailwind/package.json",
+   "support": 28,
+   "exposed": 28,
+   "gate": [
+    "fix(deps): update all non-major dependencies (#20634)",
+    [
+     "docs/package.json",
+     "package.json",
+     "packages/create-vite/template-solid-ts/package.json",
+     "packages/create-vite/template-solid/package.json",
+     "packages/create-vite/template-svelte-ts/package.json",
+     "packages/create-vite/template-svelte/package.json",
+     "packages/create-vite/template-vue-ts/package.json",
+     "packages/plugin-legacy/package.json",
+     "packages/vite/package.json",
+     "playground/backend-integration/package.json",
+     "playground/resolve/package.json",
+     "playground/ssr-webworker/package.json",
+     "playground/tailwind-sourcemap/package.json",
+     "playground/tailwind-v3/package.json",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/tsconfig-json/",
+   "companion": "playground/tsconfig-json/tsconfig.json",
+   "support": 5,
+   "exposed": 8,
+   "gate": [
+    "revert: update moduleResolution value casing (#18409) (#18774)",
+    [
+     "docs/.vitepress/tsconfig.json",
+     "docs/guide/performance.md",
+     "packages/create-vite/template-lit-ts/tsconfig.json",
+     "packages/create-vite/template-preact-ts/tsconfig.app.json",
+     "packages/create-vite/template-preact-ts/tsconfig.node.json",
+     "packages/create-vite/template-qwik-ts/tsconfig.app.json",
+     "packages/create-vite/template-qwik-ts/tsconfig.node.json",
+     "packages/create-vite/template-react-ts/tsconfig.app.json",
+     "packages/create-vite/template-react-ts/tsconfig.node.json",
+     "packages/create-vite/template-solid-ts/tsconfig.app.json",
+     "packages/create-vite/template-solid-ts/tsconfig.node.json",
+     "packages/create-vite/template-svelte-ts/tsconfig.node.json",
+     "packages/create-vite/template-svelte/jsconfig.json",
+     "packages/create-vite/template-vanilla-ts/tsconfig.json",
+     "packages/create-vite/template-vue-ts/tsconfig.app.json",
+     "packages/create-vite/template-vue-ts/tsconfig.node.json",
+     "packages/create-vite/tsconfig.json",
+     "packages/plugin-legacy/tsconfig.json",
+     "packages/vite/tsconfig.base.json",
+     "packages/vite/tsconfig.check.json",
+     "playground/tsconfig-json-load-error/tsconfig.json",
+     "playground/tsconfig-json/nested/tsconfig.json",
+     "playground/tsconfig.json",
+     "scripts/tsconfig.json"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "scripts/tsconfig.json",
+   "companion": "playground/tsconfig.json",
+   "support": 7,
+   "exposed": 9,
+   "gate": [
+    "chore: bump TS to 5.9 and typecheck docs (#20582)",
+    [
+     "docs/.vitepress/inlined-scripts/banner.d.ts",
+     "docs/.vitepress/theme/components/SponsorBanner.vue",
+     "docs/.vitepress/theme/components/landing/1. hero-section/HeroDiagram.vue",
+     "docs/.vitepress/theme/components/landing/1. hero-section/svg-elements/SvgInputs.vue",
+     "docs/.vitepress/theme/components/landing/1. hero-section/svg-elements/SvgOutputs.vue",
+     "docs/.vitepress/theme/components/landing/2. feature-section/FeatureCI.vue",
+     "docs/.vitepress/theme/components/landing/2. feature-section/FeatureOptimizedBuild.vue",
+     "docs/.vitepress/theme/components/landing/2. feature-section/FeatureSection.vue",
+     "docs/.vitepress/theme/components/landing/3. frameworks-section/FrameworkCard.vue",
+     "docs/.vitepress/theme/components/landing/3. frameworks-section/FrameworksSection.vue",
+     "docs/.vitepress/theme/components/landing/4. community-section/CommunitySection.vue",
+     "docs/.vitepress/theme/components/landing/common/SvgNode.vue",
+     "docs/.vitepress/tsconfig.json",
+     "docs/.vitepress/vite-env.d.ts",
+     "docs/_data/blog.data.ts",
+     "docs/package.json",
+     "docs/tsconfig.json",
+     "package.json",
+     "pnpm-lock.yaml",
+     "scripts/tsconfig.json"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/worker/__tests__/iife/worker-iife.spec.ts",
+   "companion": "playground/worker/__tests__/es/worker-es.spec.ts",
+   "support": 9,
+   "exposed": 12,
+   "gate": [
+    "feat: update rolldown (#379)",
+    [
+     "packages/vite/package.json",
+     "packages/vite/src/node/__tests__/plugins/modulePreloadPolyfill/modulePreloadPolyfill.spec.ts",
+     "playground/js-sourcemap/__tests__/js-sourcemap.spec.ts",
+     "playground/package.json",
+     "playground/worker/__tests__/iife/worker-iife.spec.ts",
+     "playground/worker/__tests__/sourcemap-hidden/worker-sourcemap-hidden.spec.ts",
+     "playground/worker/__tests__/sourcemap-inline/worker-sourcemap-inline.spec.ts",
+     "playground/worker/__tests__/sourcemap/worker-sourcemap.spec.ts",
+     "pnpm-lock.yaml"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "playground/worker/__tests__/es/worker-es.spec.ts",
+   "companion": "playground/worker/__tests__/iife/worker-iife.spec.ts",
+   "support": 9,
+   "exposed": 12,
+   "gate": [
+    "feat: update rolldown (#379)",
+    [
+     "packages/vite/package.json",
+     "packages/vite/src/node/__tests__/plugins/modulePreloadPolyfill/modulePreloadPolyfill.spec.ts",
+     "playground/js-sourcemap/__tests__/js-sourcemap.spec.ts",
+     "playground/package.json",
+     "playground/worker/__tests__/es/worker-es.spec.ts",
+     "playground/worker/__tests__/sourcemap-hidden/worker-sourcemap-hidden.spec.ts",
+     "playground/worker/__tests__/sourcemap-inline/worker-sourcemap-inline.spec.ts",
+     "playground/worker/__tests__/sourcemap/worker-sourcemap.spec.ts",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/worker/__tests__/sourcemap/worker-sourcemap.spec.ts",
+   "companion": "playground/worker/__tests__/sourcemap-hidden/worker-sourcemap-hidden.spec.ts",
+   "support": 6,
+   "exposed": 6,
+   "gate": [
+    "feat: update rolldown (#379)",
+    [
+     "packages/vite/package.json",
+     "packages/vite/src/node/__tests__/plugins/modulePreloadPolyfill/modulePreloadPolyfill.spec.ts",
+     "playground/js-sourcemap/__tests__/js-sourcemap.spec.ts",
+     "playground/package.json",
+     "playground/worker/__tests__/es/worker-es.spec.ts",
+     "playground/worker/__tests__/iife/worker-iife.spec.ts",
+     "playground/worker/__tests__/sourcemap-inline/worker-sourcemap-inline.spec.ts",
+     "playground/worker/__tests__/sourcemap/worker-sourcemap.spec.ts",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/worker/__tests__/sourcemap/worker-sourcemap.spec.ts",
+   "companion": "playground/worker/__tests__/sourcemap-inline/worker-sourcemap-inline.spec.ts",
+   "support": 6,
+   "exposed": 6,
+   "gate": [
+    "feat: update rolldown (#379)",
+    [
+     "packages/vite/package.json",
+     "packages/vite/src/node/__tests__/plugins/modulePreloadPolyfill/modulePreloadPolyfill.spec.ts",
+     "playground/js-sourcemap/__tests__/js-sourcemap.spec.ts",
+     "playground/package.json",
+     "playground/worker/__tests__/es/worker-es.spec.ts",
+     "playground/worker/__tests__/iife/worker-iife.spec.ts",
+     "playground/worker/__tests__/sourcemap-hidden/worker-sourcemap-hidden.spec.ts",
+     "playground/worker/__tests__/sourcemap/worker-sourcemap.spec.ts",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/worker/__tests__/sourcemap-inline/worker-sourcemap-inline.spec.ts",
+   "companion": "playground/worker/__tests__/sourcemap/worker-sourcemap.spec.ts",
+   "support": 6,
+   "exposed": 6,
+   "gate": [
+    "feat: update rolldown (#379)",
+    [
+     "packages/vite/package.json",
+     "packages/vite/src/node/__tests__/plugins/modulePreloadPolyfill/modulePreloadPolyfill.spec.ts",
+     "playground/js-sourcemap/__tests__/js-sourcemap.spec.ts",
+     "playground/package.json",
+     "playground/worker/__tests__/es/worker-es.spec.ts",
+     "playground/worker/__tests__/iife/worker-iife.spec.ts",
+     "playground/worker/__tests__/sourcemap-hidden/worker-sourcemap-hidden.spec.ts",
+     "playground/worker/__tests__/sourcemap-inline/worker-sourcemap-inline.spec.ts",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/worker/worker/",
+   "companion": "playground/worker/index.html",
+   "support": 15,
+   "exposed": 25,
+   "gate": [
+    "fix(worker): fix `applyToEnvironment` hooks on worker build (#18793)",
+    [
+     "packages/vite/src/node/config.ts",
+     "packages/vite/src/node/plugins/worker.ts",
+     "playground/worker/__tests__/es/worker-es.spec.ts",
+     "playground/worker/__tests__/iife/worker-iife.spec.ts",
+     "playground/worker/dep-cjs/index.cjs",
+     "playground/worker/dep-cjs/package.json",
+     "playground/worker/my-worker.ts",
+     "playground/worker/package.json",
+     "playground/worker/worker/main-module.js",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/worker/vite.config-relative-base.js",
+   "companion": "playground/worker/vite.config-es.js",
+   "support": 8,
+   "exposed": 11,
+   "gate": [
+    "feat: `build.assetsInlineLimit` callback (#15366)",
+    [
+     "docs/config/build-options.md",
+     "packages/vite/src/node/build.ts",
+     "packages/vite/src/node/constants.ts",
+     "packages/vite/src/node/plugins/asset.ts",
+     "playground/worker/vite.config-iife.js",
+     "playground/worker/vite.config-relative-base-iife.js",
+     "playground/worker/vite.config-relative-base.js",
+     "playground/worker/worker-sourcemap-config.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/worker/vite.config-es.js",
+   "companion": "playground/worker/vite.config-iife.js",
+   "support": 7,
+   "exposed": 11,
+   "gate": [
+    "feat(worker): show asset filename conflict warning (#19591)",
+    [
+     "packages/vite/src/node/plugins/worker.ts",
+     "playground/worker/__tests__/es/worker-es.spec.ts",
+     "playground/worker/__tests__/iife/worker-iife.spec.ts",
+     "playground/worker/vite.config-es.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/worker/vite.config-es.js",
+   "companion": "playground/worker/vite.config-relative-base.js",
+   "support": 8,
+   "exposed": 11,
+   "gate": [
+    "feat: `build.assetsInlineLimit` callback (#15366)",
+    [
+     "docs/config/build-options.md",
+     "packages/vite/src/node/build.ts",
+     "packages/vite/src/node/constants.ts",
+     "packages/vite/src/node/plugins/asset.ts",
+     "playground/worker/vite.config-es.js",
+     "playground/worker/vite.config-iife.js",
+     "playground/worker/vite.config-relative-base-iife.js",
+     "playground/worker/worker-sourcemap-config.js"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/worker/index.html",
+   "companion": "playground/worker/worker/main-module.js",
+   "support": 11,
+   "exposed": 15,
+   "gate": [
+    "fix(worker): fix `applyToEnvironment` hooks on worker build (#18793)",
+    [
+     "packages/vite/src/node/config.ts",
+     "packages/vite/src/node/plugins/worker.ts",
+     "playground/worker/__tests__/es/worker-es.spec.ts",
+     "playground/worker/__tests__/iife/worker-iife.spec.ts",
+     "playground/worker/dep-cjs/index.cjs",
+     "playground/worker/dep-cjs/package.json",
+     "playground/worker/index.html",
+     "playground/worker/my-worker.ts",
+     "playground/worker/package.json",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/optimize-deps/",
+   "companion": "pnpm-lock.yaml",
+   "support": 70,
+   "exposed": 95,
+   "gate": [
+    "fix(deps): update all non-major dependencies (#20587)",
+    [
+     "docs/package.json",
+     "package.json",
+     "packages/create-vite/template-lit-ts/package.json",
+     "packages/create-vite/template-lit/package.json",
+     "packages/create-vite/template-preact-ts/package.json",
+     "packages/create-vite/template-preact/package.json",
+     "packages/create-vite/template-qwik-ts/package.json",
+     "packages/create-vite/template-qwik/package.json",
+     "packages/create-vite/template-react-ts/package.json",
+     "packages/create-vite/template-react/package.json",
+     "packages/create-vite/template-solid-ts/package.json",
+     "packages/create-vite/template-solid/package.json",
+     "packages/create-vite/template-svelte-ts/package.json",
+     "packages/create-vite/template-svelte/package.json",
+     "packages/create-vite/template-vanilla-ts/package.json",
+     "packages/create-vite/template-vanilla/package.json",
+     "packages/create-vite/template-vue-ts/package.json",
+     "packages/create-vite/template-vue/package.json",
+     "packages/plugin-legacy/package.json",
+     "packages/vite/package.json",
+     "playground/backend-integration/package.json",
+     "playground/css-sourcemap/package.json",
+     "playground/css/package.json",
+     "playground/environment-react-ssr/package.json",
+     "playground/multiple-entrypoints/package.json",
+     "playground/optimize-deps/package.json",
+     "playground/ssr-webworker/package.json"
+    ]
+   ],
+   "gap": false
+  },
+  {
+   "trigger": "scripts/publishCI.ts",
+   "companion": "scripts/releaseUtils.ts",
+   "support": 5,
+   "exposed": 7,
+   "gate": [
+    "ci: update workflows",
+    [
+     ".github/workflows/issue-close-require.yml",
+     ".github/workflows/issue-labeled.yml",
+     ".github/workflows/publish.yml",
+     ".github/workflows/release-tag.yml",
+     ".github/workflows/semantic-pull-request.yml",
+     "package.json",
+     "packages/vite/package.json",
+     "packages/vite/src/node/__tests__/config.spec.ts",
+     "pnpm-lock.yaml",
+     "scripts/publishCI.ts",
+     "scripts/release.ts"
+    ]
+   ]
+  },
+  {
+   "trigger": "playground/tsconfig.json",
+   "companion": "scripts/tsconfig.json",
+   "support": 7,
+   "exposed": 10,
+   "gate": [
+    "chore: bump TS to 5.9 and typecheck docs (#20582)",
+    [
+     "docs/.vitepress/inlined-scripts/banner.d.ts",
+     "docs/.vitepress/theme/components/SponsorBanner.vue",
+     "docs/.vitepress/theme/components/landing/1. hero-section/HeroDiagram.vue",
+     "docs/.vitepress/theme/components/landing/1. hero-section/svg-elements/SvgInputs.vue",
+     "docs/.vitepress/theme/components/landing/1. hero-section/svg-elements/SvgOutputs.vue",
+     "docs/.vitepress/theme/components/landing/2. feature-section/FeatureCI.vue",
+     "docs/.vitepress/theme/components/landing/2. feature-section/FeatureOptimizedBuild.vue",
+     "docs/.vitepress/theme/components/landing/2. feature-section/FeatureSection.vue",
+     "docs/.vitepress/theme/components/landing/3. frameworks-section/FrameworkCard.vue",
+     "docs/.vitepress/theme/components/landing/3. frameworks-section/FrameworksSection.vue",
+     "docs/.vitepress/theme/components/landing/4. community-section/CommunitySection.vue",
+     "docs/.vitepress/theme/components/landing/common/SvgNode.vue",
+     "docs/.vitepress/tsconfig.json",
+     "docs/.vitepress/vite-env.d.ts",
+     "docs/_data/blog.data.ts",
+     "docs/package.json",
+     "docs/tsconfig.json",
+     "package.json",
+     "playground/tsconfig.json",
+     "pnpm-lock.yaml"
+    ]
+   ],
+   "gap": true
+  }
+ ]
+}

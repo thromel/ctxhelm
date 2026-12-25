@@ -29,18 +29,26 @@ that is not enough:
 
 Current proof snapshot:
 
-- Public `v2.4.7` archive install is current and verified through checksum,
+- The public `v2.4.7` archive install was verified through checksum,
   archive, temporary install, version/help, doctor, and first-pack checks.
-- The four-repo product proof reports zero protected target misses across
-  RefactoringMiner, ctxhelm, ReAgent, and VeriSchema.
-- The agent-evidence retrieval channel beats or matches lexical on every
-  measured corpus, with average Recall@10 delta `+0.19379663`.
-- Codex CLI `0.137.0` currently produces real explicit-repo `prepare_task` and
-  `get_pack` MCP calls and a source-free outcome lift in the retry-enabled
-  Codex R&D breadth suite: all ctxhelm lanes reach `1.00` average target-read
-  coverage versus baseline `0.7083333333333333`, with no evidence misses,
-  evidence-only targets, under-read targets, forbidden commands, client
-  failures, or rate limits.
+- Better retrieval than plain lexical search is not established. The earlier
+  Recall@10 gain of `+0.19` came from 16 commits in four repositories, one of them
+  this one, measured with ranking rules written for this repository. Those rules are
+  gone. On 317 recent commits from pytest, svelte, clap, and caddy, which were not
+  used to choose the ranking, ctxhelm's Recall@10 averages 0.57 and plain lexical
+  search 0.59. See
+  [the measurements](research/2026-12-24-contribution.md).
+- Codex CLI `0.137.0` produces real explicit-repo `prepare_task` and `get_pack`
+  MCP calls. No agent outcome lift is established. In a paired test on 60 commits
+  from pytest, svelte, clap, and caddy, Claude Haiku 5.5 found the changed files no
+  better with ctxhelm (F1 0.64) than without it (0.67). Earlier versions of this page
+  reported `1.00` target-read coverage for ctxhelm lanes. That figure is
+  withdrawn: the harness retried ctxhelm lanes, and not the baseline, with the
+  expected target files listed in the prompt. The planner then also boosted hard-coded
+  file lists that contain 9 of the suite's 13 expected files. The retry is gone,
+  but that suite has not been rerun fairly. It is only four read-only tasks on this
+  repository, so task success was never measured. See
+  [the direction review](research/2026-12-24-direction-review.md).
 - Claude Code `2.1.163` is currently rate-limited in source-free availability
   and in the preflight-disabled four-task paired suite; older Claude workflow
   proof remains historical evidence only.
@@ -56,7 +64,7 @@ ctxhelm exposes compact task context through:
 ctxhelm writes repo-local guidance, optional adapter snippets, and local ctxhelm
 state only.
 
-## Install v2.4.7
+## Install v2.5.0
 
 On Apple Silicon macOS, install from the public Homebrew tap:
 
@@ -68,8 +76,8 @@ ctxhelm --help
 ```
 
 The archive install path remains available for manual verification and
-non-Homebrew workflows. The v2.4.7 archive is named like
-`ctxhelm-v2.4.7-aarch64-apple-darwin.tar.gz`.
+non-Homebrew workflows. The v2.5.0 archive is named like
+`ctxhelm-v2.5.0-aarch64-apple-darwin.tar.gz`.
 
 Download the archive and checksum file for your platform, then verify the SHA-256 checksums:
 
@@ -81,14 +89,14 @@ sha256sum -c sha256sums.txt
 Extract the archive and put the binary on your `PATH`:
 
 ```bash
-tar -xzf ctxhelm-v2.4.7-aarch64-apple-darwin.tar.gz
-install -m 0755 ctxhelm-v2.4.7-aarch64-apple-darwin/ctxhelm ~/.local/bin/ctxhelm
+tar -xzf ctxhelm-v2.5.0-aarch64-apple-darwin.tar.gz
+install -m 0755 ctxhelm-v2.5.0-aarch64-apple-darwin/ctxhelm ~/.local/bin/ctxhelm
 ctxhelm --version
 ctxhelm --help
-ctxhelm doctor --binary "$(command -v ctxhelm)" --release-manifest ctxhelm-v2.4.7-aarch64-apple-darwin.manifest.json
+ctxhelm doctor --binary "$(command -v ctxhelm)" --release-manifest ctxhelm-v2.5.0-aarch64-apple-darwin.manifest.json
 ```
 
-The expected version diagnostic is `ctxhelm 2.4.7`. See [docs/release.md](docs/release.md) for release details, source-build fallbacks, and maintainer packaging checks.
+The expected version diagnostic is `ctxhelm 2.5.0`. See [docs/release.md](docs/release.md) for release details, source-build fallbacks, and maintainer packaging checks.
 
 ## Install To First Pack
 
@@ -219,7 +227,7 @@ Implemented MCP resources include `ctxhelm://repo/summary`, package-aware `ctxhe
 Current local smoke status:
 
 - Deterministic protocol proof is the required release gate: direct JSON-RPC/MCP calls verify `prepare_task`, `get_pack`, `search`, `related`, `related_tests`, `current_diff`, and same-session pack-resource reads with an explicit `repo`.
-- Codex CLI `0.137.0`: current local real-client MCP smoke produces source-free server-side evidence for explicit-repo `prepare_task` and `get_pack` calls with strict MCP config, and the Codex agent-run matrix produces outcome claim `ctxhelm_improved`.
+- Codex CLI `0.137.0`: current local real-client MCP smoke produces source-free server-side evidence for explicit-repo `prepare_task` and `get_pack` calls with strict MCP config. Earlier agent-run outcome claims are withdrawn; see the proof snapshot above.
 - Claude Code `2.1.163`: current availability preflight is source-free but rate-limited with API status `429`; earlier Claude workflow evidence remains historical rather than current availability proof.
 
 When using ctxhelm through MCP, pass the active repository path as `repo` whenever the client knows it. Some clients launch MCP servers from a different working directory than the project they expose.

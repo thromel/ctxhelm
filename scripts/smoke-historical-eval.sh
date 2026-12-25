@@ -89,7 +89,8 @@ blocked_keys = {
 def walk(value, trail="$"):
     if isinstance(value, dict):
         for key, child in value.items():
-            if key in blocked_keys:
+            # Text only: role maps also use "source" as a key, with a count as the value.
+            if key in blocked_keys and isinstance(child, str):
                 raise SystemExit(f"{label}: source or prompt text field present at {trail}.{key}")
             walk(child, f"{trail}.{key}")
     elif isinstance(value, list):

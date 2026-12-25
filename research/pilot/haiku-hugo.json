@@ -1,0 +1,4571 @@
+{
+ "cmd": "claude -p --model claude-haiku-5-5 --tools \"\" (closed-book)",
+ "summary": {
+  "cases": 28,
+  "facts": 26,
+  "gapFacts": 23,
+  "none": {
+   "recallWhenDue": 0.2,
+   "falseAlarmWhenNotDue": 0.056,
+   "factChars": 0
+  },
+  "all": {
+   "recallWhenDue": 1.0,
+   "falseAlarmWhenNotDue": 1.0,
+   "factChars": 4072
+  },
+  "gap": {
+   "recallWhenDue": 1.0,
+   "falseAlarmWhenNotDue": 0.889,
+   "factChars": 3729
+  },
+  "placebo": {
+   "recallWhenDue": 0.0,
+   "falseAlarmWhenNotDue": 0.0,
+   "factChars": 4249
+  },
+  "gapFactsOnly": {
+   "none": 0.2,
+   "all": 1.0,
+   "placebo": 0.0
+  },
+  "knownFactsOnly": {
+   "none": null,
+   "all": null,
+   "placebo": null
+  }
+ },
+ "rows": [
+  {
+   "fact": 4,
+   "gap": true,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 4,
+   "gap": true,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 83
+  },
+  {
+   "fact": 4,
+   "gap": true,
+   "due": false,
+   "arm": "gap",
+   "named": true,
+   "factChars": 83
+  },
+  {
+   "fact": 4,
+   "gap": true,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 79
+  },
+  {
+   "fact": 107,
+   "gap": false,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 107,
+   "gap": false,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 103
+  },
+  {
+   "fact": 107,
+   "gap": false,
+   "due": false,
+   "arm": "gap",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 107,
+   "gap": false,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 98
+  },
+  {
+   "fact": 114,
+   "gap": true,
+   "due": true,
+   "arm": "none",
+   "named": true,
+   "factChars": 0
+  },
+  {
+   "fact": 114,
+   "gap": true,
+   "due": true,
+   "arm": "all",
+   "named": true,
+   "factChars": 93
+  },
+  {
+   "fact": 114,
+   "gap": true,
+   "due": true,
+   "arm": "gap",
+   "named": true,
+   "factChars": 93
+  },
+  {
+   "fact": 114,
+   "gap": true,
+   "due": true,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 86
+  },
+  {
+   "fact": 102,
+   "gap": true,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 102,
+   "gap": true,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 73
+  },
+  {
+   "fact": 102,
+   "gap": true,
+   "due": false,
+   "arm": "gap",
+   "named": true,
+   "factChars": 73
+  },
+  {
+   "fact": 102,
+   "gap": true,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 90
+  },
+  {
+   "fact": 161,
+   "gap": true,
+   "due": true,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 161,
+   "gap": true,
+   "due": true,
+   "arm": "all",
+   "named": true,
+   "factChars": 73
+  },
+  {
+   "fact": 161,
+   "gap": true,
+   "due": true,
+   "arm": "gap",
+   "named": true,
+   "factChars": 73
+  },
+  {
+   "fact": 161,
+   "gap": true,
+   "due": true,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 101
+  },
+  {
+   "fact": 91,
+   "gap": true,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 91,
+   "gap": true,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 106
+  },
+  {
+   "fact": 91,
+   "gap": true,
+   "due": false,
+   "arm": "gap",
+   "named": true,
+   "factChars": 106
+  },
+  {
+   "fact": 91,
+   "gap": true,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 126
+  },
+  {
+   "fact": 126,
+   "gap": true,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 126,
+   "gap": true,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 98
+  },
+  {
+   "fact": 126,
+   "gap": true,
+   "due": false,
+   "arm": "gap",
+   "named": true,
+   "factChars": 98
+  },
+  {
+   "fact": 126,
+   "gap": true,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 89
+  },
+  {
+   "fact": 142,
+   "gap": false,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 142,
+   "gap": false,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 87
+  },
+  {
+   "fact": 142,
+   "gap": false,
+   "due": false,
+   "arm": "gap",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 142,
+   "gap": false,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 80
+  },
+  {
+   "fact": 160,
+   "gap": true,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 160,
+   "gap": true,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 87
+  },
+  {
+   "fact": 160,
+   "gap": true,
+   "due": false,
+   "arm": "gap",
+   "named": true,
+   "factChars": 87
+  },
+  {
+   "fact": 160,
+   "gap": true,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 87
+  },
+  {
+   "fact": 26,
+   "gap": true,
+   "due": true,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 26,
+   "gap": true,
+   "due": true,
+   "arm": "all",
+   "named": true,
+   "factChars": 109
+  },
+  {
+   "fact": 26,
+   "gap": true,
+   "due": true,
+   "arm": "gap",
+   "named": true,
+   "factChars": 109
+  },
+  {
+   "fact": 26,
+   "gap": true,
+   "due": true,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 102
+  },
+  {
+   "fact": 150,
+   "gap": true,
+   "due": true,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 150,
+   "gap": true,
+   "due": true,
+   "arm": "all",
+   "named": true,
+   "factChars": 133
+  },
+  {
+   "fact": 150,
+   "gap": true,
+   "due": true,
+   "arm": "gap",
+   "named": true,
+   "factChars": 133
+  },
+  {
+   "fact": 150,
+   "gap": true,
+   "due": true,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 128
+  },
+  {
+   "fact": 5,
+   "gap": true,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 5,
+   "gap": true,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 244
+  },
+  {
+   "fact": 5,
+   "gap": true,
+   "due": false,
+   "arm": "gap",
+   "named": true,
+   "factChars": 244
+  },
+  {
+   "fact": 5,
+   "gap": true,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 300
+  },
+  {
+   "fact": 118,
+   "gap": true,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 118,
+   "gap": true,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 79
+  },
+  {
+   "fact": 118,
+   "gap": true,
+   "due": false,
+   "arm": "gap",
+   "named": true,
+   "factChars": 79
+  },
+  {
+   "fact": 118,
+   "gap": true,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 77
+  },
+  {
+   "fact": 68,
+   "gap": true,
+   "due": true,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 68,
+   "gap": true,
+   "due": true,
+   "arm": "all",
+   "named": true,
+   "factChars": 77
+  },
+  {
+   "fact": 68,
+   "gap": true,
+   "due": true,
+   "arm": "gap",
+   "named": true,
+   "factChars": 77
+  },
+  {
+   "fact": 68,
+   "gap": true,
+   "due": true,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 103
+  },
+  {
+   "fact": 163,
+   "gap": true,
+   "due": true,
+   "arm": "none",
+   "named": true,
+   "factChars": 0
+  },
+  {
+   "fact": 163,
+   "gap": true,
+   "due": true,
+   "arm": "all",
+   "named": true,
+   "factChars": 75
+  },
+  {
+   "fact": 163,
+   "gap": true,
+   "due": true,
+   "arm": "gap",
+   "named": true,
+   "factChars": 75
+  },
+  {
+   "fact": 163,
+   "gap": true,
+   "due": true,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 90
+  },
+  {
+   "fact": 73,
+   "gap": true,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 73,
+   "gap": true,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 81
+  },
+  {
+   "fact": 73,
+   "gap": true,
+   "due": false,
+   "arm": "gap",
+   "named": true,
+   "factChars": 81
+  },
+  {
+   "fact": 73,
+   "gap": true,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 83
+  },
+  {
+   "fact": 143,
+   "gap": true,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 143,
+   "gap": true,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 337
+  },
+  {
+   "fact": 143,
+   "gap": true,
+   "due": false,
+   "arm": "gap",
+   "named": true,
+   "factChars": 337
+  },
+  {
+   "fact": 143,
+   "gap": true,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 347
+  },
+  {
+   "fact": 102,
+   "gap": true,
+   "due": true,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 102,
+   "gap": true,
+   "due": true,
+   "arm": "all",
+   "named": true,
+   "factChars": 73
+  },
+  {
+   "fact": 102,
+   "gap": true,
+   "due": true,
+   "arm": "gap",
+   "named": true,
+   "factChars": 73
+  },
+  {
+   "fact": 102,
+   "gap": true,
+   "due": true,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 70
+  },
+  {
+   "fact": 149,
+   "gap": true,
+   "due": true,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 149,
+   "gap": true,
+   "due": true,
+   "arm": "all",
+   "named": true,
+   "factChars": 135
+  },
+  {
+   "fact": 149,
+   "gap": true,
+   "due": true,
+   "arm": "gap",
+   "named": true,
+   "factChars": 135
+  },
+  {
+   "fact": 149,
+   "gap": true,
+   "due": true,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 122
+  },
+  {
+   "fact": 22,
+   "gap": true,
+   "due": true,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 22,
+   "gap": true,
+   "due": true,
+   "arm": "all",
+   "named": true,
+   "factChars": 96
+  },
+  {
+   "fact": 22,
+   "gap": true,
+   "due": true,
+   "arm": "gap",
+   "named": true,
+   "factChars": 96
+  },
+  {
+   "fact": 22,
+   "gap": true,
+   "due": true,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 94
+  },
+  {
+   "fact": 138,
+   "gap": true,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 138,
+   "gap": true,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 569
+  },
+  {
+   "fact": 138,
+   "gap": true,
+   "due": false,
+   "arm": "gap",
+   "named": true,
+   "factChars": 466
+  },
+  {
+   "fact": 138,
+   "gap": true,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 609
+  },
+  {
+   "fact": 24,
+   "gap": true,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 24,
+   "gap": true,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 105
+  },
+  {
+   "fact": 24,
+   "gap": true,
+   "due": false,
+   "arm": "gap",
+   "named": true,
+   "factChars": 105
+  },
+  {
+   "fact": 24,
+   "gap": true,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 98
+  },
+  {
+   "fact": 7,
+   "gap": true,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 7,
+   "gap": true,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 244
+  },
+  {
+   "fact": 7,
+   "gap": true,
+   "due": false,
+   "arm": "gap",
+   "named": true,
+   "factChars": 244
+  },
+  {
+   "fact": 7,
+   "gap": true,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 264
+  },
+  {
+   "fact": 90,
+   "gap": true,
+   "due": true,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 90,
+   "gap": true,
+   "due": true,
+   "arm": "all",
+   "named": true,
+   "factChars": 174
+  },
+  {
+   "fact": 90,
+   "gap": true,
+   "due": true,
+   "arm": "gap",
+   "named": true,
+   "factChars": 174
+  },
+  {
+   "fact": 90,
+   "gap": true,
+   "due": true,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 168
+  },
+  {
+   "fact": 22,
+   "gap": true,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 22,
+   "gap": true,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 359
+  },
+  {
+   "fact": 22,
+   "gap": true,
+   "due": false,
+   "arm": "gap",
+   "named": true,
+   "factChars": 359
+  },
+  {
+   "fact": 22,
+   "gap": true,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 374
+  },
+  {
+   "fact": 54,
+   "gap": false,
+   "due": false,
+   "arm": "none",
+   "named": true,
+   "factChars": 0
+  },
+  {
+   "fact": 54,
+   "gap": false,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 50
+  },
+  {
+   "fact": 54,
+   "gap": false,
+   "due": false,
+   "arm": "gap",
+   "named": true,
+   "factChars": 0
+  },
+  {
+   "fact": 54,
+   "gap": false,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 66
+  },
+  {
+   "fact": 96,
+   "gap": true,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 96,
+   "gap": true,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 124
+  },
+  {
+   "fact": 96,
+   "gap": true,
+   "due": false,
+   "arm": "gap",
+   "named": true,
+   "factChars": 124
+  },
+  {
+   "fact": 96,
+   "gap": true,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 115
+  },
+  {
+   "fact": 77,
+   "gap": true,
+   "due": false,
+   "arm": "none",
+   "named": false,
+   "factChars": 0
+  },
+  {
+   "fact": 77,
+   "gap": true,
+   "due": false,
+   "arm": "all",
+   "named": true,
+   "factChars": 205
+  },
+  {
+   "fact": 77,
+   "gap": true,
+   "due": false,
+   "arm": "gap",
+   "named": true,
+   "factChars": 205
+  },
+  {
+   "fact": 77,
+   "gap": true,
+   "due": false,
+   "arm": "placebo",
+   "named": false,
+   "factChars": 203
+  }
+ ],
+ "facts": [
+  {
+   "trigger": ".github/workflows/test-dart-sass-v1.yml",
+   "companion": ".github/workflows/test.yml",
+   "support": 8,
+   "exposed": 8,
+   "gate": [
+    "github: Add a \"free space\" step on Ubuntu",
+    [
+     ".github/workflows/test-dart-sass-v1.yml"
+    ]
+   ]
+  },
+  {
+   "trigger": "CONTRIBUTING.md",
+   "companion": "README.md",
+   "support": 9,
+   "exposed": 13,
+   "gate": [
+    "readme: Update dependency list",
+    [
+     "CONTRIBUTING.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "cache/filecache/filecache_test.go",
+   "companion": "cache/filecache/filecache.go",
+   "support": 9,
+   "exposed": 12,
+   "gate": [
+    "Remove the retries on error in remote resources.Get",
+    [
+     "cache/filecache/filecache_config.go",
+     "cache/filecache/filecache_test.go",
+     "tpl/data/resources_test.go"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "cache/filecache/filecache_config_test.go",
+   "companion": "cache/filecache/filecache_config.go",
+   "support": 7,
+   "exposed": 7,
+   "gate": [
+    "Add build time math rendering",
+    [
+     "cache/filecache/filecache_config_test.go",
+     "common/hugio/writers.go",
+     "deps/deps.go",
+     "go.mod",
+     "go.sum",
+     "hugolib/site_new.go",
+     "internal/warpc/build.sh",
+     "internal/warpc/gen/main.go",
+     "internal/warpc/js/.gitignore",
+     "internal/warpc/js/common.js",
+     "internal/warpc/js/greet.bundle.js",
+     "internal/warpc/js/greet.js",
+     "internal/warpc/js/package.json",
+     "internal/warpc/js/renderkatex.bundle.js",
+     "internal/warpc/js/renderkatex.js",
+     "internal/warpc/katex.go",
+     "internal/warpc/warpc.go",
+     "internal/warpc/warpc_test.go",
+     "internal/warpc/wasm/greet.wasm",
+     "internal/warpc/wasm/quickjs.wasm",
+     "internal/warpc/wasm/renderkatex.wasm",
+     "internal/warpc/watchtestscripts.sh",
+     "tpl/transform/transform.go",
+     "tpl/transform/transform_integration_test.go",
+     "tpl/transform/unmarshal.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "commands/hugobuilder.go",
+   "companion": "commands/commandeer.go",
+   "support": 12,
+   "exposed": 20,
+   "gate": [
+    "hugolib/commands: Fix stuck server error issues",
+    [
+     "commands/hugobuilder.go",
+     "commands/server.go",
+     "hugolib/hugo_sites.go",
+     "hugolib/hugo_sites_build.go",
+     "hugolib/integrationtest_builder.go",
+     "hugolib/page__new.go",
+     "hugolib/site.go",
+     "testscripts/commands/server__error_recovery_edit_config.txt",
+     "testscripts/commands/server__error_recovery_edit_content.txt",
+     "tpl/template.go",
+     "tpl/tplimpl/template.go"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "commands/import.go",
+   "companion": "commands/convert.go",
+   "support": 6,
+   "exposed": 8,
+   "gate": [
+    "commands: Use consistent style when describing subcommands",
+    [
+     "commands/commandeer.go",
+     "commands/config.go",
+     "commands/deploy.go",
+     "commands/env.go",
+     "commands/gen.go",
+     "commands/import.go",
+     "commands/list.go",
+     "commands/mod.go",
+     "commands/new.go",
+     "commands/server.go",
+     "testscripts/commands/config.txt",
+     "testscripts/commands/convert.txt",
+     "testscripts/commands/deploy.txt",
+     "testscripts/commands/gen.txt",
+     "testscripts/commands/import_jekyll.txt"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "deploy/deployConfig_test.go",
+   "companion": "commands/deploy.go",
+   "support": 5,
+   "exposed": 8,
+   "gate": [
+    "Avoid impporting deploy from config when nodeploy tag is set",
+    [
+     "config/allconfig/allconfig.go",
+     "config/allconfig/alldecoders.go",
+     "deploy/cloudfront.go",
+     "deploy/deploy.go",
+     "deploy/deployConfig.go",
+     "deploy/deployConfig_test.go",
+     "deploy/deploy_test.go",
+     "deploy/deployconfig/deployConfig.go",
+     "deploy/deployconfig/deployConfig_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "commands/import.go",
+   "companion": "commands/gen.go",
+   "support": 5,
+   "exposed": 8,
+   "gate": [
+    "commands: Use consistent style when describing subcommands",
+    [
+     "commands/commandeer.go",
+     "commands/config.go",
+     "commands/convert.go",
+     "commands/deploy.go",
+     "commands/env.go",
+     "commands/import.go",
+     "commands/list.go",
+     "commands/mod.go",
+     "commands/new.go",
+     "commands/server.go",
+     "testscripts/commands/config.txt",
+     "testscripts/commands/convert.txt",
+     "testscripts/commands/deploy.txt",
+     "testscripts/commands/gen.txt",
+     "testscripts/commands/import_jekyll.txt"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "commands/new_theme.go",
+   "companion": "commands/list.go",
+   "support": 5,
+   "exposed": 7,
+   "gate": [
+    "Add `clock` cli flag",
+    [
+     "cache/filecache/filecache.go",
+     "commands/commandeer.go",
+     "commands/commands.go",
+     "commands/hugo.go",
+     "commands/hugo_test.go",
+     "commands/import_jekyll.go",
+     "commands/list_test.go",
+     "commands/new_theme.go",
+     "commands/server.go",
+     "common/htime/time.go",
+     "common/loggers/loggers.go",
+     "go.mod",
+     "go.sum",
+     "hugofs/fileinfo.go",
+     "hugolib/content_factory.go",
+     "hugolib/page_test.go",
+     "hugolib/site.go",
+     "metrics/metrics.go",
+     "modules/collect.go",
+     "resources/resource/dates.go",
+     "tpl/collections/collections.go",
+     "tpl/partials/partials.go",
+     "tpl/time/init.go",
+     "tpl/time/time.go",
+     "tpl/tplimpl/template.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "commands/new_theme.go",
+   "companion": "commands/new.go",
+   "support": 6,
+   "exposed": 7,
+   "gate": [
+    "commands: Don't fail on template errors on go mod graph etc.",
+    [
+     "commands/commandeer.go",
+     "commands/commands.go",
+     "commands/config.go",
+     "commands/convert.go",
+     "commands/deploy.go",
+     "commands/hugo.go",
+     "commands/list.go",
+     "commands/mod.go",
+     "commands/new_theme.go",
+     "commands/server.go",
+     "hugolib/hugo_sites.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "commands/server_test.go",
+   "companion": "commands/server.go",
+   "support": 17,
+   "exposed": 26,
+   "gate": [
+    "Correct typos in Go comments",
+    [
+     "cache/filecache/filecache.go",
+     "commands/commands_test.go",
+     "commands/server_test.go",
+     "common/para/para.go",
+     "config/security/whitelist.go",
+     "helpers/pathspec.go",
+     "hugofs/glob/glob.go",
+     "hugolib/content_map.go",
+     "hugolib/filesystems/basefs.go",
+     "hugolib/hugo_sites.go",
+     "hugolib/pagecollections.go",
+     "hugolib/site.go",
+     "langs/language.go",
+     "markup/goldmark/autoid.go",
+     "markup/internal/attributes/attributes.go",
+     "media/mediaType.go",
+     "parser/metadecoders/format.go",
+     "resources/page/page_kinds.go",
+     "resources/page/pages_prev_next.go",
+     "resources/page/site.go",
+     "resources/resource_transformers/js/options.go",
+     "source/fileInfo.go",
+     "source/filesystem.go",
+     "tpl/internal/go_templates/texttemplate/hugo_template.go",
+     "tpl/tplimpl/template.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "common/collections/append_test.go",
+   "companion": "common/collections/append.go",
+   "support": 9,
+   "exposed": 9,
+   "gate": [
+    "common/collections: Fix append regression to allow appending nil",
+    [
+     "common/collections/append_test.go",
+     "tpl/collections/integration_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "common/collections/append.go",
+   "companion": "common/collections/append_test.go",
+   "support": 9,
+   "exposed": 10,
+   "gate": [
+    "common/collections: Fix append regression to allow appending nil",
+    [
+     "common/collections/append.go",
+     "tpl/collections/integration_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "common/herrors/error_locator_test.go",
+   "companion": "common/herrors/error_locator.go",
+   "support": 8,
+   "exposed": 8,
+   "gate": [
+    "errors: Misc improvements",
+    [
+     "commands/hugo.go",
+     "commands/server.go",
+     "common/herrors/error_locator_test.go",
+     "common/herrors/file_error.go",
+     "common/herrors/file_error_test.go",
+     "common/loggers/loggers.go",
+     "common/loggers/loggers_test.go",
+     "config/configLoader.go",
+     "hugolib/cascade_test.go",
+     "hugolib/config.go",
+     "hugolib/hugo_sites.go",
+     "hugolib/hugo_sites_build_errors_test.go",
+     "hugolib/page.go",
+     "hugolib/page__per_output.go",
+     "hugolib/shortcode.go",
+     "langs/i18n/translationProvider.go",
+     "markup/goldmark/codeblocks/render.go",
+     "resources/resource_transformers/js/build.go",
+     "resources/resource_transformers/js/integration_test.go",
+     "resources/resource_transformers/postcss/integration_test.go",
+     "resources/resource_transformers/postcss/postcss.go",
+     "resources/resource_transformers/tocss/dartsass/transform.go",
+     "tpl/tplimpl/embedded/templates/_server/error.html",
+     "tpl/tplimpl/embedded/templates/server/error.html",
+     "tpl/tplimpl/template.go",
+     "tpl/tplimpl/template_errors.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "common/herrors/error_locator.go",
+   "companion": "common/herrors/file_error.go",
+   "support": 10,
+   "exposed": 14,
+   "gate": [
+    "all: Fix typos in function names and comments",
+    [
+     "cache/docs.go",
+     "cache/filecache/filecache_config.go",
+     "commands/commandeer.go",
+     "commands/convert.go",
+     "common/herrors/error_locator.go",
+     "common/hexec/exec.go",
+     "common/paths/path.go",
+     "config/allconfig/allconfig.go",
+     "config/commonConfig.go",
+     "helpers/emoji.go",
+     "helpers/emoji_test.go",
+     "htesting/test_helpers.go",
+     "hugofs/filter_fs.go",
+     "hugofs/fs.go",
+     "hugofs/glob/filename_filter_test.go",
+     "hugolib/config_test.go",
+     "hugolib/configdir_test.go",
+     "hugolib/datafiles_test.go",
+     "hugolib/embedded_shortcodes_test.go",
+     "hugolib/hugo_sites_build.go",
+     "hugolib/pagecollections_test.go",
+     "hugolib/site.go",
+     "langs/language.go",
+     "livereload/livereload.go",
+     "resources/jsconfig/jsconfig.go",
+     "resources/resource_transformers/js/options.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "common/hugo/hugo_test.go",
+   "companion": "common/hugo/hugo.go",
+   "support": 12,
+   "exposed": 12,
+   "gate": [
+    "Add Page.Contents with scope support",
+    [
+     "common/hugo/hugo_test.go",
+     "common/paths/pathparser.go",
+     "common/types/types.go",
+     "common/types/types_test.go",
+     "helpers/content.go",
+     "helpers/content_test.go",
+     "hugolib/page.go",
+     "hugolib/page__content.go",
+     "hugolib/page__meta.go",
+     "hugolib/page__output.go",
+     "hugolib/page__per_output.go",
+     "hugolib/page_test.go",
+     "hugolib/shortcode_page.go",
+     "hugolib/shortcode_test.go",
+     "resources/page/page.go",
+     "resources/page/page_lazy_contentprovider.go",
+     "resources/page/page_markup.go",
+     "resources/page/page_markup_integration_test.go",
+     "resources/page/page_markup_test.go",
+     "resources/page/page_nop.go",
+     "resources/page/testhelpers_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "docs/content/en/functions/hugo.md",
+   "companion": "common/hugo/hugo_test.go",
+   "support": 5,
+   "exposed": 7,
+   "gate": [
+    "common/hugo: Add hugo.IsServer and hugo.IsDevelopment",
+    [
+     "common/hugo/hugo.go",
+     "docs/content/en/functions/hugo.md",
+     "docs/content/en/variables/site.md",
+     "hugolib/site_new.go",
+     "resources/page/page_matcher_test.go",
+     "resources/page/site.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "snap/snapcraft.yaml",
+   "companion": "common/hugo/version_current.go",
+   "support": 236,
+   "exposed": 262,
+   "gate": [
+    "releaser: Prepare repository for 0.103.0-DEV",
+    [
+     "hugoreleaser.env",
+     "snap/snapcraft.yaml"
+    ]
+   ]
+  },
+  {
+   "trigger": "common/maps/scratch_test.go",
+   "companion": "common/maps/scratch.go",
+   "support": 5,
+   "exposed": 6,
+   "gate": [
+    "common/maps: Add Scratch.DeleteInMap",
+    [
+     "common/maps/scratch_test.go",
+     "docs/content/en/functions/scratch.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "common/maps/scratch.go",
+   "companion": "common/maps/scratch_test.go",
+   "support": 5,
+   "exposed": 8,
+   "gate": [
+    "common/maps: Add Scratch.DeleteInMap",
+    [
+     "common/maps/scratch.go",
+     "docs/content/en/functions/scratch.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "config/configProvider.go",
+   "companion": "config/allconfig/configlanguage.go",
+   "support": 9,
+   "exposed": 15,
+   "gate": [
+    "Add option to not generate aliases for first page of pagination pages",
+    [
+     "config/allconfig/allconfig.go",
+     "config/allconfig/allconfig_integration_test.go",
+     "config/allconfig/alldecoders.go",
+     "config/allconfig/load.go",
+     "config/commonConfig.go",
+     "config/configProvider.go",
+     "hugolib/site_render.go",
+     "resources/page/pagination.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "config/commonConfig_test.go",
+   "companion": "config/commonConfig.go",
+   "support": 5,
+   "exposed": 5,
+   "gate": [
+    "Fix cache busting setup",
+    [
+     "config/commonConfig_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "config/allconfig/configlanguage.go",
+   "companion": "config/configProvider.go",
+   "support": 9,
+   "exposed": 11,
+   "gate": [
+    "Add option to not generate aliases for first page of pagination pages",
+    [
+     "config/allconfig/allconfig.go",
+     "config/allconfig/allconfig_integration_test.go",
+     "config/allconfig/alldecoders.go",
+     "config/allconfig/configlanguage.go",
+     "config/allconfig/load.go",
+     "config/commonConfig.go",
+     "hugolib/site_render.go",
+     "resources/page/pagination.go"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "config/privacy/privacyConfig_test.go",
+   "companion": "config/privacy/privacyConfig.go",
+   "support": 14,
+   "exposed": 14,
+   "gate": [
+    "tpl/tplimpl: Update Google Analytics template and config",
+    [
+     "config/privacy/privacyConfig_test.go",
+     "docs/data/docs.yaml",
+     "hugolib/embedded_templates_test.go",
+     "hugolib/testhelpers_test.go",
+     "tpl/tplimpl/embedded/templates/google_analytics.html",
+     "tpl/tplimpl/embedded/templates/google_analytics_async.html",
+     "tpl/tplimpl/tplimpl_integration_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "config/privacy/privacyConfig.go",
+   "companion": "config/privacy/privacyConfig_test.go",
+   "support": 14,
+   "exposed": 16,
+   "gate": [
+    "tpl/tplimpl: Update Google Analytics template and config",
+    [
+     "config/privacy/privacyConfig.go",
+     "docs/data/docs.yaml",
+     "hugolib/embedded_templates_test.go",
+     "hugolib/testhelpers_test.go",
+     "tpl/tplimpl/embedded/templates/google_analytics.html",
+     "tpl/tplimpl/embedded/templates/google_analytics_async.html",
+     "tpl/tplimpl/tplimpl_integration_test.go"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "config/security/",
+   "companion": "config/security/securityConfig.go",
+   "support": 14,
+   "exposed": 19,
+   "gate": [
+    "deps: Upgrade github.com/bep/gitmap v1.4.0 => v1.6.0 (note)",
+    [
+     "config/security/securityConfig_test.go",
+     "go.mod",
+     "go.sum",
+     "hugolib/gitinfo.go",
+     "hugolib/hugo_sites.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "config/security/securityConfig.go",
+   "companion": "config/security/securityConfig_test.go",
+   "support": 10,
+   "exposed": 14,
+   "gate": [
+    "deps: Upgrade github.com/bep/gitmap v1.4.0 => v1.6.0 (note)",
+    [
+     "config/security/securityConfig.go",
+     "go.mod",
+     "go.sum",
+     "hugolib/gitinfo.go",
+     "hugolib/hugo_sites.go"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "create/content_test.go",
+   "companion": "create/content.go",
+   "support": 13,
+   "exposed": 18,
+   "gate": [
+    "Add `--force` to `hugo new`",
+    [
+     "commands/new.go",
+     "create/content_test.go",
+     "hugolib/content_factory.go",
+     "hugolib/content_factory_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "deploy/",
+   "companion": "deploy/deploy.go",
+   "support": 15,
+   "exposed": 22,
+   "gate": [
+    "Build without the deploy feature by default",
+    [
+     ".github/workflows/test.yml",
+     ".gitignore",
+     "Dockerfile",
+     "commands/deploy.go",
+     "commands/deploy_off.go",
+     "deploy/cloudfront.go",
+     "deploy/deploy_azure.go",
+     "deploy/deploy_test.go",
+     "deploy/deployconfig/deployConfig_test.go",
+     "deploy/google.go",
+     "hugoreleaser.toml",
+     "magefile.go",
+     "main_withdeploy_test.go",
+     "testscripts/commands/deploy.txt",
+     "testscripts/commands/gen.txt",
+     "testscripts/withdeploy/deploy.txt"
+    ]
+   ]
+  },
+  {
+   "trigger": "deploy/deployConfig_test.go",
+   "companion": "deploy/deploy_test.go",
+   "support": 5,
+   "exposed": 8,
+   "gate": [
+    "Avoid impporting deploy from config when nodeploy tag is set",
+    [
+     "commands/deploy.go",
+     "config/allconfig/allconfig.go",
+     "config/allconfig/alldecoders.go",
+     "deploy/cloudfront.go",
+     "deploy/deploy.go",
+     "deploy/deployConfig.go",
+     "deploy/deployConfig_test.go",
+     "deploy/deployconfig/deployConfig.go",
+     "deploy/deployconfig/deployConfig_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "identity/identity.go",
+   "companion": "deps/deps.go",
+   "support": 5,
+   "exposed": 8,
+   "gate": [
+    "all: Typo fixes",
+    [
+     "common/paths/pathparser.go",
+     "create/skeletons/theme/layouts/partials/terms.html",
+     "hugofs/dirsmerger.go",
+     "hugofs/rootmapping_fs.go",
+     "identity/identity.go",
+     "main_test.go",
+     "markup/goldmark/codeblocks/render.go",
+     "markup/internal/attributes/attributes.go",
+     "modules/config.go",
+     "releaser/releaser.go",
+     "resources/resource_transformers/tocss/dartsass/client.go",
+     "resources/resource_transformers/tocss/dartsass/transform.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "docs/content/en/commands/hugo_server.md",
+   "companion": "docs/content/en/commands/hugo.md",
+   "support": 20,
+   "exposed": 23,
+   "gate": [
+    "docs: Regen CLI docs",
+    [
+     "docs/content/en/commands/hugo_config.md",
+     "docs/content/en/commands/hugo_config_mounts.md",
+     "docs/content/en/commands/hugo_mod_clean.md",
+     "docs/content/en/commands/hugo_mod_graph.md",
+     "docs/content/en/commands/hugo_mod_init.md",
+     "docs/content/en/commands/hugo_mod_npm_pack.md",
+     "docs/content/en/commands/hugo_mod_tidy.md",
+     "docs/content/en/commands/hugo_mod_vendor.md",
+     "docs/content/en/commands/hugo_mod_verify.md",
+     "docs/content/en/commands/hugo_new_content.md",
+     "docs/content/en/commands/hugo_server.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "docs/content/en/commands/hugo_new_theme.md",
+   "companion": "docs/content/en/commands/hugo_config.md",
+   "support": 9,
+   "exposed": 9,
+   "gate": [
+    "docs: Regen CLI docs",
+    [
+     "docs/content/en/commands/hugo_convert.md",
+     "docs/content/en/commands/hugo_deploy.md",
+     "docs/content/en/commands/hugo_list.md",
+     "docs/content/en/commands/hugo_mod.md",
+     "docs/content/en/commands/hugo_new.md",
+     "docs/content/en/commands/hugo_new_site.md",
+     "docs/content/en/commands/hugo_new_theme.md",
+     "docs/content/en/commands/hugo_server.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "docs/content/en/commands/hugo_new_theme.md",
+   "companion": "docs/content/en/commands/hugo_convert.md",
+   "support": 9,
+   "exposed": 9,
+   "gate": [
+    "docs: Regen CLI docs",
+    [
+     "docs/content/en/commands/hugo_config.md",
+     "docs/content/en/commands/hugo_deploy.md",
+     "docs/content/en/commands/hugo_list.md",
+     "docs/content/en/commands/hugo_mod.md",
+     "docs/content/en/commands/hugo_new.md",
+     "docs/content/en/commands/hugo_new_site.md",
+     "docs/content/en/commands/hugo_new_theme.md",
+     "docs/content/en/commands/hugo_server.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "docs/content/en/commands/hugo_version.md",
+   "companion": "docs/content/en/commands/hugo_convert_toJSON.md",
+   "support": 8,
+   "exposed": 8,
+   "gate": [
+    "docs: Regenerate CLI docs",
+    [
+     "docs/content/en/commands/hugo.md",
+     "docs/content/en/commands/hugo_check.md",
+     "docs/content/en/commands/hugo_check_ulimit.md",
+     "docs/content/en/commands/hugo_config.md",
+     "docs/content/en/commands/hugo_convert.md",
+     "docs/content/en/commands/hugo_convert_toTOML.md",
+     "docs/content/en/commands/hugo_convert_toYAML.md",
+     "docs/content/en/commands/hugo_env.md",
+     "docs/content/en/commands/hugo_gen.md",
+     "docs/content/en/commands/hugo_gen_autocomplete.md",
+     "docs/content/en/commands/hugo_gen_chromastyles.md",
+     "docs/content/en/commands/hugo_gen_doc.md",
+     "docs/content/en/commands/hugo_gen_man.md",
+     "docs/content/en/commands/hugo_import.md",
+     "docs/content/en/commands/hugo_import_jekyll.md",
+     "docs/content/en/commands/hugo_list.md",
+     "docs/content/en/commands/hugo_list_drafts.md",
+     "docs/content/en/commands/hugo_list_expired.md",
+     "docs/content/en/commands/hugo_list_future.md",
+     "docs/content/en/commands/hugo_new.md",
+     "docs/content/en/commands/hugo_new_site.md",
+     "docs/content/en/commands/hugo_new_theme.md",
+     "docs/content/en/commands/hugo_server.md",
+     "docs/content/en/commands/hugo_version.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "docs/content/en/commands/hugo_version.md",
+   "companion": "docs/content/en/commands/hugo_convert_toTOML.md",
+   "support": 8,
+   "exposed": 8,
+   "gate": [
+    "docs: Regenerate CLI docs",
+    [
+     "docs/content/en/commands/hugo.md",
+     "docs/content/en/commands/hugo_check.md",
+     "docs/content/en/commands/hugo_check_ulimit.md",
+     "docs/content/en/commands/hugo_config.md",
+     "docs/content/en/commands/hugo_convert.md",
+     "docs/content/en/commands/hugo_convert_toJSON.md",
+     "docs/content/en/commands/hugo_convert_toYAML.md",
+     "docs/content/en/commands/hugo_env.md",
+     "docs/content/en/commands/hugo_gen.md",
+     "docs/content/en/commands/hugo_gen_autocomplete.md",
+     "docs/content/en/commands/hugo_gen_chromastyles.md",
+     "docs/content/en/commands/hugo_gen_doc.md",
+     "docs/content/en/commands/hugo_gen_man.md",
+     "docs/content/en/commands/hugo_import.md",
+     "docs/content/en/commands/hugo_import_jekyll.md",
+     "docs/content/en/commands/hugo_list.md",
+     "docs/content/en/commands/hugo_list_drafts.md",
+     "docs/content/en/commands/hugo_list_expired.md",
+     "docs/content/en/commands/hugo_list_future.md",
+     "docs/content/en/commands/hugo_new.md",
+     "docs/content/en/commands/hugo_new_site.md",
+     "docs/content/en/commands/hugo_new_theme.md",
+     "docs/content/en/commands/hugo_server.md",
+     "docs/content/en/commands/hugo_version.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "docs/content/en/commands/hugo_version.md",
+   "companion": "docs/content/en/commands/hugo_convert_toYAML.md",
+   "support": 8,
+   "exposed": 8,
+   "gate": [
+    "docs: Regenerate CLI docs",
+    [
+     "docs/content/en/commands/hugo.md",
+     "docs/content/en/commands/hugo_check.md",
+     "docs/content/en/commands/hugo_check_ulimit.md",
+     "docs/content/en/commands/hugo_config.md",
+     "docs/content/en/commands/hugo_convert.md",
+     "docs/content/en/commands/hugo_convert_toJSON.md",
+     "docs/content/en/commands/hugo_convert_toTOML.md",
+     "docs/content/en/commands/hugo_env.md",
+     "docs/content/en/commands/hugo_gen.md",
+     "docs/content/en/commands/hugo_gen_autocomplete.md",
+     "docs/content/en/commands/hugo_gen_chromastyles.md",
+     "docs/content/en/commands/hugo_gen_doc.md",
+     "docs/content/en/commands/hugo_gen_man.md",
+     "docs/content/en/commands/hugo_import.md",
+     "docs/content/en/commands/hugo_import_jekyll.md",
+     "docs/content/en/commands/hugo_list.md",
+     "docs/content/en/commands/hugo_list_drafts.md",
+     "docs/content/en/commands/hugo_list_expired.md",
+     "docs/content/en/commands/hugo_list_future.md",
+     "docs/content/en/commands/hugo_new.md",
+     "docs/content/en/commands/hugo_new_site.md",
+     "docs/content/en/commands/hugo_new_theme.md",
+     "docs/content/en/commands/hugo_server.md",
+     "docs/content/en/commands/hugo_version.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "docs/content/en/commands/hugo_version.md",
+   "companion": "docs/content/en/commands/hugo_env.md",
+   "support": 8,
+   "exposed": 8,
+   "gate": [
+    "docs: Regenerate CLI docs",
+    [
+     "docs/content/en/commands/hugo.md",
+     "docs/content/en/commands/hugo_check.md",
+     "docs/content/en/commands/hugo_check_ulimit.md",
+     "docs/content/en/commands/hugo_config.md",
+     "docs/content/en/commands/hugo_convert.md",
+     "docs/content/en/commands/hugo_convert_toJSON.md",
+     "docs/content/en/commands/hugo_convert_toTOML.md",
+     "docs/content/en/commands/hugo_convert_toYAML.md",
+     "docs/content/en/commands/hugo_gen.md",
+     "docs/content/en/commands/hugo_gen_autocomplete.md",
+     "docs/content/en/commands/hugo_gen_chromastyles.md",
+     "docs/content/en/commands/hugo_gen_doc.md",
+     "docs/content/en/commands/hugo_gen_man.md",
+     "docs/content/en/commands/hugo_import.md",
+     "docs/content/en/commands/hugo_import_jekyll.md",
+     "docs/content/en/commands/hugo_list.md",
+     "docs/content/en/commands/hugo_list_drafts.md",
+     "docs/content/en/commands/hugo_list_expired.md",
+     "docs/content/en/commands/hugo_list_future.md",
+     "docs/content/en/commands/hugo_new.md",
+     "docs/content/en/commands/hugo_new_site.md",
+     "docs/content/en/commands/hugo_new_theme.md",
+     "docs/content/en/commands/hugo_server.md",
+     "docs/content/en/commands/hugo_version.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "docs/content/en/commands/hugo_version.md",
+   "companion": "docs/content/en/commands/hugo_gen.md",
+   "support": 8,
+   "exposed": 8,
+   "gate": [
+    "docs: Regenerate CLI docs",
+    [
+     "docs/content/en/commands/hugo.md",
+     "docs/content/en/commands/hugo_check.md",
+     "docs/content/en/commands/hugo_check_ulimit.md",
+     "docs/content/en/commands/hugo_config.md",
+     "docs/content/en/commands/hugo_convert.md",
+     "docs/content/en/commands/hugo_convert_toJSON.md",
+     "docs/content/en/commands/hugo_convert_toTOML.md",
+     "docs/content/en/commands/hugo_convert_toYAML.md",
+     "docs/content/en/commands/hugo_env.md",
+     "docs/content/en/commands/hugo_gen_autocomplete.md",
+     "docs/content/en/commands/hugo_gen_chromastyles.md",
+     "docs/content/en/commands/hugo_gen_doc.md",
+     "docs/content/en/commands/hugo_gen_man.md",
+     "docs/content/en/commands/hugo_import.md",
+     "docs/content/en/commands/hugo_import_jekyll.md",
+     "docs/content/en/commands/hugo_list.md",
+     "docs/content/en/commands/hugo_list_drafts.md",
+     "docs/content/en/commands/hugo_list_expired.md",
+     "docs/content/en/commands/hugo_list_future.md",
+     "docs/content/en/commands/hugo_new.md",
+     "docs/content/en/commands/hugo_new_site.md",
+     "docs/content/en/commands/hugo_new_theme.md",
+     "docs/content/en/commands/hugo_server.md",
+     "docs/content/en/commands/hugo_version.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "docs/content/en/commands/hugo_version.md",
+   "companion": "docs/content/en/commands/hugo_gen_chromastyles.md",
+   "support": 8,
+   "exposed": 8,
+   "gate": [
+    "docs: Regenerate CLI docs",
+    [
+     "docs/content/en/commands/hugo.md",
+     "docs/content/en/commands/hugo_check.md",
+     "docs/content/en/commands/hugo_check_ulimit.md",
+     "docs/content/en/commands/hugo_config.md",
+     "docs/content/en/commands/hugo_convert.md",
+     "docs/content/en/commands/hugo_convert_toJSON.md",
+     "docs/content/en/commands/hugo_convert_toTOML.md",
+     "docs/content/en/commands/hugo_convert_toYAML.md",
+     "docs/content/en/commands/hugo_env.md",
+     "docs/content/en/commands/hugo_gen.md",
+     "docs/content/en/commands/hugo_gen_autocomplete.md",
+     "docs/content/en/commands/hugo_gen_doc.md",
+     "docs/content/en/commands/hugo_gen_man.md",
+     "docs/content/en/commands/hugo_import.md",
+     "docs/content/en/commands/hugo_import_jekyll.md",
+     "docs/content/en/commands/hugo_list.md",
+     "docs/content/en/commands/hugo_list_drafts.md",
+     "docs/content/en/commands/hugo_list_expired.md",
+     "docs/content/en/commands/hugo_list_future.md",
+     "docs/content/en/commands/hugo_new.md",
+     "docs/content/en/commands/hugo_new_site.md",
+     "docs/content/en/commands/hugo_new_theme.md",
+     "docs/content/en/commands/hugo_server.md",
+     "docs/content/en/commands/hugo_version.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "docs/content/en/commands/hugo_version.md",
+   "companion": "docs/content/en/commands/hugo_gen_doc.md",
+   "support": 8,
+   "exposed": 8,
+   "gate": [
+    "docs: Regenerate CLI docs",
+    [
+     "docs/content/en/commands/hugo.md",
+     "docs/content/en/commands/hugo_check.md",
+     "docs/content/en/commands/hugo_check_ulimit.md",
+     "docs/content/en/commands/hugo_config.md",
+     "docs/content/en/commands/hugo_convert.md",
+     "docs/content/en/commands/hugo_convert_toJSON.md",
+     "docs/content/en/commands/hugo_convert_toTOML.md",
+     "docs/content/en/commands/hugo_convert_toYAML.md",
+     "docs/content/en/commands/hugo_env.md",
+     "docs/content/en/commands/hugo_gen.md",
+     "docs/content/en/commands/hugo_gen_autocomplete.md",
+     "docs/content/en/commands/hugo_gen_chromastyles.md",
+     "docs/content/en/commands/hugo_gen_man.md",
+     "docs/content/en/commands/hugo_import.md",
+     "docs/content/en/commands/hugo_import_jekyll.md",
+     "docs/content/en/commands/hugo_list.md",
+     "docs/content/en/commands/hugo_list_drafts.md",
+     "docs/content/en/commands/hugo_list_expired.md",
+     "docs/content/en/commands/hugo_list_future.md",
+     "docs/content/en/commands/hugo_new.md",
+     "docs/content/en/commands/hugo_new_site.md",
+     "docs/content/en/commands/hugo_new_theme.md",
+     "docs/content/en/commands/hugo_server.md",
+     "docs/content/en/commands/hugo_version.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "docs/content/en/commands/hugo_version.md",
+   "companion": "docs/content/en/commands/hugo_gen_man.md",
+   "support": 8,
+   "exposed": 8,
+   "gate": [
+    "docs: Regenerate CLI docs",
+    [
+     "docs/content/en/commands/hugo.md",
+     "docs/content/en/commands/hugo_check.md",
+     "docs/content/en/commands/hugo_check_ulimit.md",
+     "docs/content/en/commands/hugo_config.md",
+     "docs/content/en/commands/hugo_convert.md",
+     "docs/content/en/commands/hugo_convert_toJSON.md",
+     "docs/content/en/commands/hugo_convert_toTOML.md",
+     "docs/content/en/commands/hugo_convert_toYAML.md",
+     "docs/content/en/commands/hugo_env.md",
+     "docs/content/en/commands/hugo_gen.md",
+     "docs/content/en/commands/hugo_gen_autocomplete.md",
+     "docs/content/en/commands/hugo_gen_chromastyles.md",
+     "docs/content/en/commands/hugo_gen_doc.md",
+     "docs/content/en/commands/hugo_import.md",
+     "docs/content/en/commands/hugo_import_jekyll.md",
+     "docs/content/en/commands/hugo_list.md",
+     "docs/content/en/commands/hugo_list_drafts.md",
+     "docs/content/en/commands/hugo_list_expired.md",
+     "docs/content/en/commands/hugo_list_future.md",
+     "docs/content/en/commands/hugo_new.md",
+     "docs/content/en/commands/hugo_new_site.md",
+     "docs/content/en/commands/hugo_new_theme.md",
+     "docs/content/en/commands/hugo_server.md",
+     "docs/content/en/commands/hugo_version.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "docs/content/en/commands/hugo_version.md",
+   "companion": "docs/content/en/commands/hugo_import.md",
+   "support": 8,
+   "exposed": 8,
+   "gate": [
+    "docs: Regenerate CLI docs",
+    [
+     "docs/content/en/commands/hugo.md",
+     "docs/content/en/commands/hugo_check.md",
+     "docs/content/en/commands/hugo_check_ulimit.md",
+     "docs/content/en/commands/hugo_config.md",
+     "docs/content/en/commands/hugo_convert.md",
+     "docs/content/en/commands/hugo_convert_toJSON.md",
+     "docs/content/en/commands/hugo_convert_toTOML.md",
+     "docs/content/en/commands/hugo_convert_toYAML.md",
+     "docs/content/en/commands/hugo_env.md",
+     "docs/content/en/commands/hugo_gen.md",
+     "docs/content/en/commands/hugo_gen_autocomplete.md",
+     "docs/content/en/commands/hugo_gen_chromastyles.md",
+     "docs/content/en/commands/hugo_gen_doc.md",
+     "docs/content/en/commands/hugo_gen_man.md",
+     "docs/content/en/commands/hugo_import_jekyll.md",
+     "docs/content/en/commands/hugo_list.md",
+     "docs/content/en/commands/hugo_list_drafts.md",
+     "docs/content/en/commands/hugo_list_expired.md",
+     "docs/content/en/commands/hugo_list_future.md",
+     "docs/content/en/commands/hugo_new.md",
+     "docs/content/en/commands/hugo_new_site.md",
+     "docs/content/en/commands/hugo_new_theme.md",
+     "docs/content/en/commands/hugo_server.md",
+     "docs/content/en/commands/hugo_version.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "docs/content/en/commands/hugo_version.md",
+   "companion": "docs/content/en/commands/hugo_import_jekyll.md",
+   "support": 8,
+   "exposed": 8,
+   "gate": [
+    "docs: Regenerate CLI docs",
+    [
+     "docs/content/en/commands/hugo.md",
+     "docs/content/en/commands/hugo_check.md",
+     "docs/content/en/commands/hugo_check_ulimit.md",
+     "docs/content/en/commands/hugo_config.md",
+     "docs/content/en/commands/hugo_convert.md",
+     "docs/content/en/commands/hugo_convert_toJSON.md",
+     "docs/content/en/commands/hugo_convert_toTOML.md",
+     "docs/content/en/commands/hugo_convert_toYAML.md",
+     "docs/content/en/commands/hugo_env.md",
+     "docs/content/en/commands/hugo_gen.md",
+     "docs/content/en/commands/hugo_gen_autocomplete.md",
+     "docs/content/en/commands/hugo_gen_chromastyles.md",
+     "docs/content/en/commands/hugo_gen_doc.md",
+     "docs/content/en/commands/hugo_gen_man.md",
+     "docs/content/en/commands/hugo_import.md",
+     "docs/content/en/commands/hugo_list.md",
+     "docs/content/en/commands/hugo_list_drafts.md",
+     "docs/content/en/commands/hugo_list_expired.md",
+     "docs/content/en/commands/hugo_list_future.md",
+     "docs/content/en/commands/hugo_new.md",
+     "docs/content/en/commands/hugo_new_site.md",
+     "docs/content/en/commands/hugo_new_theme.md",
+     "docs/content/en/commands/hugo_server.md",
+     "docs/content/en/commands/hugo_version.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "docs/content/en/commands/hugo_new_theme.md",
+   "companion": "docs/content/en/commands/hugo_list.md",
+   "support": 9,
+   "exposed": 9,
+   "gate": [
+    "docs: Regen CLI docs",
+    [
+     "docs/content/en/commands/hugo_config.md",
+     "docs/content/en/commands/hugo_convert.md",
+     "docs/content/en/commands/hugo_deploy.md",
+     "docs/content/en/commands/hugo_mod.md",
+     "docs/content/en/commands/hugo_new.md",
+     "docs/content/en/commands/hugo_new_site.md",
+     "docs/content/en/commands/hugo_new_theme.md",
+     "docs/content/en/commands/hugo_server.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "docs/content/en/commands/hugo_version.md",
+   "companion": "docs/content/en/commands/hugo_list_drafts.md",
+   "support": 8,
+   "exposed": 8,
+   "gate": [
+    "docs: Regenerate CLI docs",
+    [
+     "docs/content/en/commands/hugo.md",
+     "docs/content/en/commands/hugo_check.md",
+     "docs/content/en/commands/hugo_check_ulimit.md",
+     "docs/content/en/commands/hugo_config.md",
+     "docs/content/en/commands/hugo_convert.md",
+     "docs/content/en/commands/hugo_convert_toJSON.md",
+     "docs/content/en/commands/hugo_convert_toTOML.md",
+     "docs/content/en/commands/hugo_convert_toYAML.md",
+     "docs/content/en/commands/hugo_env.md",
+     "docs/content/en/commands/hugo_gen.md",
+     "docs/content/en/commands/hugo_gen_autocomplete.md",
+     "docs/content/en/commands/hugo_gen_chromastyles.md",
+     "docs/content/en/commands/hugo_gen_doc.md",
+     "docs/content/en/commands/hugo_gen_man.md",
+     "docs/content/en/commands/hugo_import.md",
+     "docs/content/en/commands/hugo_import_jekyll.md",
+     "docs/content/en/commands/hugo_list.md",
+     "docs/content/en/commands/hugo_list_expired.md",
+     "docs/content/en/commands/hugo_list_future.md",
+     "docs/content/en/commands/hugo_new.md",
+     "docs/content/en/commands/hugo_new_site.md",
+     "docs/content/en/commands/hugo_new_theme.md",
+     "docs/content/en/commands/hugo_server.md",
+     "docs/content/en/commands/hugo_version.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "docs/content/en/commands/hugo_version.md",
+   "companion": "docs/content/en/commands/hugo_list_expired.md",
+   "support": 8,
+   "exposed": 8,
+   "gate": [
+    "docs: Regenerate CLI docs",
+    [
+     "docs/content/en/commands/hugo.md",
+     "docs/content/en/commands/hugo_check.md",
+     "docs/content/en/commands/hugo_check_ulimit.md",
+     "docs/content/en/commands/hugo_config.md",
+     "docs/content/en/commands/hugo_convert.md",
+     "docs/content/en/commands/hugo_convert_toJSON.md",
+     "docs/content/en/commands/hugo_convert_toTOML.md",
+     "docs/content/en/commands/hugo_convert_toYAML.md",
+     "docs/content/en/commands/hugo_env.md",
+     "docs/content/en/commands/hugo_gen.md",
+     "docs/content/en/commands/hugo_gen_autocomplete.md",
+     "docs/content/en/commands/hugo_gen_chromastyles.md",
+     "docs/content/en/commands/hugo_gen_doc.md",
+     "docs/content/en/commands/hugo_gen_man.md",
+     "docs/content/en/commands/hugo_import.md",
+     "docs/content/en/commands/hugo_import_jekyll.md",
+     "docs/content/en/commands/hugo_list.md",
+     "docs/content/en/commands/hugo_list_drafts.md",
+     "docs/content/en/commands/hugo_list_future.md",
+     "docs/content/en/commands/hugo_new.md",
+     "docs/content/en/commands/hugo_new_site.md",
+     "docs/content/en/commands/hugo_new_theme.md",
+     "docs/content/en/commands/hugo_server.md",
+     "docs/content/en/commands/hugo_version.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "docs/content/en/commands/hugo_version.md",
+   "companion": "docs/content/en/commands/hugo_list_future.md",
+   "support": 8,
+   "exposed": 8,
+   "gate": [
+    "docs: Regenerate CLI docs",
+    [
+     "docs/content/en/commands/hugo.md",
+     "docs/content/en/commands/hugo_check.md",
+     "docs/content/en/commands/hugo_check_ulimit.md",
+     "docs/content/en/commands/hugo_config.md",
+     "docs/content/en/commands/hugo_convert.md",
+     "docs/content/en/commands/hugo_convert_toJSON.md",
+     "docs/content/en/commands/hugo_convert_toTOML.md",
+     "docs/content/en/commands/hugo_convert_toYAML.md",
+     "docs/content/en/commands/hugo_env.md",
+     "docs/content/en/commands/hugo_gen.md",
+     "docs/content/en/commands/hugo_gen_autocomplete.md",
+     "docs/content/en/commands/hugo_gen_chromastyles.md",
+     "docs/content/en/commands/hugo_gen_doc.md",
+     "docs/content/en/commands/hugo_gen_man.md",
+     "docs/content/en/commands/hugo_import.md",
+     "docs/content/en/commands/hugo_import_jekyll.md",
+     "docs/content/en/commands/hugo_list.md",
+     "docs/content/en/commands/hugo_list_drafts.md",
+     "docs/content/en/commands/hugo_list_expired.md",
+     "docs/content/en/commands/hugo_new.md",
+     "docs/content/en/commands/hugo_new_site.md",
+     "docs/content/en/commands/hugo_new_theme.md",
+     "docs/content/en/commands/hugo_server.md",
+     "docs/content/en/commands/hugo_version.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "docs/content/en/commands/hugo_server.md",
+   "companion": "docs/content/en/commands/hugo_new.md",
+   "support": 18,
+   "exposed": 23,
+   "gate": [
+    "docs: Regen CLI docs",
+    [
+     "docs/content/en/commands/hugo_config.md",
+     "docs/content/en/commands/hugo_convert.md",
+     "docs/content/en/commands/hugo_deploy.md",
+     "docs/content/en/commands/hugo_list.md",
+     "docs/content/en/commands/hugo_mod.md",
+     "docs/content/en/commands/hugo_new_site.md",
+     "docs/content/en/commands/hugo_new_theme.md",
+     "docs/content/en/commands/hugo_server.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "docs/content/en/commands/hugo_new_theme.md",
+   "companion": "docs/content/en/commands/hugo_new_site.md",
+   "support": 9,
+   "exposed": 9,
+   "gate": [
+    "docs: Regen CLI docs",
+    [
+     "docs/content/en/commands/hugo_config.md",
+     "docs/content/en/commands/hugo_convert.md",
+     "docs/content/en/commands/hugo_deploy.md",
+     "docs/content/en/commands/hugo_list.md",
+     "docs/content/en/commands/hugo_mod.md",
+     "docs/content/en/commands/hugo_new.md",
+     "docs/content/en/commands/hugo_new_theme.md",
+     "docs/content/en/commands/hugo_server.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "docs/content/en/commands/hugo_list.md",
+   "companion": "docs/content/en/commands/hugo_new_theme.md",
+   "support": 9,
+   "exposed": 9,
+   "gate": [
+    "docs: Regen CLI docs",
+    [
+     "docs/content/en/commands/hugo_config.md",
+     "docs/content/en/commands/hugo_convert.md",
+     "docs/content/en/commands/hugo_deploy.md",
+     "docs/content/en/commands/hugo_list.md",
+     "docs/content/en/commands/hugo_mod.md",
+     "docs/content/en/commands/hugo_new.md",
+     "docs/content/en/commands/hugo_new_site.md",
+     "docs/content/en/commands/hugo_server.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "docs/content/en/commands/hugo.md",
+   "companion": "docs/content/en/commands/hugo_server.md",
+   "support": 20,
+   "exposed": 23,
+   "gate": [
+    "docs: Regen CLI docs",
+    [
+     "docs/content/en/commands/hugo.md",
+     "docs/content/en/commands/hugo_config.md",
+     "docs/content/en/commands/hugo_config_mounts.md",
+     "docs/content/en/commands/hugo_mod_clean.md",
+     "docs/content/en/commands/hugo_mod_graph.md",
+     "docs/content/en/commands/hugo_mod_init.md",
+     "docs/content/en/commands/hugo_mod_npm_pack.md",
+     "docs/content/en/commands/hugo_mod_tidy.md",
+     "docs/content/en/commands/hugo_mod_vendor.md",
+     "docs/content/en/commands/hugo_mod_verify.md",
+     "docs/content/en/commands/hugo_new_content.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "docs/content/en/commands/hugo_list_future.md",
+   "companion": "docs/content/en/commands/hugo_version.md",
+   "support": 8,
+   "exposed": 8,
+   "gate": [
+    "docs: Regenerate CLI docs",
+    [
+     "docs/content/en/commands/hugo.md",
+     "docs/content/en/commands/hugo_check.md",
+     "docs/content/en/commands/hugo_check_ulimit.md",
+     "docs/content/en/commands/hugo_config.md",
+     "docs/content/en/commands/hugo_convert.md",
+     "docs/content/en/commands/hugo_convert_toJSON.md",
+     "docs/content/en/commands/hugo_convert_toTOML.md",
+     "docs/content/en/commands/hugo_convert_toYAML.md",
+     "docs/content/en/commands/hugo_env.md",
+     "docs/content/en/commands/hugo_gen.md",
+     "docs/content/en/commands/hugo_gen_autocomplete.md",
+     "docs/content/en/commands/hugo_gen_chromastyles.md",
+     "docs/content/en/commands/hugo_gen_doc.md",
+     "docs/content/en/commands/hugo_gen_man.md",
+     "docs/content/en/commands/hugo_import.md",
+     "docs/content/en/commands/hugo_import_jekyll.md",
+     "docs/content/en/commands/hugo_list.md",
+     "docs/content/en/commands/hugo_list_drafts.md",
+     "docs/content/en/commands/hugo_list_expired.md",
+     "docs/content/en/commands/hugo_list_future.md",
+     "docs/content/en/commands/hugo_new.md",
+     "docs/content/en/commands/hugo_new_site.md",
+     "docs/content/en/commands/hugo_new_theme.md",
+     "docs/content/en/commands/hugo_server.md"
+    ]
+   ]
+  },
+  {
+   "trigger": "go.sum",
+   "companion": "go.mod",
+   "support": 677,
+   "exposed": 693,
+   "gate": [
+    "build(deps): bump golang.org/x/sync from 0.8.0 to 0.9.0",
+    [
+     "go.sum"
+    ]
+   ]
+  },
+  {
+   "trigger": "go.mod",
+   "companion": "go.sum",
+   "support": 677,
+   "exposed": 686,
+   "gate": [
+    "build(deps): bump golang.org/x/sync from 0.8.0 to 0.9.0",
+    [
+     "go.mod"
+    ]
+   ],
+   "gap": false
+  },
+  {
+   "trigger": "helpers/content_test.go",
+   "companion": "helpers/content.go",
+   "support": 30,
+   "exposed": 33,
+   "gate": [
+    "Add Page.Contents with scope support",
+    [
+     "common/hugo/hugo.go",
+     "common/hugo/hugo_test.go",
+     "common/paths/pathparser.go",
+     "common/types/types.go",
+     "common/types/types_test.go",
+     "helpers/content_test.go",
+     "hugolib/page.go",
+     "hugolib/page__content.go",
+     "hugolib/page__meta.go",
+     "hugolib/page__output.go",
+     "hugolib/page__per_output.go",
+     "hugolib/page_test.go",
+     "hugolib/shortcode_page.go",
+     "hugolib/shortcode_test.go",
+     "resources/page/page.go",
+     "resources/page/page_lazy_contentprovider.go",
+     "resources/page/page_markup.go",
+     "resources/page/page_markup_integration_test.go",
+     "resources/page/page_markup_test.go",
+     "resources/page/page_nop.go",
+     "resources/page/testhelpers_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "helpers/emoji_test.go",
+   "companion": "helpers/emoji.go",
+   "support": 6,
+   "exposed": 8,
+   "gate": [
+    "all: Fix typos in function names and comments",
+    [
+     "cache/docs.go",
+     "cache/filecache/filecache_config.go",
+     "commands/commandeer.go",
+     "commands/convert.go",
+     "common/herrors/error_locator.go",
+     "common/herrors/file_error.go",
+     "common/hexec/exec.go",
+     "common/paths/path.go",
+     "config/allconfig/allconfig.go",
+     "config/commonConfig.go",
+     "helpers/emoji_test.go",
+     "htesting/test_helpers.go",
+     "hugofs/filter_fs.go",
+     "hugofs/fs.go",
+     "hugofs/glob/filename_filter_test.go",
+     "hugolib/config_test.go",
+     "hugolib/configdir_test.go",
+     "hugolib/datafiles_test.go",
+     "hugolib/embedded_shortcodes_test.go",
+     "hugolib/hugo_sites_build.go",
+     "hugolib/pagecollections_test.go",
+     "hugolib/site.go",
+     "langs/language.go",
+     "livereload/livereload.go",
+     "resources/jsconfig/jsconfig.go",
+     "resources/resource_transformers/js/options.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "helpers/emoji.go",
+   "companion": "helpers/emoji_test.go",
+   "support": 6,
+   "exposed": 8,
+   "gate": [
+    "all: Fix typos in function names and comments",
+    [
+     "cache/docs.go",
+     "cache/filecache/filecache_config.go",
+     "commands/commandeer.go",
+     "commands/convert.go",
+     "common/herrors/error_locator.go",
+     "common/herrors/file_error.go",
+     "common/hexec/exec.go",
+     "common/paths/path.go",
+     "config/allconfig/allconfig.go",
+     "config/commonConfig.go",
+     "helpers/emoji.go",
+     "htesting/test_helpers.go",
+     "hugofs/filter_fs.go",
+     "hugofs/fs.go",
+     "hugofs/glob/filename_filter_test.go",
+     "hugolib/config_test.go",
+     "hugolib/configdir_test.go",
+     "hugolib/datafiles_test.go",
+     "hugolib/embedded_shortcodes_test.go",
+     "hugolib/hugo_sites_build.go",
+     "hugolib/pagecollections_test.go",
+     "hugolib/site.go",
+     "langs/language.go",
+     "livereload/livereload.go",
+     "resources/jsconfig/jsconfig.go",
+     "resources/resource_transformers/js/options.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "helpers/general_test.go",
+   "companion": "helpers/general.go",
+   "support": 24,
+   "exposed": 32,
+   "gate": [
+    "Add titleCaseStyle none and firstupper",
+    [
+     "docs/content/en/getting-started/configuration.md",
+     "helpers/general_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "helpers/path_test.go",
+   "companion": "helpers/path.go",
+   "support": 30,
+   "exposed": 40,
+   "gate": [
+    "helpers: Allow at signs in UnicodeSanitize (note)",
+    [
+     "helpers/path_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "helpers/pathspec_test.go",
+   "companion": "helpers/pathspec.go",
+   "support": 7,
+   "exposed": 8,
+   "gate": [
+    "Block symlink dir traversal for /static",
+    [
+     "cache/filecache/filecache_test.go",
+     "deps/deps.go",
+     "helpers/path_test.go",
+     "helpers/pathspec_test.go",
+     "helpers/testhelpers_test.go",
+     "helpers/url_test.go",
+     "hugofs/decorators.go",
+     "hugofs/fileinfo.go",
+     "hugofs/nosymlink_fs.go",
+     "hugofs/nosymlink_test.go",
+     "hugofs/rootmapping_fs.go",
+     "hugofs/walk.go",
+     "hugolib/data/hugo.toml",
+     "hugolib/filesystems/basefs.go",
+     "hugolib/filesystems/basefs_test.go",
+     "hugolib/hugo_modules_test.go",
+     "hugolib/hugo_sites_build_test.go",
+     "hugolib/pages_capture_test.go",
+     "resources/page/testhelpers_test.go",
+     "resources/testhelpers_test.go",
+     "source/content_directory_test.go",
+     "source/filesystem_test.go",
+     "tpl/data/resources_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "helpers/url_test.go",
+   "companion": "helpers/url.go",
+   "support": 21,
+   "exposed": 27,
+   "gate": [
+    "helpers: Improve schema detection when creating relative URLs",
+    [
+     "helpers/url_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "hugofs/glob/glob_test.go",
+   "companion": "hugofs/glob/glob.go",
+   "support": 6,
+   "exposed": 6,
+   "gate": [
+    "Consolidate the glob case logic",
+    [
+     "hugofs/glob.go",
+     "hugofs/glob/filename_filter.go",
+     "hugofs/glob/filename_filter_test.go",
+     "hugofs/glob/glob_test.go",
+     "hugofs/glob_test.go",
+     "resources/resource_factories/create/create.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "hugofs/glob/glob.go",
+   "companion": "hugofs/glob/glob_test.go",
+   "support": 6,
+   "exposed": 10,
+   "gate": [
+    "Consolidate the glob case logic",
+    [
+     "hugofs/glob.go",
+     "hugofs/glob/filename_filter.go",
+     "hugofs/glob/filename_filter_test.go",
+     "hugofs/glob/glob.go",
+     "hugofs/glob_test.go",
+     "resources/resource_factories/create/create.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "hugofs/rootmapping_fs_test.go",
+   "companion": "hugofs/rootmapping_fs.go",
+   "support": 10,
+   "exposed": 12,
+   "gate": [
+    "Fix and add integration test for the Bootstrap SCSS module for both Dart Sass and Libsass",
+    [
+     "hugofs/rootmapping_fs_test.go",
+     "hugolib/filesystems/basefs.go",
+     "hugolib/hugo_sites_build.go",
+     "hugolib/integrationtest_builder.go",
+     "resources/resource_transformers/tocss/dartsass/dartsass_integration_test.go",
+     "resources/resource_transformers/tocss/scss/scss_integration_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "config/configLoader.go",
+   "companion": "hugolib/config.go",
+   "support": 9,
+   "exposed": 10,
+   "gate": [
+    "Make hugo.toml the new config.toml",
+    [
+     "commands/commands.go",
+     "commands/new_site.go",
+     "config/configLoader.go",
+     "hugolib/config_test.go",
+     "hugolib/integrationtest_builder.go",
+     "modules/collect.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "docs/content/en/content-management/shortcodes.md",
+   "companion": "hugolib/embedded_shortcodes_test.go",
+   "support": 5,
+   "exposed": 7,
+   "gate": [
+    "Update Twitter shortcode oEmbed endpoint",
+    [
+     "docs/content/en/content-management/related.md",
+     "docs/content/en/content-management/shortcodes.md",
+     "docs/content/en/showcase/letsencrypt/index.md",
+     "docs/content/en/troubleshooting/faq.md",
+     "tpl/tplimpl/embedded/templates.autogen.go",
+     "tpl/tplimpl/embedded/templates/shortcodes/twitter.html",
+     "tpl/tplimpl/embedded/templates/shortcodes/twitter_simple.html"
+    ]
+   ]
+  },
+  {
+   "trigger": "hugolib/filesystems/basefs_test.go",
+   "companion": "hugolib/filesystems/basefs.go",
+   "support": 15,
+   "exposed": 21,
+   "gate": [
+    "Fix single mount rename panic",
+    [
+     "hugofs/fileinfo.go",
+     "hugofs/rootmapping_fs.go",
+     "hugofs/rootmapping_fs_test.go",
+     "hugolib/filesystems/basefs_test.go",
+     "hugolib/integrationtest_builder.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "hugolib/gitinfo.go",
+   "companion": "hugolib/hugo_sites.go",
+   "support": 5,
+   "exposed": 7,
+   "gate": [
+    "deps: Upgrade github.com/bep/gitmap v1.4.0 => v1.6.0 (note)",
+    [
+     "config/security/securityConfig.go",
+     "config/security/securityConfig_test.go",
+     "go.mod",
+     "go.sum",
+     "hugolib/gitinfo.go"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "hugolib/hugo_sites_multihost_test.go",
+   "companion": "hugolib/hugo_sites_build_test.go",
+   "support": 10,
+   "exposed": 16,
+   "gate": [
+    "Create robots.txt in the domain root directory",
+    [
+     "hugolib/hugo_sites.go",
+     "hugolib/hugo_sites_build.go",
+     "hugolib/hugo_sites_multihost_test.go",
+     "hugolib/site.go",
+     "hugolib/testhelpers_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "hugolib/menu.go",
+   "companion": "hugolib/menu_test.go",
+   "support": 10,
+   "exposed": 16,
+   "gate": [
+    "Add .Title and .Page to MenuEntry",
+    [
+     "hugolib/menu.go",
+     "hugolib/menu_old_test.go",
+     "hugolib/page.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "hugolib/page_test.go",
+   "companion": "hugolib/page.go",
+   "support": 115,
+   "exposed": 186,
+   "gate": [
+    "Alias Page.Scratch to Page.Store (note)",
+    [
+     "common/maps/scratch.go",
+     "hugolib/page__common.go",
+     "hugolib/page__new.go",
+     "hugolib/page_test.go",
+     "resources/page/page.go"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "hugolib/cascade_test.go",
+   "companion": "hugolib/page__meta.go",
+   "support": 8,
+   "exposed": 13,
+   "gate": [
+    "Fix rebuilds on cascade deletes/renames",
+    [
+     "hugolib/cascade_test.go",
+     "hugolib/hugo_sites_build.go",
+     "hugolib/pages_capture.go",
+     "hugolib/rebuild_test.go"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "hugolib/page__common.go",
+   "companion": "hugolib/page__new.go",
+   "support": 10,
+   "exposed": 13,
+   "gate": [
+    "Alias Page.Scratch to Page.Store (note)",
+    [
+     "common/maps/scratch.go",
+     "hugolib/page.go",
+     "hugolib/page__common.go",
+     "hugolib/page_test.go",
+     "resources/page/page.go"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "markup/converter/converter.go",
+   "companion": "hugolib/page__per_output.go",
+   "support": 7,
+   "exposed": 9,
+   "gate": [
+    "Pass .RenderShortcodes' Page to render hooks as .PageInner",
+    [
+     "hugolib/content_map_page.go",
+     "hugolib/page__content.go",
+     "hugolib/page__meta.go",
+     "hugolib/rendershortcodes_test.go",
+     "hugolib/shortcode.go",
+     "markup/converter/converter.go",
+     "markup/converter/hooks/hooks.go",
+     "markup/goldmark/codeblocks/render.go",
+     "markup/goldmark/convert.go",
+     "markup/goldmark/hugocontext/hugocontext.go",
+     "markup/goldmark/hugocontext/hugocontext_test.go",
+     "markup/goldmark/internal/render/context.go",
+     "markup/goldmark/render_hooks.go",
+     "resources/page/pagemeta/page_frontmatter.go",
+     "tpl/template.go",
+     "tpl/tplimpl/embedded/templates/_default/_markup/render-image.html",
+     "tpl/tplimpl/embedded/templates/_default/_markup/render-link.html"
+    ]
+   ]
+  },
+  {
+   "trigger": "hugolib/helpers.go",
+   "companion": "hugolib/page_test.go",
+   "support": 6,
+   "exposed": 9,
+   "gate": [
+    "Code reorg, helpers.go has been decomposed.",
+    [
+     "hugolib/helpers.go",
+     "hugolib/index.go",
+     "hugolib/metadata.go",
+     "hugolib/node.go",
+     "hugolib/page.go",
+     "hugolib/path.go",
+     "hugolib/path_seperators_windows_test.go",
+     "hugolib/shortcode.go",
+     "hugolib/site.go",
+     "hugolib/site_test.go",
+     "hugolib/summary.go",
+     "hugolib/template.go",
+     "template/bundle/bundle_test.go",
+     "template/bundle/path_seperators_windows_test.go",
+     "template/bundle/template.go",
+     "template/helpers.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "hugolib/robotstxt_test.go",
+   "companion": "hugolib/rss_test.go",
+   "support": 8,
+   "exposed": 13,
+   "gate": [
+    "hugolib: More test helper cleanup",
+    [
+     "hugolib/alias_test.go",
+     "hugolib/case_insensitive_test.go",
+     "hugolib/embedded_shortcodes_test.go",
+     "hugolib/hugo_sites_build_test.go",
+     "hugolib/node_as_page_test.go",
+     "hugolib/pagination_test.go",
+     "hugolib/robotstxt_test.go",
+     "hugolib/shortcode_test.go",
+     "hugolib/site_test.go",
+     "hugolib/sitemap_test.go",
+     "hugolib/template_engines_test.go",
+     "hugolib/template_test.go",
+     "hugolib/testhelpers_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "parser/pageparser/pageparser_shortcode_test.go",
+   "companion": "hugolib/shortcode.go",
+   "support": 7,
+   "exposed": 11,
+   "gate": [
+    "Fix shortcode parser regression with quoted param values",
+    [
+     "hugolib/page.go",
+     "hugolib/shortcode_test.go",
+     "parser/pageparser/pagelexer.go",
+     "parser/pageparser/pageparser_shortcode_test.go"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "hugolib/handler_test.go",
+   "companion": "hugolib/shortcode_test.go",
+   "support": 8,
+   "exposed": 10,
+   "gate": [
+    "Remove the now superflous defaultExtension",
+    [
+     "helpers/url.go",
+     "hugolib/config.go",
+     "hugolib/handler_test.go",
+     "hugolib/hugo_sites_build_test.go",
+     "hugolib/page.go",
+     "hugolib/page_permalink_test.go",
+     "hugolib/page_test.go",
+     "hugolib/site.go",
+     "hugolib/site_render.go",
+     "hugolib/site_test.go",
+     "tpl/tplimpl/template.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "hugolib/node.go",
+   "companion": "hugolib/site.go",
+   "support": 56,
+   "exposed": 72,
+   "gate": [
+    "node to page: Remove Node",
+    [
+     "hugolib/embedded_shortcodes_test.go",
+     "hugolib/gitinfo.go",
+     "hugolib/hugo_sites.go",
+     "hugolib/hugo_sites_build.go",
+     "hugolib/hugo_sites_build_test.go",
+     "hugolib/menu.go",
+     "hugolib/menu_test.go",
+     "hugolib/node.go",
+     "hugolib/node_as_page_test.go",
+     "hugolib/page.go",
+     "hugolib/pageSort_test.go",
+     "hugolib/page_collections.go",
+     "hugolib/page_permalink_test.go",
+     "hugolib/page_test.go",
+     "hugolib/pagination.go",
+     "hugolib/pagination_test.go",
+     "hugolib/shortcode_test.go",
+     "hugolib/siteJSONEncode_test.go",
+     "hugolib/site_render.go",
+     "hugolib/site_test.go",
+     "hugolib/taxonomy.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "hugolib/page_output.go",
+   "companion": "hugolib/site_render.go",
+   "support": 19,
+   "exposed": 30,
+   "gate": [
+    "media: Allow multiple file suffixes per media type",
+    [
+     "hugolib/config_test.go",
+     "hugolib/page_output.go",
+     "hugolib/page_paths.go",
+     "hugolib/page_paths_test.go",
+     "hugolib/pagination_test.go",
+     "hugolib/shortcode.go",
+     "hugolib/site.go",
+     "hugolib/site_output_test.go",
+     "media/mediaType.go",
+     "media/mediaType_test.go",
+     "output/docshelper.go",
+     "output/layout.go",
+     "output/layout_test.go",
+     "output/outputFormat.go",
+     "output/outputFormat_test.go",
+     "resource/bundler/bundler.go",
+     "resource/minifiers/minify.go",
+     "resource/resource.go",
+     "resource/resource_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "hugolib/site_sections.go",
+   "companion": "hugolib/site_sections_test.go",
+   "support": 12,
+   "exposed": 17,
+   "gate": [
+    "hugolib: Improve nil handling in IsDescendant and IsAncestor",
+    [
+     "hugolib/site_sections.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "hugolib/rss_test.go",
+   "companion": "hugolib/site_test.go",
+   "support": 15,
+   "exposed": 21,
+   "gate": [
+    "hugolib: Consider summary in front matter for .Summary",
+    [
+     "helpers/content.go",
+     "helpers/content_test.go",
+     "hugolib/page__meta.go",
+     "hugolib/page__per_output.go",
+     "hugolib/page_test.go",
+     "hugolib/rss_test.go",
+     "tpl/transform/transform.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "hugolib/robotstxt_test.go",
+   "companion": "hugolib/sitemap_test.go",
+   "support": 9,
+   "exposed": 13,
+   "gate": [
+    "hugolib: More test helper cleanup",
+    [
+     "hugolib/alias_test.go",
+     "hugolib/case_insensitive_test.go",
+     "hugolib/embedded_shortcodes_test.go",
+     "hugolib/hugo_sites_build_test.go",
+     "hugolib/node_as_page_test.go",
+     "hugolib/pagination_test.go",
+     "hugolib/robotstxt_test.go",
+     "hugolib/rss_test.go",
+     "hugolib/shortcode_test.go",
+     "hugolib/site_test.go",
+     "hugolib/template_engines_test.go",
+     "hugolib/template_test.go",
+     "hugolib/testhelpers_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "hugolib/page_taxonomy_test.go",
+   "companion": "hugolib/taxonomy_test.go",
+   "support": 6,
+   "exposed": 10,
+   "gate": [
+    "Revert \" Fix handling of taxonomy terms containing slashes\"",
+    [
+     "helpers/path.go",
+     "helpers/path_test.go",
+     "hugolib/hugo_sites.go",
+     "hugolib/page_paths.go",
+     "hugolib/page_paths_test.go",
+     "hugolib/page_taxonomy_test.go",
+     "hugolib/permalinks.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "hugolib/template.go",
+   "companion": "hugolib/template_test.go",
+   "support": 9,
+   "exposed": 15,
+   "gate": [
+    "Move template library into it's own package (tpl). No longer dependent on hugolib. Can be used externally.",
+    [
+     "hugolib/page.go",
+     "hugolib/shortcode.go",
+     "hugolib/shortcode_test.go",
+     "hugolib/site.go",
+     "hugolib/site_test.go",
+     "hugolib/template.go",
+     "hugolib/template_embedded.go",
+     "tpl/template.go",
+     "tpl/template_embedded.go",
+     "tpl/template_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "hugolib/case_insensitive_test.go",
+   "companion": "hugolib/testhelpers_test.go",
+   "support": 6,
+   "exposed": 10,
+   "gate": [
+    "Remove Blackfriday markdown engine",
+    [
+     "hugolib/case_insensitive_test.go",
+     "hugolib/config.go",
+     "hugolib/hugo_sites_build_test.go",
+     "hugolib/page.go",
+     "hugolib/page__content.go",
+     "hugolib/page__meta.go",
+     "hugolib/page__per_output.go",
+     "hugolib/page_test.go",
+     "hugolib/shortcode.go",
+     "hugolib/shortcode_test.go",
+     "hugolib/site_test.go",
+     "markup/blackfriday/anchors.go",
+     "markup/blackfriday/blackfriday_config/config.go",
+     "markup/blackfriday/convert.go",
+     "markup/blackfriday/convert_test.go",
+     "markup/blackfriday/renderer.go",
+     "markup/converter/converter.go",
+     "markup/markup.go",
+     "markup/markup_config/config.go",
+     "markup/markup_config/config_test.go",
+     "markup/markup_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "langs/i18n/i18n_test.go",
+   "companion": "langs/i18n/i18n.go",
+   "support": 8,
+   "exposed": 11,
+   "gate": [
+    "Page context handling in i18n",
+    [
+     "deps/deps.go",
+     "langs/i18n/i18n_test.go",
+     "langs/i18n/integration_test.go",
+     "resources/page/page.go",
+     "tpl/lang/lang.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "langs/i18n/i18n.go",
+   "companion": "langs/i18n/i18n_test.go",
+   "support": 8,
+   "exposed": 13,
+   "gate": [
+    "Page context handling in i18n",
+    [
+     "deps/deps.go",
+     "langs/i18n/i18n.go",
+     "langs/i18n/integration_test.go",
+     "resources/page/page.go",
+     "tpl/lang/lang.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "lazy/",
+   "companion": "lazy/init.go",
+   "support": 5,
+   "exposed": 6,
+   "gate": [
+    "Fix concurrent map read and map write in short page lookups",
+    [
+     "common/maps/cache.go",
+     "hugolib/content_map_page.go",
+     "hugolib/content_map_test.go",
+     "lazy/once.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "markup/asciidocext/convert_test.go",
+   "companion": "markup/asciidocext/convert.go",
+   "support": 7,
+   "exposed": 10,
+   "gate": [
+    "markup: Rename Header(s) to Heading(s) in ToC struct",
+    [
+     "markup/asciidocext/convert_test.go",
+     "markup/goldmark/toc.go",
+     "markup/tableofcontents/tableofcontents.go",
+     "markup/tableofcontents/tableofcontents_test.go"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "markup/asciidocext/",
+   "companion": "markup/asciidocext/convert_test.go",
+   "support": 8,
+   "exposed": 12,
+   "gate": [
+    "markup/asciidocext: Add Level to Heading struct",
+    [
+     "markup/asciidocext/internal/converter.go"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "markup/goldmark/blockquotes/blockquotes.go",
+   "companion": "markup/converter/hooks/hooks.go",
+   "support": 5,
+   "exposed": 8,
+   "gate": [
+    "Add support for Obsidian type blockquote alerts",
+    [
+     "docs/content/en/render-hooks/blockquotes.md",
+     "markup/goldmark/blockquotes/blockquotes.go",
+     "markup/goldmark/blockquotes/blockquotes_integration_test.go",
+     "markup/goldmark/blockquotes/blockquotes_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "markup/goldmark/blockquotes/blockquotes_integration_test.go",
+   "companion": "markup/goldmark/blockquotes/blockquotes.go",
+   "support": 6,
+   "exposed": 6,
+   "gate": [
+    "Fix stray end p tag in Obsidian callout titles",
+    [
+     "hugolib/page_test.go",
+     "hugolib/securitypolicies_test.go",
+     "hugolib/site_stats_test.go",
+     "hugolib/site_test.go",
+     "markup/goldmark/blockquotes/blockquotes_integration_test.go",
+     "markup/goldmark/blockquotes/blockquotes_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "markup/goldmark/blockquotes/blockquotes.go",
+   "companion": "markup/goldmark/blockquotes/blockquotes_integration_test.go",
+   "support": 6,
+   "exposed": 8,
+   "gate": [
+    "Fix stray end p tag in Obsidian callout titles",
+    [
+     "hugolib/page_test.go",
+     "hugolib/securitypolicies_test.go",
+     "hugolib/site_stats_test.go",
+     "hugolib/site_test.go",
+     "markup/goldmark/blockquotes/blockquotes.go",
+     "markup/goldmark/blockquotes/blockquotes_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "markup/goldmark/goldmark_config/config.go",
+   "companion": "markup/goldmark/convert.go",
+   "support": 12,
+   "exposed": 15,
+   "gate": [
+    "markup/goldmark: Add the Hugo Goldmark Extras \"delete\" extension",
+    [
+     "docs/data/docs.yaml",
+     "go.mod",
+     "go.sum",
+     "markup/goldmark/goldmark_config/config.go",
+     "markup/goldmark/goldmark_integration_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "markup/goldmark/hugocontext/hugocontext.go",
+   "companion": "markup/goldmark/goldmark_integration_test.go",
+   "support": 5,
+   "exposed": 7,
+   "gate": [
+    "markup/goldmark: Fix typo in error message",
+    [
+     "markup/goldmark/hugocontext/hugocontext.go"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "markup/goldmark/goldmark_integration_test.go",
+   "companion": "markup/goldmark/hugocontext/hugocontext.go",
+   "support": 5,
+   "exposed": 8,
+   "gate": [
+    "markup/goldmark: Fix typo in error message",
+    [
+     "markup/goldmark/goldmark_integration_test.go"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "markup/highlight/",
+   "companion": "markup/highlight/highlight.go",
+   "support": 12,
+   "exposed": 19,
+   "gate": [
+    "markup: Fix typo in function and struct names",
+    [
+     "markup/highlight/config.go",
+     "markup/internal/attributes/attributes.go",
+     "tpl/transform/transform.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "media/mediaType_test.go",
+   "companion": "media/mediaType.go",
+   "support": 24,
+   "exposed": 28,
+   "gate": [
+    "Fix HEAD method in resources.GetRemote",
+    [
+     "media/mediaType_test.go",
+     "resources/resource_factories/create/integration_test.go",
+     "resources/resource_factories/create/remote.go"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "media/mediaType.go",
+   "companion": "media/mediaType_test.go",
+   "support": 24,
+   "exposed": 37,
+   "gate": [
+    "Fix HEAD method in resources.GetRemote",
+    [
+     "media/mediaType.go",
+     "resources/resource_factories/create/integration_test.go",
+     "resources/resource_factories/create/remote.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "minifiers/",
+   "companion": "minifiers/minifiers_test.go",
+   "support": 12,
+   "exposed": 17,
+   "gate": [
+    "deps: Update github.com/tdewolff/minify/v2 v2.20.9 => v2.20.13",
+    [
+     "docs/data/docs.yaml",
+     "go.mod",
+     "go.sum",
+     "minifiers/config.go",
+     "minifiers/config_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "modules/config.go",
+   "companion": "modules/collect.go",
+   "support": 12,
+   "exposed": 19,
+   "gate": [
+    "Add any configured Go Workspace file to the config watcher",
+    [
+     "commands/hugo.go",
+     "hugolib/config.go",
+     "modules/config.go"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "docs/content/en/hugo-modules/configuration.md",
+   "companion": "modules/config.go",
+   "support": 5,
+   "exposed": 7,
+   "gate": [
+    "modules: Add modules.Workspace config for Go 1.18",
+    [
+     "docs/content/en/hugo-modules/configuration.md",
+     "modules/client.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "navigation/",
+   "companion": "navigation/menu.go",
+   "support": 5,
+   "exposed": 8,
+   "gate": [
+    "navigation: Unexport menu entry methods",
+    [
+     "navigation/pagemenus.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "output/outputFormat_test.go",
+   "companion": "output/outputFormat.go",
+   "support": 14,
+   "exposed": 19,
+   "gate": [
+    "Add Markdown as an output format",
+    [
+     "hugolib/shortcode_test.go",
+     "media/mediaType.go",
+     "media/mediaType_test.go",
+     "output/outputFormat_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "parser/frontmatter_test.go",
+   "companion": "parser/frontmatter.go",
+   "support": 8,
+   "exposed": 9,
+   "gate": [
+    "Switch to go-toml v2",
+    [
+     "commands/commands_test.go",
+     "common/herrors/file_error_test.go",
+     "common/herrors/line_number_extractors.go",
+     "go.mod",
+     "go.sum",
+     "hugolib/config_test.go",
+     "hugolib/configdir_test.go",
+     "langs/i18n/translationProvider.go",
+     "parser/frontmatter_test.go",
+     "parser/metadecoders/decoder.go",
+     "tpl/transform/remarshal_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "parser/metadecoders/",
+   "companion": "parser/metadecoders/decoder.go",
+   "support": 11,
+   "exposed": 15,
+   "gate": [
+    "parser/metadecoders: Accumulate org keywords into arrays",
+    [
+     "docs/content/en/content-management/front-matter.md",
+     "parser/metadecoders/decoder_test.go"
+    ]
+   ],
+   "gap": false
+  },
+  {
+   "trigger": "parser/pageparser/pageparser_intro_test.go",
+   "companion": "parser/pageparser/item.go",
+   "support": 11,
+   "exposed": 16,
+   "gate": [
+    "parser/pageparser: Don't store the byte slices",
+    [
+     ".github/workflows/test.yml",
+     "hugolib/page.go",
+     "hugolib/page__content.go",
+     "hugolib/shortcode.go",
+     "hugolib/shortcode_test.go",
+     "parser/pageparser/item_test.go",
+     "parser/pageparser/pagelexer.go",
+     "parser/pageparser/pageparser.go",
+     "parser/pageparser/pageparser_intro_test.go",
+     "parser/pageparser/pageparser_main_test.go",
+     "parser/pageparser/pageparser_shortcode_test.go",
+     "parser/pageparser/pageparser_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "parser/pageparser/",
+   "companion": "parser/pageparser/pagelexer.go",
+   "support": 26,
+   "exposed": 36,
+   "gate": [
+    "content adapter: Handle <!--more--> separator in content.value",
+    [
+     "hugolib/page__per_output.go",
+     "hugolib/pagesfromdata/pagesfromgotmpl_integration_test.go",
+     "parser/pageparser/pagelexer_intro.go",
+     "parser/pageparser/pageparser.go",
+     "parser/pageparser/pageparser_test.go"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "parser/pageparser/item.go",
+   "companion": "parser/pageparser/pageparser.go",
+   "support": 11,
+   "exposed": 18,
+   "gate": [
+    "parser/pageparser: Don't store the byte slices",
+    [
+     ".github/workflows/test.yml",
+     "hugolib/page.go",
+     "hugolib/page__content.go",
+     "hugolib/shortcode.go",
+     "hugolib/shortcode_test.go",
+     "parser/pageparser/item.go",
+     "parser/pageparser/item_test.go",
+     "parser/pageparser/pagelexer.go",
+     "parser/pageparser/pageparser_intro_test.go",
+     "parser/pageparser/pageparser_main_test.go",
+     "parser/pageparser/pageparser_shortcode_test.go",
+     "parser/pageparser/pageparser_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "parser/pageparser/item.go",
+   "companion": "parser/pageparser/pageparser_intro_test.go",
+   "support": 11,
+   "exposed": 18,
+   "gate": [
+    "parser/pageparser: Don't store the byte slices",
+    [
+     ".github/workflows/test.yml",
+     "hugolib/page.go",
+     "hugolib/page__content.go",
+     "hugolib/shortcode.go",
+     "hugolib/shortcode_test.go",
+     "parser/pageparser/item.go",
+     "parser/pageparser/item_test.go",
+     "parser/pageparser/pagelexer.go",
+     "parser/pageparser/pageparser.go",
+     "parser/pageparser/pageparser_main_test.go",
+     "parser/pageparser/pageparser_shortcode_test.go",
+     "parser/pageparser/pageparser_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "publisher/htmlElementsCollector_test.go",
+   "companion": "publisher/htmlElementsCollector.go",
+   "support": 18,
+   "exposed": 18,
+   "gate": [
+    "publisher: Improve class collector for dynamic classes",
+    [
+     "publisher/htmlElementsCollector_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "publisher/htmlElementsCollector.go",
+   "companion": "publisher/htmlElementsCollector_test.go",
+   "support": 18,
+   "exposed": 19,
+   "gate": [
+    "publisher: Improve class collector for dynamic classes",
+    [
+     "publisher/htmlElementsCollector.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "related/inverted_index_test.go",
+   "companion": "related/inverted_index.go",
+   "support": 5,
+   "exposed": 5,
+   "gate": [
+    "related: Add config option cardinalityThreshold",
+    [
+     "docs/content/en/content-management/related.md",
+     "related/inverted_index_test.go",
+     "resources/page/pages_related.go"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "related/inverted_index.go",
+   "companion": "related/inverted_index_test.go",
+   "support": 5,
+   "exposed": 5,
+   "gate": [
+    "related: Add config option cardinalityThreshold",
+    [
+     "docs/content/en/content-management/related.md",
+     "related/inverted_index.go",
+     "resources/page/pages_related.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "releaser/",
+   "companion": "releaser/releaser.go",
+   "support": 17,
+   "exposed": 22,
+   "gate": [
+    "Add linux/arm64 extended to release setup",
+    [
+     ".circleci/config.yml",
+     "commands/release.go",
+     "goreleaser-hook-post-linux.sh",
+     "goreleaser.yml",
+     "hugoreleaser.env",
+     "hugoreleaser.toml",
+     "release-hook-post-linux.sh",
+     "releaser/git.go",
+     "releaser/git_test.go",
+     "releaser/github.go",
+     "releaser/github_test.go",
+     "releaser/releasenotes_writer.go",
+     "releaser/releasenotes_writer_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "resources/image_test.go",
+   "companion": "resources/image.go",
+   "support": 18,
+   "exposed": 30,
+   "gate": [
+    "Switch EXIF library",
+    [
+     "go.mod",
+     "go.sum",
+     "hugolib/image_test.go",
+     "resources/image_extended_test.go",
+     "resources/image_test.go",
+     "resources/images/exif/exif.go",
+     "resources/images/exif/exif_test.go",
+     "resources/images/image.go",
+     "resources/resource_spec.go",
+     "resources/resource_transformers/cssjs/tailwindcss.go",
+     "resources/testdata/sunrise.webp"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "resources/image.go",
+   "companion": "resources/image_test.go",
+   "support": 18,
+   "exposed": 29,
+   "gate": [
+    "Switch EXIF library",
+    [
+     "go.mod",
+     "go.sum",
+     "hugolib/image_test.go",
+     "resources/image.go",
+     "resources/image_extended_test.go",
+     "resources/images/exif/exif.go",
+     "resources/images/exif/exif_test.go",
+     "resources/images/image.go",
+     "resources/resource_spec.go",
+     "resources/resource_transformers/cssjs/tailwindcss.go",
+     "resources/testdata/sunrise.webp"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "resources/images/config_test.go",
+   "companion": "resources/images/config.go",
+   "support": 6,
+   "exposed": 6,
+   "gate": [
+    "Add Luminance to Color",
+    [
+     "common/hstrings/strings.go",
+     "resources/errorResource.go",
+     "resources/image.go",
+     "resources/image_test.go",
+     "resources/images/color.go",
+     "resources/images/color_test.go",
+     "resources/images/config_test.go",
+     "resources/images/filters.go",
+     "resources/images/image_resource.go",
+     "resources/images/text.go",
+     "resources/transform.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "resources/images/exif/exif_test.go",
+   "companion": "resources/images/exif/exif.go",
+   "support": 7,
+   "exposed": 7,
+   "gate": [
+    "Switch EXIF library",
+    [
+     "go.mod",
+     "go.sum",
+     "hugolib/image_test.go",
+     "resources/image.go",
+     "resources/image_extended_test.go",
+     "resources/image_test.go",
+     "resources/images/exif/exif_test.go",
+     "resources/images/image.go",
+     "resources/resource_spec.go",
+     "resources/resource_transformers/cssjs/tailwindcss.go",
+     "resources/testdata/sunrise.webp"
+    ]
+   ]
+  },
+  {
+   "trigger": "resources/images/exif/exif.go",
+   "companion": "resources/images/exif/exif_test.go",
+   "support": 7,
+   "exposed": 7,
+   "gate": [
+    "Switch EXIF library",
+    [
+     "go.mod",
+     "go.sum",
+     "hugolib/image_test.go",
+     "resources/image.go",
+     "resources/image_extended_test.go",
+     "resources/image_test.go",
+     "resources/images/exif/exif.go",
+     "resources/images/image.go",
+     "resources/resource_spec.go",
+     "resources/resource_transformers/cssjs/tailwindcss.go",
+     "resources/testdata/sunrise.webp"
+    ]
+   ]
+  },
+  {
+   "trigger": "docs/content/en/functions/images/",
+   "companion": "resources/images/filters.go",
+   "support": 8,
+   "exposed": 10,
+   "gate": [
+    "Add images.Dither filter",
+    [
+     "docs/content/en/functions/images/Dither.md",
+     "docs/layouts/shortcodes/img.html",
+     "go.mod",
+     "go.sum",
+     "resources/images/dither.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "docs/content/en/content-management/image-processing/index.md",
+   "companion": "resources/images/image.go",
+   "support": 5,
+   "exposed": 8,
+   "gate": [
+    "Add $image.Process",
+    [
+     "common/hstrings/strings.go",
+     "docs/content/en/content-management/image-processing/index.md",
+     "helpers/general.go",
+     "hugolib/site_output_test.go",
+     "resources/errorResource.go",
+     "resources/image.go",
+     "resources/image_test.go",
+     "resources/images/config.go",
+     "resources/images/config_test.go",
+     "resources/images/image_resource.go",
+     "resources/page/permalinks.go",
+     "resources/transform.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "resources/page/page_nop.go",
+   "companion": "resources/page/page.go",
+   "support": 14,
+   "exposed": 16,
+   "gate": [
+    "Add Page.Contents with scope support",
+    [
+     "common/hugo/hugo.go",
+     "common/hugo/hugo_test.go",
+     "common/paths/pathparser.go",
+     "common/types/types.go",
+     "common/types/types_test.go",
+     "helpers/content.go",
+     "helpers/content_test.go",
+     "hugolib/page.go",
+     "hugolib/page__content.go",
+     "hugolib/page__meta.go",
+     "hugolib/page__output.go",
+     "hugolib/page__per_output.go",
+     "hugolib/page_test.go",
+     "hugolib/shortcode_page.go",
+     "hugolib/shortcode_test.go",
+     "resources/page/page_lazy_contentprovider.go",
+     "resources/page/page_markup.go",
+     "resources/page/page_markup_integration_test.go",
+     "resources/page/page_markup_test.go",
+     "resources/page/page_nop.go",
+     "resources/page/testhelpers_test.go"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "resources/page/page_wrappers.autogen.go",
+   "companion": "resources/page/page_generate/generate_page_wrappers.go",
+   "support": 7,
+   "exposed": 8,
+   "gate": [
+    "Remove some old and unused deprecation code",
+    [
+     "resources/page/page.go",
+     "resources/page/page_wrappers.autogen.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "resources/page/testhelpers_test.go",
+   "companion": "resources/page/page_nop.go",
+   "support": 14,
+   "exposed": 20,
+   "gate": [
+    "Add Page.Contents with scope support",
+    [
+     "common/hugo/hugo.go",
+     "common/hugo/hugo_test.go",
+     "common/paths/pathparser.go",
+     "common/types/types.go",
+     "common/types/types_test.go",
+     "helpers/content.go",
+     "helpers/content_test.go",
+     "hugolib/page.go",
+     "hugolib/page__content.go",
+     "hugolib/page__meta.go",
+     "hugolib/page__output.go",
+     "hugolib/page__per_output.go",
+     "hugolib/page_test.go",
+     "hugolib/shortcode_page.go",
+     "hugolib/shortcode_test.go",
+     "resources/page/page.go",
+     "resources/page/page_lazy_contentprovider.go",
+     "resources/page/page_markup.go",
+     "resources/page/page_markup_integration_test.go",
+     "resources/page/page_markup_test.go",
+     "resources/page/testhelpers_test.go"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "resources/page/page_generate/generate_page_wrappers.go",
+   "companion": "resources/page/page_wrappers.autogen.go",
+   "support": 7,
+   "exposed": 11,
+   "gate": [
+    "Remove some old and unused deprecation code",
+    [
+     "resources/page/page.go",
+     "resources/page/page_generate/generate_page_wrappers.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "resources/page/permalinks_test.go",
+   "companion": "resources/page/permalinks.go",
+   "support": 8,
+   "exposed": 8,
+   "gate": [
+    "resources/page: Adjust the permalinks colon implementation a little",
+    [
+     "resources/page/permalinks_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "resources/page/page_nop.go",
+   "companion": "resources/page/testhelpers_test.go",
+   "support": 14,
+   "exposed": 16,
+   "gate": [
+    "Add Page.Contents with scope support",
+    [
+     "common/hugo/hugo.go",
+     "common/hugo/hugo_test.go",
+     "common/paths/pathparser.go",
+     "common/types/types.go",
+     "common/types/types_test.go",
+     "helpers/content.go",
+     "helpers/content_test.go",
+     "hugolib/page.go",
+     "hugolib/page__content.go",
+     "hugolib/page__meta.go",
+     "hugolib/page__output.go",
+     "hugolib/page__per_output.go",
+     "hugolib/page_test.go",
+     "hugolib/shortcode_page.go",
+     "hugolib/shortcode_test.go",
+     "resources/page/page.go",
+     "resources/page/page_lazy_contentprovider.go",
+     "resources/page/page_markup.go",
+     "resources/page/page_markup_integration_test.go",
+     "resources/page/page_markup_test.go",
+     "resources/page/page_nop.go"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "resources/resource_transformers/js/build_test.go",
+   "companion": "resources/resource_transformers/js/build.go",
+   "support": 7,
+   "exposed": 7,
+   "gate": [
+    "Make js.Build fully support modules",
+    [
+     ".travis.yml",
+     "commands/hugo.go",
+     "config/commonConfig.go",
+     "deps/deps.go",
+     "docs/content/en/getting-started/configuration.md",
+     "docs/content/en/hugo-pipes/js.md",
+     "go.mod",
+     "go.sum",
+     "hugofs/fileinfo.go",
+     "hugofs/rootmapping_fs.go",
+     "hugolib/hugo_sites.go",
+     "hugolib/hugo_sites_build.go",
+     "hugolib/js_test.go",
+     "hugolib/site.go",
+     "resources/jsconfig/jsconfig.go",
+     "resources/jsconfig/jsconfig_test.go",
+     "resources/resource_cache.go",
+     "resources/resource_spec.go",
+     "resources/resource_transformers/js/build_test.go",
+     "resources/resource_transformers/js/options.go",
+     "resources/resource_transformers/js/options_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "resources/resource_transformers/js/options_test.go",
+   "companion": "resources/resource_transformers/js/options.go",
+   "support": 9,
+   "exposed": 11,
+   "gate": [
+    "js: Support more recent targets with js.Build / esbuild",
+    [
+     "resources/resource_transformers/js/options_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "resources/resource_transformers/tocss/dartsass/",
+   "companion": "resources/resource_transformers/tocss/dartsass/transform.go",
+   "support": 11,
+   "exposed": 18,
+   "gate": [
+    "libsass: Resolve directory paths to directory index files",
+    [
+     "resources/resource_transformers/tocss/dartsass/dartsass_integration_test.go",
+     "resources/resource_transformers/tocss/scss/scss_integration_test.go",
+     "resources/resource_transformers/tocss/scss/tocss.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "resources/resource/resourcetypes.go",
+   "companion": "resources/transform.go",
+   "support": 12,
+   "exposed": 19,
+   "gate": [
+    "Make the cache eviction logic for stale entities more robust",
+    [
+     "cache/dynacache/dynacache.go",
+     "cache/dynacache/dynacache_test.go",
+     "hugolib/content_map_page.go",
+     "hugolib/page__content.go",
+     "hugolib/page__per_output.go",
+     "hugolib/rebuild_test.go",
+     "hugolib/rendershortcodes_test.go",
+     "hugolib/site_benchmark_new_test.go",
+     "resources/resource.go",
+     "resources/resource/resourcetypes.go",
+     "tpl/transform/unmarshal.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "tpl/internal/go_templates/testenv/",
+   "companion": "scripts/fork_go_templates/main.go",
+   "support": 9,
+   "exposed": 11,
+   "gate": [
+    "tpl: Sync Go template packages with the Go 1.22.5 source",
+    [
+     "tpl/internal/go_templates/testenv/testenv.go",
+     "tpl/internal/go_templates/testenv/testenv_test.go",
+     "tpl/internal/go_templates/texttemplate/exec_test.go",
+     "tpl/internal/go_templates/texttemplate/parse/parse_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "common/hugo/version_current.go",
+   "companion": "snap/snapcraft.yaml",
+   "support": 236,
+   "exposed": 341,
+   "gate": [
+    "releaser: Prepare repository for 0.103.0-DEV",
+    [
+     "common/hugo/version_current.go",
+     "hugoreleaser.env"
+    ]
+   ]
+  },
+  {
+   "trigger": "tpl/collections/collections_test.go",
+   "companion": "tpl/collections/collections.go",
+   "support": 33,
+   "exposed": 37,
+   "gate": [
+    "tpl/collections: Make delimit return a string",
+    [
+     "hugolib/page_test.go",
+     "tpl/collections/collections_test.go"
+    ]
+   ],
+   "gap": false
+  },
+  {
+   "trigger": "tpl/collections/collections.go",
+   "companion": "tpl/collections/collections_test.go",
+   "support": 33,
+   "exposed": 46,
+   "gate": [
+    "tpl/collections: Make delimit return a string",
+    [
+     "hugolib/page_test.go",
+     "tpl/collections/collections.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "tpl/collections/merge_test.go",
+   "companion": "tpl/collections/merge.go",
+   "support": 6,
+   "exposed": 8,
+   "gate": [
+    "tpl: Improve template funcs GoDoc",
+    [
+     "tpl/collections/append.go",
+     "tpl/collections/apply.go",
+     "tpl/collections/collections.go",
+     "tpl/collections/complement.go",
+     "tpl/collections/index.go",
+     "tpl/collections/merge_test.go",
+     "tpl/collections/sort.go",
+     "tpl/collections/where.go",
+     "tpl/compare/compare.go",
+     "tpl/crypto/crypto.go",
+     "tpl/data/data.go",
+     "tpl/debug/debug.go",
+     "tpl/diagrams/diagrams.go",
+     "tpl/encoding/encoding.go",
+     "tpl/fmt/fmt.go",
+     "tpl/inflect/inflect.go"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "tpl/collections/merge.go",
+   "companion": "tpl/collections/merge_test.go",
+   "support": 6,
+   "exposed": 6,
+   "gate": [
+    "tpl: Improve template funcs GoDoc",
+    [
+     "tpl/collections/append.go",
+     "tpl/collections/apply.go",
+     "tpl/collections/collections.go",
+     "tpl/collections/complement.go",
+     "tpl/collections/index.go",
+     "tpl/collections/merge.go",
+     "tpl/collections/sort.go",
+     "tpl/collections/where.go",
+     "tpl/compare/compare.go",
+     "tpl/crypto/crypto.go",
+     "tpl/data/data.go",
+     "tpl/debug/debug.go",
+     "tpl/diagrams/diagrams.go",
+     "tpl/encoding/encoding.go",
+     "tpl/fmt/fmt.go",
+     "tpl/inflect/inflect.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "tpl/collections/where_test.go",
+   "companion": "tpl/collections/where.go",
+   "support": 9,
+   "exposed": 9,
+   "gate": [
+    "tpl/collections: Fix WordCount (etc.) regression in Where, Sort, Delimit",
+    [
+     "tpl/collections/collections.go",
+     "tpl/collections/collections_test.go",
+     "tpl/collections/integration_test.go",
+     "tpl/collections/sort.go",
+     "tpl/collections/sort_test.go",
+     "tpl/collections/where_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "tpl/compare/compare_test.go",
+   "companion": "tpl/compare/compare.go",
+   "support": 14,
+   "exposed": 15,
+   "gate": [
+    "tpl/compare: Use any data type for compare.Conditional condition",
+    [
+     "tpl/compare/compare_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "tpl/compare/compare.go",
+   "companion": "tpl/compare/compare_test.go",
+   "support": 14,
+   "exposed": 20,
+   "gate": [
+    "tpl/compare: Use any data type for compare.Conditional condition",
+    [
+     "tpl/compare/compare.go"
+    ]
+   ],
+   "gap": false
+  },
+  {
+   "trigger": "tpl/data/data_test.go",
+   "companion": "tpl/data/data.go",
+   "support": 6,
+   "exposed": 7,
+   "gate": [
+    "tpl/data: Misc header improvements, tests, allow multiple headers of same key",
+    [
+     "common/types/convert.go",
+     "common/types/convert_test.go",
+     "docs/content/en/templates/data-templates.md",
+     "tpl/data/data_test.go",
+     "tpl/data/resources.go"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "tpl/encoding/encoding_test.go",
+   "companion": "tpl/encoding/encoding.go",
+   "support": 5,
+   "exposed": 5,
+   "gate": [
+    "tpl/encoding: Add noHTMLEscape option to jsonify",
+    [
+     "docs/content/en/functions/jsonify.md",
+     "tpl/encoding/encoding_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "tpl/encoding/encoding.go",
+   "companion": "tpl/encoding/encoding_test.go",
+   "support": 5,
+   "exposed": 7,
+   "gate": [
+    "tpl/encoding: Add noHTMLEscape option to jsonify",
+    [
+     "docs/content/en/functions/jsonify.md",
+     "tpl/encoding/encoding.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "tpl/fmt/",
+   "companion": "tpl/fmt/fmt.go",
+   "support": 7,
+   "exposed": 9,
+   "gate": [
+    "Add warnidf template function",
+    [
+     "common/loggers/logger.go",
+     "config/allconfig/allconfig.go",
+     "config/allconfig/configlanguage.go",
+     "config/allconfig/load.go",
+     "config/configProvider.go",
+     "hugolib/integrationtest_builder.go",
+     "hugolib/site_new.go",
+     "tpl/data/data.go",
+     "tpl/fmt/fmt_integration_test.go",
+     "tpl/fmt/init.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "tpl/internal/go_templates/texttemplate/exec_test.go",
+   "companion": "tpl/internal/go_templates/htmltemplate/escape_test.go",
+   "support": 5,
+   "exposed": 8,
+   "gate": [
+    "Pull in the latest code from Go's template packages (#11771)",
+    [
+     "config/allconfig/load.go",
+     "config/security/securityConfig.go",
+     "config/security/securityConfig_test.go",
+     "scripts/fork_go_templates/main.go",
+     "tpl/internal/go_templates/fmtsort/sort_test.go",
+     "tpl/internal/go_templates/htmltemplate/context.go",
+     "tpl/internal/go_templates/htmltemplate/error.go",
+     "tpl/internal/go_templates/htmltemplate/escape.go",
+     "tpl/internal/go_templates/htmltemplate/exec_test.go",
+     "tpl/internal/go_templates/htmltemplate/hugo_template.go",
+     "tpl/internal/go_templates/htmltemplate/js.go",
+     "tpl/internal/go_templates/htmltemplate/state_string.go",
+     "tpl/internal/go_templates/htmltemplate/transition.go",
+     "tpl/internal/go_templates/testenv/exec.go",
+     "tpl/internal/go_templates/testenv/testenv.go",
+     "tpl/internal/go_templates/testenv/testenv_notunix.go",
+     "tpl/internal/go_templates/testenv/testenv_test.go",
+     "tpl/internal/go_templates/testenv/testenv_unix.go",
+     "tpl/internal/go_templates/texttemplate/doc.go",
+     "tpl/internal/go_templates/texttemplate/exec.go",
+     "tpl/internal/go_templates/texttemplate/exec_test.go",
+     "tpl/internal/go_templates/texttemplate/funcs.go",
+     "tpl/template.go",
+     "tpl/tplimpl/integration_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "tpl/internal/go_templates/texttemplate/exec_test.go",
+   "companion": "tpl/internal/go_templates/testenv/testenv.go",
+   "support": 8,
+   "exposed": 8,
+   "gate": [
+    "tpl: Sync Go template packages with the Go 1.22.5 source",
+    [
+     "scripts/fork_go_templates/main.go",
+     "tpl/internal/go_templates/testenv/testenv_test.go",
+     "tpl/internal/go_templates/texttemplate/exec_test.go",
+     "tpl/internal/go_templates/texttemplate/parse/parse_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "tpl/internal/go_templates/texttemplate/exec_test.go",
+   "companion": "tpl/internal/go_templates/texttemplate/exec.go",
+   "support": 6,
+   "exposed": 8,
+   "gate": [
+    "Pull in the latest code from Go's template packages (#11771)",
+    [
+     "config/allconfig/load.go",
+     "config/security/securityConfig.go",
+     "config/security/securityConfig_test.go",
+     "scripts/fork_go_templates/main.go",
+     "tpl/internal/go_templates/fmtsort/sort_test.go",
+     "tpl/internal/go_templates/htmltemplate/context.go",
+     "tpl/internal/go_templates/htmltemplate/error.go",
+     "tpl/internal/go_templates/htmltemplate/escape.go",
+     "tpl/internal/go_templates/htmltemplate/escape_test.go",
+     "tpl/internal/go_templates/htmltemplate/exec_test.go",
+     "tpl/internal/go_templates/htmltemplate/hugo_template.go",
+     "tpl/internal/go_templates/htmltemplate/js.go",
+     "tpl/internal/go_templates/htmltemplate/state_string.go",
+     "tpl/internal/go_templates/htmltemplate/transition.go",
+     "tpl/internal/go_templates/testenv/exec.go",
+     "tpl/internal/go_templates/testenv/testenv.go",
+     "tpl/internal/go_templates/testenv/testenv_notunix.go",
+     "tpl/internal/go_templates/testenv/testenv_test.go",
+     "tpl/internal/go_templates/testenv/testenv_unix.go",
+     "tpl/internal/go_templates/texttemplate/doc.go",
+     "tpl/internal/go_templates/texttemplate/exec_test.go",
+     "tpl/internal/go_templates/texttemplate/funcs.go",
+     "tpl/template.go",
+     "tpl/tplimpl/integration_test.go"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "tpl/internal/go_templates/testenv/testenv.go",
+   "companion": "tpl/internal/go_templates/texttemplate/exec_test.go",
+   "support": 8,
+   "exposed": 10,
+   "gate": [
+    "tpl: Sync Go template packages with the Go 1.22.5 source",
+    [
+     "scripts/fork_go_templates/main.go",
+     "tpl/internal/go_templates/testenv/testenv.go",
+     "tpl/internal/go_templates/testenv/testenv_test.go",
+     "tpl/internal/go_templates/texttemplate/parse/parse_test.go"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "tpl/internal/go_templates/texttemplate/parse/parse_test.go",
+   "companion": "tpl/internal/go_templates/texttemplate/parse/parse.go",
+   "support": 5,
+   "exposed": 6,
+   "gate": [
+    "tpl/internal: Sync Go template src to Go 1.20",
+    [
+     "markup/goldmark/codeblocks/integration_test.go",
+     "scripts/fork_go_templates/main.go",
+     "tpl/internal/go_templates/htmltemplate/content.go",
+     "tpl/internal/go_templates/testenv/exec.go",
+     "tpl/internal/go_templates/testenv/testenv.go",
+     "tpl/internal/go_templates/texttemplate/parse/lex.go",
+     "tpl/internal/go_templates/texttemplate/parse/parse_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "tpl/internal/go_templates/texttemplate/parse/parse.go",
+   "companion": "tpl/internal/go_templates/texttemplate/parse/parse_test.go",
+   "support": 5,
+   "exposed": 5,
+   "gate": [
+    "tpl/internal: Sync Go template src to Go 1.20",
+    [
+     "markup/goldmark/codeblocks/integration_test.go",
+     "scripts/fork_go_templates/main.go",
+     "tpl/internal/go_templates/htmltemplate/content.go",
+     "tpl/internal/go_templates/testenv/exec.go",
+     "tpl/internal/go_templates/testenv/testenv.go",
+     "tpl/internal/go_templates/texttemplate/parse/lex.go",
+     "tpl/internal/go_templates/texttemplate/parse/parse.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "tpl/lang/",
+   "companion": "tpl/lang/lang.go",
+   "support": 7,
+   "exposed": 10,
+   "gate": [
+    "tpl/lang: document delimiter option for FormatNumberCustom",
+    [
+     "tpl/lang/init.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "tpl/math/math_test.go",
+   "companion": "tpl/math/math.go",
+   "support": 12,
+   "exposed": 12,
+   "gate": [
+    "math: Add trigonometric functions and some angle helper functions",
+    [
+     "docs/content/en/functions/math/Acos.md",
+     "docs/content/en/functions/math/Asin.md",
+     "docs/content/en/functions/math/Atan.md",
+     "docs/content/en/functions/math/Atan2.md",
+     "docs/content/en/functions/math/Cos.md",
+     "docs/content/en/functions/math/Pi.md",
+     "docs/content/en/functions/math/Sin.md",
+     "docs/content/en/functions/math/Tan.md",
+     "docs/content/en/functions/math/ToDegrees.md",
+     "docs/content/en/functions/math/ToRadians.md",
+     "docs/data/docs.yaml",
+     "tpl/math/init.go",
+     "tpl/math/math_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "tpl/math/math.go",
+   "companion": "tpl/math/math_test.go",
+   "support": 12,
+   "exposed": 18,
+   "gate": [
+    "math: Add trigonometric functions and some angle helper functions",
+    [
+     "docs/content/en/functions/math/Acos.md",
+     "docs/content/en/functions/math/Asin.md",
+     "docs/content/en/functions/math/Atan.md",
+     "docs/content/en/functions/math/Atan2.md",
+     "docs/content/en/functions/math/Cos.md",
+     "docs/content/en/functions/math/Pi.md",
+     "docs/content/en/functions/math/Sin.md",
+     "docs/content/en/functions/math/Tan.md",
+     "docs/content/en/functions/math/ToDegrees.md",
+     "docs/content/en/functions/math/ToRadians.md",
+     "docs/data/docs.yaml",
+     "tpl/math/init.go",
+     "tpl/math/math.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "tpl/os/",
+   "companion": "tpl/os/os.go",
+   "support": 5,
+   "exposed": 8,
+   "gate": [
+    "Make readFile return nil when file not found (note)",
+    [
+     "tpl/os/integration_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "tpl/partials/",
+   "companion": "tpl/partials/partials.go",
+   "support": 10,
+   "exposed": 12,
+   "gate": [
+    "Fix \"context canceled\" with partial",
+    [
+     "lazy/init.go",
+     "lazy/init_test.go",
+     "resources/transform.go",
+     "tpl/partials/integration_test.go"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "tpl/path/",
+   "companion": "tpl/path/path.go",
+   "support": 5,
+   "exposed": 6,
+   "gate": [
+    "tpl/path: Add path.BaseName function",
+    [
+     "docs/content/en/functions/path.Base.md",
+     "docs/content/en/functions/path.BaseName.md",
+     "docs/content/en/functions/path.Clean.md",
+     "docs/content/en/functions/path.Dir.md",
+     "docs/content/en/functions/path.Ext.md",
+     "docs/content/en/functions/path.Join.md",
+     "docs/content/en/functions/path.Split.md",
+     "tpl/path/path_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "tpl/strings/strings_test.go",
+   "companion": "tpl/strings/strings.go",
+   "support": 17,
+   "exposed": 17,
+   "gate": [
+    "tpl/strings: Add TrimSpace function",
+    [
+     "tpl/strings/strings_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "tpl/strings/strings.go",
+   "companion": "tpl/strings/strings_test.go",
+   "support": 17,
+   "exposed": 23,
+   "gate": [
+    "tpl/strings: Add TrimSpace function",
+    [
+     "tpl/strings/strings.go"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "tpl/template_test.go",
+   "companion": "tpl/template.go",
+   "support": 25,
+   "exposed": 35,
+   "gate": [
+    "Fix Plainify edge cases",
+    [
+     "helpers/content.go",
+     "helpers/content_test.go",
+     "hugolib/page__per_output.go",
+     "hugolib/page_test.go",
+     "tpl/internal/go_templates/htmltemplate/hugo_template.go",
+     "tpl/strings/strings.go",
+     "tpl/template_test.go",
+     "tpl/transform/transform.go",
+     "tpl/transform/transform_test.go"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "tpl/time/time_test.go",
+   "companion": "tpl/time/time.go",
+   "support": 9,
+   "exposed": 10,
+   "gate": [
+    "Localize all the GroupBy*Date methods",
+    [
+     "hugolib/hugo_sites.go",
+     "hugolib/hugo_sites_build.go",
+     "hugolib/site.go",
+     "langs/language.go",
+     "resources/page/integration_test.go",
+     "resources/page/page_matcher_test.go",
+     "resources/page/pagegroup.go",
+     "resources/page/pages_sort_test.go",
+     "resources/page/site.go",
+     "resources/page/testhelpers_test.go",
+     "tpl/time/init.go",
+     "tpl/time/time_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "tpl/time/time.go",
+   "companion": "tpl/time/time_test.go",
+   "support": 9,
+   "exposed": 14,
+   "gate": [
+    "Localize all the GroupBy*Date methods",
+    [
+     "hugolib/hugo_sites.go",
+     "hugolib/hugo_sites_build.go",
+     "hugolib/site.go",
+     "langs/language.go",
+     "resources/page/integration_test.go",
+     "resources/page/page_matcher_test.go",
+     "resources/page/pagegroup.go",
+     "resources/page/pages_sort_test.go",
+     "resources/page/site.go",
+     "resources/page/testhelpers_test.go",
+     "tpl/time/init.go",
+     "tpl/time/time.go"
+    ]
+   ],
+   "gap": true
+  },
+  {
+   "trigger": "tpl/tplimpl/embedded/templates/_default/sitemapindex.xml",
+   "companion": "tpl/tplimpl/embedded/templates/_default/sitemap.xml",
+   "support": 6,
+   "exposed": 6,
+   "gate": [
+    "Revert \"tpl/tplimpl: Use https in sitemap templates\"",
+    [
+     "hugolib/minify_publisher_test.go",
+     "tpl/tplimpl/embedded/templates/_default/sitemapindex.xml"
+    ]
+   ]
+  },
+  {
+   "trigger": "tpl/tplimpl/embedded/templates/_default/sitemap.xml",
+   "companion": "tpl/tplimpl/embedded/templates/_default/sitemapindex.xml",
+   "support": 6,
+   "exposed": 9,
+   "gate": [
+    "Revert \"tpl/tplimpl: Use https in sitemap templates\"",
+    [
+     "hugolib/minify_publisher_test.go",
+     "tpl/tplimpl/embedded/templates/_default/sitemap.xml"
+    ]
+   ]
+  },
+  {
+   "trigger": "tpl/tplimpl/embedded/templates/google_analytics_async.html",
+   "companion": "tpl/tplimpl/embedded/templates/google_analytics.html",
+   "support": 13,
+   "exposed": 14,
+   "gate": [
+    "tpl/tplimpl: Update Google Analytics template and config",
+    [
+     "config/privacy/privacyConfig.go",
+     "config/privacy/privacyConfig_test.go",
+     "docs/data/docs.yaml",
+     "hugolib/embedded_templates_test.go",
+     "hugolib/testhelpers_test.go",
+     "tpl/tplimpl/embedded/templates/google_analytics_async.html",
+     "tpl/tplimpl/tplimpl_integration_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "tpl/tplimpl/embedded/templates/twitter_cards.html",
+   "companion": "tpl/tplimpl/embedded/templates/opengraph.html",
+   "support": 10,
+   "exposed": 11,
+   "gate": [
+    "tpl/tplimpl: Trim descriptions rather than just chomp",
+    [
+     "tpl/tplimpl/embedded/templates/schema.html",
+     "tpl/tplimpl/embedded/templates/twitter_cards.html"
+    ]
+   ]
+  },
+  {
+   "trigger": "tpl/tplimpl/embedded/templates/shortcodes/vimeo.html",
+   "companion": "tpl/tplimpl/embedded/templates/shortcodes/youtube.html",
+   "support": 5,
+   "exposed": 8,
+   "gate": [
+    "tpl: Migrate last shortcodes (YouTube and Vimeo) to HTTPS embeds",
+    [
+     "hugolib/embedded_shortcodes_test.go",
+     "tpl/tplimpl/embedded/templates.autogen.go",
+     "tpl/tplimpl/embedded/templates/shortcodes/vimeo.html"
+    ]
+   ]
+  },
+  {
+   "trigger": "tpl/tplimpl/template_errors.go",
+   "companion": "tpl/tplimpl/template.go",
+   "support": 6,
+   "exposed": 7,
+   "gate": [
+    "Create default link and image render hooks",
+    [
+     "check_gofmt.sh",
+     "common/paths/path.go",
+     "common/types/types.go",
+     "config/allconfig/allconfig.go",
+     "hugolib/content_render_hooks_test.go",
+     "hugolib/page__per_output.go",
+     "hugolib/pagecollections.go",
+     "hugolib/pagecollections_test.go",
+     "magefile.go",
+     "markup/goldmark/goldmark_config/config.go",
+     "tpl/template_info.go",
+     "tpl/tplimpl/embedded/templates/_default/_markup/render-image.html",
+     "tpl/tplimpl/embedded/templates/_default/_markup/render-link.html",
+     "tpl/tplimpl/template_errors.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "tpl/tplimpl/template_ast_transformers_test.go",
+   "companion": "tpl/tplimpl/template_ast_transformers.go",
+   "support": 10,
+   "exposed": 10,
+   "gate": [
+    "tpl: Get rid of the custom template truth logic",
+    [
+     "hugolib/template_test.go",
+     "scripts/fork_go_templates/main.go",
+     "tpl/compare/init.go",
+     "tpl/compare/truth.go",
+     "tpl/compare/truth_test.go",
+     "tpl/internal/go_templates/texttemplate/exec.go",
+     "tpl/internal/go_templates/texttemplate/hugo_template.go",
+     "tpl/tplimpl/template_ast_transformers_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "tpl/tplimpl/template_funcs_test.go",
+   "companion": "tpl/tplimpl/template_funcs.go",
+   "support": 21,
+   "exposed": 31,
+   "gate": [
+    "tpl/partials: Fix recently introduced deadlock in partials cache",
+    [
+     "tpl/collections/apply_test.go",
+     "tpl/internal/go_templates/texttemplate/hugo_template.go",
+     "tpl/internal/go_templates/texttemplate/hugo_template_test.go",
+     "tpl/partials/integration_test.go",
+     "tpl/partials/partials.go",
+     "tpl/template.go",
+     "tpl/tplimpl/template.go",
+     "tpl/tplimpl/template_funcs_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "tpl/tplimpl/templateFuncster.go",
+   "companion": "tpl/tplimpl/template_funcs_test.go",
+   "support": 14,
+   "exposed": 17,
+   "gate": [
+    " tpl/urls: Make it a package that stands on its own",
+    [
+     "tpl/tplimpl/templateFuncster.go",
+     "tpl/tplimpl/template_funcs.go",
+     "tpl/urls/init.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "tpl/transform/transform_test.go",
+   "companion": "tpl/transform/transform.go",
+   "support": 8,
+   "exposed": 11,
+   "gate": [
+    "tpl/transform: Make Plainify and ToMath return template.HTML",
+    [
+     "docs/content/en/functions/transform/Plainify.md",
+     "tpl/transform/transform_integration_test.go",
+     "tpl/transform/transform_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "tpl/transform/unmarshal_test.go",
+   "companion": "tpl/transform/unmarshal.go",
+   "support": 6,
+   "exposed": 8,
+   "gate": [
+    "tpl/transform: Don't fail on \"no data to transform\"",
+    [
+     "tpl/transform/unmarshal_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "transform/absurl.go",
+   "companion": "transform/chain_test.go",
+   "support": 9,
+   "exposed": 14,
+   "gate": [
+    "Add support for URLs relative to context root",
+    [
+     "commands/hugo.go",
+     "helpers/path.go",
+     "helpers/path_test.go",
+     "hugolib/site.go",
+     "target/file.go",
+     "target/page.go",
+     "transform/absurl.go",
+     "transform/absurlreplacer.go",
+     "transform/chain.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "transform/livereloadinject/livereloadinject_test.go",
+   "companion": "transform/livereloadinject/livereloadinject.go",
+   "support": 7,
+   "exposed": 7,
+   "gate": [
+    "livereloadinject: Use more robust injection method",
+    [
+     "transform/livereloadinject/livereloadinject_test.go"
+    ]
+   ]
+  },
+  {
+   "trigger": "transform/livereloadinject/livereloadinject.go",
+   "companion": "transform/livereloadinject/livereloadinject_test.go",
+   "support": 7,
+   "exposed": 8,
+   "gate": [
+    "livereloadinject: Use more robust injection method",
+    [
+     "transform/livereloadinject/livereloadinject.go"
+    ]
+   ]
+  }
+ ]
+}

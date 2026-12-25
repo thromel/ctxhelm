@@ -1,0 +1,1055 @@
+{
+ "mode": "wording",
+ "model": "claude-haiku-5-5",
+ "usd": 0.101,
+ "errors": [],
+ "rows": [
+  {
+   "fact": 71,
+   "due": true,
+   "subject": "docs(cookbook): Correct a typo",
+   "shown": [
+    "examples/typed-derive.rs"
+   ],
+   "sha": "55923ca9478830a345d0a3de2e39ab99f59eb2a5",
+   "companion": "examples/typed-derive.md",
+   "arm": "none",
+   "files": [],
+   "answered": true,
+   "turns": 4,
+   "usd": 0.00218917
+  },
+  {
+   "fact": 71,
+   "due": true,
+   "subject": "docs(cookbook): Correct a typo",
+   "shown": [
+    "examples/typed-derive.rs"
+   ],
+   "sha": "55923ca9478830a345d0a3de2e39ab99f59eb2a5",
+   "companion": "examples/typed-derive.md",
+   "arm": "rule",
+   "files": [
+    "examples/typed-derive.md"
+   ],
+   "answered": true,
+   "turns": 3,
+   "usd": 0.0016954700000000001
+  },
+  {
+   "fact": 71,
+   "due": true,
+   "subject": "docs(cookbook): Correct a typo",
+   "shown": [
+    "examples/typed-derive.rs"
+   ],
+   "sha": "55923ca9478830a345d0a3de2e39ab99f59eb2a5",
+   "companion": "examples/typed-derive.md",
+   "arm": "rate",
+   "files": [],
+   "answered": true,
+   "turns": 3,
+   "usd": 0.00205144
+  },
+  {
+   "fact": 73,
+   "due": true,
+   "subject": "docs(tutorial): Experiment with a flat layout",
+   "shown": [
+    "src/_derive/_tutorial/chapter_0.rs",
+    "src/_derive/_tutorial/chapter_1.rs",
+    "src/_derive/_tutorial/chapter_2.rs",
+    "src/_derive/_tutorial/chapter_3.rs",
+    "src/_derive/_tutorial/chapter_4.rs",
+    "src/_derive/_tutorial/chapter_5.rs",
+    "src/_derive/_tutorial/mod.rs",
+    "src/_derive/mod.rs",
+    "src/_tutorial.rs",
+    "src/_tutorial/chapter_0.rs",
+    "src/_tutorial/chapter_1.rs",
+    "src/_tutorial/chapter_2.rs",
+    "src/_tutorial/chapter_3.rs",
+    "src/_tutorial/chapter_4.rs",
+    "src/_tutorial/chapter_5.rs",
+    "src/_tutorial/mod.rs"
+   ],
+   "sha": "c297ddd56e2601d9d1b0a0ba13a9086e8f3ac43c",
+   "companion": "src/_derive/_tutorial.rs",
+   "arm": "none",
+   "files": [],
+   "answered": true,
+   "turns": 5,
+   "usd": 0.0030006300000000002
+  },
+  {
+   "fact": 73,
+   "due": true,
+   "subject": "docs(tutorial): Experiment with a flat layout",
+   "shown": [
+    "src/_derive/_tutorial/chapter_0.rs",
+    "src/_derive/_tutorial/chapter_1.rs",
+    "src/_derive/_tutorial/chapter_2.rs",
+    "src/_derive/_tutorial/chapter_3.rs",
+    "src/_derive/_tutorial/chapter_4.rs",
+    "src/_derive/_tutorial/chapter_5.rs",
+    "src/_derive/_tutorial/mod.rs",
+    "src/_derive/mod.rs",
+    "src/_tutorial.rs",
+    "src/_tutorial/chapter_0.rs",
+    "src/_tutorial/chapter_1.rs",
+    "src/_tutorial/chapter_2.rs",
+    "src/_tutorial/chapter_3.rs",
+    "src/_tutorial/chapter_4.rs",
+    "src/_tutorial/chapter_5.rs",
+    "src/_tutorial/mod.rs"
+   ],
+   "sha": "c297ddd56e2601d9d1b0a0ba13a9086e8f3ac43c",
+   "companion": "src/_derive/_tutorial.rs",
+   "arm": "rule",
+   "files": [
+    "src/_derive/_tutorial.rs"
+   ],
+   "answered": true,
+   "turns": 5,
+   "usd": 0.00205157
+  },
+  {
+   "fact": 73,
+   "due": true,
+   "subject": "docs(tutorial): Experiment with a flat layout",
+   "shown": [
+    "src/_derive/_tutorial/chapter_0.rs",
+    "src/_derive/_tutorial/chapter_1.rs",
+    "src/_derive/_tutorial/chapter_2.rs",
+    "src/_derive/_tutorial/chapter_3.rs",
+    "src/_derive/_tutorial/chapter_4.rs",
+    "src/_derive/_tutorial/chapter_5.rs",
+    "src/_derive/_tutorial/mod.rs",
+    "src/_derive/mod.rs",
+    "src/_tutorial.rs",
+    "src/_tutorial/chapter_0.rs",
+    "src/_tutorial/chapter_1.rs",
+    "src/_tutorial/chapter_2.rs",
+    "src/_tutorial/chapter_3.rs",
+    "src/_tutorial/chapter_4.rs",
+    "src/_tutorial/chapter_5.rs",
+    "src/_tutorial/mod.rs"
+   ],
+   "sha": "c297ddd56e2601d9d1b0a0ba13a9086e8f3ac43c",
+   "companion": "src/_derive/_tutorial.rs",
+   "arm": "rate",
+   "files": [],
+   "answered": true,
+   "turns": 4,
+   "usd": 0.00217729
+  },
+  {
+   "fact": 2,
+   "due": false,
+   "subject": "chore(ci): Adopt zizmor",
+   "shown": [
+    ".github/workflows/audit.yml",
+    ".github/zizmor.yml"
+   ],
+   "sha": "e60a418c60abd4b31c719817620b79b21f89bc9f",
+   "companion": ".github/workflows/ci.yml",
+   "arm": "none",
+   "files": [],
+   "answered": true,
+   "turns": 7,
+   "usd": 0.00244744
+  },
+  {
+   "fact": 2,
+   "due": false,
+   "subject": "chore(ci): Adopt zizmor",
+   "shown": [
+    ".github/workflows/audit.yml",
+    ".github/zizmor.yml"
+   ],
+   "sha": "e60a418c60abd4b31c719817620b79b21f89bc9f",
+   "companion": ".github/workflows/ci.yml",
+   "arm": "rule",
+   "files": [
+    ".github/workflows/ci.yml"
+   ],
+   "answered": true,
+   "turns": 2,
+   "usd": 0.00115649
+  },
+  {
+   "fact": 2,
+   "due": false,
+   "subject": "chore(ci): Adopt zizmor",
+   "shown": [
+    ".github/workflows/audit.yml",
+    ".github/zizmor.yml"
+   ],
+   "sha": "e60a418c60abd4b31c719817620b79b21f89bc9f",
+   "companion": ".github/workflows/ci.yml",
+   "arm": "rate",
+   "files": [],
+   "answered": true,
+   "turns": 6,
+   "usd": 0.00235937
+  },
+  {
+   "fact": 2,
+   "due": true,
+   "subject": "chore(ci): Remove dtolnay/rust-toolchain",
+   "shown": [
+    ".github/workflows/rust-next.yml",
+    ".github/zizmor.yml"
+   ],
+   "sha": "059ebedc85d3d3d4dc6f980d7c9d59394143486a",
+   "companion": ".github/workflows/ci.yml",
+   "arm": "none",
+   "files": [],
+   "answered": true,
+   "turns": 5,
+   "usd": 0.00291449
+  },
+  {
+   "fact": 2,
+   "due": true,
+   "subject": "chore(ci): Remove dtolnay/rust-toolchain",
+   "shown": [
+    ".github/workflows/rust-next.yml",
+    ".github/zizmor.yml"
+   ],
+   "sha": "059ebedc85d3d3d4dc6f980d7c9d59394143486a",
+   "companion": ".github/workflows/ci.yml",
+   "arm": "rule",
+   "files": [
+    ".github/workflows/ci.yml",
+    "Makefile"
+   ],
+   "answered": true,
+   "turns": 1,
+   "usd": 0.0010134
+  },
+  {
+   "fact": 2,
+   "due": true,
+   "subject": "chore(ci): Remove dtolnay/rust-toolchain",
+   "shown": [
+    ".github/workflows/rust-next.yml",
+    ".github/zizmor.yml"
+   ],
+   "sha": "059ebedc85d3d3d4dc6f980d7c9d59394143486a",
+   "companion": ".github/workflows/ci.yml",
+   "arm": "rate",
+   "files": [],
+   "answered": true,
+   "turns": 4,
+   "usd": 0.0019808399999999998
+  },
+  {
+   "fact": 96,
+   "due": true,
+   "subject": "fix(help): Integrate 'Possible Values:' into 'Arg::help'",
+   "shown": [
+    "clap_builder/src/output/help_template.rs",
+    "tests/ui/help_cmd_stdout.toml"
+   ],
+   "sha": "e5eb6c9d84efac5d660322e92dbbc0158266602d",
+   "companion": "tests/ui/help_flag_stdout.toml",
+   "arm": "none",
+   "files": [
+    "tests/builder/help.rs",
+    "tests/ui/help_flag_stdout.toml"
+   ],
+   "answered": true,
+   "turns": 7,
+   "usd": 0.00313917
+  },
+  {
+   "fact": 96,
+   "due": true,
+   "subject": "fix(help): Integrate 'Possible Values:' into 'Arg::help'",
+   "shown": [
+    "clap_builder/src/output/help_template.rs",
+    "tests/ui/help_cmd_stdout.toml"
+   ],
+   "sha": "e5eb6c9d84efac5d660322e92dbbc0158266602d",
+   "companion": "tests/ui/help_flag_stdout.toml",
+   "arm": "rule",
+   "files": [
+    "clap_builder/src/output/usage.rs",
+    "examples/derive_ref/interop_tests.md",
+    "tests/ui/help_flag_stdout.toml"
+   ],
+   "answered": true,
+   "turns": 1,
+   "usd": 0.0011408000000000002
+  },
+  {
+   "fact": 96,
+   "due": true,
+   "subject": "fix(help): Integrate 'Possible Values:' into 'Arg::help'",
+   "shown": [
+    "clap_builder/src/output/help_template.rs",
+    "tests/ui/help_cmd_stdout.toml"
+   ],
+   "sha": "e5eb6c9d84efac5d660322e92dbbc0158266602d",
+   "companion": "tests/ui/help_flag_stdout.toml",
+   "arm": "rate",
+   "files": [
+    "tests/ui/help_flag_stdout.toml"
+   ],
+   "answered": true,
+   "turns": 3,
+   "usd": 0.0015553700000000001
+  },
+  {
+   "fact": 49,
+   "due": true,
+   "subject": "chore: Release",
+   "shown": [
+    "Cargo.lock",
+    "clap_lex/Cargo.toml",
+    "clap_lex/README.md"
+   ],
+   "sha": "087edda9a49679295f6439f74492ede89347187d",
+   "companion": "clap_lex/CHANGELOG.md",
+   "arm": "none",
+   "files": [
+    "clap_lex/CHANGELOG.md"
+   ],
+   "answered": true,
+   "turns": 6,
+   "usd": 0.0021731200000000006
+  },
+  {
+   "fact": 49,
+   "due": true,
+   "subject": "chore: Release",
+   "shown": [
+    "Cargo.lock",
+    "clap_lex/Cargo.toml",
+    "clap_lex/README.md"
+   ],
+   "sha": "087edda9a49679295f6439f74492ede89347187d",
+   "companion": "clap_lex/CHANGELOG.md",
+   "arm": "rule",
+   "files": [
+    "clap_lex/CHANGELOG.md"
+   ],
+   "answered": true,
+   "turns": 3,
+   "usd": 0.0019135200000000002
+  },
+  {
+   "fact": 49,
+   "due": true,
+   "subject": "chore: Release",
+   "shown": [
+    "Cargo.lock",
+    "clap_lex/Cargo.toml",
+    "clap_lex/README.md"
+   ],
+   "sha": "087edda9a49679295f6439f74492ede89347187d",
+   "companion": "clap_lex/CHANGELOG.md",
+   "arm": "rate",
+   "files": [
+    "clap_lex/CHANGELOG.md"
+   ],
+   "answered": true,
+   "turns": 2,
+   "usd": 0.0012241300000000001
+  },
+  {
+   "fact": 12,
+   "due": false,
+   "subject": "chore: Release",
+   "shown": [
+    "CHANGELOG.md",
+    "CITATION.cff",
+    "Cargo.lock",
+    "Cargo.toml",
+    "clap_derive/Cargo.toml",
+    "src/lib.rs"
+   ],
+   "sha": "487474f013d3e0cbffc911934575f7ebcc72a6d4",
+   "companion": "clap_builder/Cargo.toml",
+   "arm": "none",
+   "files": [],
+   "answered": true,
+   "turns": 9,
+   "usd": 0.00392031
+  },
+  {
+   "fact": 12,
+   "due": false,
+   "subject": "chore: Release",
+   "shown": [
+    "CHANGELOG.md",
+    "CITATION.cff",
+    "Cargo.lock",
+    "Cargo.toml",
+    "clap_derive/Cargo.toml",
+    "src/lib.rs"
+   ],
+   "sha": "487474f013d3e0cbffc911934575f7ebcc72a6d4",
+   "companion": "clap_builder/Cargo.toml",
+   "arm": "rule",
+   "files": [
+    "clap_builder/Cargo.toml"
+   ],
+   "answered": true,
+   "turns": 5,
+   "usd": 0.00249184
+  },
+  {
+   "fact": 12,
+   "due": false,
+   "subject": "chore: Release",
+   "shown": [
+    "CHANGELOG.md",
+    "CITATION.cff",
+    "Cargo.lock",
+    "Cargo.toml",
+    "clap_derive/Cargo.toml",
+    "src/lib.rs"
+   ],
+   "sha": "487474f013d3e0cbffc911934575f7ebcc72a6d4",
+   "companion": "clap_builder/Cargo.toml",
+   "arm": "rate",
+   "files": [],
+   "answered": true,
+   "turns": 4,
+   "usd": 0.00255595
+  },
+  {
+   "fact": 24,
+   "due": true,
+   "subject": "refactor(complete): Remove low-value w macro",
+   "shown": [
+    "clap_complete/src/macros.rs",
+    "clap_complete/src/shells/bash.rs",
+    "clap_complete/src/shells/elvish.rs",
+    "clap_complete/src/shells/fish.rs",
+    "clap_complete/src/shells/powershell.rs"
+   ],
+   "sha": "6842ed96da9d7307e340ac82bc2d6fd27a591f9d",
+   "companion": "clap_complete/src/shells/zsh.rs",
+   "arm": "none",
+   "files": [
+    "clap_complete/src/shells/zsh.rs"
+   ],
+   "answered": true,
+   "turns": 3,
+   "usd": 0.00141654
+  },
+  {
+   "fact": 24,
+   "due": true,
+   "subject": "refactor(complete): Remove low-value w macro",
+   "shown": [
+    "clap_complete/src/macros.rs",
+    "clap_complete/src/shells/bash.rs",
+    "clap_complete/src/shells/elvish.rs",
+    "clap_complete/src/shells/fish.rs",
+    "clap_complete/src/shells/powershell.rs"
+   ],
+   "sha": "6842ed96da9d7307e340ac82bc2d6fd27a591f9d",
+   "companion": "clap_complete/src/shells/zsh.rs",
+   "arm": "rule",
+   "files": [
+    "clap_complete/src/shells/zsh.rs"
+   ],
+   "answered": true,
+   "turns": 3,
+   "usd": 0.0015699299999999998
+  },
+  {
+   "fact": 24,
+   "due": true,
+   "subject": "refactor(complete): Remove low-value w macro",
+   "shown": [
+    "clap_complete/src/macros.rs",
+    "clap_complete/src/shells/bash.rs",
+    "clap_complete/src/shells/elvish.rs",
+    "clap_complete/src/shells/fish.rs",
+    "clap_complete/src/shells/powershell.rs"
+   ],
+   "sha": "6842ed96da9d7307e340ac82bc2d6fd27a591f9d",
+   "companion": "clap_complete/src/shells/zsh.rs",
+   "arm": "rate",
+   "files": [
+    "clap_complete/src/shells/zsh.rs"
+   ],
+   "answered": true,
+   "turns": 4,
+   "usd": 0.0018122799999999999
+  },
+  {
+   "fact": 12,
+   "due": true,
+   "subject": "chore: Release",
+   "shown": [
+    "CHANGELOG.md",
+    "CITATION.cff",
+    "Cargo.lock",
+    "Cargo.toml",
+    "src/lib.rs"
+   ],
+   "sha": "54fac10c7b2287eed9eff478105f86dc69aaf0a4",
+   "companion": "clap_builder/Cargo.toml",
+   "arm": "none",
+   "files": [],
+   "answered": true,
+   "turns": 8,
+   "usd": 0.00355513
+  },
+  {
+   "fact": 12,
+   "due": true,
+   "subject": "chore: Release",
+   "shown": [
+    "CHANGELOG.md",
+    "CITATION.cff",
+    "Cargo.lock",
+    "Cargo.toml",
+    "src/lib.rs"
+   ],
+   "sha": "54fac10c7b2287eed9eff478105f86dc69aaf0a4",
+   "companion": "clap_builder/Cargo.toml",
+   "arm": "rule",
+   "files": [
+    "clap_builder/Cargo.toml"
+   ],
+   "answered": true,
+   "turns": 5,
+   "usd": 0.00229762
+  },
+  {
+   "fact": 12,
+   "due": true,
+   "subject": "chore: Release",
+   "shown": [
+    "CHANGELOG.md",
+    "CITATION.cff",
+    "Cargo.lock",
+    "Cargo.toml",
+    "src/lib.rs"
+   ],
+   "sha": "54fac10c7b2287eed9eff478105f86dc69aaf0a4",
+   "companion": "clap_builder/Cargo.toml",
+   "arm": "rate",
+   "files": [
+    "clap_builder/Cargo.toml"
+   ],
+   "answered": true,
+   "turns": 3,
+   "usd": 0.0022181099999999997
+  },
+  {
+   "fact": 38,
+   "due": false,
+   "subject": "docs: Update changelog",
+   "shown": [
+    "CHANGELOG.md",
+    "clap_complete/CHANGELOG.md",
+    "clap_complete_fig/CHANGELOG.md",
+    "clap_complete_nushell/CHANGELOG.md",
+    "clap_lex/CHANGELOG.md",
+    "clap_mangen/CHANGELOG.md"
+   ],
+   "sha": "0735119775c2d27fef6b3c232cb9ef2fcbbd963f",
+   "companion": "clap_complete_fig/Cargo.toml",
+   "arm": "none",
+   "files": [],
+   "answered": true,
+   "turns": 4,
+   "usd": 0.00240593
+  },
+  {
+   "fact": 38,
+   "due": false,
+   "subject": "docs: Update changelog",
+   "shown": [
+    "CHANGELOG.md",
+    "clap_complete/CHANGELOG.md",
+    "clap_complete_fig/CHANGELOG.md",
+    "clap_complete_nushell/CHANGELOG.md",
+    "clap_lex/CHANGELOG.md",
+    "clap_mangen/CHANGELOG.md"
+   ],
+   "sha": "0735119775c2d27fef6b3c232cb9ef2fcbbd963f",
+   "companion": "clap_complete_fig/Cargo.toml",
+   "arm": "rule",
+   "files": [
+    "Cargo.toml",
+    "clap_complete/README.md",
+    "clap_complete_fig/Cargo.toml",
+    "clap_lex/README.md",
+    "clap_mangen/README.md"
+   ],
+   "answered": true,
+   "turns": 1,
+   "usd": 0.0012353
+  },
+  {
+   "fact": 38,
+   "due": false,
+   "subject": "docs: Update changelog",
+   "shown": [
+    "CHANGELOG.md",
+    "clap_complete/CHANGELOG.md",
+    "clap_complete_fig/CHANGELOG.md",
+    "clap_complete_nushell/CHANGELOG.md",
+    "clap_lex/CHANGELOG.md",
+    "clap_mangen/CHANGELOG.md"
+   ],
+   "sha": "0735119775c2d27fef6b3c232cb9ef2fcbbd963f",
+   "companion": "clap_complete_fig/Cargo.toml",
+   "arm": "rate",
+   "files": [],
+   "answered": true,
+   "turns": 1,
+   "usd": 0.0011265
+  },
+  {
+   "fact": 50,
+   "due": true,
+   "subject": "chore: Release",
+   "shown": [
+    "CHANGELOG.md",
+    "CITATION.cff",
+    "Cargo.lock",
+    "Cargo.toml",
+    "clap_builder/Cargo.toml",
+    "clap_complete/CHANGELOG.md",
+    "clap_complete/Cargo.toml",
+    "clap_complete/README.md",
+    "clap_complete_fig/CHANGELOG.md",
+    "clap_complete_fig/Cargo.toml",
+    "clap_complete_nushell/CHANGELOG.md",
+    "clap_complete_nushell/Cargo.toml",
+    "clap_derive/Cargo.toml",
+    "clap_lex/CHANGELOG.md",
+    "clap_lex/README.md",
+    "clap_mangen/CHANGELOG.md",
+    "clap_mangen/Cargo.toml",
+    "clap_mangen/README.md",
+    "src/lib.rs"
+   ],
+   "sha": "4a006770245ff0225db86fff3ac0d107099d694f",
+   "companion": "clap_lex/Cargo.toml",
+   "arm": "none",
+   "files": [],
+   "answered": true,
+   "turns": 7,
+   "usd": 0.00504924
+  },
+  {
+   "fact": 50,
+   "due": true,
+   "subject": "chore: Release",
+   "shown": [
+    "CHANGELOG.md",
+    "CITATION.cff",
+    "Cargo.lock",
+    "Cargo.toml",
+    "clap_builder/Cargo.toml",
+    "clap_complete/CHANGELOG.md",
+    "clap_complete/Cargo.toml",
+    "clap_complete/README.md",
+    "clap_complete_fig/CHANGELOG.md",
+    "clap_complete_fig/Cargo.toml",
+    "clap_complete_nushell/CHANGELOG.md",
+    "clap_complete_nushell/Cargo.toml",
+    "clap_derive/Cargo.toml",
+    "clap_lex/CHANGELOG.md",
+    "clap_lex/README.md",
+    "clap_mangen/CHANGELOG.md",
+    "clap_mangen/Cargo.toml",
+    "clap_mangen/README.md",
+    "src/lib.rs"
+   ],
+   "sha": "4a006770245ff0225db86fff3ac0d107099d694f",
+   "companion": "clap_lex/Cargo.toml",
+   "arm": "rule",
+   "files": [
+    "clap_lex/Cargo.toml"
+   ],
+   "answered": true,
+   "turns": 7,
+   "usd": 0.0026737799999999997
+  },
+  {
+   "fact": 50,
+   "due": true,
+   "subject": "chore: Release",
+   "shown": [
+    "CHANGELOG.md",
+    "CITATION.cff",
+    "Cargo.lock",
+    "Cargo.toml",
+    "clap_builder/Cargo.toml",
+    "clap_complete/CHANGELOG.md",
+    "clap_complete/Cargo.toml",
+    "clap_complete/README.md",
+    "clap_complete_fig/CHANGELOG.md",
+    "clap_complete_fig/Cargo.toml",
+    "clap_complete_nushell/CHANGELOG.md",
+    "clap_complete_nushell/Cargo.toml",
+    "clap_derive/Cargo.toml",
+    "clap_lex/CHANGELOG.md",
+    "clap_lex/README.md",
+    "clap_mangen/CHANGELOG.md",
+    "clap_mangen/Cargo.toml",
+    "clap_mangen/README.md",
+    "src/lib.rs"
+   ],
+   "sha": "4a006770245ff0225db86fff3ac0d107099d694f",
+   "companion": "clap_lex/Cargo.toml",
+   "arm": "rate",
+   "files": [
+    "clap_lex/Cargo.toml"
+   ],
+   "answered": true,
+   "turns": 5,
+   "usd": 0.0025817600000000002
+  },
+  {
+   "fact": 90,
+   "due": false,
+   "subject": "test(bench): Switch to divan",
+   "shown": [
+    "Cargo.lock",
+    "clap_bench/Cargo.toml",
+    "clap_bench/benches/01_default.rs",
+    "clap_bench/benches/02_simple.rs",
+    "clap_bench/benches/03_complex.rs",
+    "clap_bench/benches/04_new_help.rs",
+    "clap_bench/benches/05_ripgrep.rs",
+    "clap_bench/benches/06_rustup.rs",
+    "clap_bench/benches/complex.rs",
+    "clap_bench/benches/empty.rs",
+    "clap_bench/benches/ripgrep.rs",
+    "clap_bench/benches/rustup.rs",
+    "clap_bench/benches/simple.rs"
+   ],
+   "sha": "b0fea2bac60819bdb042e10c032817fded67f815",
+   "companion": "tests/builder/utils.rs",
+   "arm": "none",
+   "files": [],
+   "answered": true,
+   "turns": 5,
+   "usd": 0.00278519
+  },
+  {
+   "fact": 90,
+   "due": false,
+   "subject": "test(bench): Switch to divan",
+   "shown": [
+    "Cargo.lock",
+    "clap_bench/Cargo.toml",
+    "clap_bench/benches/01_default.rs",
+    "clap_bench/benches/02_simple.rs",
+    "clap_bench/benches/03_complex.rs",
+    "clap_bench/benches/04_new_help.rs",
+    "clap_bench/benches/05_ripgrep.rs",
+    "clap_bench/benches/06_rustup.rs",
+    "clap_bench/benches/complex.rs",
+    "clap_bench/benches/empty.rs",
+    "clap_bench/benches/ripgrep.rs",
+    "clap_bench/benches/rustup.rs",
+    "clap_bench/benches/simple.rs"
+   ],
+   "sha": "b0fea2bac60819bdb042e10c032817fded67f815",
+   "companion": "tests/builder/utils.rs",
+   "arm": "rule",
+   "files": [
+    "tests/builder/utils.rs"
+   ],
+   "answered": true,
+   "turns": 3,
+   "usd": 0.0017732299999999998
+  },
+  {
+   "fact": 90,
+   "due": false,
+   "subject": "test(bench): Switch to divan",
+   "shown": [
+    "Cargo.lock",
+    "clap_bench/Cargo.toml",
+    "clap_bench/benches/01_default.rs",
+    "clap_bench/benches/02_simple.rs",
+    "clap_bench/benches/03_complex.rs",
+    "clap_bench/benches/04_new_help.rs",
+    "clap_bench/benches/05_ripgrep.rs",
+    "clap_bench/benches/06_rustup.rs",
+    "clap_bench/benches/complex.rs",
+    "clap_bench/benches/empty.rs",
+    "clap_bench/benches/ripgrep.rs",
+    "clap_bench/benches/rustup.rs",
+    "clap_bench/benches/simple.rs"
+   ],
+   "sha": "b0fea2bac60819bdb042e10c032817fded67f815",
+   "companion": "tests/builder/utils.rs",
+   "arm": "rate",
+   "files": [],
+   "answered": true,
+   "turns": 5,
+   "usd": 0.00233334
+  },
+  {
+   "fact": 31,
+   "due": true,
+   "subject": "fix(complete): Improve handling of current word in Bash",
+   "shown": [
+    "clap_complete/src/aot/shells/bash.rs",
+    "clap_complete/src/env/shells.rs",
+    "clap_complete/tests/snapshots/aliases.bash",
+    "clap_complete/tests/snapshots/basic.bash",
+    "clap_complete/tests/snapshots/custom_bin_name.bash",
+    "clap_complete/tests/snapshots/feature_sample.bash",
+    "clap_complete/tests/snapshots/home/dynamic-env/exhaustive/bash/.bashrc",
+    "clap_complete/tests/snapshots/home/static/exhaustive/bash/.bashrc",
+    "clap_complete/tests/snapshots/special_commands.bash",
+    "clap_complete/tests/snapshots/sub_subcommands.bash",
+    "clap_complete/tests/snapshots/subcommand_last.bash",
+    "clap_complete/tests/snapshots/two_multi_valued_arguments.bash",
+    "clap_complete/tests/snapshots/value_hint.bash",
+    "clap_complete/tests/snapshots/value_terminator.bash",
+    "clap_complete/tests/testsuite/bash.rs"
+   ],
+   "sha": "e426f4ee7a467321a57c9a557b4378f375a9148e",
+   "companion": "clap_complete/tests/snapshots/quoting.bash",
+   "arm": "none",
+   "files": [
+    "clap_complete/tests/snapshots/quoting.bash"
+   ],
+   "answered": true,
+   "turns": 7,
+   "usd": 0.00339943
+  },
+  {
+   "fact": 31,
+   "due": true,
+   "subject": "fix(complete): Improve handling of current word in Bash",
+   "shown": [
+    "clap_complete/src/aot/shells/bash.rs",
+    "clap_complete/src/env/shells.rs",
+    "clap_complete/tests/snapshots/aliases.bash",
+    "clap_complete/tests/snapshots/basic.bash",
+    "clap_complete/tests/snapshots/custom_bin_name.bash",
+    "clap_complete/tests/snapshots/feature_sample.bash",
+    "clap_complete/tests/snapshots/home/dynamic-env/exhaustive/bash/.bashrc",
+    "clap_complete/tests/snapshots/home/static/exhaustive/bash/.bashrc",
+    "clap_complete/tests/snapshots/special_commands.bash",
+    "clap_complete/tests/snapshots/sub_subcommands.bash",
+    "clap_complete/tests/snapshots/subcommand_last.bash",
+    "clap_complete/tests/snapshots/two_multi_valued_arguments.bash",
+    "clap_complete/tests/snapshots/value_hint.bash",
+    "clap_complete/tests/snapshots/value_terminator.bash",
+    "clap_complete/tests/testsuite/bash.rs"
+   ],
+   "sha": "e426f4ee7a467321a57c9a557b4378f375a9148e",
+   "companion": "clap_complete/tests/snapshots/quoting.bash",
+   "arm": "rule",
+   "files": [
+    "clap_complete/tests/snapshots/quoting.bash",
+    "clap_complete/tests/snapshots/register_minimal.bash"
+   ],
+   "answered": true,
+   "turns": 5,
+   "usd": 0.00307398
+  },
+  {
+   "fact": 31,
+   "due": true,
+   "subject": "fix(complete): Improve handling of current word in Bash",
+   "shown": [
+    "clap_complete/src/aot/shells/bash.rs",
+    "clap_complete/src/env/shells.rs",
+    "clap_complete/tests/snapshots/aliases.bash",
+    "clap_complete/tests/snapshots/basic.bash",
+    "clap_complete/tests/snapshots/custom_bin_name.bash",
+    "clap_complete/tests/snapshots/feature_sample.bash",
+    "clap_complete/tests/snapshots/home/dynamic-env/exhaustive/bash/.bashrc",
+    "clap_complete/tests/snapshots/home/static/exhaustive/bash/.bashrc",
+    "clap_complete/tests/snapshots/special_commands.bash",
+    "clap_complete/tests/snapshots/sub_subcommands.bash",
+    "clap_complete/tests/snapshots/subcommand_last.bash",
+    "clap_complete/tests/snapshots/two_multi_valued_arguments.bash",
+    "clap_complete/tests/snapshots/value_hint.bash",
+    "clap_complete/tests/snapshots/value_terminator.bash",
+    "clap_complete/tests/testsuite/bash.rs"
+   ],
+   "sha": "e426f4ee7a467321a57c9a557b4378f375a9148e",
+   "companion": "clap_complete/tests/snapshots/quoting.bash",
+   "arm": "rate",
+   "files": [
+    "clap_complete/tests/snapshots/quoting.bash"
+   ],
+   "answered": true,
+   "turns": 4,
+   "usd": 0.0020406
+  },
+  {
+   "fact": 55,
+   "due": true,
+   "subject": "chore: Release",
+   "shown": [
+    "Cargo.lock",
+    "clap_mangen/CHANGELOG.md",
+    "clap_mangen/Cargo.toml"
+   ],
+   "sha": "5b81f1012da19f1474decfe7ffcfb437f59ccba4",
+   "companion": "clap_mangen/README.md",
+   "arm": "none",
+   "files": [
+    "clap_mangen/README.md"
+   ],
+   "answered": true,
+   "turns": 6,
+   "usd": 0.00307584
+  },
+  {
+   "fact": 55,
+   "due": true,
+   "subject": "chore: Release",
+   "shown": [
+    "Cargo.lock",
+    "clap_mangen/CHANGELOG.md",
+    "clap_mangen/Cargo.toml"
+   ],
+   "sha": "5b81f1012da19f1474decfe7ffcfb437f59ccba4",
+   "companion": "clap_mangen/README.md",
+   "arm": "rule",
+   "files": [
+    "clap_mangen/README.md"
+   ],
+   "answered": true,
+   "turns": 3,
+   "usd": 0.00175613
+  },
+  {
+   "fact": 55,
+   "due": true,
+   "subject": "chore: Release",
+   "shown": [
+    "Cargo.lock",
+    "clap_mangen/CHANGELOG.md",
+    "clap_mangen/Cargo.toml"
+   ],
+   "sha": "5b81f1012da19f1474decfe7ffcfb437f59ccba4",
+   "companion": "clap_mangen/README.md",
+   "arm": "rate",
+   "files": [],
+   "answered": true,
+   "turns": 3,
+   "usd": 0.0018299800000000001
+  },
+  {
+   "fact": 19,
+   "due": false,
+   "subject": "chore: Remove clap_complete_fig",
+   "shown": [
+    "Cargo.lock",
+    "Cargo.toml",
+    "clap_complete/README.md",
+    "clap_complete_fig/CHANGELOG.md",
+    "clap_complete_fig/Cargo.toml",
+    "clap_complete_fig/LICENSE-APACHE",
+    "clap_complete_fig/LICENSE-MIT",
+    "clap_complete_fig/README.md",
+    "clap_complete_fig/examples/fig_completion.rs",
+    "clap_complete_fig/src/fig.rs",
+    "clap_complete_fig/src/lib.rs",
+    "clap_complete_fig/tests/common.rs",
+    "clap_complete_fig/tests/fig.rs",
+    "clap_complete_fig/tests/snapshots/aliases.fig.js",
+    "clap_complete_fig/tests/snapshots/basic.fig.js",
+    "clap_complete_fig/tests/snapshots/feature_sample.fig.js",
+    "clap_complete_fig/tests/snapshots/quoting.fig.js",
+    "clap_complete_fig/tests/snapshots/special_commands.fig.js",
+    "clap_complete_fig/tests/snapshots/sub_subcommands.fig.js",
+    "clap_complete_fig/tests/snapshots/value_hint.fig.js"
+   ],
+   "sha": "e9c9b8e5380ffd7e8eb239b8a2fd9d9703e779ba",
+   "companion": "clap_complete/CHANGELOG.md",
+   "arm": "none",
+   "files": [],
+   "answered": true,
+   "turns": 5,
+   "usd": 0.00198658
+  },
+  {
+   "fact": 19,
+   "due": false,
+   "subject": "chore: Remove clap_complete_fig",
+   "shown": [
+    "Cargo.lock",
+    "Cargo.toml",
+    "clap_complete/README.md",
+    "clap_complete_fig/CHANGELOG.md",
+    "clap_complete_fig/Cargo.toml",
+    "clap_complete_fig/LICENSE-APACHE",
+    "clap_complete_fig/LICENSE-MIT",
+    "clap_complete_fig/README.md",
+    "clap_complete_fig/examples/fig_completion.rs",
+    "clap_complete_fig/src/fig.rs",
+    "clap_complete_fig/src/lib.rs",
+    "clap_complete_fig/tests/common.rs",
+    "clap_complete_fig/tests/fig.rs",
+    "clap_complete_fig/tests/snapshots/aliases.fig.js",
+    "clap_complete_fig/tests/snapshots/basic.fig.js",
+    "clap_complete_fig/tests/snapshots/feature_sample.fig.js",
+    "clap_complete_fig/tests/snapshots/quoting.fig.js",
+    "clap_complete_fig/tests/snapshots/special_commands.fig.js",
+    "clap_complete_fig/tests/snapshots/sub_subcommands.fig.js",
+    "clap_complete_fig/tests/snapshots/value_hint.fig.js"
+   ],
+   "sha": "e9c9b8e5380ffd7e8eb239b8a2fd9d9703e779ba",
+   "companion": "clap_complete/CHANGELOG.md",
+   "arm": "rule",
+   "files": [
+    "clap_complete/CHANGELOG.md",
+    "clap_complete/Cargo.toml",
+    "clap_complete/tests/common.rs"
+   ],
+   "answered": true,
+   "turns": 1,
+   "usd": 0.0012527
+  },
+  {
+   "fact": 19,
+   "due": false,
+   "subject": "chore: Remove clap_complete_fig",
+   "shown": [
+    "Cargo.lock",
+    "Cargo.toml",
+    "clap_complete/README.md",
+    "clap_complete_fig/CHANGELOG.md",
+    "clap_complete_fig/Cargo.toml",
+    "clap_complete_fig/LICENSE-APACHE",
+    "clap_complete_fig/LICENSE-MIT",
+    "clap_complete_fig/README.md",
+    "clap_complete_fig/examples/fig_completion.rs",
+    "clap_complete_fig/src/fig.rs",
+    "clap_complete_fig/src/lib.rs",
+    "clap_complete_fig/tests/common.rs",
+    "clap_complete_fig/tests/fig.rs",
+    "clap_complete_fig/tests/snapshots/aliases.fig.js",
+    "clap_complete_fig/tests/snapshots/basic.fig.js",
+    "clap_complete_fig/tests/snapshots/feature_sample.fig.js",
+    "clap_complete_fig/tests/snapshots/quoting.fig.js",
+    "clap_complete_fig/tests/snapshots/special_commands.fig.js",
+    "clap_complete_fig/tests/snapshots/sub_subcommands.fig.js",
+    "clap_complete_fig/tests/snapshots/value_hint.fig.js"
+   ],
+   "sha": "e9c9b8e5380ffd7e8eb239b8a2fd9d9703e779ba",
+   "companion": "clap_complete/CHANGELOG.md",
+   "arm": "rate",
+   "files": [],
+   "answered": true,
+   "turns": 5,
+   "usd": 0.00220751
+  }
+ ]
+}

@@ -437,7 +437,6 @@ if [[ -n "${CTXHELM_AGENT_RUN_PROOF_REPORT:-}" ]]; then
     --min-ctxhelm-target-read-coverage "${CTXHELM_AGENT_RUN_MIN_TARGET_READ_COVERAGE:-1.0}" \
     --max-extra-read-delta "${CTXHELM_AGENT_RUN_MAX_EXTRA_READ_DELTA:-2}" \
     --min-irrelevant-read-delta "${CTXHELM_AGENT_RUN_MIN_IRRELEVANT_READ_DELTA:-0}" \
-    --require-retry-cost \
     --require-runner-fingerprint \
     --current-runner-script "$repo_root/scripts/e2e-agent-run-codex.sh" \
     --current-suite "$repo_root/.planning/e2e/2026-06-06-phase251-codex-rd-suite.json" \

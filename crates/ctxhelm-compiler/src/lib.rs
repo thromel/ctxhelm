@@ -587,9 +587,10 @@ mod tests {
             .related_tests
             .iter()
             .find(|test| test.path == "tests/auth/session.test.ts")
-            .expect("related test should be projected separately from target files");
+            .expect("related test should be listed with its command");
 
-        assert!(!plan
+        // The task names a symbol this test uses, so lexical search finds it too.
+        assert!(plan
             .target_files
             .iter()
             .any(|target| target.path == "tests/auth/session.test.ts"));

@@ -1,0 +1,587 @@
+{
+ "mode": "tool",
+ "model": "claude-haiku-5-5",
+ "usd": 0.236,
+ "errors": [],
+ "rows": [
+  {
+   "sha": "ddae7e6f411c4c87294212152b8d9beea16637e7",
+   "subject": "Correct safety docs",
+   "target": [
+    "clap_lex/src/ext.rs",
+    "clap_lex/src/lib.rs"
+   ],
+   "arm": "alone",
+   "files": [
+    "clap_lex/src/ext.rs",
+    "clap_lex/src/lib.rs"
+   ],
+   "answered": true,
+   "turns": 6,
+   "usd": 0.00394902
+  },
+  {
+   "sha": "ddae7e6f411c4c87294212152b8d9beea16637e7",
+   "subject": "Correct safety docs",
+   "target": [
+    "clap_lex/src/ext.rs",
+    "clap_lex/src/lib.rs"
+   ],
+   "arm": "ctxhelm",
+   "files": [
+    "clap_lex/src/ext.rs",
+    "clap_lex/src/lib.rs"
+   ],
+   "answered": true,
+   "turns": 5,
+   "usd": 0.00331548
+  },
+  {
+   "sha": "93debbf6ec64c1d24e029d84af9c396878464ea0",
+   "subject": "chore: Release",
+   "target": [
+    "CHANGELOG.md",
+    "CITATION.cff",
+    "Cargo.lock",
+    "Cargo.toml",
+    "clap_builder/Cargo.toml",
+    "src/lib.rs"
+   ],
+   "arm": "alone",
+   "files": [
+    "CHANGELOG.md",
+    "CITATION.cff",
+    "Cargo.lock",
+    "Cargo.toml",
+    "clap_builder/Cargo.toml",
+    "src/lib.rs"
+   ],
+   "answered": true,
+   "turns": 29,
+   "usd": 0.015427199999999999
+  },
+  {
+   "sha": "93debbf6ec64c1d24e029d84af9c396878464ea0",
+   "subject": "chore: Release",
+   "target": [
+    "CHANGELOG.md",
+    "CITATION.cff",
+    "Cargo.lock",
+    "Cargo.toml",
+    "clap_builder/Cargo.toml",
+    "src/lib.rs"
+   ],
+   "arm": "ctxhelm",
+   "files": [
+    "CHANGELOG.md",
+    "CITATION.cff",
+    "Cargo.lock",
+    "Cargo.toml",
+    "clap_builder/Cargo.toml",
+    "src/lib.rs"
+   ],
+   "answered": true,
+   "turns": 22,
+   "usd": 0.01110802
+  },
+  {
+   "sha": "00e92171832238e85ab7336a700598a6fb33effe",
+   "subject": "feat(complete)!: Open to new shells for dynamic completions",
+   "target": [
+    "clap_complete/examples/dynamic.rs",
+    "clap_complete/src/dynamic/bash.rs",
+    "clap_complete/src/dynamic/completer.rs",
+    "clap_complete/src/dynamic/mod.rs",
+    "clap_complete/src/dynamic/shells/mod.rs",
+    "clap_complete/src/dynamic/shells/shell.rs"
+   ],
+   "arm": "alone",
+   "files": [
+    "clap_complete/examples/dynamic.rs",
+    "clap_complete/src/dynamic/bash.rs",
+    "clap_complete/src/dynamic/mod.rs",
+    "clap_complete/src/dynamic/shells/shell.rs"
+   ],
+   "answered": true,
+   "turns": 16,
+   "usd": 0.008987760000000001
+  },
+  {
+   "sha": "00e92171832238e85ab7336a700598a6fb33effe",
+   "subject": "feat(complete)!: Open to new shells for dynamic completions",
+   "target": [
+    "clap_complete/examples/dynamic.rs",
+    "clap_complete/src/dynamic/bash.rs",
+    "clap_complete/src/dynamic/completer.rs",
+    "clap_complete/src/dynamic/mod.rs",
+    "clap_complete/src/dynamic/shells/mod.rs",
+    "clap_complete/src/dynamic/shells/shell.rs"
+   ],
+   "arm": "ctxhelm",
+   "files": [
+    "clap_complete/examples/dynamic.rs",
+    "clap_complete/src/dynamic/bash.rs",
+    "clap_complete/src/dynamic/shells/shell.rs",
+    "clap_complete/tests/bash.rs",
+    "clap_complete/tests/dynamic.rs"
+   ],
+   "answered": true,
+   "turns": 17,
+   "usd": 0.00934985
+  },
+  {
+   "sha": "bd9583059be6db26ef07eacbfbd31d634c2cbec6",
+   "subject": "chore: Release",
+   "target": [
+    "Cargo.lock",
+    "clap_complete/CHANGELOG.md",
+    "clap_complete/Cargo.toml",
+    "clap_complete/README.md"
+   ],
+   "arm": "alone",
+   "files": [
+    "Cargo.lock",
+    "clap_complete/CHANGELOG.md",
+    "clap_complete/Cargo.toml"
+   ],
+   "answered": true,
+   "turns": 18,
+   "usd": 0.00918316
+  },
+  {
+   "sha": "bd9583059be6db26ef07eacbfbd31d634c2cbec6",
+   "subject": "chore: Release",
+   "target": [
+    "Cargo.lock",
+    "clap_complete/CHANGELOG.md",
+    "clap_complete/Cargo.toml",
+    "clap_complete/README.md"
+   ],
+   "arm": "ctxhelm",
+   "files": [
+    "Cargo.lock",
+    "clap_complete/CHANGELOG.md",
+    "clap_complete/Cargo.toml",
+    "clap_complete/README.md"
+   ],
+   "answered": true,
+   "turns": 25,
+   "usd": 0.010133040000000001
+  },
+  {
+   "sha": "e1152433694b253bc1fe048b5b2eda96aff79aa0",
+   "subject": "chore: Release",
+   "target": [
+    "Cargo.lock",
+    "clap_complete/CHANGELOG.md",
+    "clap_complete/Cargo.toml",
+    "clap_complete/README.md"
+   ],
+   "arm": "alone",
+   "files": [
+    "Cargo.lock",
+    "clap_complete/CHANGELOG.md",
+    "clap_complete/Cargo.toml",
+    "clap_complete/README.md"
+   ],
+   "answered": true,
+   "turns": 19,
+   "usd": 0.008785920000000001
+  },
+  {
+   "sha": "e1152433694b253bc1fe048b5b2eda96aff79aa0",
+   "subject": "chore: Release",
+   "target": [
+    "Cargo.lock",
+    "clap_complete/CHANGELOG.md",
+    "clap_complete/Cargo.toml",
+    "clap_complete/README.md"
+   ],
+   "arm": "ctxhelm",
+   "files": [
+    "CHANGELOG.md",
+    "CITATION.cff",
+    "Cargo.lock",
+    "Cargo.toml",
+    "clap_builder/Cargo.toml",
+    "src/lib.rs"
+   ],
+   "answered": true,
+   "turns": 20,
+   "usd": 0.009307840000000001
+  },
+  {
+   "sha": "1a6c0de0d761482a6e2c6e6705a4d9fa0668e842",
+   "subject": "chore(deps): Update Rust Stable to v1.92 (#6194)",
+   "target": [
+    ".github/workflows/ci.yml",
+    "Makefile",
+    "tests/derive_ui.rs"
+   ],
+   "arm": "alone",
+   "files": [
+    ".github/workflows/ci.yml",
+    "Makefile",
+    "tests/derive_ui.rs"
+   ],
+   "answered": true,
+   "turns": 6,
+   "usd": 0.004409880000000001
+  },
+  {
+   "sha": "1a6c0de0d761482a6e2c6e6705a4d9fa0668e842",
+   "subject": "chore(deps): Update Rust Stable to v1.92 (#6194)",
+   "target": [
+    ".github/workflows/ci.yml",
+    "Makefile",
+    "tests/derive_ui.rs"
+   ],
+   "arm": "ctxhelm",
+   "files": [
+    ".github/workflows/ci.yml",
+    "Makefile",
+    "tests/derive_ui.rs"
+   ],
+   "answered": true,
+   "turns": 7,
+   "usd": 0.00499171
+  },
+  {
+   "sha": "059db0c1394a904cc83bed3cac2d9c5d6cef7bb0",
+   "subject": "docs(complete): Clarify what flags we're using",
+   "target": [
+    "clap_complete/src/env/shells.rs",
+    "clap_complete/tests/snapshots/home/dynamic-env/exhaustive/fish/fish/completions/exhaustive.fish"
+   ],
+   "arm": "alone",
+   "files": [
+    "clap_complete/examples/completion-derive.rs",
+    "clap_complete/examples/completion.rs"
+   ],
+   "answered": true,
+   "turns": 19,
+   "usd": 0.013157870000000002
+  },
+  {
+   "sha": "059db0c1394a904cc83bed3cac2d9c5d6cef7bb0",
+   "subject": "docs(complete): Clarify what flags we're using",
+   "target": [
+    "clap_complete/src/env/shells.rs",
+    "clap_complete/tests/snapshots/home/dynamic-env/exhaustive/fish/fish/completions/exhaustive.fish"
+   ],
+   "arm": "ctxhelm",
+   "files": [
+    "clap_complete/Cargo.toml"
+   ],
+   "answered": true,
+   "turns": 11,
+   "usd": 0.0071304
+  },
+  {
+   "sha": "7fd7b3e40bd835070253432accf4076bb020beda",
+   "subject": "feat(clap_complete): Support to complete custom value of argument",
+   "target": [
+    "Cargo.toml",
+    "clap_complete/Cargo.toml",
+    "clap_complete/src/dynamic/completer.rs",
+    "clap_complete/tests/testsuite/dynamic.rs"
+   ],
+   "arm": "alone",
+   "files": [
+    "clap_complete/Cargo.toml",
+    "clap_complete/src/dynamic/completer.rs",
+    "clap_complete/tests/testsuite/dynamic.rs"
+   ],
+   "answered": true,
+   "turns": 14,
+   "usd": 0.01075738
+  },
+  {
+   "sha": "7fd7b3e40bd835070253432accf4076bb020beda",
+   "subject": "feat(clap_complete): Support to complete custom value of argument",
+   "target": [
+    "Cargo.toml",
+    "clap_complete/Cargo.toml",
+    "clap_complete/src/dynamic/completer.rs",
+    "clap_complete/tests/testsuite/dynamic.rs"
+   ],
+   "arm": "ctxhelm",
+   "files": [
+    "Cargo.toml",
+    "clap_complete/Cargo.toml",
+    "clap_complete/src/dynamic/completer.rs",
+    "clap_complete/src/dynamic/mod.rs"
+   ],
+   "answered": true,
+   "turns": 19,
+   "usd": 0.013959
+  },
+  {
+   "sha": "e819db4af62e231bcedd976faa488b4e6f46f312",
+   "subject": "chore(ci): Cancel prior CI runs",
+   "target": [
+    ".github/workflows/audit.yml",
+    ".github/workflows/ci.yml",
+    ".github/workflows/committed.yml",
+    ".github/workflows/pre-commit.yml",
+    ".github/workflows/rust-next.yml",
+    ".github/workflows/spelling.yml"
+   ],
+   "arm": "alone",
+   "files": [
+    ".github/workflows/ci.yml"
+   ],
+   "answered": true,
+   "turns": 9,
+   "usd": 0.0032585
+  },
+  {
+   "sha": "e819db4af62e231bcedd976faa488b4e6f46f312",
+   "subject": "chore(ci): Cancel prior CI runs",
+   "target": [
+    ".github/workflows/audit.yml",
+    ".github/workflows/ci.yml",
+    ".github/workflows/committed.yml",
+    ".github/workflows/pre-commit.yml",
+    ".github/workflows/rust-next.yml",
+    ".github/workflows/spelling.yml"
+   ],
+   "arm": "ctxhelm",
+   "files": [
+    ".github/workflows/audit.yml",
+    ".github/workflows/ci.yml",
+    ".github/workflows/committed.yml",
+    ".github/workflows/pre-commit.yml",
+    ".github/workflows/spelling.yml"
+   ],
+   "answered": true,
+   "turns": 5,
+   "usd": 0.00280578
+  },
+  {
+   "sha": "92fd6e71c2c8164539e45a1f619fccdfd8d2fa47",
+   "subject": "fix(derive): Match rustc's error style",
+   "target": [
+    "clap_derive/src/derives/args.rs",
+    "clap_derive/src/derives/subcommand.rs",
+    "examples/derive_ref/interop_tests.md",
+    "tests/derive/help.rs"
+   ],
+   "arm": "alone",
+   "files": [
+    "clap_derive/src/item.rs"
+   ],
+   "answered": true,
+   "turns": 18,
+   "usd": 0.00728098
+  },
+  {
+   "sha": "92fd6e71c2c8164539e45a1f619fccdfd8d2fa47",
+   "subject": "fix(derive): Match rustc's error style",
+   "target": [
+    "clap_derive/src/derives/args.rs",
+    "clap_derive/src/derives/subcommand.rs",
+    "examples/derive_ref/interop_tests.md",
+    "tests/derive/help.rs"
+   ],
+   "arm": "ctxhelm",
+   "files": [
+    "clap_derive/src/derives/subcommand.rs",
+    "clap_derive/src/item.rs",
+    "tests/derive_ui/external_subcommand_wrong_type.stderr",
+    "tests/derive_ui/multiple_external_subcommand.stderr"
+   ],
+   "answered": true,
+   "turns": 12,
+   "usd": 0.008709999999999999
+  },
+  {
+   "sha": "a25c73411d96c655a4ea73a050eba1a39564f737",
+   "subject": "chore(deps): Update dependency STABLE to v1.81.0",
+   "target": [
+    ".github/workflows/ci.yml",
+    "Makefile",
+    "tests/derive_ui.rs"
+   ],
+   "arm": "alone",
+   "files": [
+    ".github/workflows/ci.yml",
+    "Makefile",
+    "tests/derive_ui.rs"
+   ],
+   "answered": true,
+   "turns": 7,
+   "usd": 0.00419289
+  },
+  {
+   "sha": "a25c73411d96c655a4ea73a050eba1a39564f737",
+   "subject": "chore(deps): Update dependency STABLE to v1.81.0",
+   "target": [
+    ".github/workflows/ci.yml",
+    "Makefile",
+    "tests/derive_ui.rs"
+   ],
+   "arm": "ctxhelm",
+   "files": [
+    ".github/workflows/ci.yml",
+    "Makefile",
+    "tests/derive_ui.rs"
+   ],
+   "answered": true,
+   "turns": 5,
+   "usd": 0.0027204100000000004
+  },
+  {
+   "sha": "131de55d50284af7a54287d34699347b74d75709",
+   "subject": "chore(ci): Add m1 runners",
+   "target": [
+    ".github/workflows/ci.yml",
+    ".github/workflows/rust-next.yml"
+   ],
+   "arm": "alone",
+   "files": [
+    ".github/workflows/ci.yml"
+   ],
+   "answered": true,
+   "turns": 6,
+   "usd": 0.00318039
+  },
+  {
+   "sha": "131de55d50284af7a54287d34699347b74d75709",
+   "subject": "chore(ci): Add m1 runners",
+   "target": [
+    ".github/workflows/ci.yml",
+    ".github/workflows/rust-next.yml"
+   ],
+   "arm": "ctxhelm",
+   "files": [
+    ".github/workflows/ci.yml"
+   ],
+   "answered": true,
+   "turns": 7,
+   "usd": 0.0035562300000000005
+  },
+  {
+   "sha": "951536ee6973e889ffa8d227e5e0818261be5fbb",
+   "subject": "chore: Release",
+   "target": [
+    "Cargo.lock",
+    "clap_complete_nushell/CHANGELOG.md",
+    "clap_complete_nushell/Cargo.toml"
+   ],
+   "arm": "alone",
+   "files": [
+    "CHANGELOG.md",
+    "CITATION.cff",
+    "Cargo.lock",
+    "Cargo.toml",
+    "clap_builder/Cargo.toml",
+    "src/lib.rs"
+   ],
+   "answered": true,
+   "turns": 16,
+   "usd": 0.01114441
+  },
+  {
+   "sha": "951536ee6973e889ffa8d227e5e0818261be5fbb",
+   "subject": "chore: Release",
+   "target": [
+    "Cargo.lock",
+    "clap_complete_nushell/CHANGELOG.md",
+    "clap_complete_nushell/Cargo.toml"
+   ],
+   "arm": "ctxhelm",
+   "files": [
+    "CHANGELOG.md",
+    "CITATION.cff",
+    "Cargo.lock",
+    "Cargo.toml",
+    "clap_builder/Cargo.toml",
+    "src/lib.rs"
+   ],
+   "answered": true,
+   "turns": 12,
+   "usd": 0.00834942
+  },
+  {
+   "sha": "8697a6134bc93bd474382c7dbfbe9f00db572ef6",
+   "subject": "chore: Release",
+   "target": [
+    "CHANGELOG.md",
+    "CITATION.cff",
+    "Cargo.lock",
+    "Cargo.toml",
+    "clap_builder/Cargo.toml",
+    "src/lib.rs"
+   ],
+   "arm": "alone",
+   "files": [
+    "CHANGELOG.md",
+    "CITATION.cff",
+    "Cargo.lock",
+    "Cargo.toml",
+    "clap_builder/Cargo.toml",
+    "src/lib.rs"
+   ],
+   "answered": true,
+   "turns": 20,
+   "usd": 0.01149646
+  },
+  {
+   "sha": "8697a6134bc93bd474382c7dbfbe9f00db572ef6",
+   "subject": "chore: Release",
+   "target": [
+    "CHANGELOG.md",
+    "CITATION.cff",
+    "Cargo.lock",
+    "Cargo.toml",
+    "clap_builder/Cargo.toml",
+    "src/lib.rs"
+   ],
+   "arm": "ctxhelm",
+   "files": [
+    "CHANGELOG.md",
+    "CITATION.cff",
+    "Cargo.lock",
+    "Cargo.toml",
+    "clap_builder/Cargo.toml",
+    "src/lib.rs"
+   ],
+   "answered": true,
+   "turns": 16,
+   "usd": 0.011723899999999999
+  },
+  {
+   "sha": "bb6493e890a1fb0d954d64916650688b276c44f1",
+   "subject": "feat(complete): Offer - as a path option",
+   "target": [
+    "clap_complete/src/engine/custom.rs",
+    "clap_complete/tests/testsuite/engine.rs"
+   ],
+   "arm": "alone",
+   "files": [
+    "clap_complete/src/engine/custom.rs",
+    "clap_complete/tests/testsuite/engine.rs"
+   ],
+   "answered": true,
+   "turns": 9,
+   "usd": 0.007079800000000001
+  },
+  {
+   "sha": "bb6493e890a1fb0d954d64916650688b276c44f1",
+   "subject": "feat(complete): Offer - as a path option",
+   "target": [
+    "clap_complete/src/engine/custom.rs",
+    "clap_complete/tests/testsuite/engine.rs"
+   ],
+   "arm": "ctxhelm",
+   "files": [
+    "clap_complete/src/engine/custom.rs",
+    "clap_complete/tests/testsuite/engine.rs"
+   ],
+   "answered": true,
+   "turns": 9,
+   "usd": 0.00667018
+  }
+ ]
+}

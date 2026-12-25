@@ -158,6 +158,10 @@ route to consumption guidance, malformed observed ctxhelm calls route to
 required-call guidance, and comparable no-lift results route to native-baseline
 analysis.
 
+Every lane in both scripts runs once with the same rules. Lanes differ only in
+which ctxhelm calls they make, plus one line of guidance in the memory lane.
+Expected target files are used only for scoring.
+
 The Codex script runs the same five lane modes, but measures native consumption
 through Codex `command_execution` events. It stores command hashes, command
 verbs, exit statuses, path labels, read/discovery counts, and forbidden-command
@@ -220,7 +224,10 @@ counts, read-role counts, tool counts, required-call compliance, preflight
 failure/rate-limit counts, eligible-lane
 counts, ctxhelm evidence hit/miss/evidence-only counts, and the aggregate
 outcome claim. If no baseline plus ctxhelm-assisted lane is comparable, the
-outcome claim is `insufficient_comparable_lanes`. This is the preferred path
+outcome claim is `insufficient_comparable_lanes`. Every ctxhelm lane is compared
+with the baseline in `laneComparisons`. The headline claim always comes from
+`ctxhelm-plan`, chosen before any run, and depends only on target reads. It can be
+`ctxhelm_improved`, `ctxhelm_matched`, or `ctxhelm_regressed`. This is the preferred path
 for comparing native agent search against ctxhelm-assisted exploration across
 repeated tasks.
 
@@ -231,7 +238,7 @@ python3 scripts/check-agent-run-proof.py \
   .ctxhelm/e2e/agent-run-suite-codex.json \
   --workflow suite \
   --require-outcome ctxhelm_improved \
-  --expected-ctxhelm-version "ctxhelm 2.4.7" \
+  --expected-ctxhelm-version "ctxhelm 2.5.0" \
   --expected-client-name codex \
   --expected-client-version "codex-cli 0.137.0" \
   --min-task-count 4 \
@@ -240,7 +247,6 @@ python3 scripts/check-agent-run-proof.py \
   --min-ctxhelm-target-read-coverage 1.0 \
   --max-extra-read-delta 2 \
   --min-irrelevant-read-delta 0 \
-  --require-retry-cost \
   --require-runner-fingerprint \
   --current-runner-script scripts/e2e-agent-run-codex.sh \
   --current-suite .planning/e2e/2026-06-06-phase251-codex-rd-suite.json \
@@ -251,11 +257,12 @@ python3 scripts/check-agent-run-proof.py \
 The checker enforces the source-free privacy contract, runner fingerprint
 metadata, expected client identity, expected ctxhelm version, comparable-lane
 counts, current-suite task hashes and target lists, per-task lane metrics,
-target-read coverage floors, retry-cost fields, discovered-only target counts
-before and after retry, derived `efficiencyStatus` routing, aggregate
+target-read coverage floors, the absence of retried lanes, each lane's score
+recomputed from its recorded metrics, derived
+`efficiencyStatus` routing, aggregate
 consistency against derived task comparisons, lane-summary metrics derived from
-`tasks[*].lanes[*].metrics`, aggregate retry-cost metrics derived from
-per-task retry costs, read-efficiency metrics derived from lane summaries, and
+`tasks[*].lanes[*].metrics`,
+read-efficiency metrics derived from lane summaries, and
 top-level comparison aggregates derived from `tasks[*].comparison`, including
 coverage deltas, read deltas, command deltas, and ctxhelm tool-call observation.
 The JSON audit summary publishes those comparison aggregates as
@@ -282,7 +289,7 @@ report SHA-256, thresholds, factual `privacyStatus`, source-free
 `privacyChecks`, runner metadata,
 identity checks, current runner script freshness, current suite freshness,
 suite-task checks, suite status checks, aggregate metrics, aggregate consistency checks,
-lane-summary metric checks, retry-cost consistency checks, read-efficiency consistency checks,
+lane-summary metric checks, read-efficiency consistency checks,
 comparison aggregate checks, outcome routing checks, task-lane checks, factual
 `boundaryStatus`, boundary checks, and lane quality summaries. `privacyStatus`
 and `boundaryStatus` preserve the report facts, while `privacyChecks` and

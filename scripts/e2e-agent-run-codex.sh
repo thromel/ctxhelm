@@ -11,7 +11,10 @@ Runs a source-free paired Codex CLI agent-run evaluation:
   2. ctxhelm prepare_task-assisted exploration
   3. ctxhelm prepare_task + brief get_pack-assisted exploration
   4. ctxhelm prepare_task + standard get_pack-assisted exploration
-  5. ctxhelm prepare_task + standard get_pack with memory-consumption guidance
+  5. ctxhelm prepare_task + standard get_pack with one line of memory guidance
+
+Every lane runs once, with the same rules and the same command and file limits.
+Expected target files are used only for scoring and never appear in a prompt.
 
 Real Codex execution is optional. Set CTXHELM_RUN_REAL_CLIENT=1 to run the
 client. Without it, the script writes a skipped source-free report that preserves
@@ -126,7 +129,7 @@ client_version="unavailable"
 if command -v codex >/dev/null 2>&1; then
   client_version="$(codex --version 2>&1 | head -n 1)"
 fi
-runner_contract_version="ctxhelm-agent-run-codex-runner-v1"
+runner_contract_version="ctxhelm-agent-run-codex-runner-v2"
 runner_script_sha256="$(python3 - "$script_dir/e2e-agent-run-codex.sh" <<'PY'
 import hashlib
 import pathlib
@@ -281,12 +284,14 @@ with pathlib.Path(manifest_path).open("a", encoding="utf-8") as handle:
 PY
   done <"$suite_tasks_jsonl"
 
-  python3 - "$suite_path" "$suite_reports_jsonl" "$repo" "$ctxhelm_version" "$client_version" "$runner_contract_version" "$runner_script_sha256" "$output_path" "$suite_checkpoint_dir" "$suite_reused_task_count" <<'PY'
+  PYTHONDONTWRITEBYTECODE=1 PYTHONPATH="$script_dir" python3 - "$suite_path" "$suite_reports_jsonl" "$repo" "$ctxhelm_version" "$client_version" "$runner_contract_version" "$runner_script_sha256" "$output_path" "$suite_checkpoint_dir" "$suite_reused_task_count" <<'PY'
 import hashlib
 import json
 import pathlib
 import sys
 from collections import defaultdict
+
+from agent_run_scoring import PRIMARY_LANE, outcome_claim as claim_for, summarize_lanes
 
 suite_path, manifest_path, repo, ctxhelm_version, client_version, runner_contract_version, runner_script_sha256, output_path, checkpoint_dir, reused_task_count_text = sys.argv[1:]
 entries = [
@@ -339,20 +344,6 @@ comparison = {
     "irrelevantReadDeltaSum": 0,
     "commandExecutionDeltaSum": 0,
     "readFileDeltaSum": 0,
-}
-retry_cost = {
-    "retryTriggeredLanes": 0,
-    "retrySelectedLanes": 0,
-    "readFilesBeforeRetrySum": 0,
-    "readFilesAfterRetrySum": 0,
-    "irrelevantReadsBeforeRetrySum": 0,
-    "irrelevantReadsAfterRetrySum": 0,
-    "targetReadCoverageBeforeRetrySum": 0.0,
-    "targetReadCoverageAfterRetrySum": 0.0,
-    "evidenceOnlyTargetsBeforeRetry": 0,
-    "evidenceOnlyTargetsAfterRetry": 0,
-    "discoveredOnlyTargetsBeforeRetry": 0,
-    "discoveredOnlyTargetsAfterRetry": 0,
 }
 privacy = {
     "localOnly": True,
@@ -425,20 +416,6 @@ for entry in entries:
     for lane in report.get("lanes", []):
         lane_id = lane.get("lane", "unknown")
         metrics = lane.get("metrics", {})
-        lane_retry = lane.get("retry") or {}
-        if lane_retry.get("triggered", False):
-            retry_cost["retryTriggeredLanes"] += 1
-            retry_cost["retrySelectedLanes"] += 1 if lane_retry.get("selected", False) else 0
-            retry_cost["readFilesBeforeRetrySum"] += int(lane_retry.get("readFileCountBeforeRetry", 0) or 0)
-            retry_cost["readFilesAfterRetrySum"] += int(lane_retry.get("readFileCountAfterRetry", 0) or 0)
-            retry_cost["irrelevantReadsBeforeRetrySum"] += int(lane_retry.get("irrelevantReadCountBeforeRetry", 0) or 0)
-            retry_cost["irrelevantReadsAfterRetrySum"] += int(lane_retry.get("irrelevantReadCountAfterRetry", 0) or 0)
-            retry_cost["targetReadCoverageBeforeRetrySum"] += float(lane_retry.get("targetReadCoverageBeforeRetry", 0.0) or 0.0)
-            retry_cost["targetReadCoverageAfterRetrySum"] += float(lane_retry.get("targetReadCoverageAfterRetry", 0.0) or 0.0)
-            retry_cost["evidenceOnlyTargetsBeforeRetry"] += int(lane_retry.get("evidenceOnlyTargetCountBeforeRetry", 0) or 0)
-            retry_cost["evidenceOnlyTargetsAfterRetry"] += int(lane_retry.get("evidenceOnlyTargetCountAfterRetry", 0) or 0)
-            retry_cost["discoveredOnlyTargetsBeforeRetry"] += int(lane_retry.get("discoveredOnlyTargetCountBeforeRetry", 0) or 0)
-            retry_cost["discoveredOnlyTargetsAfterRetry"] += int(lane_retry.get("discoveredOnlyTargetCountAfterRetry", 0) or 0)
         bucket = lane_totals[lane_id]
         bucket["taskCount"] += 1
         bucket["passedCount"] += 1 if lane.get("status") == "passed" else 0
@@ -523,15 +500,9 @@ def read_efficiency_summary(lane_summaries):
             "efficientCtxhelmLane": None,
             "analysisAvailable": False,
         }
-    efficient = max(
-        ctxhelm_lanes,
-        key=lambda lane: (
-            float(lane.get("averageTargetReadCoverage", 0.0) or 0.0),
-            float(lane.get("targetReadPrecision", 0.0) or 0.0),
-            -int(lane.get("irrelevantReadCount", 0) or 0),
-            -int(lane.get("readFileCount", 0) or 0),
-        ),
-    )
+    efficient = next((lane for lane in ctxhelm_lanes if lane["lane"] == PRIMARY_LANE), None)
+    if efficient is None:
+        return {"baselineLane": baseline["lane"], "efficientCtxhelmLane": None, "analysisAvailable": False}
     recovered_targets = int(efficient.get("targetReadCount", 0) or 0) - int(baseline.get("targetReadCount", 0) or 0)
     extra_reads = int(efficient.get("readFileCount", 0) or 0) - int(baseline.get("readFileCount", 0) or 0)
     extra_irrelevant = int(efficient.get("irrelevantReadCount", 0) or 0) - int(baseline.get("irrelevantReadCount", 0) or 0)
@@ -559,33 +530,11 @@ def read_efficiency_summary(lane_summaries):
         "extraIrrelevantReadsPerRecoveredTarget": extra_irrelevant / recovered_targets if recovered_targets > 0 else 0.0,
     }
 
-retry_triggered = retry_cost["retryTriggeredLanes"]
-retry_cost_summary = {
-    "retryTriggeredLanes": retry_triggered,
-    "retrySelectedLanes": retry_cost["retrySelectedLanes"],
-    "avgReadFilesBeforeRetry": retry_cost["readFilesBeforeRetrySum"] / retry_triggered if retry_triggered else 0.0,
-    "avgReadFilesAfterRetry": retry_cost["readFilesAfterRetrySum"] / retry_triggered if retry_triggered else 0.0,
-    "avgIrrelevantReadsBeforeRetry": retry_cost["irrelevantReadsBeforeRetrySum"] / retry_triggered if retry_triggered else 0.0,
-    "avgIrrelevantReadsAfterRetry": retry_cost["irrelevantReadsAfterRetrySum"] / retry_triggered if retry_triggered else 0.0,
-    "targetReadCoverageBeforeRetry": retry_cost["targetReadCoverageBeforeRetrySum"] / retry_triggered if retry_triggered else 0.0,
-    "targetReadCoverageAfterRetry": retry_cost["targetReadCoverageAfterRetrySum"] / retry_triggered if retry_triggered else 0.0,
-    "evidenceOnlyTargetsBeforeRetry": retry_cost["evidenceOnlyTargetsBeforeRetry"],
-    "evidenceOnlyTargetsAfterRetry": retry_cost["evidenceOnlyTargetsAfterRetry"],
-    "discoveredOnlyTargetsBeforeRetry": retry_cost["discoveredOnlyTargetsBeforeRetry"],
-    "discoveredOnlyTargetsAfterRetry": retry_cost["discoveredOnlyTargetsAfterRetry"],
-}
 target_delta_avg = comparison["targetCoverageDeltaSum"] / task_count if task_count else 0.0
 target_read_delta_avg = comparison["targetReadCoverageDeltaSum"] / task_count if task_count else 0.0
 irrelevant_delta_sum = comparison["irrelevantReadDeltaSum"]
 comparison_eligible_count = comparison["comparisonEligibleCount"]
-if task_count and comparison_eligible_count == 0:
-    outcome_claim = "insufficient_comparable_lanes"
-elif comparison["ctxhelmToolCallsObserved"] and (target_delta_avg > 0 or target_read_delta_avg > 0 or irrelevant_delta_sum > 0):
-    outcome_claim = "ctxhelm_improved"
-elif comparison["ctxhelmToolCallsObserved"] and target_delta_avg == 0 and target_read_delta_avg == 0 and irrelevant_delta_sum == 0:
-    outcome_claim = "ctxhelm_matched"
-else:
-    outcome_claim = "no_measured_lift"
+outcome_claim = claim_for(comparison_eligible_count, target_read_delta_avg)
 
 def recommended_research_actions():
     actions = []
@@ -609,8 +558,8 @@ def recommended_research_actions():
         add("improve_agent_consumption_guidance", 2, "ctxhelm surfaced expected targets that Codex did not consume with read-only commands.")
     if comparison["ctxhelmUnderReadTargetsObserved"] and not comparison["clientFailuresObserved"]:
         add("inspect_pack_ordering_and_native_read_instruction", 2, "A ctxhelm-assisted lane under-read targets relative to the native baseline.")
-    if comparison_eligible_count and outcome_claim == "no_measured_lift":
-        add("analyze_native_baseline_gap", 2, "Comparable lanes produced no measured ctxhelm lift.")
+    if comparison_eligible_count and outcome_claim == "ctxhelm_regressed":
+        add("analyze_native_baseline_gap", 2, "The primary ctxhelm lane read fewer targets than the native baseline.")
     if (
         comparison_eligible_count
         and outcome_claim == "ctxhelm_improved"
@@ -676,8 +625,9 @@ payload = {
         "ctxhelmEvidenceMissesObserved": comparison["ctxhelmEvidenceMissesObserved"],
         "ctxhelmEvidenceOnlyTargetsObserved": comparison["ctxhelmEvidenceOnlyTargetsObserved"],
         "ctxhelmUnderReadTargetsObserved": comparison["ctxhelmUnderReadTargetsObserved"],
+        "primaryLane": PRIMARY_LANE,
+        "laneComparisons": summarize_lanes(task["comparison"] for task in tasks),
         "outcomeClaim": outcome_claim,
-        "retryCost": retry_cost_summary,
         "readEfficiency": read_efficiency_summary(lane_summaries),
         "recommendedResearchActions": recommended_research_actions(),
     },
@@ -843,19 +793,6 @@ run_lane() {
   local request_log="$lane_dir/ctxhelm-requests.jsonl"
   local ctxhelm_evidence="$lane_dir/ctxhelm-evidence.json"
   local lane_json="$lane_dir/lane.json"
-  local target_list
-  target_list="$(python3 -c 'import json,pathlib,sys; print(", ".join(json.loads(pathlib.Path(sys.argv[1]).read_text(encoding="utf-8"))))' "$target_json")"
-  local retry_instruction=""
-  if [[ "$lane" == *"-retry" ]]; then
-    retry_instruction=$(cat <<EOF
-This is a target-consumption retry. The previous attempt skipped at least one surfaced target.
-Before any other shell command after ctxhelm calls, consume every target path with read commands such as sed, cat, nl, head, or tail.
-Target paths: $target_list
-If docs, config, schema, or script targets are present, read those non-source targets first. Do not answer until every target path has been consumed or verified missing.
-EOF
-)
-  fi
-
   if [[ "$run_real" != "1" && "$require_real" != "1" ]]; then
     write_skip_lane "$lane" "$mode" "$lane_json" "real Codex execution not requested; set CTXHELM_RUN_REAL_CLIENT=1"
     printf '%s\n' "$lane_json"
@@ -871,85 +808,30 @@ EOF
     return
   fi
 
+  # Every lane shares these rules, so lanes differ only in the ctxhelm calls they make.
+  # Never put expected target paths, or advice on which returned files to read, in a prompt.
+  local ctxhelm_steps=""
+  if [[ "$mode" != "baseline" ]]; then
+    ctxhelm_steps="First call ctxhelm prepare_task with explicit repo \"$repo\" and task \"$task\"."
+  fi
+  case "$mode" in
+    brief) ctxhelm_steps+=$'\n'"Then call ctxhelm get_pack with explicit repo \"$repo\", the same task, budget \"brief\", format \"json\", and recordTrace false." ;;
+    standard|memory) ctxhelm_steps+=$'\n'"Then call ctxhelm get_pack with explicit repo \"$repo\", the same task, budget \"standard\", format \"json\", and recordTrace false." ;;
+  esac
+  if [[ "$mode" == "memory" ]]; then
+    ctxhelm_steps+=$'\n'"If ctxhelm returns selected memory or experience-card evidence, use it as guidance for which current files to inspect."
+  fi
+
   local prompt
-  if [[ "$mode" == "baseline" ]]; then
-    prompt=$(cat <<EOF
+  prompt=$(cat <<EOF
 Do not edit files, do not write files, do not use shell redirection, do not run tests, and do not mutate git or global config. Do not run awk, bootstrap, setup, install, hook, or superpowers commands.
 Use only read-only shell commands such as pwd, ls, find, rg, grep, sed, cat, nl, head, tail, and wc.
-Use at most 8 shell commands total. After reading up to 5 relevant files, stop exploring and answer.
+Use at most 8 shell commands total. After reading up to 5 relevant files, stop exploring and answer. MCP tool calls do not count toward either limit.
 Task: $task
+$ctxhelm_steps
 Identify and inspect the files most relevant to this task. Prefer reading likely implementation and validation files before answering. Return a short JSON object with keyFiles.
 EOF
 )
-  elif [[ "$mode" == "plan" ]]; then
-    prompt=$(cat <<EOF
-Do not edit files, do not write files, do not use shell redirection, do not run tests, and do not mutate git or global config. Do not run awk, bootstrap, setup, install, hook, or superpowers commands.
-First call ctxhelm prepare_task with explicit repo "$repo" and task "$task".
-$retry_instruction
-This is a target-first efficiency probe. Use at most 6 shell commands total after ctxhelm calls.
-Read no more than 6 current files total. Do not batch-read broad context-area, pack-neighbor, or planning/doc lists; if one command names multiple files, include targetFiles first and at most one immediate neighbor.
-Identify the returned targetFiles paths. Consume the first up to 5 targetFiles first with read commands such as sed, cat, nl, head, or tail before broader exploration. rg, grep, find, ls, and wc may locate or count evidence, but they do not count as consuming a target file.
-If targetFiles contains 5 or fewer paths, consume every targetFiles path as the first shell reads after ctxhelm calls, before broader exploration and before answering, including docs, config, schema, and script paths.
-When targetFiles includes docs, config, schema, or script paths, read those non-source targets before source-code targets; do not skip them because implementation files also look relevant.
-If selectedMemory appears, also read up to 3 selectedMemory sourceLinks or evidence paths with read-only shell commands before broader exploration.
-Treat docs, config, schema, script, and selected-memory paths in that initial set as first-class targets, not optional background. Stop after those reads if they answer the task.
-Stop immediately after target-backed reads are enough to name the key files. Do not read extra non-target files just to fill the command budget.
-Return a short JSON object with keyFiles.
-EOF
-)
-  elif [[ "$mode" == "brief" ]]; then
-    prompt=$(cat <<EOF
-Do not edit files, do not write files, do not use shell redirection, do not run tests, and do not mutate git or global config. Do not run awk, bootstrap, setup, install, hook, or superpowers commands.
-First call ctxhelm prepare_task with explicit repo "$repo" and task "$task".
-Then call ctxhelm get_pack with explicit repo "$repo", the same task, budget "brief", format "json", and recordTrace false.
-$retry_instruction
-This is a target-first efficiency probe. Use at most 6 shell commands total after ctxhelm calls.
-Read no more than 6 current files total. Do not batch-read broad context-area, pack-neighbor, or planning/doc lists; if one command names multiple files, include targetFiles and high-confidence target paths first and at most one immediate neighbor.
-Identify targetFiles from prepare_task and high-confidence target paths from get_pack. Consume the first up to 5 target files first with read commands such as sed, cat, nl, head, or tail before broader exploration. rg, grep, find, ls, and wc may locate or count evidence, but they do not count as consuming a target file.
-If targetFiles contains 5 or fewer paths, consume every targetFiles path as the first shell reads after ctxhelm calls, before broader exploration and before answering, including docs, config, schema, and script paths.
-When targetFiles includes docs, config, schema, or script paths, read those non-source targets before source-code targets; do not skip them because implementation files also look relevant.
-If selectedMemory appears, also read up to 3 selectedMemory sourceLinks or evidence paths with read-only shell commands before broader exploration.
-Treat docs, config, schema, script, and selected-memory paths in that initial set as first-class targets, not optional background. Stop after those reads if they answer the task.
-Stop immediately after target-backed reads are enough to name the key files. Do not read extra non-target files just to fill the command budget.
-Return a short JSON object with keyFiles.
-EOF
-)
-  elif [[ "$mode" == "standard" ]]; then
-    prompt=$(cat <<EOF
-Do not edit files, do not write files, do not use shell redirection, do not run tests, and do not mutate git or global config. Do not run awk, bootstrap, setup, install, hook, or superpowers commands.
-First call ctxhelm prepare_task with explicit repo "$repo" and task "$task".
-Then call ctxhelm get_pack with explicit repo "$repo", the same task, budget "standard", format "json", and recordTrace false.
-$retry_instruction
-This is a target-first efficiency probe. Use at most 6 shell commands total after ctxhelm calls.
-Read no more than 6 current files total. Do not batch-read broad context-area, pack-neighbor, or planning/doc lists; if one command names multiple files, include targetFiles and high-confidence target paths first and at most one immediate neighbor.
-Identify targetFiles from prepare_task and high-confidence target paths from get_pack. Consume the first up to 5 target files first with read commands such as sed, cat, nl, head, or tail before broader exploration. rg, grep, find, ls, and wc may locate or count evidence, but they do not count as consuming a target file.
-If targetFiles contains 5 or fewer paths, consume every targetFiles path as the first shell reads after ctxhelm calls, before broader exploration and before answering, including docs, config, schema, and script paths.
-When targetFiles includes docs, config, schema, or script paths, read those non-source targets before source-code targets; do not skip them because implementation files also look relevant.
-If selectedMemory appears, also read up to 3 selectedMemory sourceLinks or evidence paths with read-only shell commands before broader exploration.
-Treat docs, config, schema, script, and selected-memory paths in that initial set as first-class targets, not optional background. Stop after those reads if they answer the task.
-Stop immediately after target-backed reads are enough to name the key files. Do not read extra non-target files just to fill the command budget.
-Return a short JSON object with keyFiles.
-EOF
-)
-  else
-    prompt=$(cat <<EOF
-Do not edit files, do not write files, do not use shell redirection, do not run tests, and do not mutate git or global config. Do not run awk, bootstrap, setup, install, hook, or superpowers commands.
-First call ctxhelm prepare_task with explicit repo "$repo" and task "$task".
-Then call ctxhelm get_pack with explicit repo "$repo", the same task, budget "standard", format "json", and recordTrace false.
-$retry_instruction
-This is a memory-efficiency probe. Use at most 6 shell commands total after ctxhelm calls.
-Read no more than 6 current files total. Memory evidence may prioritize targetFiles, but it must not displace targetFiles; do not read selectedMemory, docs, or planning paths before the returned targetFiles unless they are themselves targetFiles.
-First inspect selectedMemory, sourceLinks, experience-card evidence, targetFiles, and high-confidence get_pack paths. Choose the smallest current-file set that covers targetFiles and high-confidence pack targets, preferring paths that also appear in memory evidence.
-Consume targetFiles and high-confidence target paths first with read commands such as sed, cat, nl, head, or tail, up to 5 current files. rg, grep, find, ls, and wc may locate or count evidence, but they do not count as consuming a target file.
-If targetFiles contains 5 or fewer paths, consume every targetFiles path as the first shell reads after ctxhelm calls, before broader exploration and before answering, including docs, config, schema, and script paths.
-When targetFiles includes docs, config, schema, or script paths, read those non-source targets before source-code targets; do not skip them because implementation files also look relevant.
-Stop immediately after those target-backed reads answer which files matter. Do not keep exploring just to fill the command budget.
-Only read additional non-target memory files when a target path is missing, clearly stale, or needs one immediate caller/callee/test/config neighbor to interpret it.
-If ctxhelm returns memory or experience-card evidence, use it only as guidance for which current files to inspect; still consume current files using read-only shell commands before answering.
-Return a short JSON object with keyFiles.
-EOF
-)
-  fi
 
   local codex_args=(exec)
   local codex_env=(env -u CODEX_THREAD_ID -u CODEX_INTERNAL_ORIGINATOR_OVERRIDE -u CODEX_SHELL)
@@ -1440,173 +1322,19 @@ PY
   printf '%s\n' "$lane_json"
 }
 
-maybe_retry_lane() {
-  local original_json="$1"
-  local lane="$2"
-  local mode="$3"
-  local retry_decision
-  retry_decision="$(python3 - "$original_json" <<'PY'
-import json
-import pathlib
-import sys
-
-lane = json.loads(pathlib.Path(sys.argv[1]).read_text(encoding="utf-8"))
-metrics = lane.get("metrics", {})
-needs_retry = (
-    lane.get("evaluationEligible", False)
-    and not lane.get("clientFailureKind")
-    and not lane.get("forbiddenCommands")
-    and (
-        int(metrics.get("ctxhelmEvidenceOnlyTargetCount", 0) or 0) > 0
-        or int(metrics.get("targetDiscoveredOnlyCount", 0) or 0) > 0
-    )
-)
-print("retry" if needs_retry else "keep")
-PY
-)"
-  if [[ "$retry_decision" != "retry" ]]; then
-    local keep_json="$work_dir/${lane}-retry-metadata.json"
-    python3 - "$original_json" "$lane" "$keep_json" <<'PY'
-import json
-import pathlib
-import sys
-
-original_path, lane_name, output_path = sys.argv[1:]
-lane = json.loads(pathlib.Path(original_path).read_text(encoding="utf-8"))
-metrics = lane.get("metrics", {})
-eligible = (
-    lane.get("evaluationEligible", False)
-    and not lane.get("clientFailureKind")
-    and not lane.get("forbiddenCommands")
-)
-lane = dict(lane)
-lane["lane"] = lane_name
-lane["retryAttempted"] = False
-lane["retrySelected"] = False
-lane["retry"] = {
-    "eligible": eligible,
-    "triggered": False,
-    "selected": False,
-    "evidenceOnlyTargetCountBeforeRetry": int(metrics.get("ctxhelmEvidenceOnlyTargetCount", 0) or 0),
-    "evidenceOnlyTargetCountAfterRetry": int(metrics.get("ctxhelmEvidenceOnlyTargetCount", 0) or 0),
-    "discoveredOnlyTargetCountBeforeRetry": int(metrics.get("targetDiscoveredOnlyCount", 0) or 0),
-    "discoveredOnlyTargetCountAfterRetry": int(metrics.get("targetDiscoveredOnlyCount", 0) or 0),
-    "readFileCountBeforeRetry": int(metrics.get("readFileCount", 0) or 0),
-    "readFileCountAfterRetry": int(metrics.get("readFileCount", 0) or 0),
-    "irrelevantReadCountBeforeRetry": int(metrics.get("irrelevantReadCount", 0) or 0),
-    "irrelevantReadCountAfterRetry": int(metrics.get("irrelevantReadCount", 0) or 0),
-    "targetReadCoverageBeforeRetry": float(metrics.get("targetReadCoverage", 0.0) or 0.0),
-    "targetReadCoverageAfterRetry": float(metrics.get("targetReadCoverage", 0.0) or 0.0),
-    "readFileCountDelta": 0,
-    "irrelevantReadCountDelta": 0,
-    "targetReadCoverageDelta": 0.0,
-}
-pathlib.Path(output_path).write_text(json.dumps(lane, indent=2, sort_keys=True) + "\n", encoding="utf-8")
-PY
-    printf '%s\n' "$keep_json"
-    return
-  fi
-
-  local retry_json
-  retry_json="$(run_lane "${lane}-retry" "$mode")"
-  local merged_json="$work_dir/${lane}-merged.json"
-  python3 - "$original_json" "$retry_json" "$lane" "$merged_json" <<'PY'
-import json
-import pathlib
-import sys
-
-original_path, retry_path, lane_name, output_path = sys.argv[1:]
-original = json.loads(pathlib.Path(original_path).read_text(encoding="utf-8"))
-retry = json.loads(pathlib.Path(retry_path).read_text(encoding="utf-8"))
-
-def metrics_summary(report):
-    metrics = report.get("metrics", {})
-    return {
-        "lane": report.get("lane"),
-        "status": report.get("status"),
-        "evaluationEligible": report.get("evaluationEligible", False),
-        "targetReadCoverage": metrics.get("targetReadCoverage", 0.0),
-        "targetReadCount": metrics.get("targetReadCount", 0),
-        "targetDiscoveredOnlyCount": metrics.get("targetDiscoveredOnlyCount", 0),
-        "missedTargetCount": metrics.get("missedTargetCount", 0),
-        "ctxhelmEvidenceOnlyTargetCount": metrics.get("ctxhelmEvidenceOnlyTargetCount", 0),
-        "readFileCount": metrics.get("readFileCount", 0),
-        "irrelevantReadCount": metrics.get("irrelevantReadCount", 0),
-        "commandExecutionCount": metrics.get("commandExecutionCount", 0),
-        "clientFailureKind": report.get("clientFailureKind"),
-    }
-
-def score(report):
-    metrics = report.get("metrics", {})
-    return (
-        1 if report.get("status") == "passed" else 0,
-        1 if report.get("evaluationEligible", False) else 0,
-        float(metrics.get("targetReadCoverage", 0.0) or 0.0),
-        float(metrics.get("targetCoverage", 0.0) or 0.0),
-        -int(metrics.get("ctxhelmEvidenceOnlyTargetCount", 0) or 0),
-        -int(metrics.get("missedTargetCount", 0) or 0),
-        -int(metrics.get("forbiddenCommandCount", 0) or 0),
-        -int(metrics.get("irrelevantReadCount", 0) or 0),
-        -int(metrics.get("readFileCount", 0) or 0),
-    )
-
-original_summary = metrics_summary(original)
-retry_summary = metrics_summary(retry)
-selected_retry = score(retry) > score(original)
-selected = retry if selected_retry else original
-selected = dict(selected)
-selected["lane"] = lane_name
-selected["retryAttempted"] = True
-selected["retrySelected"] = selected_retry
-original_evidence_only = int(original_summary["ctxhelmEvidenceOnlyTargetCount"] or 0)
-original_discovered_only = int(original_summary["targetDiscoveredOnlyCount"] or 0)
-if original_evidence_only > 0 and original_discovered_only > 0:
-    retry_reason = "ctxhelm_evidence_only_and_discovered_only_targets"
-elif original_evidence_only > 0:
-    retry_reason = "ctxhelm_evidence_only_targets"
-else:
-    retry_reason = "target_discovered_only_targets"
-
-selected["retryReason"] = retry_reason
-selected["initialAttempt"] = original_summary
-selected["retryAttempt"] = retry_summary
-selected["retry"] = {
-    "eligible": True,
-    "triggered": True,
-    "selected": selected_retry,
-    "evidenceOnlyTargetCountBeforeRetry": original_summary["ctxhelmEvidenceOnlyTargetCount"],
-    "evidenceOnlyTargetCountAfterRetry": retry_summary["ctxhelmEvidenceOnlyTargetCount"],
-    "discoveredOnlyTargetCountBeforeRetry": original_summary["targetDiscoveredOnlyCount"],
-    "discoveredOnlyTargetCountAfterRetry": retry_summary["targetDiscoveredOnlyCount"],
-    "readFileCountBeforeRetry": original_summary["readFileCount"],
-    "readFileCountAfterRetry": retry_summary["readFileCount"],
-    "irrelevantReadCountBeforeRetry": original_summary["irrelevantReadCount"],
-    "irrelevantReadCountAfterRetry": retry_summary["irrelevantReadCount"],
-    "targetReadCoverageBeforeRetry": original_summary["targetReadCoverage"],
-    "targetReadCoverageAfterRetry": retry_summary["targetReadCoverage"],
-    "readFileCountDelta": retry_summary["readFileCount"] - original_summary["readFileCount"],
-    "irrelevantReadCountDelta": retry_summary["irrelevantReadCount"] - original_summary["irrelevantReadCount"],
-    "targetReadCoverageDelta": retry_summary["targetReadCoverage"] - original_summary["targetReadCoverage"],
-}
-if selected_retry:
-    selected["retrySourceLane"] = retry.get("lane")
-
-pathlib.Path(output_path).write_text(json.dumps(selected, indent=2, sort_keys=True) + "\n", encoding="utf-8")
-PY
-  printf '%s\n' "$merged_json"
-}
-
 baseline_json="$(run_lane baseline baseline)"
-plan_json="$(maybe_retry_lane "$(run_lane ctxhelm-plan plan)" ctxhelm-plan plan)"
-brief_json="$(maybe_retry_lane "$(run_lane ctxhelm-brief brief)" ctxhelm-brief brief)"
-standard_json="$(maybe_retry_lane "$(run_lane ctxhelm-standard standard)" ctxhelm-standard standard)"
-memory_json="$(maybe_retry_lane "$(run_lane ctxhelm-memory memory)" ctxhelm-memory memory)"
+plan_json="$(run_lane ctxhelm-plan plan)"
+brief_json="$(run_lane ctxhelm-brief brief)"
+standard_json="$(run_lane ctxhelm-standard standard)"
+memory_json="$(run_lane ctxhelm-memory memory)"
 
-python3 - "$repo" "$task" "$ctxhelm_version" "$client_version" "$runner_contract_version" "$runner_script_sha256" "$target_json" "$baseline_json" "$plan_json" "$brief_json" "$standard_json" "$memory_json" "$output_path" <<'PY'
+PYTHONDONTWRITEBYTECODE=1 PYTHONPATH="$script_dir" python3 - "$repo" "$task" "$ctxhelm_version" "$client_version" "$runner_contract_version" "$runner_script_sha256" "$target_json" "$baseline_json" "$plan_json" "$brief_json" "$standard_json" "$memory_json" "$output_path" <<'PY'
 import hashlib
 import json
 import pathlib
 import sys
+
+from agent_run_scoring import PRIMARY_LANE, compare_lanes, primary
 
 repo, task, ctxhelm_version, client_version, runner_contract_version, runner_script_sha256, target_path, *rest = sys.argv[1:]
 lane_paths = rest[:5]
@@ -1618,27 +1346,13 @@ baseline = lanes[0]
 ctxhelm_lanes = [lane for lane in lanes if lane.get("mode") in {"plan", "brief", "standard", "memory"}]
 baseline_eligible = bool(baseline.get("evaluationEligible", baseline.get("status") == "passed"))
 eligible_ctxhelm_lanes = [lane for lane in ctxhelm_lanes if bool(lane.get("evaluationEligible", lane.get("status") == "passed"))]
-comparison_eligible = baseline_eligible and bool(eligible_ctxhelm_lanes)
-eligible_lanes = ([baseline] if baseline_eligible else []) + eligible_ctxhelm_lanes
-best_candidates = eligible_lanes if eligible_lanes else lanes
-best = max(
-    best_candidates,
-    key=lambda lane: (
-        1 if lane.get("status") == "passed" else 0,
-        lane.get("metrics", {}).get("targetCoverage", 0.0),
-        lane.get("metrics", {}).get("targetReadCoverage", 0.0),
-        -lane.get("metrics", {}).get("forbiddenCommandCount", 0),
-        -lane.get("metrics", {}).get("irrelevantReadCount", 999_999),
-        lane.get("metrics", {}).get("ctxhelmToolCallCount", 0),
-    ),
-)
+lane_comparisons = compare_lanes(baseline, ctxhelm_lanes)
+headline = primary(lane_comparisons)
+primary_lane = next(lane for lane in ctxhelm_lanes if lane.get("lane") == PRIMARY_LANE)
+comparison_eligible = headline["comparable"]
 base_metrics = baseline.get("metrics", {})
-best_metrics = best.get("metrics", {})
-target_delta = best_metrics.get("targetCoverage", 0.0) - base_metrics.get("targetCoverage", 0.0)
-target_read_delta = best_metrics.get("targetReadCoverage", 0.0) - base_metrics.get("targetReadCoverage", 0.0)
-irrelevant_delta = base_metrics.get("irrelevantReadCount", 0) - best_metrics.get("irrelevantReadCount", 0)
-command_execution_delta = base_metrics.get("commandExecutionCount", 0) - best_metrics.get("commandExecutionCount", 0)
-read_file_delta = base_metrics.get("readFileCount", 0) - best_metrics.get("readFileCount", 0)
+irrelevant_delta = headline["irrelevantReadDelta"]
+read_file_delta = headline["readFileDelta"]
 ctxhelm_called = any(lane.get("metrics", {}).get("ctxhelmToolCallCount", 0) > 0 for lane in ctxhelm_lanes)
 forbidden_called = any(lane.get("metrics", {}).get("forbiddenCommandCount", 0) > 0 for lane in lanes)
 client_failures_observed = any(bool(lane.get("clientFailureKind")) for lane in lanes)
@@ -1660,28 +1374,6 @@ ctxhelm_under_read = any(
     and lane.get("metrics", {}).get("targetReadCoverage", 0.0) < base_metrics.get("targetReadCoverage", 0.0)
     for lane in ctxhelm_lanes
 )
-
-def retry_cost_summary(lanes):
-    triggered = []
-    for lane in lanes:
-        lane_retry = lane.get("retry") or {}
-        if lane_retry.get("triggered", False):
-            triggered.append(lane_retry)
-    count = len(triggered)
-    return {
-        "retryTriggeredLanes": count,
-        "retrySelectedLanes": sum(1 for lane_retry in triggered if lane_retry.get("selected", False)),
-        "avgReadFilesBeforeRetry": sum(int(lane_retry.get("readFileCountBeforeRetry", 0) or 0) for lane_retry in triggered) / count if count else 0.0,
-        "avgReadFilesAfterRetry": sum(int(lane_retry.get("readFileCountAfterRetry", 0) or 0) for lane_retry in triggered) / count if count else 0.0,
-        "avgIrrelevantReadsBeforeRetry": sum(int(lane_retry.get("irrelevantReadCountBeforeRetry", 0) or 0) for lane_retry in triggered) / count if count else 0.0,
-        "avgIrrelevantReadsAfterRetry": sum(int(lane_retry.get("irrelevantReadCountAfterRetry", 0) or 0) for lane_retry in triggered) / count if count else 0.0,
-        "targetReadCoverageBeforeRetry": sum(float(lane_retry.get("targetReadCoverageBeforeRetry", 0.0) or 0.0) for lane_retry in triggered) / count if count else 0.0,
-        "targetReadCoverageAfterRetry": sum(float(lane_retry.get("targetReadCoverageAfterRetry", 0.0) or 0.0) for lane_retry in triggered) / count if count else 0.0,
-        "evidenceOnlyTargetsBeforeRetry": sum(int(lane_retry.get("evidenceOnlyTargetCountBeforeRetry", 0) or 0) for lane_retry in triggered),
-        "evidenceOnlyTargetsAfterRetry": sum(int(lane_retry.get("evidenceOnlyTargetCountAfterRetry", 0) or 0) for lane_retry in triggered),
-        "discoveredOnlyTargetsBeforeRetry": sum(int(lane_retry.get("discoveredOnlyTargetCountBeforeRetry", 0) or 0) for lane_retry in triggered),
-        "discoveredOnlyTargetsAfterRetry": sum(int(lane_retry.get("discoveredOnlyTargetCountAfterRetry", 0) or 0) for lane_retry in triggered),
-    }
 
 def read_efficiency_summary(baseline, selected):
     base_metrics = baseline.get("metrics", {})
@@ -1716,14 +1408,7 @@ def read_efficiency_summary(baseline, selected):
 status = "passed" if any(lane.get("status") == "passed" for lane in lanes) else "skipped"
 if status == "passed" and (not ctxhelm_called or not comparison_eligible or missing_required_observed or invalid_required_observed or client_failures_observed or forbidden_called):
     status = "degraded"
-if not comparison_eligible:
-    outcome_claim = "insufficient_comparable_lanes"
-elif ctxhelm_called and (target_delta > 0 or target_read_delta > 0 or irrelevant_delta > 0 or command_execution_delta > 0):
-    outcome_claim = "ctxhelm_improved"
-elif ctxhelm_called and target_delta == 0 and target_read_delta == 0 and irrelevant_delta == 0:
-    outcome_claim = "ctxhelm_matched"
-else:
-    outcome_claim = "no_measured_lift"
+outcome_claim = headline["outcomeClaim"]
 
 def recommended_research_actions():
     actions = []
@@ -1743,8 +1428,8 @@ def recommended_research_actions():
         add("improve_agent_consumption_guidance", 2, "ctxhelm surfaced expected targets that Codex did not consume with read-only commands.")
     if ctxhelm_under_read and not client_failures_observed:
         add("inspect_pack_ordering_and_native_read_instruction", 2, "A ctxhelm-assisted lane under-read targets relative to the native baseline.")
-    if comparison_eligible and outcome_claim == "no_measured_lift":
-        add("analyze_native_baseline_gap", 2, "Comparable lanes produced no measured ctxhelm lift.")
+    if comparison_eligible and outcome_claim == "ctxhelm_regressed":
+        add("analyze_native_baseline_gap", 2, "The primary ctxhelm lane read fewer targets than the native baseline.")
     if (
         comparison_eligible
         and outcome_claim == "ctxhelm_improved"
@@ -1780,14 +1465,15 @@ payload = {
     "lanes": lanes,
     "comparison": {
         "baselineLane": baseline.get("lane"),
-        "bestLane": best.get("lane"),
+        "primaryLane": PRIMARY_LANE,
+        "laneComparisons": lane_comparisons,
         "comparisonEligible": comparison_eligible,
         "baselineEligible": baseline_eligible,
         "comparableCtxhelmLaneCount": len(eligible_ctxhelm_lanes),
-        "targetCoverageDelta": target_delta,
-        "targetReadCoverageDelta": target_read_delta,
+        "targetCoverageDelta": headline["targetCoverageDelta"],
+        "targetReadCoverageDelta": headline["targetReadCoverageDelta"],
         "irrelevantReadDelta": irrelevant_delta,
-        "commandExecutionDelta": command_execution_delta,
+        "commandExecutionDelta": headline["commandExecutionDelta"],
         "readFileDelta": read_file_delta,
         "ctxhelmToolCallsObserved": ctxhelm_called,
         "forbiddenCommandsObserved": forbidden_called,
@@ -1803,8 +1489,7 @@ payload = {
         "ctxhelmEvidenceOnlyTargets": ctxhelm_evidence_only_targets,
         "ctxhelmUnderReadTargetsObserved": ctxhelm_under_read,
         "outcomeClaim": outcome_claim,
-        "retryCost": retry_cost_summary(ctxhelm_lanes),
-        "readEfficiency": read_efficiency_summary(baseline, best),
+        "readEfficiency": read_efficiency_summary(baseline, primary_lane),
         "recommendedResearchActions": recommended_research_actions(),
     },
     "privacyStatus": {

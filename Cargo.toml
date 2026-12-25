@@ -9,7 +9,7 @@ members = [
 resolver = "2"
 
 [workspace.package]
-version = "2.4.7"
+version = "2.5.0"
 edition = "2021"
 license = "MIT"
 repository = "https://github.com/thromel/ctxhelm"
@@ -29,7 +29,6 @@ rusqlite = { version = "0.39.0", features = ["bundled"] }
 tantivy = { version = "0.25.0", default-features = false }
 tempfile = "3"
 thiserror = "2"
-tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
 tree-sitter = "0.25.10"
 tree-sitter-go = "0.25.0"
 tree-sitter-java = "0.23.5"
