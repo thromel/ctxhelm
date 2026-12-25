@@ -34,10 +34,9 @@ Current proof snapshot:
 - Better retrieval than plain lexical search is not established. The earlier
   Recall@10 gain of `+0.19` came from 16 commits in four repositories, one of them
   this one, measured with ranking rules written for this repository. Those rules are
-  gone. On 386 recent commits from pydantic, vite, uv, and hugo, ctxhelm's
-  Recall@10 averages 0.50 and plain lexical search 0.48, which is within noise. On
-  another repository, ReAgent, it did worse than lexical search (0.49 against 0.61 on
-  68 commits). See
+  gone. On 317 recent commits from pytest, svelte, clap, and caddy, which were not
+  used to choose the ranking, ctxhelm's Recall@10 averages 0.57 and plain lexical
+  search 0.59. See
   [the measurements](research/2026-12-24-contribution.md).
 - Codex CLI `0.137.0` produces real explicit-repo `prepare_task` and `get_pack`
   MCP calls. No agent outcome lift is established. In a paired test on 60 commits

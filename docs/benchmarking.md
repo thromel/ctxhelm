@@ -18,7 +18,7 @@ The product-proof release gate evaluates two channels:
 - **Context channel:** non-test `retrievalTargetFiles` are compared against the lexical baseline at K=10.
 - **Validation channel:** changed tests are measured through `recommendedTests` and targeted commands.
 
-This matches the product contract: ctxhelm returns source/docs/config as task context and tests as validation context. All-file recall remains in reports for transparency, but default promotion is decided by context lift plus validation-test recall so tests are not double-counted as both target files and validation commands.
+This matches the product contract: ctxhelm returns source/docs/config as task context and tests as validation context. A test that lexical search finds for the task is also listed as a target file. All-file recall remains in reports for transparency, but default promotion is decided by context lift plus validation-test recall so tests are not double-counted as both target files and validation commands.
 
 Product-proof corpus verdicts also expose machine-checkable divergence fields:
 

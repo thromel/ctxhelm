@@ -16,7 +16,9 @@ https://github.com/thromel/ctxhelm/releases/tag/v2.5.0
   File lists written for the ctxhelm repository are gone. Expect different target
   files from v2.4.7.
 - The clean cold fixture proof, a required release check, currently fails for this
-  version: ctxhelm only ties with lexical search on one of the four repositories.
+  version: ctxhelm only ties with lexical search on three of the four repositories.
+- A test file that lexical search finds for the task is now listed as a target file, as
+  well as in the related tests.
 - `ctxhelm setup repo` no longer fails when a repository's own `AGENTS.md` is long.
 - The agent benchmark no longer gives ctxhelm runs the expected file names, and it
   can report a loss.

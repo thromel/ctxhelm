@@ -280,3 +280,26 @@ commits each. No ranking had been measured on these; they were used in the agent
 - G: ctxhelm is no worse than lexical search if the 95% interval of the difference stays
   above -0.03.
 - H: ctxhelm is better than lexical search if that interval stays above zero.
+
+### Result on pytest, svelte, clap and caddy
+
+317 commits, context Recall@10. F passed, G failed, H failed.
+
+| Repository | commits | 2.5.0 before | with the change | lexical |
+| --- | --- | --- | --- | --- |
+| pytest | 51 | 0.501 | 0.565 | 0.579 |
+| svelte | 99 | 0.387 | 0.396 | 0.398 |
+| clap | 67 | 0.585 | 0.583 | 0.633 |
+| caddy | 100 | 0.621 | 0.744 | 0.756 |
+
+- With the change, minus before: +0.049 (+0.030 to +0.068). The change is kept.
+- With the change, minus lexical: -0.020 (-0.048 to +0.007). ctxhelm is not shown to be as
+  good as lexical search, and is below it on all four repositories.
+- The release proof still blocks. ctxhelm now ties on ctxhelm, ReAgent and VeriSchema; before
+  the change it won on ctxhelm and VeriSchema. The proof was not used to decide.
+
+Reading: across ten repositories, no version of the ranking measured here is shown to beat
+lexical search at finding the files a commit changes. The symbol, dependency, history and
+test signals have not earned their place in the target list. The list scored here puts one
+or two related tests ahead of the last targets, and ctxhelm also returns commands and
+related tests that this measure does not credit.

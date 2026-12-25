@@ -564,7 +564,18 @@ fn push_target(
     if selected.len() >= file_budget {
         return;
     }
-    let Some(target) = candidate.target_file.clone() else {
+    // A test the task's words point at is a file to open, not only a check to run.
+    let lexical_test = || {
+        let test = candidate.related_test.as_ref()?;
+        candidate.lexical_rank.map(|_| TargetFile {
+            path: test.path.clone(),
+            reason: target_reason("lexical_match").to_string(),
+            line_range: None,
+            confidence: test.confidence,
+            attribution: test.attribution.clone(),
+        })
+    };
+    let Some(target) = candidate.target_file.clone().or_else(lexical_test) else {
         return;
     };
     if selected_paths.insert(target.path.clone()) {
@@ -1481,6 +1492,33 @@ mod tests {
             .evidence
             .iter()
             .any(|evidence| evidence.signal == RetrievalSignalKind::Memory));
+    }
+
+    #[test]
+    fn a_test_is_a_target_only_when_lexical_search_found_it() {
+        let candidates = rank_candidates(RankingInput {
+            lexical_results: vec![SearchResult {
+                role: FileRole::Test,
+                ..lexical("tests/named.test.ts", 10.0)
+            }],
+            related_tests: vec![RelatedTestResult {
+                path: "tests/inferred.test.ts".to_string(),
+                command: None,
+                confidence: 0.8,
+                reason: "related".to_string(),
+            }],
+            roles: roles([
+                ("tests/named.test.ts", FileRole::Test),
+                ("tests/inferred.test.ts", FileRole::Test),
+            ]),
+            ..RankingInput::default()
+        });
+
+        let selection = select_ranked_candidates(&candidates, 5, 5);
+
+        let targets: Vec<_> = selection.target_files.iter().map(|t| &t.path).collect();
+        assert_eq!(targets, ["tests/named.test.ts"]);
+        assert_eq!(selection.related_tests.len(), 2);
     }
 
     #[test]
