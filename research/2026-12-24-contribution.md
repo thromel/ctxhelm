@@ -260,3 +260,23 @@ Context Recall@10, mean paired difference, 95% bootstrap interval over commits:
 - The whole-report figures disagree on one point: source Recall@10 on ReAgent fell from
   0.62 to 0.42 between versions.
 - The proof was not changed and the ranking was not tuned to pass it.
+
+## Ranking fix, development runs and preset rule, 2026-12-24
+
+Two changes were tried on vite, uv, hugo, ReAgent and VeriSchema, all measured before.
+Mean difference in context Recall@10, 95% interval:
+
+| Change | against 2.5.0 | against lexical |
+| --- | --- | --- |
+| Search with the task's own words | -0.020 (-0.042 to +0.002) | -0.033 (-0.059 to -0.008) |
+| Let test files found by lexical search be targets | +0.012 (-0.005 to +0.028) | -0.001 (-0.027 to +0.023) |
+
+The first was dropped. pydantic was left out because its run was stopped for time.
+
+Rule for the second, written before it ran on pytest, svelte, clap and caddy, up to 100
+commits each. No ranking had been measured on these; they were used in the agent test.
+
+- F: keep the change if its mean difference from 2.5.0 is above zero.
+- G: ctxhelm is no worse than lexical search if the 95% interval of the difference stays
+  above -0.03.
+- H: ctxhelm is better than lexical search if that interval stays above zero.
