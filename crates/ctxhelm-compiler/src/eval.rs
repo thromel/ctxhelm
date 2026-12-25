@@ -37,7 +37,7 @@ use std::thread;
 use std::time::{Duration, Instant, SystemTime, UNIX_EPOCH};
 use uuid::Uuid;
 
-const HISTORICAL_EVAL_CACHE_SCHEMA_VERSION: &str = "historical-eval-cache-v2.3.6";
+const HISTORICAL_EVAL_CACHE_SCHEMA_VERSION: &str = "historical-eval-cache-v2.3.7";
 const LEXICAL_BACKEND_CORPUS_SCHEMA_VERSION: &str = "lexical-backend-corpus-v1";
 const PARENT_SNAPSHOT_BATCH_READ_TIMEOUT: Duration = Duration::from_secs(5);
 const PARENT_SNAPSHOT_SCHEMA_VERSION: &str = "historical-eval-parent-snapshot-v3";
